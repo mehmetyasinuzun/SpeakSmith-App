@@ -1,6 +1,9 @@
-Inter (Rasmus Andersson) and Space Grotesk (Florian Karsten) are licensed
-under the SIL Open Font License 1.1 — https://openfontlicense.org
-Files here are the exact variants google_fonts fetches at runtime
-(Inter 400/500/600/700, Space Grotesk 600/700; SHA-256 matches the hashes
-pinned in google_fonts), bundled so the app never needs the network for
-typography.
+Schibsted Grotesk (Henrik Kongsvoll, Schibsted), Source Serif 4 (Frank
+Grießhammer, Adobe) and Inter (Rasmus Andersson) are licensed under the
+SIL Open Font License 1.1: https://openfontlicense.org
+
+SchibstedGrotesk-*.ttf and SourceSerif4-*.ttf are static instances cut from
+the variable fonts in github.com/google/fonts (weights 400/500/600/700 and
+400/600, optical size 24) and subset to Latin, Latin Extended (Turkish), IPA,
+punctuation and arrows. Inter-Regular.ttf is the unmodified static file; it is
+only the fallback for phonetic symbols the other two do not draw.

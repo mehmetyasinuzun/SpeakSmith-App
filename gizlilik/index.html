@@ -3,14 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<script>
-(function (d) {
-  var r = d.documentElement;
-  try { var t = localStorage.getItem('ss-theme'); if (t === 'light' || t === 'dark') r.setAttribute('data-theme', t); } catch (e) {}
-  r.classList.add('js');
-  setTimeout(function () { if (!window.__ss) r.classList.remove('js'); }, 3000);
-})(document);
-</script>
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; script-src 'self'; font-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
 <title>Gizlilik Politikası · SpeakSmith</title>
 <meta name="description" content="SpeakSmith gizlilik politikası: hesap yok, reklam ve analitik yok. Cihazında neyin saklandığı, mikrofonun ne zaman açıldığı ve hangi özelliğin internete neyi gönderdiği.">
 <link rel="canonical" href="https://ingilizce.mehmetyasinuzun.com.tr/gizlilik/">
@@ -21,45 +14,42 @@
 <meta property="og:url" content="https://ingilizce.mehmetyasinuzun.com.tr/gizlilik/">
 <meta property="og:image" content="https://ingilizce.mehmetyasinuzun.com.tr/assets/og.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#F7F6FB" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#0C0B19" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#F2F4F6" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0E1116" media="(prefers-color-scheme: dark)">
 <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="../assets/favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
-<link rel="preload" href="../assets/fonts/inter-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../assets/fonts/schibsted-600.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../assets/fonts/schibsted-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="../assets/site.css">
-<script defer src="../assets/site.js"></script>
+<script src="../assets/site.js"></script>
 </head>
 <body>
 <a class="skip" href="#main">İçeriğe geç</a>
 <header class="top">
   <div class="wrap">
-    <a class="brand" href="../" aria-label="SpeakSmith ana sayfa"><img src="../assets/favicon.svg" width="32" height="32" alt="">SpeakSmith</a>
-    <nav class="nav" aria-label="Sayfalar">
+    <a class="brand" href="../" aria-label="SpeakSmith ana sayfa"><img src="../assets/favicon.svg" width="34" height="34" alt="">SpeakSmith</a>
+    <nav class="nav" aria-label="Bölümler">
       <a href="../">Ana sayfa</a>
       <a href="kosullar.html">Kullanım Koşulları</a>
-      <a href="#en" lang="en">English</a>
     </nav>
-    <div class="top-actions">
-      <button class="icon-btn theme-btn" type="button" data-theme-btn data-l-system="Tema: sistem (değiştir)" data-l-light="Tema: açık (değiştir)" data-l-dark="Tema: koyu (değiştir)" aria-label="Tema: sistem (değiştir)">
-        <svg data-ic="system" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="8.5"/><path d="M12 3.5v17a8.5 8.5 0 0 0 0-17z" fill="currentColor"/></g></svg>
-        <svg data-ic="light" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M5.3 18.7l1.4-1.4M17.3 6.7l1.4-1.4"/></g></svg>
-        <svg data-ic="dark" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
-      </button>
-      <a class="btn btn-primary btn-sm" href="../indir/">İndir</a>
-    </div>
+    <button class="quiet theme-btn" type="button" data-theme-btn data-l-system="Tema: sistem (değiştir)" data-l-light="Tema: açık (değiştir)" data-l-dark="Tema: koyu (değiştir)" aria-label="Tema: sistem (değiştir)">
+      <svg data-ic="system" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 3.5v17a8.5 8.5 0 0 0 0-17z" fill="currentColor"/></svg>
+      <svg data-ic="light" viewBox="0 0 24 24" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M5.3 18.7l1.4-1.4M17.3 6.7l1.4-1.4"/></g></svg>
+      <svg data-ic="dark" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
+    </button>
+    <a class="quiet" href="#en" lang="en" aria-label="English version">EN</a>
   </div>
 </header>
 
 <main id="main" class="doc">
-  <p class="eyebrow">Gizlilik</p>
   <h1>Gizlilik Politikası</h1>
-  <p class="meta">Son güncelleme: 22 Kasım 2026 · Kapsam: SpeakSmith 0.8.3 Android uygulaması, tarayıcıda çalışan web sürümü ve bu tanıtım sitesi.</p>
+  <p class="meta">Son güncelleme: 29 Aralık 2026 · Kapsam: SpeakSmith 0.8.3 Android uygulaması, tarayıcıda çalışan web sürümü ve bu tanıtım sitesi.</p>
   <div class="lang-switch"><a class="chip" href="#tr" aria-current="true">Türkçe</a><a class="chip" href="#en" lang="en">English</a></div>
 
   <section id="tr">
   <div class="summary">
-    <h2 style="margin-top:0;font-size:20px">Kısaca</h2>
+    <h2>Kısaca</h2>
     <ul>
       <li>Hesap yok. E-posta, telefon numarası ya da şifre istemeyiz.</li>
       <li>Uygulamada reklam, analitik ya da izleme kütüphanesi yok. Tek istisna: Android’de cihazda çeviri yapan Google ML Kit, Google’a teknik kullanım ölçümleri gönderebilir (bkz. <a href="#ag">4. bölüm</a>). Bu sitede çerez ve analitik yok.</li>
@@ -98,13 +88,13 @@
     <thead><tr><th scope="col">Veri</th><th scope="col">Ne zaman oluşur</th><th scope="col">Not</th></tr></thead>
     <tbody>
       <tr><td data-label="Veri">Profil: ad (isteğe bağlı), seviye, ilgi alanları, arayüz dili, tema</td><td data-label="Ne zaman oluşur">İlk açılışta ve ayarlarda</td><td data-label="Not">Ad yalnızca ekranda kullanılır, hiçbir servise gönderilmez.</td></tr>
-      <tr><td data-label="Veri">Kelimeler, tekrar geçmişi, ilerleme, XP, seri, rozetler</td><td data-label="Ne zaman oluşur">Kullandıkça</td><td data-label="Not">Uygulamanın veritabanında.</td></tr>
+      <tr><td data-label="Veri">Kelimeler, tekrar geçmişi, kelime izleri (kelimeyi hangi etkinlikte, ne zaman ve hangi cümlede kullandığın), ilerleme, XP, seri, rozetler</td><td data-label="Ne zaman oluşur">Kullandıkça</td><td data-label="Not">Uygulamanın veritabanında.</td></tr>
       <tr><td data-label="Veri">Sohbet, essay, shadowing ve karaoke denemeleri, gramer hataları, video analizleri</td><td data-label="Ne zaman oluşur">Bu özellikleri kullandıkça</td><td data-label="Not">Geçmişini görmen ve tekrar etmen için. Video Analizi 0.8.0’da Pratik menüsünden kaldırıldı; daha önce kaydettiğin analizler cihazında kalır ve açılmaya devam eder.</td></tr>
       <tr><td data-label="Veri">Dersler: ders adı, terim sözlüğü, yazıya dökülen metin, çeviriler, işaretler, ders notu</td><td data-label="Ne zaman oluşur">Ders Masası’nı kullandıkça</td><td data-label="Not">Metin her 30 saniyelik parçada diske yazılır.</td></tr>
       <tr><td data-label="Veri">Ders sesi</td><td data-label="Ne zaman oluşur">Yalnızca “Sesi de kaydet” açıksa</td><td data-label="Not">Sıkıştırılmış (32 kbps; 90 dakika yaklaşık 21 MB). Kapalıyken ses yalnızca uygulama kapanırsa dersi kurtarmak için geçici tutulur ve ders bitince silinir.</td></tr>
       <tr><td data-label="Veri">Şarkılar: şarkı bilgisi, sözler, dosyadan eklediğin ses</td><td data-label="Ne zaman oluşur">Şarkı eklediğinde</td><td data-label="Not">Katalog yalnızca şarkı adı, sanatçı, seviye ve hız içerir; sözler ve ses uygulamayla gelmez.</td></tr>
       <tr><td data-label="Veri">Bulut AI anahtarları ve isteğe bağlı Hugging Face erişim anahtarı</td><td data-label="Ne zaman oluşur">Kendin eklediğinde</td><td data-label="Not">Android’de Android Keystore destekli şifreli ayarlarda. Web’de tarayıcının yerel deposunda (<code class="host">speaksmith_secure</code> adıyla) şifrelenir, ama şifreyi çözen anahtar da aynı tarayıcı deposunda durur: bu tarayıcıya erişebilen biri ya da aynı adreste çalışan bir sayfa anahtarını okuyabilir (bkz. <a href="#web">7. bölüm</a>). Yedeğe girmez.</td></tr>
-      <tr><td data-label="Veri">İndirilen modeller: Whisper konuşma modeli, Türkçe çeviri paketi, cihazda AI modeli</td><td data-label="Ne zaman oluşur">Whisper ve AI modeli yalnızca kendin indirdiğinde; Türkçe çeviri paketi (Android) cihazda çeviri ilk kez gerektiğinde</td><td data-label="Not">Yedeğe girmez. “Tüm verileri sil” modelleri silmez: Whisper ve cihazda AI modelini Android’de Ayarlar’daki “Konuşma Tanıma Modeli (Whisper)” ve “Cihazda AI” ekranlarından tek tek silersin; uygulamayı kaldırınca hepsi silinir. Cihazda AI koçu isteğe bağlıdır ve kendiliğinden inmez: ana sayfadaki “Koçunu indir (Wi-Fi’da)” kartı model sayfasını açar, indirmeyi orada sen başlatırsın. Web’de tarayıcıda çalışan bir AI modeli seçersen modelin dosyaları tarayıcının önbelleğinde kalır (bkz. <a href="#silme">10. bölüm</a>).</td></tr>
+      <tr><td data-label="Veri">İndirilen modeller: Whisper konuşma modeli, Türkçe çeviri paketi, cihazda AI modeli</td><td data-label="Ne zaman oluşur">Whisper ve AI modeli yalnızca kendin indirdiğinde; Türkçe çeviri paketi (Android) cihazda çeviri ilk kez gerektiğinde</td><td data-label="Not">Yedeğe girmez. “Tüm verileri sil” modelleri silmez: Whisper ve cihazda AI modelini Android’de Ayarlar’daki “Konuşma Tanıma Modeli (Whisper)” ve “Cihazda AI” ekranlarından tek tek silersin; uygulamayı kaldırınca hepsi silinir. Cihazda AI koçu isteğe bağlıdır ve kendiliğinden inmez: ana sayfadaki koç satırı (Android 0.8.3’te “Koçunu indir” kartı) model sayfasını açar, indirmeyi orada sen başlatırsın. Web’de tarayıcıda çalışan bir AI modeli seçersen modelin dosyaları tarayıcının önbelleğinde kalır (bkz. <a href="#silme">10. bölüm</a>).</td></tr>
       <tr><td data-label="Veri">Ayarlar, hatırlatma saatleri</td><td data-label="Ne zaman oluşur">Ayarları değiştirdiğinde</td><td data-label="Not">Hatırlatmalar cihazda planlanan yerel bildirimlerdir.</td></tr>
     </tbody>
   </table></div>
@@ -173,12 +163,12 @@
   <p>SpeakSmith hesap açtırmaz, oturum açtırmaz ve seni tanımlayan bir kimlik oluşturmaz. Uygulamada reklam, analitik, izleme ya da pazarlama kütüphanesi yoktur; uygulama içi satın alma yoktur. Kullanım alışkanlıkların, ilerlemen ya da içeriğin hakkında bize hiçbir istatistik gönderilmez. Tek istisna Google’ın kendi bileşenidir: Android’de cihazda çeviri yapan ML Kit, <a href="#ag">4. bölümde</a> yazdığı gibi Google’a teknik kullanım ölçümleri gönderebilir; bu ölçümler bize gelmez.</p>
 
   <h2 id="yedek">9. Yedek dosyası</h2>
-  <p>Ayarlar › Veri Yönetimi’nden aldığın yedek, nereye kaydedileceğini senin seçtiğin tek bir JSON dosyasıdır. İçinde kelimelerin, ders metinlerin, ilerlemen, profilin ve ayarların bulunur. Ses dosyaları, indirilen modeller ve API anahtarları yedeğe girmez. Web sürümünde de yedek yalnızca SpeakSmith’in kendi verisini içerir. Yedek dosyası şifreli değildir; onu kimle paylaştığına ve nerede sakladığına sen karar verirsin.</p>
+  <p>Ayarlar › Veri ve yedek’ten (Android 0.8.3’te Veri Yönetimi) aldığın yedek, nereye kaydedileceğini senin seçtiğin tek bir JSON dosyasıdır. İçinde kelimelerin ve izleri, ders metinlerin, ilerlemen, profilin ve ayarların bulunur. Ses dosyaları, indirilen modeller ve API anahtarları yedeğe girmez. Web sürümünde de yedek yalnızca SpeakSmith’in kendi verisini içerir. Yedek dosyası şifreli değildir; onu kimle paylaştığına ve nerede sakladığına sen karar verirsin.</p>
 
   <h2 id="silme">10. Verilerini silmek</h2>
   <ul>
     <li>Tek tek: kelimeleri, dersleri, şarkıları ve geçmişi uygulamanın ilgili ekranlarından silebilirsin. Bir dersi silmek onun ses kaydını da siler.</li>
-    <li>Hepsini: Ayarlar › Veri Yönetimi › “Tüm verileri sil”. Bu işlem veritabanını, dersleri ve ses kayıtlarını, şarkı dosyalarını, ayarları ve kayıtlı API anahtarlarını siler. İndirilen modelleri silmez: Whisper ve cihazda AI modellerini Android’de Ayarlar’daki “Konuşma Tanıma Modeli (Whisper)” ve “Cihazda AI” ekranlarından tek tek silersin. Geri alınamaz; onay için “SİL” yazman istenir.</li>
+    <li>Hepsini: Ayarlar › Veri ve yedek › Depolama ve temizlik › “Tüm verileri sil” (Android 0.8.3’te Ayarlar › Veri Yönetimi). Bu işlem veritabanını, dersleri ve ses kayıtlarını, şarkı dosyalarını, ayarları ve kayıtlı API anahtarlarını siler. İndirilen modelleri silmez: Whisper ve cihazda AI modellerini Android’de Ayarlar’daki “Konuşma Tanıma Modeli (Whisper)” ve “Cihazda AI” ekranlarından tek tek silersin. Geri alınamaz; onay için “SİL” yazman istenir.</li>
     <li>Uygulamayı kaldırmak, Android’in uygulama verisini de siler (indirilen modeller dahil).</li>
     <li>Web sürümünde “Tüm verileri sil” SpeakSmith’in verisini siler. Tarayıcıda indirdiğin AI modelinin dosyaları ise tarayıcının önbelleğinde kalır; uygulama onları silemez. Bu dosyaları tarayıcı ayarlarından <code class="host">ingilizce.mehmetyasinuzun.com.tr</code> için site verisini temizleyerek silebilirsin; bu, SpeakSmith’in web sürümündeki bütün verisini de siler, başka bir uygulamanın verisine dokunmaz.</li>
     <li>Üçüncü taraf bir servise gönderilmiş veri (ör. bir bulut AI sağlayıcısına giden metin) o servisin kendi kurallarına tabidir; silme talebini o servise iletmen gerekir.</li>
@@ -201,12 +191,12 @@
   <hr>
 
   <section id="en" lang="en">
-  <p class="eyebrow" style="margin-top:56px">English</p>
-  <h2 style="margin-top:12px;font-size:clamp(28px,4vw,40px)">Privacy Policy</h2>
-  <p class="meta">Last updated: 22 November 2026 · Scope: the SpeakSmith 0.8.3 Android app, the web version you open with “Try in the browser”, and this website. If the Turkish and English versions differ, the Turkish version applies.</p>
+  <p class="over">English</p>
+  <h2>Privacy Policy</h2>
+  <p class="meta">Last updated: 29 December 2026 · Scope: the SpeakSmith 0.8.3 Android app, the web version you open with “Try in the browser”, and this website. If the Turkish and English versions differ, the Turkish version applies.</p>
 
   <div class="summary">
-    <h3 style="margin-top:0">In short</h3>
+    <h3>In short</h3>
     <ul>
       <li>No account. We never ask for an email, phone number or password.</li>
       <li>No advertising, analytics or tracking libraries in the app. The one exception: on Android, Google ML Kit, which translates on the device, may send technical usage metrics to Google (see section 4). No cookies or analytics on this website.</li>
@@ -222,12 +212,12 @@
   <h3>2. Stored on your device</h3>
   <ul>
     <li>Profile: name (optional), level, interests, interface language, theme. Your name is only shown on screen and never sent to any service.</li>
-    <li>Words, review history, progress, XP, streak, badges; chat, essay, shadowing and karaoke attempts, grammar mistakes, video breakdowns. Video breakdown was removed from the Practice menu in 0.8.0; breakdowns you saved earlier stay on your device and still open.</li>
+    <li>Words, review history, word traces (the activity, time and sentence in which you used a word), progress, XP, streak, badges; chat, essay, shadowing and karaoke attempts, grammar mistakes, video breakdowns. Video breakdown was removed from the Practice menu in 0.8.0; breakdowns you saved earlier stay on your device and still open.</li>
     <li>Lectures: course name, term glossary, transcript, translations, marks, notes. The text is written to disk every 30-second chunk.</li>
     <li>Lecture audio only if “Also save audio” is on (compressed, 32 kbps; 90 minutes ≈ 21 MB). When it is off, audio is kept temporarily only to recover a lecture if the app closes, and is deleted when the lecture ends.</li>
     <li>Songs: song info, lyrics, audio files you add yourself. The catalogue only contains title, artist, level and tempo; lyrics and audio are not bundled.</li>
     <li>Cloud AI keys and an optional Hugging Face token. On Android they are kept in Android Keystore-backed encrypted preferences. On the web they are encrypted in the browser’s local storage (under <code class="host">speaksmith_secure</code>), but the decryption key sits in the same browser storage, so anyone with access to this browser, or a page running on the same address, can read them (see section 7). They are never included in backups.</li>
-    <li>Downloaded models (Whisper speech model, Turkish translation pack, on-device AI model). Whisper and AI models download only when you start the download; the on-device AI coach is optional and never downloads by itself: the “Download your coach (on Wi-Fi)” card on Home opens the model page, and you start the download there. On Android the Turkish translation pack downloads the first time on-device translation is needed. “Delete all data” does not remove models: on Android you delete the Whisper and on-device AI models one by one in Settings, on the “Speech Model (Whisper)” and “On-device AI” screens; uninstalling removes them all. Settings and reminder times (reminders are local notifications).</li>
+    <li>Downloaded models (Whisper speech model, Turkish translation pack, on-device AI model). Whisper and AI models download only when you start the download; the on-device AI coach is optional and never downloads by itself: the coach line on Home (the “Download your coach” card in Android 0.8.3) opens the model page, and you start the download there. On Android the Turkish translation pack downloads the first time on-device translation is needed. “Delete all data” does not remove models: on Android you delete the Whisper and on-device AI models one by one in Settings, on the “Speech Model (Whisper)” and “On-device AI” screens; uninstalling removes them all. Settings and reminder times (reminders are local notifications).</li>
   </ul>
   <p>On the web, the same data lives in this browser’s local storage (localStorage and IndexedDB) under names that belong to SpeakSmith. That storage belongs only to SpeakSmith’s own address (<code class="host">ingilizce.mehmetyasinuzun.com.tr</code>) and is not shared with the developer’s other web apps; section 7 has the details. On Android, app data is excluded from cloud backup and device-to-device transfer.</p>
 
@@ -252,7 +242,7 @@
     <li><b>Google ML Kit</b> (Android): downloads the Turkish translation pack (about 30 MB, once) the first time on-device translation is needed. Translation runs on the device and the translated text stays on the phone. ML Kit ships inside the app together with Google’s data transport component and, under Google’s ML Kit terms, may send technical usage and performance metrics to Google when the pack is downloaded and when on-device translation is used.</li>
     <li><b>Read-aloud voices</b> (Android TTS engine, browser voices): when a sentence, word or AI reply is read aloud. If the chosen voice is an online voice, the text goes to that voice’s provider to be turned into speech. The app picks the most natural voice itself, and that is often an online one: “Microsoft … Online (Natural)” voices in Edge (Microsoft), and in Chrome, unless the device has a more natural voice, “Google US English” (Google); on Android, Google voices that need a network can be picked too. You can choose another voice in Settings › Voice › AI voice.</li>
     <li><b>Hugging Face</b> (<code class="host">huggingface.co</code>): when you download a Whisper model or an on-device AI model (the coach); nothing downloads by itself. Plus your own access token for gated models, if you add one. The Whisper model is downloaded from a fixed revision and its SHA-256 checksum is checked against a value built into the app before it is installed; if it does not match, it is not installed.</li>
-    <li><b>GitHub</b> (<code class="host">github.com</code>, sherpa-onnx voice files): when you download an on-device natural voice in Settings › Voice (about 67 MB per voice, once); nothing downloads by itself. Only the file request is sent. After that, read-aloud runs on the phone and the text never leaves the device.</li>
+    <li><b>GitHub</b> (<code class="host">github.com</code>, sherpa-onnx voice files): when you download an on-device natural voice in Settings › Voice (31–67 MB per voice, once); nothing downloads by itself. Only the file request is sent. After that, read-aloud runs on the phone and the text never leaves the device.</li>
     <li><b>GitHub</b> (<code class="host">raw.githubusercontent.com</code>, <code class="host">github.com</code>): the Android APK build reads the public version file of the SpeakSmith-App repository at start-up and when you check from Settings; if you accept an update, the new APK is downloaded from SpeakSmith-App’s GitHub Releases. No identity or device information is sent (see section 6).</li>
   </ul>
 
@@ -279,10 +269,10 @@
   <p>No sign-up, no sign-in, no identifier that describes you. No advertising, analytics, tracking or marketing libraries and no in-app purchases. No statistics about your usage, progress or content are sent to us. The one exception is Google’s own component: on Android, ML Kit (on-device translation) may send technical usage metrics to Google as described in section 4; they never reach us.</p>
 
   <h3>9. Backup file</h3>
-  <p>A backup is a single JSON file saved where you choose (Settings › Data management). It contains your words, lecture texts, progress, profile and settings; never audio files, downloaded models or API keys. On the web, too, it contains only SpeakSmith’s own data. The file is not encrypted, so you decide where it goes.</p>
+  <p>A backup is a single JSON file saved where you choose (Settings › Data and backup; “Data management” in Android 0.8.3). It contains your words and their traces, lecture texts, progress, profile and settings; never audio files, downloaded models or API keys. On the web, too, it contains only SpeakSmith’s own data. The file is not encrypted, so you decide where it goes.</p>
 
   <h3>10. Deleting your data</h3>
-  <p>Delete items one by one in the app, or use Settings › Data management › “Delete all data”, which removes the database, lectures and their recordings, song files, settings and saved API keys; you confirm by typing “DELETE”. It does not remove downloaded models: on Android you delete the Whisper and on-device AI models one by one in Settings, on the “Speech Model (Whisper)” and “On-device AI” screens. Uninstalling removes all app data, models included. On the web, “Delete all data” removes SpeakSmith’s data. Files of an AI model you downloaded in the browser stay in the browser’s cache, and the app cannot delete them; you can remove them by clearing the site data for <code class="host">ingilizce.mehmetyasinuzun.com.tr</code> in your browser settings, which also removes all of SpeakSmith’s web data but no other app’s data. Data already sent to a third-party service is governed by that service.</p>
+  <p>Delete items one by one in the app, or use Settings › Data and backup › Storage and cleanup › “Delete all data” (Settings › Data management in Android 0.8.3), which removes the database, lectures and their recordings, song files, settings and saved API keys; you confirm by typing “DELETE”. It does not remove downloaded models: on Android you delete the Whisper and on-device AI models one by one in Settings, on the “Speech Model (Whisper)” and “On-device AI” screens. Uninstalling removes all app data, models included. On the web, “Delete all data” removes SpeakSmith’s data. Files of an AI model you downloaded in the browser stay in the browser’s cache, and the app cannot delete them; you can remove them by clearing the site data for <code class="host">ingilizce.mehmetyasinuzun.com.tr</code> in your browser settings, which also removes all of SpeakSmith’s web data but no other app’s data. Data already sent to a third-party service is governed by that service.</p>
 
   <h3>11. Children</h3>
   <p>SpeakSmith does not ask for an account and collects no personal data from anyone, including children. Third-party services it connects to, such as YouTube and cloud AI providers, have their own age requirements; if you are under 18, use them with a parent or guardian.</p>
@@ -298,20 +288,17 @@
   </section>
 </main>
 
-<footer>
+<footer class="foot">
   <div class="wrap">
-    <div>
-      <a class="brand" href="../"><img src="../assets/favicon.svg" width="32" height="32" alt="">SpeakSmith</a>
-      <p>İngilizcenin içinde kal. Yalnız kalma.</p>
-    </div>
-    <div>
-      <h4>Sayfalar</h4>
-      <ul><li><a href="../">Ana sayfa</a></li><li><a href="../indir/">İndir</a></li><li><a href="../uygulama/">Tarayıcıda dene</a></li></ul>
-    </div>
-    <div>
-      <h4>Bilgi</h4>
-      <ul><li><a href="./">Gizlilik Politikası</a></li><li><a href="kosullar.html">Kullanım Koşulları</a></li><li><a href="../en/" lang="en">English site</a></li></ul>
-    </div>
+    <a class="brand" href="../"><img src="../assets/favicon.svg" width="34" height="34" alt="">SpeakSmith</a>
+    <nav aria-label="Sayfalar"><ul>
+      <li><a href="../indir/">İndir</a></li>
+      <li><a href="../gizlilik/">Gizlilik</a></li>
+      <li><a href="../gizlilik/kosullar.html">Kullanım Koşulları</a></li>
+      <li><a href="https://github.com/mehmetyasinuzun/SpeakSmith-App/issues" rel="noopener">İletişim ve geri bildirim</a></li>
+      <li><a href="../en/" lang="en" hreflang="en">English</a></li>
+    </ul></nav>
+    <p class="fine">Bu site çerez ve analitik kullanmaz.</p>
   </div>
 </footer>
 </body>
