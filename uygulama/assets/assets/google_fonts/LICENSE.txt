@@ -5,5 +5,7 @@ SIL Open Font License 1.1: https://openfontlicense.org
 SchibstedGrotesk-*.ttf and SourceSerif4-*.ttf are static instances cut from
 the variable fonts in github.com/google/fonts (weights 400/500/600/700 and
 400/600, optical size 24) and subset to Latin, Latin Extended (Turkish), IPA,
-punctuation and arrows. Inter-Regular.ttf is the unmodified static file; it is
+punctuation and arrows. In SchibstedGrotesk-*.ttf the tabular figures feature
+(tnum) covers digits only: the original also widens ":", ".", "," and narrows
+"%", which set times as "3 : 24". Inter-Regular.ttf is the unmodified static file; it is
 only the fallback for phonetic symbols the other two do not draw.
