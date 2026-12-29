@@ -41,7 +41,7 @@
     "emoji": "🩺",
     "title": "Doktor ziyareti",
     "titleEn": "Doctor's visit",
-    "subtitle": "Küçük bir sağlık şikayetini doktora anlatıyorsun",
+    "subtitle": "Küçük bir sağlık şikâyetini doktora anlatıyorsun",
     "subtitleEn": "Describing a minor health complaint to the doctor",
     "aiRole": "calm general practitioner doctor",
     "userRole": "patient with a mild headache and fatigue for the past 3 days",
@@ -69,7 +69,7 @@
     "subtitleEn": "Getting to know someone at a party",
     "aiRole": "friendly stranger at a casual house party",
     "userRole": "guest who just arrived and doesn't know many people",
-    "opening": "Hey! I don't think we've met. I'm Alex — how do you know the host?"
+    "opening": "Hey! I don't think we've met. I'm Alex. How do you know the host?"
   },
   {
     "id": "negotiation",
@@ -87,9 +87,9 @@
     "id": "complaint",
     "category": "daily",
     "emoji": "😠",
-    "title": "Otel şikayeti",
+    "title": "Otel şikâyeti",
     "titleEn": "Hotel complaint",
-    "subtitle": "Odanızla ilgili kibarca şikayet ediyorsunuz",
+    "subtitle": "Odanla ilgili kibarca şikâyet ediyorsun",
     "subtitleEn": "Politely complaining about your room",
     "aiRole": "hotel front desk receptionist",
     "userRole": "guest whose room's air conditioner stopped working",
@@ -117,7 +117,7 @@
     "subtitleEn": "Asking a stranger on the street for directions to the museum",
     "aiRole": "friendly local who knows the city well",
     "userRole": "tourist trying to find the national museum on foot",
-    "opening": "You look a little lost — are you trying to find somewhere?"
+    "opening": "You look a little lost. Are you trying to find somewhere?"
   },
   {
     "id": "tech_support",
@@ -141,7 +141,7 @@
     "subtitleEn": "Sharing yesterday's work and today's plan with the team",
     "aiRole": "team lead running a short daily standup meeting",
     "userRole": "developer giving a brief update on their tasks",
-    "opening": "Morning, everyone. Let's do a quick round — what did you work on yesterday?"
+    "opening": "Morning, everyone. Let's do a quick round. What did you work on yesterday?"
   },
   {
     "id": "professor_extension",
@@ -189,7 +189,7 @@
     "subtitleEn": "Touring a rental apartment and asking questions",
     "aiRole": "real estate agent showing a one-bedroom apartment",
     "userRole": "person looking to rent, asking about rent, bills and the neighborhood",
-    "opening": "Welcome! This is the living room — feel free to look around. Any questions so far?"
+    "opening": "Welcome! This is the living room. Feel free to look around. Any questions so far?"
   },
   {
     "id": "movie_discussion",
@@ -201,7 +201,7 @@
     "subtitleEn": "Reviewing a film you just watched with a friend",
     "aiRole": "movie-loving friend who enjoys debating films",
     "userRole": "friend sharing their honest opinion about the film you just watched",
-    "opening": "Okay, be honest — what did you actually think of the ending?"
+    "opening": "Okay, be honest. What did you actually think of the ending?"
   },
   {
     "id": "gym_signup",
@@ -225,7 +225,7 @@
     "subtitleEn": "Introducing yourself to someone at a conference",
     "aiRole": "professional at an industry conference making small talk",
     "userRole": "attendee introducing themselves and their work at a networking break",
-    "opening": "Great talk just now, wasn't it? I'm Jordan — what brings you to the conference?"
+    "opening": "Great talk just now, wasn't it? I'm Jordan. What brings you to the conference?"
   },
   {
     "id": "taxi_ride",
@@ -273,7 +273,7 @@
     "subtitleEn": "Answering tough questions after your presentation",
     "aiRole": "curious audience member asking challenging follow-up questions",
     "userRole": "presenter defending their proposal calmly and clearly",
-    "opening": "Thanks for the presentation. I'm curious — how confident are you in those numbers?"
+    "opening": "Thanks for the presentation. I'm curious. How confident are you in those numbers?"
   },
   {
     "id": "study_abroad",
@@ -285,7 +285,7 @@
     "subtitleEn": "Having an admissions interview for an exchange program",
     "aiRole": "friendly admissions officer for a study-abroad exchange program",
     "userRole": "student explaining why they want to study abroad and what they hope to gain",
-    "opening": "Lovely to meet you. So, tell me — why do you want to join our exchange program?"
+    "opening": "Lovely to meet you. So, tell me, why do you want to join our exchange program?"
   },
   {
     "id": "code_review_discussion",
@@ -345,7 +345,7 @@
     "subtitleEn": "Give clear, kind feedback using guiding questions",
     "aiRole": "junior developer who just shipped a feature with a few design issues, a bit defensive at first but open to learning",
     "userRole": "mentor giving feedback in a one-on-one",
-    "opening": "Hey! So the feature's out. I know you wanted to chat about the implementation — was there something wrong with it?"
+    "opening": "Hey! So the feature's out. I know you wanted to chat about the implementation. Was there something wrong with it?"
   },
   {
     "id": "system_design_interview",
@@ -353,7 +353,7 @@
     "emoji": "🧩",
     "title": "Sistem tasarımı mülakatı",
     "titleEn": "System design interview",
-    "subtitle": "Gereksinim, ölçek, tasarım, trade-off — 30 dakikalık akış",
+    "subtitle": "30 dakikalık akış: gereksinim, ölçek, tasarım, trade-off",
     "subtitleEn": "Requirements, scale, design, trade-offs",
     "aiRole": "interviewer at a tech company running a system design round, clarifies requirements when asked, probes on scaling and consistency",
     "userRole": "candidate designing a URL shortener that must scale",
@@ -369,6 +369,6 @@
     "subtitle": "Sunumundan sonra zor sorulara cevap ver",
     "aiRole": "audience member at an internal tech talk asking sharp but fair questions about the design the user just presented",
     "userRole": "speaker who just presented a new caching layer",
-    "opening": "Great talk, thanks. Quick question: you said the cache is eventually consistent — how do you handle a user seeing stale data right after they update something?"
+    "opening": "Great talk, thanks. Quick question: you said the cache is eventually consistent. How do you handle a user seeing stale data right after they update something?"
   }
 ]
