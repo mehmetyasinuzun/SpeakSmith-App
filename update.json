@@ -1,31 +1,31 @@
 {
-  "versionCode": 2083,
-  "versionName": "0.8.3",
-  "apkUrl": "https://github.com/mehmetyasinuzun/SpeakSmith-App/releases/download/v0.8.3/speaksmith-v0.8.3-arm64.apk",
-  "changelog": "Koç, bildirim ve web düzeltmeleri.\n• İndirdiğin koç, uygulamayı yeniden açtığında sohbetlere kendiliğinden bağlanır (bulut koçu seçtiysen seçimin korunur).\n• Koç hız testi gerçek hızı gösterir; 6 ve 8 GB'lik telefonlarda modele yanlışlıkla \"ağır\" denmez.\n• Ayarlar › Bildirimler: sistem izni kapalıysa bunu söyler, hatırlatma saatini seçebilirsin; bildirim kanalı adları uygulama diline uyar.\n• Canlı ders bildirimine dokunmak ikinci bir ders ekranı açmaz; \"Bitir\" her zaman incelemeye götürür.\n• Sohbet ve essay: eski oturumlardaki ham düzeltme etiketleri ve yarım kalmış bloklar ekranda görünmez.\n• Web sürümü: tarayıcıdan kalıcı depolama istenir; verin yalnız o tarayıcıdaysa uygulama bunu açıkça söyler ve yedek almayı daha sık hatırlatır.",
+  "versionCode": 2084,
+  "versionName": "0.9.0",
+  "apkUrl": "https://github.com/mehmetyasinuzun/SpeakSmith-App/releases/download/v0.9.0/speaksmith-v0.9.0-arm64.apk",
+  "changelog": "Uygulama baştan kuruldu.\nÖnce yedek al: Ayarlar › Veri Yönetimi. Verin yeni düzene taşınır; bu sürümden sonra eskisine dönülmez.\n• Yeni görünüm, açık ve koyu tema. Bugün ekranı sana tek plan ve sıradaki tek adımı gösterir; plan ayırdığın süreye uyar.\n• Patika: 8 hatta 128 durak. Her durak bir ders değil, İngilizce bir konuşma ya da iş; ünitelerin kelimeleri o konuşmaya hazırlar.\n• Her kelimenin izi var: gördün, hatırladın, söyledin, kullandın.\n• 481 kısa dinleme ve soruları. Metin sen açana kadar kapalı.\n• Günün hedefi: planını bitirince ya da seçtiğin süre kadar çalışıp bir cümleyi kendin kurunca tamamlanır. Yalnız kelime eklemek artık seriyi sürdürmez.\n• Gramer ve yazı koçsuz da çalışır: sık yapılan yanlışları nedeniyle gösterir, sonra kendi yanlışından sorar.\n• Yeni sohbet ve doğaçlama sahneleri, her birinde açık bir hedef.\n• Telaffuz: \"Hangisini duydun?\" alıştırması, kelime vurgusu ve isteğe bağlı ses analizi.\n• Canlı derste yazı, söz söylenirken ekrana gelir. Ders Masası'nda altı örnek ders var.",
   "minSupportedCode": 0,
-  "sha256": "ae689e25cc2a376aad7c0b936349a8d78bb0f713ba2a39663059cc289ad38f34",
+  "sha256": "6f3bcd44a59a9f0ccdbee2ce2d1715be1ea08261e15b15fb962916b1c4311041",
   "signatureChangedAtBuild": 50,
   "variants": {
     "arm64-v8a": {
-      "versionCode": 2083,
-      "apkUrl": "https://github.com/mehmetyasinuzun/SpeakSmith-App/releases/download/v0.8.3/speaksmith-v0.8.3-arm64.apk",
-      "sha256": "ae689e25cc2a376aad7c0b936349a8d78bb0f713ba2a39663059cc289ad38f34"
+      "versionCode": 2084,
+      "apkUrl": "https://github.com/mehmetyasinuzun/SpeakSmith-App/releases/download/v0.9.0/speaksmith-v0.9.0-arm64.apk",
+      "sha256": "6f3bcd44a59a9f0ccdbee2ce2d1715be1ea08261e15b15fb962916b1c4311041"
     },
     "armeabi-v7a": {
-      "versionCode": 1083,
-      "apkUrl": "https://github.com/mehmetyasinuzun/SpeakSmith-App/releases/download/v0.8.3/speaksmith-v0.8.3-arm32.apk",
-      "sha256": "712b32b3b43f6c15add35a3afed1bb0274e000f0ede5fa5a7caef529994a6519"
+      "versionCode": 1084,
+      "apkUrl": "https://github.com/mehmetyasinuzun/SpeakSmith-App/releases/download/v0.9.0/speaksmith-v0.9.0-arm32.apk",
+      "sha256": "40d2d10314cc26d9afd8757dbb1b7b10fc2d2e60fe934a094ed8f484878a7743"
     },
     "x86_64": {
-      "versionCode": 4083,
-      "apkUrl": "https://github.com/mehmetyasinuzun/SpeakSmith-App/releases/download/v0.8.3/speaksmith-v0.8.3-x64.apk",
-      "sha256": "9d1fb3db001450edcf94e70f6eb442712c1586aeac58f008bf208d25760ee009"
+      "versionCode": 4084,
+      "apkUrl": "https://github.com/mehmetyasinuzun/SpeakSmith-App/releases/download/v0.9.0/speaksmith-v0.9.0-x64.apk",
+      "sha256": "9fa6b74c4068cc2d20e3ac852e81b831d9f53c185ef9c729a07723f925fd8bae"
     },
     "universal": {
-      "versionCode": 83,
-      "apkUrl": "https://github.com/mehmetyasinuzun/SpeakSmith-App/releases/download/v0.8.3/speaksmith-v0.8.3-universal.apk",
-      "sha256": "1415ec2f5cf4796ba17de019a9d9788b8dff269e48d587ece76d1583cae84bf1"
+      "versionCode": 84,
+      "apkUrl": "https://github.com/mehmetyasinuzun/SpeakSmith-App/releases/download/v0.9.0/speaksmith-v0.9.0-universal.apk",
+      "sha256": "6e82bff9af184ce2d2eacf6377e2ece81931bbd947224930464702191351f00d"
     }
   }
 }
