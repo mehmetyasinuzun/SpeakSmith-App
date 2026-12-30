@@ -1,0 +1,1709 @@
+[
+  {
+    "english": "cybersecurity",
+    "turkish": "siber güvenlik",
+    "example": "Cybersecurity is everyone's job, not just ours.",
+    "exampleTr": "Siber güvenlik yalnız bizim değil, herkesin işi.",
+    "level": "CYBERSECURITY",
+    "tags": [
+      "cybersec"
+    ],
+    "tipTr": "ABD yazımında tek kelimedir."
+  },
+  {
+    "english": "asset",
+    "turkish": "(korunması gereken) varlık: sistem, cihaz, veri",
+    "example": "You can't protect an asset you don't know about.",
+    "exampleTr": "Varlığından haberin olmayan bir şeyi koruyamazsın.",
+    "level": "CYBERSECURITY",
+    "tags": [
+      "cybersec"
+    ]
+  },
+  {
+    "english": "vulnerability",
+    "turkish": "güvenlik açığı, zafiyet",
+    "example": "This vulnerability affects every laptop in the office.",
+    "exampleTr": "Bu güvenlik açığı ofisteki bütün dizüstüleri etkiliyor.",
+    "level": "CYBERSECURITY",
+    "tags": [
+      "cybersec"
+    ],
+    "tipTr": "Threat dışarıdaki tehlike, vulnerability içerideki açık, risk ise ikisinin birleşince doğurabileceği zarar."
+  },
+  {
+    "english": "attacker",
+    "turkish": "saldırgan",
+    "example": "The attacker used an old account nobody had closed.",
+    "exampleTr": "Saldırgan kimsenin kapatmadığı eski bir hesabı kullandı.",
+    "level": "CYBERSECURITY",
+    "tags": [
+      "cybersec"
+    ]
+  },
+  {
+    "english": "exploit",
+    "turkish": "(açığı) kullanmak, istismar etmek; istismar kodu",
+    "example": "Attackers already exploit this vulnerability, so we can't wait.",
+    "exampleTr": "Saldırganlar bu açığı şimdiden kullanıyor, bekleyemeyiz.",
+    "level": "CYBERSECURITY",
+    "tags": [
+      "cybersec"
+    ],
+    "tipTr": "Fiilde vurgu sonda (ex-PLOIT), isimde başta (EX-ploit)."
+  },
+  {
+    "english": "attack surface",
+    "turkish": "saldırı yüzeyi (dışarıdan erişilebilen her nokta)",
+    "example": "Closing old servers reduces our attack surface.",
+    "exampleTr": "Eski sunucuları kapatmak saldırı yüzeyimizi küçültüyor.",
+    "level": "CYBERSECURITY",
+    "tags": [
+      "cybersec"
+    ]
+  },
+  {
+    "english": "compromise",
+    "turkish": "(sistemi, hesabı) ele geçirmek",
+    "example": "Someone compromised two email accounts last night.",
+    "exampleTr": "Dün gece biri iki e-posta hesabını ele geçirdi.",
+    "level": "CYBERSECURITY",
+    "tags": [
+      "cybersec"
+    ],
+    "tipTr": "Günlük dilde \"compromise\" uzlaşmaktır; güvenlikte \"a compromised account\" ele geçirilmiş hesap demektir."
+  },
+  {
+    "english": "incident",
+    "turkish": "(güvenlik) olayı",
+    "example": "It's an incident, but we haven't confirmed a breach.",
+    "exampleTr": "Bu bir olay ama veri ihlalini doğrulamış değiliz.",
+    "level": "CYBERSECURITY",
+    "tags": [
+      "cybersec"
+    ],
+    "tipTr": "Her breach bir incident'tır; her incident breach değildir."
+  },
+  {
+    "english": "control",
+    "turkish": "(güvenlik) önlemi, kontrol",
+    "example": "This control stops people from installing unknown software.",
+    "exampleTr": "Bu önlem insanların bilinmeyen yazılım kurmasını engelliyor.",
+    "level": "CYBERSECURITY",
+    "tags": [
+      "cybersec"
+    ],
+    "tipTr": "Güvenlikte \"a control\" denetim değil, alınmış önlemdir."
+  },
+  {
+    "english": "patch",
+    "turkish": "(güvenlik) yaması; yamalamak",
+    "example": "Please restart today so the patch can install.",
+    "exampleTr": "Yamanın kurulabilmesi için bugün yeniden başlat lütfen.",
+    "level": "CYBERSECURITY",
+    "tags": [
+      "cybersec"
+    ],
+    "tipTr": "Yama \"yapmak\" değil uygulamaktır: apply a patch, install a patch."
+  },
+  {
+    "english": "password manager",
+    "turkish": "şifre yöneticisi",
+    "example": "A password manager remembers every password for you.",
+    "exampleTr": "Şifre yöneticisi bütün şifreleri senin yerine aklında tutar.",
+    "level": "CYBERSECURITY",
+    "tags": [
+      "cybersec"
+    ]
+  },
+  {
+    "english": "multi-factor authentication",
+    "turkish": "çok adımlı kimlik doğrulama (MFA)",
+    "example": "Multi-factor authentication stops most stolen passwords from working.",
+    "exampleTr": "Çok adımlı doğrulama, çalınan şifrelerin çoğunu işe yaramaz hâle getirir.",
+    "level": "CYBERSECURITY",
+    "tags": [
+      "cybersec"
+    ],
+    "tipTr": "Kısaltması MFA, harf harf okunur: \"em-ef-ey\"."
+  },
+  {
+    "english": "encryption",
+    "turkish": "şifreleme",
+    "example": "With disk encryption, a stolen laptop is just a lost laptop.",
+    "exampleTr": "Disk şifrelemesi varsa çalınan dizüstü yalnızca kaybedilmiş bir cihazdır.",
+    "level": "CYBERSECURITY",
+    "tags": [
+      "cybersec"
+    ]
+  },
+  {
+    "english": "antivirus",
+    "turkish": "antivirüs",
+    "example": "The antivirus didn't catch it because the file was new.",
+    "exampleTr": "Dosya yeni olduğu için antivirüs yakalayamadı.",
+    "level": "CYBERSECURITY",
+    "tags": [
+      "cybersec"
+    ]
+  },
+  {
+    "english": "least privilege",
+    "turkish": "en az yetki ilkesi (herkese yalnız işine yetecek kadar yetki)",
+    "example": "Least privilege means you get only the access you need.",
+    "exampleTr": "En az yetki, yalnız ihtiyacın olan erişimi alman demektir.",
+    "level": "CYBERSECURITY",
+    "tags": [
+      "cybersec"
+    ]
+  },
+  {
+    "english": "personal device",
+    "turkish": "kişisel cihaz",
+    "example": "You can't open customer files on a personal device.",
+    "exampleTr": "Kişisel cihazda müşteri dosyası açamazsın.",
+    "level": "CYBERSECURITY",
+    "tags": [
+      "cybersec"
+    ]
+  },
+  {
+    "english": "malware",
+    "turkish": "zararlı yazılım",
+    "example": "We found malware on one laptop, not on the servers.",
+    "exampleTr": "Zararlı yazılımı bir dizüstünde bulduk, sunucularda değil.",
+    "level": "CYBERSECURITY",
+    "tags": [
+      "cybersec"
+    ],
+    "tipTr": "Sayılamaz: \"malwares\" olmaz; \"a piece of malware\" denir."
+  },
+  {
+    "english": "worm",
+    "turkish": "solucan (ağda kendi kendine yayılan yazılım)",
+    "example": "A worm spreads through the network without any clicks.",
+    "exampleTr": "Solucan, kimse bir şeye tıklamadan ağda yayılır.",
+    "level": "CYBERSECURITY",
+    "tags": [
+      "cybersec"
+    ]
+  },
+  {
+    "english": "trojan",
+    "turkish": "truva atı (yararlı görünen zararlı yazılım)",
+    "example": "The free game was actually a trojan.",
+    "exampleTr": "O ücretsiz oyun aslında bir truva atıymış.",
+    "level": "CYBERSECURITY",
+    "tags": [
+      "cybersec"
+    ]
+  },
+  {
+    "english": "spyware",
+    "turkish": "casus yazılım",
+    "example": "The spyware was reading his messages for months.",
+    "exampleTr": "Casus yazılım aylardır mesajlarını okuyormuş.",
+    "level": "CYBERSECURITY",
+    "tags": [
+      "cybersec"
+    ]
+  },
+  {
+    "english": "ransomware",
+    "turkish": "fidye yazılımı",
+    "example": "Ransomware locked every file in the accounting folder.",
+    "exampleTr": "Fidye yazılımı muhasebe klasöründeki bütün dosyaları kilitledi.",
+    "level": "CYBERSECURITY",
+    "tags": [
+      "cybersec"
+    ]
+  },
+  {
+    "english": "botnet",
+    "turkish": "botnet (saldırganın yönettiği ele geçirilmiş cihazlar ağı)",
+    "example": "Thousands of home cameras were part of the botnet.",
+    "exampleTr": "Binlerce ev kamerası botnet'in parçasıymış.",
+    "level": "CYBERSECURITY",
+    "tags": [
+      "cybersec"
+    ]
+  },
+  {
+    "english": "DDoS attack",
+    "turkish": "DDoS saldırısı (hizmeti istek yağmuruyla durdurma)",
+    "example": "The site was down because of a DDoS attack.",
+    "exampleTr": "Site DDoS saldırısı yüzünden kapalıydı.",
+    "level": "CYBERSECURITY",
+    "tags": [
+      "cybersec"
+    ],
+    "tipTr": "\"DII-dos\" diye okunur."
+  },
+  {
+    "english": "insider threat",
+    "turkish": "içeriden gelen tehdit",
+    "example": "An insider threat isn't always a bad person; mistakes count too.",
+    "exampleTr": "İçeriden gelen tehdit her zaman kötü niyetli biri değildir, hatalar da sayılır.",
+    "level": "CYBERSECURITY",
+    "tags": [
+      "cybersec"
+    ]
+  },
+  {
+    "english": "zero-day",
+    "turkish": "sıfırıncı gün açığı (henüz yaması olmayan)",
+    "example": "It's a zero-day, so there's no patch yet.",
+    "exampleTr": "Bu bir sıfırıncı gün açığı, yani henüz yaması yok.",
+    "level": "CYBERSECURITY",
+    "tags": [
+      "cybersec"
+    ]
+  },
+  {
+    "english": "data leak",
+    "turkish": "veri sızıntısı",
+    "example": "The data leak came from an open folder, not a hacker.",
+    "exampleTr": "Veri sızıntısı bir hacker'dan değil, açık kalmış bir klasörden kaynaklandı.",
+    "level": "CYBERSECURITY",
+    "tags": [
+      "cybersec"
+    ]
+  },
+  {
+    "english": "infect",
+    "turkish": "(cihaza) bulaşmak",
+    "example": "One USB stick infected three computers.",
+    "exampleTr": "Tek bir USB bellek üç bilgisayara bulaştırdı.",
+    "level": "CYBERSECURITY",
+    "tags": [
+      "cybersec"
+    ]
+  },
+  {
+    "english": "encrypt",
+    "turkish": "şifrelemek",
+    "example": "It encrypts your files and asks for money.",
+    "exampleTr": "Dosyalarını şifreleyip para istiyor.",
+    "level": "CYBERSECURITY",
+    "tags": [
+      "cybersec"
+    ]
+  },
+  {
+    "english": "phishing",
+    "turkish": "oltalama, kimlik avı",
+    "example": "Three people reported the same phishing email today.",
+    "exampleTr": "Bugün üç kişi aynı oltalama e-postasını bildirdi.",
+    "level": "CYBERSECURITY",
+    "tags": [
+      "cybersec"
+    ],
+    "tipTr": "\"fishing\" ile aynı okunur; \"ph\" ile yazılır."
+  },
+  {
+    "english": "spear phishing",
+    "turkish": "kişiye özel hazırlanmış oltalama",
+    "example": "It used my boss's name, so it was spear phishing.",
+    "exampleTr": "Patronumun adını kullanmış, yani kişiye özel oltalamaydı.",
+    "level": "CYBERSECURITY",
+    "tags": [
+      "cybersec"
+    ]
+  },
+  {
+    "english": "social engineering",
+    "turkish": "sosyal mühendislik (insanı kandırarak bilgi alma)",
+    "example": "Social engineering attacks people, not computers.",
+    "exampleTr": "Sosyal mühendislik bilgisayarlara değil, insanlara saldırır.",
+    "level": "CYBERSECURITY",
+    "tags": [
+      "cybersec"
+    ]
+  },
+  {
+    "english": "vishing",
+    "turkish": "telefonla oltalama (voice phishing)",
+    "example": "A call from a fake bank worker is vishing.",
+    "exampleTr": "Sahte bir banka çalışanından gelen arama telefonla oltalamadır.",
+    "level": "CYBERSECURITY",
+    "tags": [
+      "cybersec"
+    ]
+  },
+  {
+    "english": "impersonate",
+    "turkish": "başkasının kimliğine bürünmek",
+    "example": "The caller impersonated our IT manager.",
+    "exampleTr": "Arayan kişi kendini BT müdürümüz gibi tanıtmış.",
+    "level": "CYBERSECURITY",
+    "tags": [
+      "cybersec"
+    ]
+  },
+  {
+    "english": "sender",
+    "turkish": "gönderen",
+    "example": "Always check the sender before you open a file.",
+    "exampleTr": "Dosya açmadan önce gönderene mutlaka bak.",
+    "level": "CYBERSECURITY",
+    "tags": [
+      "cybersec"
+    ]
+  },
+  {
+    "english": "credentials",
+    "turkish": "giriş bilgileri (kullanıcı adı ve şifre)",
+    "example": "We'll never ask for your credentials by email.",
+    "exampleTr": "Senden giriş bilgilerini asla e-postayla istemeyiz.",
+    "level": "CYBERSECURITY",
+    "tags": [
+      "cybersec"
+    ]
+  },
+  {
+    "english": "OSINT",
+    "turkish": "açık kaynak istihbaratı (OSINT)",
+    "example": "OSINT is only as good as the questions you ask.",
+    "exampleTr": "OSINT ancak sorduğun sorular kadar iyidir.",
+    "level": "CYBERSECURITY",
+    "tags": [
+      "cybersec"
+    ],
+    "tipTr": "Tek kelime gibi okunur: \"OU-sint\"."
+  },
+  {
+    "english": "open-source",
+    "turkish": "açık kaynak, herkese açık kaynaklardan gelen",
+    "example": "According to open-source reports, the group is still active.",
+    "exampleTr": "Açık kaynak raporlarına göre grup hâlâ aktif.",
+    "level": "CYBERSECURITY",
+    "tags": [
+      "cybersec"
+    ],
+    "tipTr": "Yazılımda \"açık kaynak kodlu\", istihbaratta \"herkese açık kaynaktan\" demektir."
+  },
+  {
+    "english": "reconnaissance",
+    "turkish": "keşif (saldırıdan ya da testten önce bilgi toplama)",
+    "example": "Attackers do reconnaissance for weeks before they act.",
+    "exampleTr": "Saldırganlar harekete geçmeden önce haftalarca keşif yapar.",
+    "level": "CYBERSECURITY",
+    "tags": [
+      "cybersec"
+    ],
+    "tipTr": "\"ri-KA-nı-sıns\" diye okunur; konuşurken \"recon\" denir."
+  },
+  {
+    "english": "footprinting",
+    "turkish": "bir kurumun internetteki izini haritalama",
+    "example": "Footprinting showed us how much the company shares online.",
+    "exampleTr": "Bu haritalama, şirketin internette ne kadar çok şey paylaştığını gösterdi.",
+    "level": "CYBERSECURITY",
+    "tags": [
+      "cybersec"
+    ]
+  },
+  {
+    "english": "digital footprint",
+    "turkish": "dijital ayak izi",
+    "example": "Your digital footprint includes posts you've forgotten.",
+    "exampleTr": "Unuttuğun paylaşımlar da dijital ayak izine dâhildir.",
+    "level": "CYBERSECURITY",
+    "tags": [
+      "cybersec"
+    ]
+  },
+  {
+    "english": "dorking",
+    "turkish": "gelişmiş arama operatörleriyle arama (dorking)",
+    "example": "We use dorking to find our own files that are public by mistake.",
+    "exampleTr": "Yanlışlıkla herkese açık kalmış kendi dosyalarımızı bulmak için dorking yapıyoruz.",
+    "level": "CYBERSECURITY",
+    "tags": [
+      "cybersec"
+    ]
+  },
+  {
+    "english": "breach data",
+    "turkish": "sızmış veri (eski ihlallerden)",
+    "example": "Two of our addresses appear in old breach data.",
+    "exampleTr": "Adreslerimizden ikisi eski sızıntı verilerinde geçiyor.",
+    "level": "CYBERSECURITY",
+    "tags": [
+      "cybersec"
+    ]
+  },
+  {
+    "english": "pivot",
+    "turkish": "(bir ipucundan ötekine) geçmek",
+    "example": "From that domain, we could pivot to three related sites.",
+    "exampleTr": "O alan adından yola çıkıp bağlantılı üç siteye ulaşabildik.",
+    "level": "CYBERSECURITY",
+    "tags": [
+      "cybersec"
+    ]
+  },
+  {
+    "english": "metadata",
+    "turkish": "üst veri, metadata",
+    "example": "The photo's metadata shows when it was taken.",
+    "exampleTr": "Fotoğrafın üst verisi ne zaman çekildiğini gösteriyor.",
+    "level": "CYBERSECURITY",
+    "tags": [
+      "cybersec"
+    ]
+  },
+  {
+    "english": "domain",
+    "turkish": "alan adı",
+    "example": "Someone registered a domain that looks like ours.",
+    "exampleTr": "Biri bizimkine benzeyen bir alan adı kaydettirmiş.",
+    "level": "CYBERSECURITY",
+    "tags": [
+      "cybersec"
+    ]
+  },
+  {
+    "english": "geolocate",
+    "turkish": "konumunu belirlemek",
+    "example": "We could geolocate the photo from the street signs.",
+    "exampleTr": "Sokak tabelalarından fotoğrafın yerini belirleyebildik.",
+    "level": "CYBERSECURITY",
+    "tags": [
+      "cybersec"
+    ]
+  },
+  {
+    "english": "public record",
+    "turkish": "herkese açık resmî kayıt",
+    "example": "The owner's name is in a public record.",
+    "exampleTr": "Sahibinin adı herkese açık bir kayıtta yazıyor.",
+    "level": "CYBERSECURITY",
+    "tags": [
+      "cybersec"
+    ]
+  },
+  {
+    "english": "exposed",
+    "turkish": "açıkta kalmış, dışarıdan erişilebilir",
+    "example": "We found one exposed folder on an old server.",
+    "exampleTr": "Eski bir sunucuda açıkta kalmış bir klasör bulduk.",
+    "level": "CYBERSECURITY",
+    "tags": [
+      "cybersec"
+    ]
+  },
+  {
+    "english": "cross-check",
+    "turkish": "başka kaynakla karşılaştırıp doğrulamak",
+    "example": "We cross-check every name in two places.",
+    "exampleTr": "Her adı iki ayrı yerden doğruluyoruz.",
+    "level": "CYBERSECURITY",
+    "tags": [
+      "cybersec"
+    ]
+  },
+  {
+    "english": "timestamp",
+    "turkish": "zaman damgası, saat ve tarih kaydı",
+    "example": "The timestamp says 2 a.m., but in which time zone?",
+    "exampleTr": "Zaman damgası gece ikiyi gösteriyor ama hangi saat diliminde?",
+    "level": "CYBERSECURITY",
+    "tags": [
+      "cybersec"
+    ]
+  },
+  {
+    "english": "outdated",
+    "turkish": "güncelliğini yitirmiş",
+    "example": "That list is outdated; half of those people have left.",
+    "exampleTr": "O liste güncel değil, o kişilerin yarısı ayrıldı.",
+    "level": "CYBERSECURITY",
+    "tags": [
+      "cybersec"
+    ]
+  },
+  {
+    "english": "misinformation",
+    "turkish": "yanlış bilgi",
+    "example": "The story spread fast, but it was misinformation.",
+    "exampleTr": "Haber hızla yayıldı ama yanlış bilgiymiş.",
+    "level": "CYBERSECURITY",
+    "tags": [
+      "cybersec"
+    ],
+    "tipTr": "\"disinformation\" bile bile yayılan yanlış bilgidir."
+  },
+  {
+    "english": "screenshot",
+    "turkish": "ekran görüntüsü",
+    "example": "A screenshot alone doesn't prove much.",
+    "exampleTr": "Tek başına bir ekran görüntüsü pek bir şey kanıtlamaz.",
+    "level": "CYBERSECURITY",
+    "tags": [
+      "cybersec"
+    ]
+  },
+  {
+    "english": "personal data",
+    "turkish": "kişisel veri",
+    "example": "Don't put personal data in the public version.",
+    "exampleTr": "Herkese açık sürüme kişisel veri koyma.",
+    "level": "CYBERSECURITY",
+    "tags": [
+      "cybersec"
+    ]
+  },
+  {
+    "english": "redact",
+    "turkish": "(belgede) gizli kısmı karartmak",
+    "example": "I redacted the names before I shared the report.",
+    "exampleTr": "Raporu paylaşmadan önce adları kararttım.",
+    "level": "CYBERSECURITY",
+    "tags": [
+      "cybersec"
+    ]
+  },
+  {
+    "english": "threat intelligence",
+    "turkish": "tehdit istihbaratı",
+    "example": "Good threat intelligence tells you what to do next.",
+    "exampleTr": "İyi tehdit istihbaratı sıradaki adımını söyler.",
+    "level": "CYBERSECURITY",
+    "tags": [
+      "cybersec"
+    ],
+    "tipTr": "Alanda kısaca CTI denir (cyber threat intelligence)."
+  },
+  {
+    "english": "threat actor",
+    "turkish": "tehdit aktörü (saldıran kişi ya da grup)",
+    "example": "This threat actor usually targets small banks.",
+    "exampleTr": "Bu tehdit aktörü genelde küçük bankaları hedef alıyor.",
+    "level": "CYBERSECURITY",
+    "tags": [
+      "cybersec"
+    ]
+  },
+  {
+    "english": "APT",
+    "turkish": "gelişmiş kalıcı tehdit (uzun süre gizli kalan grup)",
+    "example": "An APT can stay in a network for months.",
+    "exampleTr": "Bir APT ağda aylarca kalabilir.",
+    "level": "CYBERSECURITY",
+    "tags": [
+      "cybersec"
+    ],
+    "tipTr": "Açılımı \"advanced persistent threat\"; harf harf okunur: \"ey-pi-ti\"."
+  },
+  {
+    "english": "state-sponsored",
+    "turkish": "devlet destekli",
+    "example": "Not every skilled group is state-sponsored.",
+    "exampleTr": "Her becerikli grup devlet destekli değildir.",
+    "level": "CYBERSECURITY",
+    "tags": [
+      "cybersec"
+    ]
+  },
+  {
+    "english": "campaign",
+    "turkish": "saldırı kampanyası (birbirine bağlı saldırılar)",
+    "example": "This campaign started in March and is still active.",
+    "exampleTr": "Bu kampanya martta başladı, hâlâ sürüyor.",
+    "level": "CYBERSECURITY",
+    "tags": [
+      "cybersec"
+    ]
+  },
+  {
+    "english": "IOC",
+    "turkish": "tehdit göstergesi (indicator of compromise)",
+    "example": "We added forty new IOCs to the block list.",
+    "exampleTr": "Engelleme listesine kırk yeni IOC ekledik.",
+    "level": "CYBERSECURITY",
+    "tags": [
+      "cybersec"
+    ],
+    "tipTr": "Zararlı bir IP adresi, alan adı ya da dosya hash'i birer IOC'dir."
+  },
+  {
+    "english": "TTP",
+    "turkish": "taktik, teknik ve yöntemler (saldırganın çalışma biçimi)",
+    "example": "Their servers change every week, but their TTPs don't.",
+    "exampleTr": "Sunucuları her hafta değişiyor ama TTP'leri değişmiyor.",
+    "level": "CYBERSECURITY",
+    "tags": [
+      "cybersec"
+    ]
+  },
+  {
+    "english": "MITRE ATT&CK",
+    "turkish": "MITRE ATT&CK (saldırgan tekniklerini sınıflandıran bilgi tabanı)",
+    "example": "We map every technique we see to MITRE ATT&CK.",
+    "exampleTr": "Gördüğümüz her tekniği MITRE ATT&CK ile eşleştiriyoruz.",
+    "level": "CYBERSECURITY",
+    "tags": [
+      "cybersec"
+    ],
+    "tipTr": "\"MAY-tır a-TEK\" diye okunur."
+  },
+  {
+    "english": "kill chain",
+    "turkish": "saldırı zinciri (bir saldırının aşamaları)",
+    "example": "The earlier you break the kill chain, the better.",
+    "exampleTr": "Saldırı zincirini ne kadar erken kırarsan o kadar iyi.",
+    "level": "CYBERSECURITY",
+    "tags": [
+      "cybersec"
+    ]
+  },
+  {
+    "english": "attribution",
+    "turkish": "atıf (saldırıyı kimin yaptığını belirleme)",
+    "example": "Attribution takes time, and it's never a hundred percent.",
+    "exampleTr": "Atıf zaman alır, hiçbir zaman yüzde yüz kesin olmaz.",
+    "level": "CYBERSECURITY",
+    "tags": [
+      "cybersec"
+    ]
+  },
+  {
+    "english": "TLP",
+    "turkish": "trafik ışığı protokolü (bilginin kimlerle paylaşılacağı)",
+    "example": "The report is TLP:AMBER, so don't post it publicly.",
+    "exampleTr": "Rapor TLP:AMBER, herkese açık yerde paylaşma.",
+    "level": "CYBERSECURITY",
+    "tags": [
+      "cybersec"
+    ],
+    "tipTr": "Kırmızıdan (RED: yalnız buradakiler) beyaza (CLEAR: herkese açık) gider."
+  },
+  {
+    "english": "actionable",
+    "turkish": "işe yarar, harekete geçirecek kadar somut",
+    "example": "Give me something actionable, not ten pages of history.",
+    "exampleTr": "Bana on sayfa geçmiş değil, işe yarar bir şey ver.",
+    "level": "CYBERSECURITY",
+    "tags": [
+      "cybersec"
+    ]
+  },
+  {
+    "english": "confidence",
+    "turkish": "(değerlendirmede) güven derecesi",
+    "example": "We say \"low confidence\" when we have only one source.",
+    "exampleTr": "Tek kaynağımız varsa \"düşük güven\" deriz.",
+    "level": "CYBERSECURITY",
+    "tags": [
+      "cybersec"
+    ]
+  },
+  {
+    "english": "moderate",
+    "turkish": "orta düzeyde",
+    "example": "I'd give it moderate confidence for now.",
+    "exampleTr": "Şimdilik buna orta düzey güven veririm.",
+    "level": "CYBERSECURITY",
+    "tags": [
+      "cybersec"
+    ],
+    "tipTr": "Sıfatta son hece kısa okunur: \"MA-dı-rıt\"."
+  },
+  {
+    "english": "consistent with",
+    "turkish": "…ile uyumlu, …le çelişmeyen",
+    "example": "The times are consistent with a normal workday there.",
+    "exampleTr": "Saatler oradaki normal bir iş gününe uyuyor.",
+    "level": "CYBERSECURITY",
+    "tags": [
+      "cybersec"
+    ],
+    "tipTr": "Kanıtlamaz, yalnız çelişmediğini söyler."
+  },
+  {
+    "english": "overlap",
+    "turkish": "örtüşme; örtüşmek",
+    "example": "There's some overlap between the two campaigns.",
+    "exampleTr": "İki kampanya arasında biraz örtüşme var.",
+    "level": "CYBERSECURITY",
+    "tags": [
+      "cybersec"
+    ]
+  },
+  {
+    "english": "gap",
+    "turkish": "(bilgide) boşluk",
+    "example": "Our biggest gap is how they first got in.",
+    "exampleTr": "En büyük boşluğumuz, ilk nasıl girdikleri.",
+    "level": "CYBERSECURITY",
+    "tags": [
+      "cybersec"
+    ]
+  },
+  {
+    "english": "SIGINT",
+    "turkish": "sinyal istihbaratı",
+    "example": "SIGINT covers both communications and other electronic signals.",
+    "exampleTr": "SIGINT hem iletişimi hem öteki elektronik sinyalleri kapsar.",
+    "level": "CYBERSECURITY",
+    "tags": [
+      "cybersec"
+    ],
+    "tipTr": "\"SİG-int\" diye okunur; açılımı \"signals intelligence\"."
+  },
+  {
+    "english": "COMINT",
+    "turkish": "iletişim istihbaratı",
+    "example": "COMINT is about messages and calls between people.",
+    "exampleTr": "COMINT insanlar arasındaki mesaj ve aramalarla ilgilidir.",
+    "level": "CYBERSECURITY",
+    "tags": [
+      "cybersec"
+    ]
+  },
+  {
+    "english": "ELINT",
+    "turkish": "elektronik istihbarat (iletişim dışı sinyaller)",
+    "example": "ELINT often starts with a radar signal.",
+    "exampleTr": "ELINT çoğu zaman bir radar sinyaliyle başlar.",
+    "level": "CYBERSECURITY",
+    "tags": [
+      "cybersec"
+    ]
+  },
+  {
+    "english": "FISINT",
+    "turkish": "yabancı araç sinyalleri istihbaratı",
+    "example": "FISINT looks at signals from tests of foreign equipment.",
+    "exampleTr": "FISINT yabancı araçların denemelerinden gelen sinyallere bakar.",
+    "level": "CYBERSECURITY",
+    "tags": [
+      "cybersec"
+    ]
+  },
+  {
+    "english": "intercept",
+    "turkish": "(iletişimi, sinyali) yakalamak, ele geçirmek",
+    "example": "The signal was intercepted late on Tuesday night.",
+    "exampleTr": "Sinyal salı gecesi geç saatte yakalandı.",
+    "level": "CYBERSECURITY",
+    "tags": [
+      "cybersec"
+    ],
+    "tipTr": "Fiilde vurgu sonda (in-ter-CEPT), isimde başta."
+  },
+  {
+    "english": "transmitter",
+    "turkish": "verici",
+    "example": "The transmitter seems to be somewhere near the coast.",
+    "exampleTr": "Verici sahile yakın bir yerde gibi görünüyor.",
+    "level": "CYBERSECURITY",
+    "tags": [
+      "cybersec"
+    ]
+  },
+  {
+    "english": "packet capture",
+    "turkish": "paket yakalama (ağ trafiği kaydı)",
+    "example": "The packet capture shows a connection every ten minutes.",
+    "exampleTr": "Paket kaydı her on dakikada bir bağlantı gösteriyor.",
+    "level": "CYBERSECURITY",
+    "tags": [
+      "cybersec"
+    ],
+    "tipTr": "Kayıt dosyasına \"pcap\" denir: \"Pİ-kep\"."
+  },
+  {
+    "english": "traffic analysis",
+    "turkish": "trafik analizi",
+    "example": "Traffic analysis tells you who talks to whom and when.",
+    "exampleTr": "Trafik analizi kimin kiminle, ne zaman konuştuğunu söyler.",
+    "level": "CYBERSECURITY",
+    "tags": [
+      "cybersec"
+    ],
+    "tipTr": "İçeriği değil, zamanı, miktarı ve yönü inceler."
+  },
+  {
+    "english": "decrypt",
+    "turkish": "şifresini çözmek",
+    "example": "We can't decrypt the messages, only count them.",
+    "exampleTr": "Mesajların şifresini çözemiyoruz, yalnız sayabiliyoruz.",
+    "level": "CYBERSECURITY",
+    "tags": [
+      "cybersec"
+    ]
+  },
+  {
+    "english": "correlate",
+    "turkish": "(iki veriyi) eşleştirip ilişki kurmak",
+    "example": "We correlated the calls with the times of the attacks.",
+    "exampleTr": "Aramaları saldırı saatleriyle eşleştirdik.",
+    "level": "CYBERSECURITY",
+    "tags": [
+      "cybersec"
+    ]
+  },
+  {
+    "english": "payload",
+    "turkish": "(zararlı yazılımın) asıl zararı veren kısmı",
+    "example": "The email was only the start; the payload came later.",
+    "exampleTr": "E-posta yalnız başlangıçtı, asıl zararlı kısım sonra geldi.",
+    "level": "CYBERSECURITY",
+    "tags": [
+      "cybersec"
+    ]
+  },
+  {
+    "english": "dropper",
+    "turkish": "asıl zararlıyı cihaza bırakan yazılım",
+    "example": "The first file is just a dropper.",
+    "exampleTr": "İlk dosya yalnızca asıl zararlıyı bırakan yazılım.",
+    "level": "CYBERSECURITY",
+    "tags": [
+      "cybersec"
+    ]
+  },
+  {
+    "english": "backdoor",
+    "turkish": "arka kapı",
+    "example": "They left a backdoor so they could come back.",
+    "exampleTr": "Geri dönebilmek için bir arka kapı bırakmışlar.",
+    "level": "CYBERSECURITY",
+    "tags": [
+      "cybersec"
+    ]
+  },
+  {
+    "english": "foothold",
+    "turkish": "ilk tutunma noktası",
+    "example": "One old laptop gave them a foothold in the network.",
+    "exampleTr": "Eski bir dizüstü onlara ağda ilk tutunma noktasını verdi.",
+    "level": "CYBERSECURITY",
+    "tags": [
+      "cybersec"
+    ]
+  },
+  {
+    "english": "C2",
+    "turkish": "komuta kontrol (sunucusu)",
+    "example": "The laptop was talking to a C2 server.",
+    "exampleTr": "Dizüstü bir komuta kontrol sunucusuyla haberleşiyormuş.",
+    "level": "CYBERSECURITY",
+    "tags": [
+      "cybersec"
+    ],
+    "tipTr": "\"command and control\"; \"C two\" diye okunur."
+  },
+  {
+    "english": "beacon",
+    "turkish": "(C2 sunucusuna) düzenli sinyal göndermek; bu sinyal",
+    "example": "It beacons to the same address every hour.",
+    "exampleTr": "Her saat aynı adrese sinyal gönderiyor.",
+    "level": "CYBERSECURITY",
+    "tags": [
+      "cybersec"
+    ],
+    "tipTr": "\"BİI-kın\" diye okunur."
+  },
+  {
+    "english": "persistence",
+    "turkish": "kalıcılık (yeniden başlatınca da silinmeme)",
+    "example": "It has persistence, so a restart won't remove it.",
+    "exampleTr": "Kalıcılığı var, yani yeniden başlatmak onu silmez.",
+    "level": "CYBERSECURITY",
+    "tags": [
+      "cybersec"
+    ]
+  },
+  {
+    "english": "privilege escalation",
+    "turkish": "yetki yükseltme",
+    "example": "Privilege escalation gave them admin rights.",
+    "exampleTr": "Yetki yükseltmeyle yönetici hakkı elde ettiler.",
+    "level": "CYBERSECURITY",
+    "tags": [
+      "cybersec"
+    ]
+  },
+  {
+    "english": "lateral movement",
+    "turkish": "yanal hareket (ağda cihazdan cihaza geçme)",
+    "example": "We saw lateral movement from the laptop to a server.",
+    "exampleTr": "Dizüstünden bir sunucuya yanal hareket gördük.",
+    "level": "CYBERSECURITY",
+    "tags": [
+      "cybersec"
+    ]
+  },
+  {
+    "english": "exfiltration",
+    "turkish": "veriyi dışarı sızdırma",
+    "example": "Large uploads at night can be a sign of exfiltration.",
+    "exampleTr": "Gece yapılan büyük yüklemeler veri sızdırma işareti olabilir.",
+    "level": "CYBERSECURITY",
+    "tags": [
+      "cybersec"
+    ]
+  },
+  {
+    "english": "evade",
+    "turkish": "(tespitten) kaçmak",
+    "example": "It stays quiet for days to evade detection.",
+    "exampleTr": "Tespitten kaçmak için günlerce sessiz kalıyor.",
+    "level": "CYBERSECURITY",
+    "tags": [
+      "cybersec"
+    ]
+  },
+  {
+    "english": "dormant",
+    "turkish": "uykuda, etkin olmayan",
+    "example": "The malware was dormant for three weeks.",
+    "exampleTr": "Zararlı yazılım üç hafta uykuda kalmış.",
+    "level": "CYBERSECURITY",
+    "tags": [
+      "cybersec"
+    ]
+  },
+  {
+    "english": "variant",
+    "turkish": "çeşit, türev",
+    "example": "This is a new variant of an old family.",
+    "exampleTr": "Bu, eski bir ailenin yeni bir çeşidi.",
+    "level": "CYBERSECURITY",
+    "tags": [
+      "cybersec"
+    ]
+  },
+  {
+    "english": "sandbox",
+    "turkish": "korumalı deneme ortamı, sandbox",
+    "example": "I opened the file in a sandbox, not on my laptop.",
+    "exampleTr": "Dosyayı dizüstümde değil, sandbox'ta açtım.",
+    "level": "CYBERSECURITY",
+    "tags": [
+      "cybersec"
+    ]
+  },
+  {
+    "english": "sandboxing",
+    "turkish": "programı yalıtılmış ortamda çalıştırma",
+    "example": "Sandboxing keeps a bad file away from the real system.",
+    "exampleTr": "Bu yalıtma, kötü bir dosyayı gerçek sistemden uzak tutar.",
+    "level": "CYBERSECURITY",
+    "tags": [
+      "cybersec"
+    ],
+    "tipTr": "Tarayıcılar da her sekmeyi böyle yalıtarak çalıştırır."
+  },
+  {
+    "english": "sample",
+    "turkish": "(incelenen zararlı yazılım) örneği",
+    "example": "We've received three samples from the same campaign.",
+    "exampleTr": "Aynı kampanyadan üç örnek aldık.",
+    "level": "CYBERSECURITY",
+    "tags": [
+      "cybersec"
+    ]
+  },
+  {
+    "english": "hash",
+    "turkish": "(dosyanın) özet değeri, hash",
+    "example": "The hash matches a file we saw in May.",
+    "exampleTr": "Hash, mayısta gördüğümüz bir dosyayla aynı.",
+    "level": "CYBERSECURITY",
+    "tags": [
+      "cybersec"
+    ]
+  },
+  {
+    "english": "signature",
+    "turkish": "(zararlıyı tanımaya yarayan) imza",
+    "example": "There's no signature for this malware yet.",
+    "exampleTr": "Bu zararlı için henüz imza yok.",
+    "level": "CYBERSECURITY",
+    "tags": [
+      "cybersec"
+    ]
+  },
+  {
+    "english": "static analysis",
+    "turkish": "statik analiz (dosyayı çalıştırmadan inceleme)",
+    "example": "Static analysis gave us two web addresses in the code.",
+    "exampleTr": "Statik analizde kodun içinde iki web adresi bulduk.",
+    "level": "CYBERSECURITY",
+    "tags": [
+      "cybersec"
+    ]
+  },
+  {
+    "english": "dynamic analysis",
+    "turkish": "dinamik analiz (çalıştırıp davranışını izleme)",
+    "example": "In dynamic analysis, we run it and watch.",
+    "exampleTr": "Dinamik analizde çalıştırıp izliyoruz.",
+    "level": "CYBERSECURITY",
+    "tags": [
+      "cybersec"
+    ]
+  },
+  {
+    "english": "reverse engineering",
+    "turkish": "tersine mühendislik",
+    "example": "Reverse engineering this file could take a week.",
+    "exampleTr": "Bu dosyanın tersine mühendisliği bir hafta sürebilir.",
+    "level": "CYBERSECURITY",
+    "tags": [
+      "cybersec"
+    ]
+  },
+  {
+    "english": "obfuscation",
+    "turkish": "kodu bilerek anlaşılmaz hâle getirme, gizleme",
+    "example": "Because of the obfuscation, the code is hard to read.",
+    "exampleTr": "Kod bilerek karıştırıldığı için okuması zor.",
+    "level": "CYBERSECURITY",
+    "tags": [
+      "cybersec"
+    ]
+  },
+  {
+    "english": "packer",
+    "turkish": "(zararlıyı sıkıştırıp gizleyen) paketleyici",
+    "example": "A packer hides the real code until the program runs.",
+    "exampleTr": "Paketleyici, asıl kodu program çalışana kadar gizler.",
+    "level": "CYBERSECURITY",
+    "tags": [
+      "cybersec"
+    ]
+  },
+  {
+    "english": "anti-debug",
+    "turkish": "hata ayıklayıcıyı fark edip analizi engelleyen (özellik)",
+    "example": "It has an anti-debug check, so it stops when we look.",
+    "exampleTr": "Anti-debug kontrolü var, biz bakınca duruyor.",
+    "level": "CYBERSECURITY",
+    "tags": [
+      "cybersec"
+    ]
+  },
+  {
+    "english": "detonate",
+    "turkish": "(sandbox'ta) kontrollü çalıştırmak",
+    "example": "We detonate suspicious attachments before anyone opens them.",
+    "exampleTr": "Şüpheli ekleri kimse açmadan önce kontrollü olarak çalıştırıyoruz.",
+    "level": "CYBERSECURITY",
+    "tags": [
+      "cybersec"
+    ],
+    "tipTr": "Sözlükte \"patlatmak\"; burada zararlıyı güvenli ortamda bilerek çalıştırmak."
+  },
+  {
+    "english": "YARA rule",
+    "turkish": "YARA kuralı (dosyada örüntü arayan tanım)",
+    "example": "I wrote a YARA rule to find similar files.",
+    "exampleTr": "Benzer dosyaları bulmak için bir YARA kuralı yazdım.",
+    "level": "CYBERSECURITY",
+    "tags": [
+      "cybersec"
+    ]
+  },
+  {
+    "english": "isolated",
+    "turkish": "yalıtılmış, ağdan ayrılmış",
+    "example": "We only do this on an isolated machine.",
+    "exampleTr": "Bunu yalnız ağdan ayrılmış bir makinede yapıyoruz.",
+    "level": "CYBERSECURITY",
+    "tags": [
+      "cybersec"
+    ]
+  },
+  {
+    "english": "incident response",
+    "turkish": "olay müdahalesi",
+    "example": "Our incident response plan starts with one phone call.",
+    "exampleTr": "Olay müdahale planımız tek bir telefonla başlar.",
+    "level": "CYBERSECURITY",
+    "tags": [
+      "cybersec"
+    ]
+  },
+  {
+    "english": "alert",
+    "turkish": "(güvenlik sisteminden gelen) uyarı, alarm",
+    "example": "The alert came in at 6:12 this morning.",
+    "exampleTr": "Uyarı bu sabah 06.12'de geldi.",
+    "level": "CYBERSECURITY",
+    "tags": [
+      "cybersec"
+    ]
+  },
+  {
+    "english": "triage",
+    "turkish": "önceliklendirme (hangi olaya önce bakılacağını seçme)",
+    "example": "We triage every alert within fifteen minutes.",
+    "exampleTr": "Her uyarıyı on beş dakika içinde önceliklendiriyoruz.",
+    "level": "CYBERSECURITY",
+    "tags": [
+      "cybersec"
+    ],
+    "tipTr": "\"tri-AJ\" diye okunur; hastanedeki acil servisten gelir."
+  },
+  {
+    "english": "severity",
+    "turkish": "önem derecesi",
+    "example": "We raised the severity from medium to high.",
+    "exampleTr": "Önem derecesini ortadan yükseğe çıkardık.",
+    "level": "CYBERSECURITY",
+    "tags": [
+      "cybersec"
+    ]
+  },
+  {
+    "english": "false positive",
+    "turkish": "yanlış alarm (zararsız olayın tehdit sanılması)",
+    "example": "It was a false positive: a new backup job.",
+    "exampleTr": "Yanlış alarmmış, yeni bir yedekleme işiymiş.",
+    "level": "CYBERSECURITY",
+    "tags": [
+      "cybersec"
+    ]
+  },
+  {
+    "english": "playbook",
+    "turkish": "müdahale kılavuzu (hangi durumda ne yapılacağı)",
+    "example": "The playbook says to call the legal team first.",
+    "exampleTr": "Kılavuz önce hukuk ekibini aramamızı söylüyor.",
+    "level": "CYBERSECURITY",
+    "tags": [
+      "cybersec"
+    ]
+  },
+  {
+    "english": "escalate",
+    "turkish": "(olayı) üst seviyeye taşımak",
+    "example": "I'm escalating this to you because it involves payroll.",
+    "exampleTr": "Maaş verisini ilgilendirdiği için bunu sana taşıyorum.",
+    "level": "CYBERSECURITY",
+    "tags": [
+      "cybersec"
+    ]
+  },
+  {
+    "english": "isolate",
+    "turkish": "(cihazı) ağdan ayırmak",
+    "example": "We isolated the laptop, so it can't reach anything else.",
+    "exampleTr": "Dizüstünü ağdan ayırdık, artık başka bir şeye ulaşamaz.",
+    "level": "CYBERSECURITY",
+    "tags": [
+      "cybersec"
+    ]
+  },
+  {
+    "english": "containment",
+    "turkish": "(olayı) sınırlama, yayılmasını durdurma",
+    "example": "Containment comes first; cleaning up comes later.",
+    "exampleTr": "Önce yayılmayı durdurmak gerekir, temizlik sonra gelir.",
+    "level": "CYBERSECURITY",
+    "tags": [
+      "cybersec"
+    ]
+  },
+  {
+    "english": "eradication",
+    "turkish": "(zararlıyı) tamamen temizleme",
+    "example": "Eradication means removing every backdoor, not just one.",
+    "exampleTr": "Temizlik, bir tanesini değil, bütün arka kapıları kaldırmak demektir.",
+    "level": "CYBERSECURITY",
+    "tags": [
+      "cybersec"
+    ]
+  },
+  {
+    "english": "revoke",
+    "turkish": "(yetkiyi, anahtarı) iptal etmek",
+    "example": "We revoked his access as soon as we knew.",
+    "exampleTr": "Öğrenir öğrenmez erişimini iptal ettik.",
+    "level": "CYBERSECURITY",
+    "tags": [
+      "cybersec"
+    ]
+  },
+  {
+    "english": "restore",
+    "turkish": "(yedekten) geri yüklemek",
+    "example": "We can restore the files from last night's backup.",
+    "exampleTr": "Dosyaları dün geceki yedekten geri yükleyebiliriz.",
+    "level": "CYBERSECURITY",
+    "tags": [
+      "cybersec"
+    ]
+  },
+  {
+    "english": "recovery",
+    "turkish": "(sistemleri) yeniden çalışır hâle getirme",
+    "example": "Recovery will take about two days.",
+    "exampleTr": "Sistemlerin yeniden çalışması yaklaşık iki gün sürer.",
+    "level": "CYBERSECURITY",
+    "tags": [
+      "cybersec"
+    ]
+  },
+  {
+    "english": "forensic",
+    "turkish": "adli (bilişim), delile dayalı",
+    "example": "A forensic copy lets us work without touching the original.",
+    "exampleTr": "Adli kopya, asıl diske dokunmadan çalışmamızı sağlar.",
+    "level": "CYBERSECURITY",
+    "tags": [
+      "cybersec"
+    ]
+  },
+  {
+    "english": "chain of custody",
+    "turkish": "delil zinciri (delile kimin, ne zaman dokunduğunun kaydı)",
+    "example": "Write your name here; it's for the chain of custody.",
+    "exampleTr": "Buraya adını yaz, delil zinciri için.",
+    "level": "CYBERSECURITY",
+    "tags": [
+      "cybersec"
+    ]
+  },
+  {
+    "english": "disk image",
+    "turkish": "diskin birebir kopyası, disk imajı",
+    "example": "We took a disk image before we changed anything.",
+    "exampleTr": "Bir şeyi değiştirmeden önce diskin imajını aldık.",
+    "level": "CYBERSECURITY",
+    "tags": [
+      "cybersec"
+    ]
+  },
+  {
+    "english": "log",
+    "turkish": "log, kayıt",
+    "example": "The logs only go back thirty days.",
+    "exampleTr": "Loglar yalnız otuz gün geriye gidiyor.",
+    "level": "CYBERSECURITY",
+    "tags": [
+      "cybersec"
+    ]
+  },
+  {
+    "english": "overwrite",
+    "turkish": "üzerine yazmak",
+    "example": "If you keep using it, you'll overwrite the evidence.",
+    "exampleTr": "Kullanmaya devam edersen delilin üzerine yazarsın.",
+    "level": "CYBERSECURITY",
+    "tags": [
+      "cybersec"
+    ]
+  },
+  {
+    "english": "tamper",
+    "turkish": "izinsiz değiştirmek, kurcalamak",
+    "example": "Someone tampered with the logs on that server.",
+    "exampleTr": "Biri o sunucudaki logları kurcalamış.",
+    "level": "CYBERSECURITY",
+    "tags": [
+      "cybersec"
+    ],
+    "tipTr": "Hep \"with\" ile kullanılır: tamper with something."
+  },
+  {
+    "english": "entry point",
+    "turkish": "giriş noktası",
+    "example": "The entry point was a contractor's old account.",
+    "exampleTr": "Giriş noktası bir taşeronun eski hesabıymış.",
+    "level": "CYBERSECURITY",
+    "tags": [
+      "cybersec"
+    ]
+  },
+  {
+    "english": "reconstruct",
+    "turkish": "(olan biteni) parçalardan yeniden kurmak",
+    "example": "We're trying to reconstruct the first two hours.",
+    "exampleTr": "İlk iki saatte olanları yeniden kurmaya çalışıyoruz.",
+    "level": "CYBERSECURITY",
+    "tags": [
+      "cybersec"
+    ]
+  },
+  {
+    "english": "customer data",
+    "turkish": "müşteri verisi",
+    "example": "No customer data was on that server.",
+    "exampleTr": "O sunucuda müşteri verisi yoktu.",
+    "level": "CYBERSECURITY",
+    "tags": [
+      "cybersec"
+    ]
+  },
+  {
+    "english": "legal team",
+    "turkish": "hukuk ekibi",
+    "example": "Let's bring in the legal team before we write anything.",
+    "exampleTr": "Bir şey yazmadan önce hukuk ekibini işin içine katalım.",
+    "level": "CYBERSECURITY",
+    "tags": [
+      "cybersec"
+    ]
+  },
+  {
+    "english": "holding statement",
+    "turkish": "ayrıntılar netleşene kadar yapılan ilk kısa açıklama",
+    "example": "We need a holding statement before the news gets out.",
+    "exampleTr": "Haber yayılmadan önce kısa bir ilk açıklama hazırlamalıyız.",
+    "level": "CYBERSECURITY",
+    "tags": [
+      "cybersec"
+    ]
+  },
+  {
+    "english": "worst-case scenario",
+    "turkish": "en kötü senaryo",
+    "example": "In the worst-case scenario, we lose one day of orders.",
+    "exampleTr": "En kötü senaryoda bir günlük siparişi kaybederiz.",
+    "level": "CYBERSECURITY",
+    "tags": [
+      "cybersec"
+    ]
+  },
+  {
+    "english": "red team",
+    "turkish": "kırmızı takım (saldırganı canlandıran ekip)",
+    "example": "The red team acts like a real attacker, with permission.",
+    "exampleTr": "Kırmızı takım, izinli olarak gerçek bir saldırgan gibi davranır.",
+    "level": "CYBERSECURITY",
+    "tags": [
+      "cybersec"
+    ]
+  },
+  {
+    "english": "blue team",
+    "turkish": "mavi takım (savunan ekip)",
+    "example": "The blue team watches the systems and responds.",
+    "exampleTr": "Mavi takım sistemleri izler ve müdahale eder.",
+    "level": "CYBERSECURITY",
+    "tags": [
+      "cybersec"
+    ]
+  },
+  {
+    "english": "purple team",
+    "turkish": "mor takım (iki ekibin birlikte çalışması)",
+    "example": "In a purple team exercise, both sides share notes daily.",
+    "exampleTr": "Mor takım çalışmasında iki taraf her gün not paylaşır.",
+    "level": "CYBERSECURITY",
+    "tags": [
+      "cybersec"
+    ]
+  },
+  {
+    "english": "penetration test",
+    "turkish": "sızma testi",
+    "example": "The penetration test starts on Monday and lasts two weeks.",
+    "exampleTr": "Sızma testi pazartesi başlıyor ve iki hafta sürüyor.",
+    "level": "CYBERSECURITY",
+    "tags": [
+      "cybersec"
+    ],
+    "tipTr": "Konuşurken \"pen test\" denir."
+  },
+  {
+    "english": "engagement",
+    "turkish": "(müşteriyle yapılan) test çalışması, proje",
+    "example": "During the engagement, we'll call you every Friday.",
+    "exampleTr": "Çalışma boyunca her cuma sizi arayacağız.",
+    "level": "CYBERSECURITY",
+    "tags": [
+      "cybersec"
+    ]
+  },
+  {
+    "english": "out of scope",
+    "turkish": "kapsam dışı",
+    "example": "The payment system is out of scope this time.",
+    "exampleTr": "Ödeme sistemi bu sefer kapsam dışı.",
+    "level": "CYBERSECURITY",
+    "tags": [
+      "cybersec"
+    ]
+  },
+  {
+    "english": "authorization",
+    "turkish": "yetki, resmî izin",
+    "example": "We don't start without written authorization.",
+    "exampleTr": "Yazılı izin olmadan başlamayız.",
+    "level": "CYBERSECURITY",
+    "tags": [
+      "cybersec"
+    ]
+  },
+  {
+    "english": "rules of engagement",
+    "turkish": "test kuralları (neyin, ne zaman, nasıl yapılacağı)",
+    "example": "The rules of engagement say no testing after six.",
+    "exampleTr": "Test kurallarına göre altıdan sonra test yok.",
+    "level": "CYBERSECURITY",
+    "tags": [
+      "cybersec"
+    ]
+  },
+  {
+    "english": "sign-off",
+    "turkish": "(yetkilinin verdiği) onay, imza",
+    "example": "We need sign-off from the owner of each system.",
+    "exampleTr": "Her sistemin sahibinden onay almamız gerekiyor.",
+    "level": "CYBERSECURITY",
+    "tags": [
+      "cybersec"
+    ]
+  },
+  {
+    "english": "simulate",
+    "turkish": "canlandırmak, benzetimini yapmak",
+    "example": "We'll simulate an attack that starts with an email.",
+    "exampleTr": "E-postayla başlayan bir saldırıyı canlandıracağız.",
+    "level": "CYBERSECURITY",
+    "tags": [
+      "cybersec"
+    ]
+  },
+  {
+    "english": "point of contact",
+    "turkish": "irtibat kişisi",
+    "example": "Who's our point of contact at night?",
+    "exampleTr": "Gece irtibat kişimiz kim?",
+    "level": "CYBERSECURITY",
+    "tags": [
+      "cybersec"
+    ]
+  },
+  {
+    "english": "third party",
+    "turkish": "üçüncü taraf (dışarıdaki şirket)",
+    "example": "A third party hosts this server, so we need their permission.",
+    "exampleTr": "Bu sunucu başka bir şirkette, onların iznine ihtiyacımız var.",
+    "level": "CYBERSECURITY",
+    "tags": [
+      "cybersec"
+    ]
+  },
+  {
+    "english": "SIEM",
+    "turkish": "SIEM (logları toplayıp uyarı üreten merkezî sistem)",
+    "example": "All our logs go into the SIEM.",
+    "exampleTr": "Bütün loglarımız SIEM'e gidiyor.",
+    "level": "CYBERSECURITY",
+    "tags": [
+      "cybersec"
+    ],
+    "tipTr": "Tek hece okunur: \"sim\"."
+  },
+  {
+    "english": "EDR",
+    "turkish": "EDR (cihazları izleyip müdahale eden güvenlik yazılımı)",
+    "example": "We have EDR on every laptop but not on the servers.",
+    "exampleTr": "Her dizüstünde EDR var ama sunucularda yok.",
+    "level": "CYBERSECURITY",
+    "tags": [
+      "cybersec"
+    ],
+    "tipTr": "Harf harf okunur: \"ii-di-ar\"."
+  },
+  {
+    "english": "threat hunting",
+    "turkish": "tehdit avı (uyarı beklemeden iz arama)",
+    "example": "We spend one day a week on threat hunting.",
+    "exampleTr": "Haftada bir günümüzü tehdit avına ayırıyoruz.",
+    "level": "CYBERSECURITY",
+    "tags": [
+      "cybersec"
+    ]
+  },
+  {
+    "english": "baseline",
+    "turkish": "normal durum, karşılaştırma tabanı",
+    "example": "Without a baseline, you can't tell what's unusual.",
+    "exampleTr": "Normalin ne olduğunu bilmeden olağan dışını ayırt edemezsin.",
+    "level": "CYBERSECURITY",
+    "tags": [
+      "cybersec"
+    ]
+  },
+  {
+    "english": "honeypot",
+    "turkish": "bal küpü (saldırganı çekmek için kurulan sahte sistem)",
+    "example": "Nobody should ever log in to the honeypot.",
+    "exampleTr": "Bal küpüne hiç kimsenin girmemesi gerekir.",
+    "level": "CYBERSECURITY",
+    "tags": [
+      "cybersec"
+    ]
+  },
+  {
+    "english": "deception",
+    "turkish": "(savunmada) aldatma, yanıltma",
+    "example": "Deception wastes the attacker's time.",
+    "exampleTr": "Aldatma, saldırganın zamanını boşa harcatır.",
+    "level": "CYBERSECURITY",
+    "tags": [
+      "cybersec"
+    ]
+  },
+  {
+    "english": "alert fatigue",
+    "turkish": "uyarı yorgunluğu",
+    "example": "Alert fatigue is real; people stop reading after a while.",
+    "exampleTr": "Uyarı yorgunluğu diye bir şey var, insanlar bir süre sonra okumayı bırakıyor.",
+    "level": "CYBERSECURITY",
+    "tags": [
+      "cybersec"
+    ]
+  },
+  {
+    "english": "blind spot",
+    "turkish": "kör nokta",
+    "example": "Our blind spot is the network between the two offices.",
+    "exampleTr": "Kör noktamız iki ofis arasındaki ağ.",
+    "level": "CYBERSECURITY",
+    "tags": [
+      "cybersec"
+    ]
+  },
+  {
+    "english": "tune",
+    "turkish": "(kuralı, sistemi) ayarlamak",
+    "example": "We tuned the rule, and the noise dropped by half.",
+    "exampleTr": "Kuralı ayarladık, gereksiz uyarılar yarıya indi.",
+    "level": "CYBERSECURITY",
+    "tags": [
+      "cybersec"
+    ]
+  },
+  {
+    "english": "coverage",
+    "turkish": "(izleme) kapsamı",
+    "example": "Our coverage is good for laptops and weak for the cloud.",
+    "exampleTr": "Kapsamımız dizüstülerde iyi, bulutta zayıf.",
+    "level": "CYBERSECURITY",
+    "tags": [
+      "cybersec"
+    ]
+  },
+  {
+    "english": "segmentation",
+    "turkish": "ağı bölümlere ayırma",
+    "example": "Good segmentation keeps an attacker in one part of the network.",
+    "exampleTr": "İyi bir bölümleme saldırganı ağın tek bir parçasında tutar.",
+    "level": "CYBERSECURITY",
+    "tags": [
+      "cybersec"
+    ]
+  },
+  {
+    "english": "visibility",
+    "turkish": "görünürlük (olan biteni görebilme)",
+    "example": "We have almost no visibility into that old system.",
+    "exampleTr": "O eski sistemde neler olduğunu neredeyse hiç göremiyoruz.",
+    "level": "CYBERSECURITY",
+    "tags": [
+      "cybersec"
+    ]
+  },
+  {
+    "english": "proof of concept",
+    "turkish": "açığın gerçek olduğunu gösteren zararsız kanıt",
+    "example": "Our proof of concept only reads one test file.",
+    "exampleTr": "Kanıtımız yalnız bir test dosyasını okuyor.",
+    "level": "CYBERSECURITY",
+    "tags": [
+      "cybersec"
+    ],
+    "tipTr": "Kısaltması PoC; iş dünyasında \"fikrin çalıştığını gösteren deneme\" anlamına da gelir."
+  },
+  {
+    "english": "misconfiguration",
+    "turkish": "yanlış yapılandırma, ayar hatası",
+    "example": "It isn't a bug; it's a simple misconfiguration.",
+    "exampleTr": "Bu bir yazılım hatası değil, basit bir ayar hatası.",
+    "level": "CYBERSECURITY",
+    "tags": [
+      "cybersec"
+    ]
+  },
+  {
+    "english": "remediation",
+    "turkish": "(açığı) giderme, düzeltme",
+    "example": "Remediation is easy here: change one setting.",
+    "exampleTr": "Burada düzeltme kolay: tek bir ayarı değiştirin.",
+    "level": "CYBERSECURITY",
+    "tags": [
+      "cybersec"
+    ],
+    "tipTr": "\"remediation\" sorunu kökten giderir, \"mitigation\" yalnız riski azaltır."
+  },
+  {
+    "english": "mitigation",
+    "turkish": "riski azaltan önlem",
+    "example": "Blocking that port is a mitigation, not a fix.",
+    "exampleTr": "O portu kapatmak riski azaltır ama sorunu çözmez.",
+    "level": "CYBERSECURITY",
+    "tags": [
+      "cybersec"
+    ]
+  },
+  {
+    "english": "residual risk",
+    "turkish": "(önlemlerden sonra) kalan risk",
+    "example": "Someone has to accept the residual risk in writing.",
+    "exampleTr": "Kalan riski birinin yazılı olarak kabul etmesi gerekiyor.",
+    "level": "CYBERSECURITY",
+    "tags": [
+      "cybersec"
+    ]
+  },
+  {
+    "english": "retest",
+    "turkish": "düzeltmeden sonra yeniden test etmek; bu test",
+    "example": "We'll retest the login page after the fix.",
+    "exampleTr": "Düzeltmeden sonra giriş sayfasını yeniden test edeceğiz.",
+    "level": "CYBERSECURITY",
+    "tags": [
+      "cybersec"
+    ]
+  },
+  {
+    "english": "executive summary",
+    "turkish": "yönetici özeti",
+    "example": "The board will only read the executive summary.",
+    "exampleTr": "Yönetim kurulu yalnız yönetici özetini okuyacak.",
+    "level": "CYBERSECURITY",
+    "tags": [
+      "cybersec"
+    ]
+  },
+  {
+    "english": "overstate",
+    "turkish": "abartmak, olduğundan büyük göstermek",
+    "example": "Let's not overstate it; nobody has used this yet.",
+    "exampleTr": "Abartmayalım, bunu henüz kimse kullanmadı.",
+    "level": "CYBERSECURITY",
+    "tags": [
+      "cybersec"
+    ]
+  },
+  {
+    "english": "post-mortem",
+    "turkish": "olay sonrası inceleme (toplantısı)",
+    "example": "We hold a post-mortem within a week of every incident.",
+    "exampleTr": "Her olaydan sonraki bir hafta içinde inceleme toplantısı yapıyoruz.",
+    "level": "CYBERSECURITY",
+    "tags": [
+      "cybersec"
+    ]
+  }
+]

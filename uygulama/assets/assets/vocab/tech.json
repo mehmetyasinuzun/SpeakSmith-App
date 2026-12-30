@@ -1,0 +1,2681 @@
+[
+  {
+    "english": "memory",
+    "turkish": "bellek (RAM)",
+    "example": "This laptop needs more memory. It has only four gigabytes.",
+    "exampleTr": "Bu dizüstünün daha çok belleğe ihtiyacı var. Yalnız dört gigabaytı var.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ],
+    "tipTr": "\"memory\" bilgisayarda bellektir (RAM); dosyaların durduğu yer \"storage\" (depolama) olur."
+  },
+  {
+    "english": "CPU",
+    "turkish": "işlemci (CPU)",
+    "example": "The CPU is at ninety percent, so everything is slow.",
+    "exampleTr": "İşlemci yüzde doksanda, o yüzden her şey yavaş.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ],
+    "tipTr": "Harf harf okunur: \"si-pi-yu\"."
+  },
+  {
+    "english": "monitor",
+    "turkish": "monitör, harici ekran",
+    "example": "I work with two monitors at my desk.",
+    "exampleTr": "Masamda iki monitörle çalışıyorum.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "english": "restart",
+    "turkish": "yeniden başlatmak",
+    "example": "Please restart your laptop and try again.",
+    "exampleTr": "Dizüstünü yeniden başlatıp bir daha dene lütfen.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "english": "shut down",
+    "turkish": "(bilgisayarı) kapatmak; kapanmak",
+    "example": "My computer shuts down by itself.",
+    "exampleTr": "Bilgisayarım kendi kendine kapanıyor.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ],
+    "tipTr": "\"shut down\" tamamen kapatmak, \"restart\" kapatıp yeniden açmaktır."
+  },
+  {
+    "english": "overheat",
+    "turkish": "aşırı ısınmak",
+    "example": "The laptop overheats when I join a video call.",
+    "exampleTr": "Görüntülü görüşmeye girince dizüstü aşırı ısınıyor.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "english": "run",
+    "turkish": "(programı) çalıştırmak; çalışmak",
+    "example": "I can't run this program on my old laptop.",
+    "exampleTr": "Bu programı eski dizüstümde çalıştıramıyorum.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ],
+    "tipTr": "Bilgisayarda \"run\" koşmak değil çalıştırmaktır: run a program, run the code."
+  },
+  {
+    "english": "username",
+    "turkish": "kullanıcı adı",
+    "example": "My username is correct, but the password doesn't work.",
+    "exampleTr": "Kullanıcı adım doğru ama şifre çalışmıyor.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "english": "error message",
+    "turkish": "hata mesajı",
+    "example": "I see an error message when I open the file.",
+    "exampleTr": "Dosyayı açınca bir hata mesajı görüyorum.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "english": "value",
+    "turkish": "(değişkendeki, alandaki) değer",
+    "example": "The value of this variable changes in every step.",
+    "exampleTr": "Bu değişkenin değeri her adımda değişiyor.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "english": "data type",
+    "turkish": "veri tipi",
+    "example": "What's the data type of the price field?",
+    "exampleTr": "Fiyat alanının veri tipi ne?",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "english": "integer",
+    "turkish": "tam sayı",
+    "example": "The age is stored as an integer, not as text.",
+    "exampleTr": "Yaş metin olarak değil, tam sayı olarak saklanıyor.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ],
+    "tipTr": "Vurgu ilk hecede, \"g\" yumuşak: \"İN-ti-cır\"."
+  },
+  {
+    "english": "string",
+    "turkish": "metin (karakter dizisi), string",
+    "example": "The phone number is a string because it can start with zero.",
+    "exampleTr": "Telefon numarası string, çünkü sıfırla başlayabilir.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ],
+    "tipTr": "Günlük dilde \"string\" iptir; kodda tırnak içindeki metin."
+  },
+  {
+    "english": "character",
+    "turkish": "(metindeki) karakter: harf, rakam, işaret",
+    "example": "The password must have at least twelve characters.",
+    "exampleTr": "Şifre en az on iki karakter olmalı.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "english": "boolean",
+    "turkish": "doğru/yanlış değeri (boolean)",
+    "example": "This boolean is true when the user is logged in.",
+    "exampleTr": "Kullanıcı giriş yapmışsa bu boolean değeri true olur.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "english": "null",
+    "turkish": "boş, değeri olmayan (null)",
+    "example": "The email is null because the user skipped it.",
+    "exampleTr": "Kullanıcı atladığı için e-posta alanı null.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ],
+    "tipTr": "\"null\" sıfır ya da boş metin değildir; hiç değer yok demektir."
+  },
+  {
+    "english": "constant",
+    "turkish": "sabit (değeri değişmeyen)",
+    "example": "The tax rate is a constant, so nobody can change it.",
+    "exampleTr": "Vergi oranı bir sabit, o yüzden kimse değiştiremez.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "english": "declare",
+    "turkish": "(değişken, fonksiyon) tanımlamak",
+    "example": "You need to declare the variable before you use it.",
+    "exampleTr": "Değişkeni kullanmadan önce tanımlaman gerekiyor.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "english": "assign",
+    "turkish": "(değişkene) değer atamak",
+    "example": "We assign the user's name to this variable.",
+    "exampleTr": "Kullanıcının adını bu değişkene atıyoruz.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ],
+    "tipTr": "Yön önemlidir: \"assign a value TO a variable\"."
+  },
+  {
+    "english": "syntax",
+    "turkish": "söz dizimi (dilin yazım kuralı)",
+    "example": "It's just a syntax error; I forgot a bracket.",
+    "exampleTr": "Yalnızca söz dizimi hatası; bir parantez unutmuşum.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "english": "function",
+    "turkish": "fonksiyon",
+    "example": "This function checks whether the email is valid.",
+    "exampleTr": "Bu fonksiyon e-postanın geçerli olup olmadığını kontrol ediyor.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "english": "argument",
+    "turkish": "(fonksiyona verilen) argüman",
+    "example": "You're passing the arguments in the wrong order.",
+    "exampleTr": "Argümanları yanlış sırayla veriyorsun.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ],
+    "tipTr": "Fonksiyonun tanımındaki ad \"parameter\", çağırırken verdiğin değer \"argument\" olur."
+  },
+  {
+    "english": "return",
+    "turkish": "(fonksiyon) döndürmek",
+    "example": "The function returns true if the user exists.",
+    "exampleTr": "Kullanıcı varsa fonksiyon true döndürüyor.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ],
+    "tipTr": "Araya \"back\" girmez: \"returns the total\" yeterlidir."
+  },
+  {
+    "english": "call",
+    "turkish": "(fonksiyonu) çağırmak",
+    "example": "We call this function when the page opens.",
+    "exampleTr": "Sayfa açılınca bu fonksiyonu çağırıyoruz.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "english": "condition",
+    "turkish": "koşul, şart",
+    "example": "The loop stops when this condition is false.",
+    "exampleTr": "Bu koşul sağlanmayınca döngü duruyor.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "english": "iterate",
+    "turkish": "(elemanlar üzerinde) tek tek dönmek",
+    "example": "We iterate over the list and check every item.",
+    "exampleTr": "Listenin üzerinde dönüp her ögeyi kontrol ediyoruz.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ],
+    "tipTr": "Edatı \"over\" ya da \"through\" olur: iterate over a list."
+  },
+  {
+    "english": "line",
+    "turkish": "(kod) satırı",
+    "example": "The error is on line forty-two.",
+    "exampleTr": "Hata kırk ikinci satırda.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ],
+    "tipTr": "Satır için \"on\" kullanılır: \"on line 42\"."
+  },
+  {
+    "english": "compile",
+    "turkish": "derlemek; derlenmek",
+    "example": "The code doesn't compile after the update.",
+    "exampleTr": "Güncellemeden sonra kod derlenmiyor.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "english": "library",
+    "turkish": "(kod) kütüphanesi",
+    "example": "We use a small library for dates.",
+    "exampleTr": "Tarihler için küçük bir kütüphane kullanıyoruz.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "english": "script",
+    "turkish": "betik, script",
+    "example": "I wrote a script that renames all the files.",
+    "exampleTr": "Bütün dosyaları yeniden adlandıran bir script yazdım.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "english": "class",
+    "turkish": "(programlamada) sınıf",
+    "example": "The User class has a name and an email.",
+    "exampleTr": "User sınıfının bir adı ve bir e-postası var.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "english": "object",
+    "turkish": "nesne",
+    "example": "We create one object for each order.",
+    "exampleTr": "Her sipariş için bir nesne oluşturuyoruz.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "english": "instance",
+    "turkish": "(sınıftan üretilen) örnek, instance",
+    "example": "There should be only one instance of this class.",
+    "exampleTr": "Bu sınıfın yalnızca bir örneği olmalı.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "english": "field",
+    "turkish": "(sınıf ya da kayıttaki) alan",
+    "example": "I added a new field for the phone number.",
+    "exampleTr": "Telefon numarası için yeni bir alan ekledim.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "english": "method",
+    "turkish": "metot",
+    "example": "This method saves the order and sends an email.",
+    "exampleTr": "Bu metot siparişi kaydedip e-posta gönderiyor.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ],
+    "tipTr": "Bir sınıfın içindeki fonksiyona \"method\" denir."
+  },
+  {
+    "english": "constructor",
+    "turkish": "kurucu metot (constructor)",
+    "example": "The constructor takes the name and the price.",
+    "exampleTr": "Kurucu metot adı ve fiyatı alıyor.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "english": "inheritance",
+    "turkish": "kalıtım",
+    "example": "We don't use inheritance much; it gets complicated.",
+    "exampleTr": "Kalıtımı pek kullanmıyoruz; iş karmaşıklaşıyor.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ],
+    "tipTr": "Fiili \"inherit from\": \"Admin inherits from User.\""
+  },
+  {
+    "english": "interface",
+    "turkish": "arayüz (sınıfların uyduğu sözleşme)",
+    "example": "Both payment classes follow the same interface.",
+    "exampleTr": "İki ödeme sınıfı da aynı arayüze uyuyor.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ],
+    "tipTr": "Aynı kelime ekrandaki kullanıcı arayüzü için de kullanılır (user interface, UI)."
+  },
+  {
+    "english": "abstraction",
+    "turkish": "soyutlama",
+    "example": "This abstraction hides the details of the database.",
+    "exampleTr": "Bu soyutlama veritabanının ayrıntılarını gizliyor.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "english": "polymorphism",
+    "turkish": "çok biçimlilik",
+    "example": "Thanks to polymorphism, one method works for every shape.",
+    "exampleTr": "Çok biçimlilik sayesinde tek metot her şekil için çalışıyor.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "english": "override",
+    "turkish": "(üst sınıfın metodunu) ezmek, yeniden yazmak",
+    "example": "Each discount class overrides the same method.",
+    "exampleTr": "Her indirim sınıfı aynı metodu eziyor.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "english": "steps to reproduce",
+    "turkish": "hatayı oluşturma adımları",
+    "example": "Please add the steps to reproduce to the ticket.",
+    "exampleTr": "Hatayı oluşturma adımlarını da kayda ekle lütfen.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "english": "exception",
+    "turkish": "(kodda) istisna, exception",
+    "example": "The app throws an exception when the list is empty.",
+    "exampleTr": "Liste boş olunca uygulama exception fırlatıyor.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "english": "throw",
+    "turkish": "(hata, exception) fırlatmak",
+    "example": "This method throws an error if the file is missing.",
+    "exampleTr": "Dosya yoksa bu metot hata fırlatıyor.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "english": "intermittent",
+    "turkish": "ara sıra ortaya çıkan, kesintili",
+    "example": "The error is intermittent, so it's hard to catch.",
+    "exampleTr": "Hata ara sıra çıkıyor, o yüzden yakalaması zor.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "english": "severity",
+    "turkish": "önem derecesi, ciddiyet",
+    "example": "I set the severity to high because nobody can pay.",
+    "exampleTr": "Kimse ödeme yapamadığı için önem derecesini yüksek yaptım.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ],
+    "tipTr": "Severity zararın büyüklüğüdür; \"priority\" işin sırası."
+  },
+  {
+    "english": "screenshot",
+    "turkish": "ekran görüntüsü",
+    "example": "I attached a screenshot of the error.",
+    "exampleTr": "Hatanın ekran görüntüsünü ekledim.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "english": "debug",
+    "turkish": "hata ayıklamak",
+    "example": "I spent the whole morning debugging this function.",
+    "exampleTr": "Bütün sabah bu fonksiyonda hata ayıkladım.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "english": "log",
+    "turkish": "log, günlük kaydı; log yazmak",
+    "example": "Check the server log around nine o'clock.",
+    "exampleTr": "Sunucunun saat dokuz civarındaki loguna bak.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "english": "breakpoint",
+    "turkish": "kesme noktası (breakpoint)",
+    "example": "Put a breakpoint here and check the value.",
+    "exampleTr": "Buraya bir breakpoint koyup değere bak.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "english": "stack trace",
+    "turkish": "hatanın çağrı dökümü (stack trace)",
+    "example": "The stack trace points to the date function.",
+    "exampleTr": "Stack trace tarih fonksiyonunu gösteriyor.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ],
+    "tipTr": "En üstteki satırlar hatanın çıktığı yere en yakın çağrılardır; bazı dillerde sıra terstir."
+  },
+  {
+    "english": "stuck",
+    "turkish": "takılmış, ilerleyemeyen",
+    "example": "I'm stuck on this bug and need a second opinion.",
+    "exampleTr": "Bu hatada takıldım, ikinci bir göze ihtiyacım var.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ],
+    "tipTr": "Edatı \"on\" olur: \"stuck on a bug\"."
+  },
+  {
+    "english": "double-check",
+    "turkish": "bir kez daha kontrol etmek",
+    "example": "Let me double-check the file name.",
+    "exampleTr": "Dosya adını bir kez daha kontrol edeyim.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "english": "standup",
+    "turkish": "günlük kısa durum toplantısı (daily)",
+    "example": "Our standup starts at nine thirty.",
+    "exampleTr": "Daily toplantımız dokuz buçukta başlıyor.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ],
+    "tipTr": "Türkiye'de çoğunlukla \"daily\" denir; İngilizcede \"standup\" ya da \"daily standup\"."
+  },
+  {
+    "english": "sprint",
+    "turkish": "sprint (genelde iki haftalık çalışma dönemi)",
+    "example": "We have three days left in this sprint.",
+    "exampleTr": "Bu sprintte üç günümüz kaldı.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "english": "backlog",
+    "turkish": "yapılacak işler listesi, backlog",
+    "example": "Let's put this idea in the backlog.",
+    "exampleTr": "Bu fikri backlog'a koyalım.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "english": "ticket",
+    "turkish": "iş kaydı, ticket",
+    "example": "I'm working on the search ticket.",
+    "exampleTr": "Arama ticket'ı üzerinde çalışıyorum.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "english": "blocker",
+    "turkish": "işi durduran engel",
+    "example": "The missing design is a blocker for me.",
+    "exampleTr": "Eksik tasarım benim için bir engel.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "english": "blocked",
+    "turkish": "(bir engel yüzünden) ilerleyemeyen",
+    "example": "I'm blocked until the other team answers.",
+    "exampleTr": "Öbür ekip cevap verene kadar ilerleyemiyorum.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ],
+    "tipTr": "Nedeni \"by\" ile gelir: \"blocked by a review\"."
+  },
+  {
+    "english": "on track",
+    "turkish": "planlandığı gibi, yolunda",
+    "example": "The payment work is on track for Friday.",
+    "exampleTr": "Ödeme işi cuma için yolunda gidiyor.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "english": "behind schedule",
+    "turkish": "programın gerisinde",
+    "example": "We're two days behind schedule.",
+    "exampleTr": "Programın iki gün gerisindeyiz.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "english": "pick up",
+    "turkish": "(bir işi) üstüne almak",
+    "example": "I can pick up the next ticket today.",
+    "exampleTr": "Sıradaki ticket'ı bugün ben alabilirim.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "english": "wrap up",
+    "turkish": "bitirmek, toparlamak",
+    "example": "I'll wrap up the tests this morning.",
+    "exampleTr": "Testleri bu sabah bitireceğim.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "english": "repository",
+    "turkish": "(kod) deposu, repo",
+    "example": "The code is in a private repository.",
+    "exampleTr": "Kod özel bir depoda duruyor.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ],
+    "tipTr": "Konuşurken herkes \"repo\" der: \"Which repo is it in?\""
+  },
+  {
+    "english": "clone",
+    "turkish": "(depoyu) klonlamak",
+    "example": "Clone the repo and open it in your editor.",
+    "exampleTr": "Depoyu klonla ve editöründe aç.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "english": "branch",
+    "turkish": "(Git'te) dal, branch",
+    "example": "I created a branch for the login fix.",
+    "exampleTr": "Giriş düzeltmesi için bir branch açtım.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "english": "commit",
+    "turkish": "commit; commit atmak",
+    "example": "Try to keep each commit small.",
+    "exampleTr": "Her commit'i küçük tutmaya çalış.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ],
+    "tipTr": "\"I committed the change\" değişikliği yerelde kaydettim demektir; sunucuya göndermek \"push\"."
+  },
+  {
+    "english": "push",
+    "turkish": "(commit'leri) sunucuya göndermek, pushlamak",
+    "example": "I pushed my changes an hour ago.",
+    "exampleTr": "Değişikliklerimi bir saat önce pushladım.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "english": "pull",
+    "turkish": "(son değişiklikleri) çekmek",
+    "example": "Pull the latest changes before you start.",
+    "exampleTr": "Başlamadan önce son değişiklikleri çek.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "english": "pull request",
+    "turkish": "birleştirme isteği, pull request (PR)",
+    "example": "I opened a pull request for the search page.",
+    "exampleTr": "Arama sayfası için bir pull request açtım.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "english": "merge conflict",
+    "turkish": "birleştirme çakışması (conflict)",
+    "example": "I have a merge conflict in two files.",
+    "exampleTr": "İki dosyada merge conflict var.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "english": "rebase",
+    "turkish": "rebase etmek (commit'leri başka bir dalın ucuna taşımak)",
+    "example": "Please rebase your branch on main first.",
+    "exampleTr": "Önce branch'ini main üzerine rebase et lütfen.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ],
+    "tipTr": "Başkalarının da kullandığı bir dalı rebase etmek geçmişi değiştirir; önce ekibe haber ver."
+  },
+  {
+    "english": "cherry-pick",
+    "turkish": "(tek bir commit'i) başka dala almak",
+    "example": "We can cherry-pick that one commit into the release branch.",
+    "exampleTr": "Yalnız o commit'i release dalına alabiliriz.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ],
+    "tipTr": "\"cherry\" kiraz: yalnız istediğini seçip almak."
+  },
+  {
+    "english": "fork",
+    "turkish": "fork; (depoyu) kendi hesabına kopyalamak",
+    "example": "I forked the project and fixed the typo there.",
+    "exampleTr": "Projeyi forkladım, yazım hatasını orada düzelttim.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "english": "revert",
+    "turkish": "(bir değişikliği) geri almak",
+    "example": "Let's revert that commit and test again.",
+    "exampleTr": "O commit'i geri alıp yeniden test edelim.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "english": "diff",
+    "turkish": "değişiklik farkı, diff",
+    "example": "The diff is long, but most of it is tests.",
+    "exampleTr": "Diff uzun ama çoğu test.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "english": "data structure",
+    "turkish": "veri yapısı",
+    "example": "The right data structure makes the code much simpler.",
+    "exampleTr": "Doğru veri yapısı kodu çok daha basit hâle getirir.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "english": "stack",
+    "turkish": "yığın (son giren ilk çıkar), stack",
+    "example": "We keep the undo history in a stack.",
+    "exampleTr": "Geri alma geçmişini bir stack'te tutuyoruz.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "english": "queue",
+    "turkish": "kuyruk (ilk giren ilk çıkar), queue",
+    "example": "New jobs go to the end of the queue.",
+    "exampleTr": "Yeni işler kuyruğun sonuna gidiyor.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ],
+    "tipTr": "\"kyuu\" diye okunur; yazılıştaki son dört harf susar."
+  },
+  {
+    "english": "linked list",
+    "turkish": "bağlı liste",
+    "example": "A linked list is slow when you need the last item.",
+    "exampleTr": "Son ögeye ihtiyacın varsa bağlı liste yavaştır.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "english": "node",
+    "turkish": "düğüm (node)",
+    "example": "Each node keeps a value and a link to the next one.",
+    "exampleTr": "Her düğüm bir değer ve sonrakine bir bağlantı tutar.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "english": "pointer",
+    "turkish": "işaretçi, pointer",
+    "example": "Move the second pointer until the two values match.",
+    "exampleTr": "İki değer eşleşene kadar ikinci pointer'ı ilerlet.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "english": "tree",
+    "turkish": "ağaç (veri yapısı)",
+    "example": "The comments are stored as a tree.",
+    "exampleTr": "Yorumlar ağaç yapısında saklanıyor.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "english": "heap",
+    "turkish": "yığıt ağacı; (bellekte) heap",
+    "example": "I'd use a heap to get the smallest item quickly.",
+    "exampleTr": "En küçük ögeyi hızlıca almak için heap kullanırım.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ],
+    "tipTr": "İki anlamı var: en küçük ya da en büyüğü hızlı veren ağaç ve programın çalışırken kullandığı bellek alanı."
+  },
+  {
+    "english": "graph",
+    "turkish": "çizge, graf",
+    "example": "Think of the city map as a graph.",
+    "exampleTr": "Şehir haritasını bir graf gibi düşün.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ],
+    "tipTr": "Bu alanda \"graph\" grafik (chart) değil, düğümler ve kenarlardır."
+  },
+  {
+    "english": "edge",
+    "turkish": "(graftaki) kenar, bağlantı",
+    "example": "Each edge is a road between two cities.",
+    "exampleTr": "Her kenar iki şehir arasındaki bir yol.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "english": "hash table",
+    "turkish": "karma tablosu, hash table",
+    "example": "A hash table finds the user almost instantly.",
+    "exampleTr": "Hash table kullanıcıyı neredeyse anında bulur.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "english": "key",
+    "turkish": "anahtar (değere ulaşmak için kullanılan alan)",
+    "example": "We use the email as the key.",
+    "exampleTr": "Anahtar olarak e-postayı kullanıyoruz.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "english": "lookup",
+    "turkish": "arama, (anahtarla) değer bulma",
+    "example": "The lookup is fast, but the table uses more memory.",
+    "exampleTr": "Arama hızlı ama tablo daha çok bellek kullanıyor.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "english": "complexity",
+    "turkish": "(algoritmada) karmaşıklık",
+    "example": "What's the time complexity of your solution?",
+    "exampleTr": "Çözümünün zaman karmaşıklığı ne?",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ],
+    "tipTr": "O(n) \"oh of n\", O(n²) \"oh of n squared\" diye okunur."
+  },
+  {
+    "english": "traversal",
+    "turkish": "(ağaçta, grafta) dolaşma",
+    "example": "A simple tree traversal visits every node once.",
+    "exampleTr": "Basit bir ağaç dolaşması her düğüme bir kez uğrar.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "english": "recursion",
+    "turkish": "özyineleme",
+    "example": "I used recursion because folders can contain folders.",
+    "exampleTr": "Klasörlerin içinde klasör olabildiği için özyineleme kullandım.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "english": "brute force",
+    "turkish": "kaba kuvvet (bütün ihtimalleri deneme)",
+    "example": "Brute force works here because the list is short.",
+    "exampleTr": "Liste kısa olduğu için burada kaba kuvvet işe yarıyor.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "english": "worst case",
+    "turkish": "en kötü durum",
+    "example": "In the worst case, we check every item.",
+    "exampleTr": "En kötü durumda her ögeye bakıyoruz.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "english": "constant time",
+    "turkish": "sabit süre (veri büyüse de değişmeyen)",
+    "example": "Reading one element of an array takes constant time.",
+    "exampleTr": "Dizinin bir elemanını okumak sabit süre alır.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "english": "sort",
+    "turkish": "sıralamak",
+    "example": "If we sort the list first, the rest is easy.",
+    "exampleTr": "Listeyi önce sıralarsak gerisi kolay.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "english": "binary search",
+    "turkish": "ikili arama",
+    "example": "Binary search only works on a sorted list.",
+    "exampleTr": "İkili arama yalnız sıralı listede çalışır.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "english": "nested",
+    "turkish": "iç içe",
+    "example": "Nested loops get slow when the list grows.",
+    "exampleTr": "Liste büyüyünce iç içe döngüler yavaşlar.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "english": "optimize",
+    "turkish": "iyileştirmek, optimize etmek",
+    "example": "Let's make it work first and optimize it later.",
+    "exampleTr": "Önce çalışsın, sonra optimize ederiz.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "english": "SQL",
+    "turkish": "SQL (sorgu dili)",
+    "example": "You can answer that question with one line of SQL.",
+    "exampleTr": "O soruyu tek satır SQL ile cevaplayabilirsin.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ],
+    "tipTr": "İki okunuş da yaygın: \"es-kiu-el\" ve \"sikuıl\"."
+  },
+  {
+    "english": "table",
+    "turkish": "(veritabanında) tablo",
+    "example": "The orders table has two million rows.",
+    "exampleTr": "Orders tablosunda iki milyon satır var.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "english": "column",
+    "turkish": "sütun, kolon",
+    "example": "We don't need this column anymore.",
+    "exampleTr": "Bu kolona artık ihtiyacımız yok.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "english": "row",
+    "turkish": "(tabloda) satır",
+    "example": "The query returns only one row.",
+    "exampleTr": "Sorgu yalnız bir satır döndürüyor.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "english": "record",
+    "turkish": "kayıt",
+    "example": "There are two records for the same customer.",
+    "exampleTr": "Aynı müşteri için iki kayıt var.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ],
+    "tipTr": "İsimken vurgu başta: \"RE-kırd\"; fiilken sonda: \"ri-KORD\"."
+  },
+  {
+    "english": "primary key",
+    "turkish": "birincil anahtar (primary key)",
+    "example": "Every table needs a primary key.",
+    "exampleTr": "Her tablonun bir primary key'i olmalı.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "english": "foreign key",
+    "turkish": "yabancı anahtar (foreign key)",
+    "example": "The foreign key links each order to a customer.",
+    "exampleTr": "Foreign key her siparişi bir müşteriye bağlıyor.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "english": "index",
+    "turkish": "indeks (aramayı hızlandıran yapı)",
+    "example": "We forgot to add an index on the date column.",
+    "exampleTr": "Tarih kolonuna indeks eklemeyi unutmuşuz.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "english": "join",
+    "turkish": "(tabloları) birleştirmek; join",
+    "example": "Join the orders and customers tables by ID.",
+    "exampleTr": "Orders ve customers tablolarını ID üzerinden birleştir.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "english": "fetch",
+    "turkish": "(veriyi) çekmek, getirmek",
+    "example": "We fetch only the last thirty days.",
+    "exampleTr": "Yalnız son otuz günü çekiyoruz.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "english": "scan",
+    "turkish": "(tabloyu baştan sona) taramak; tarama",
+    "example": "Without an index, the database scans the whole table.",
+    "exampleTr": "İndeks olmayınca veritabanı bütün tabloyu tarıyor.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "english": "schema",
+    "turkish": "şema (veritabanının yapısı)",
+    "example": "Let's agree on the schema before we write any code.",
+    "exampleTr": "Kod yazmadan önce şemada anlaşalım.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ],
+    "tipTr": "\"SKİİ-mı\" diye okunur, \"şema\" değil."
+  },
+  {
+    "english": "relational",
+    "turkish": "ilişkisel (veritabanı)",
+    "example": "We use a relational database for orders and payments.",
+    "exampleTr": "Siparişler ve ödemeler için ilişkisel veritabanı kullanıyoruz.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "english": "normalization",
+    "turkish": "normalizasyon (tekrarı önleyecek biçimde tabloları ayırma)",
+    "example": "Normalization means we store each address only once.",
+    "exampleTr": "Normalizasyon sayesinde her adresi yalnız bir kez saklıyoruz.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "english": "constraint",
+    "turkish": "(veritabanında) kısıt",
+    "example": "A constraint stops anyone from saving a negative price.",
+    "exampleTr": "Kısıt, eksi fiyat kaydedilmesini engelliyor.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "english": "transaction",
+    "turkish": "(veritabanında) işlem, transaction",
+    "example": "Both updates run in one transaction.",
+    "exampleTr": "İki güncelleme de tek transaction içinde çalışıyor.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ],
+    "tipTr": "Ya hepsi olur ya hiçbiri: Para bir hesaptan düşüp ötekine geçmeden kalamaz."
+  },
+  {
+    "english": "migration",
+    "turkish": "(şema ya da veri) taşıma, migration",
+    "example": "The migration adds a new column to the users table.",
+    "exampleTr": "Migration, users tablosuna yeni bir kolon ekliyor.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "english": "lock",
+    "turkish": "kilit; (tabloyu, satırı) kilitlemek",
+    "example": "The update locks the table for a few seconds.",
+    "exampleTr": "Güncelleme tabloyu birkaç saniye kilitliyor.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "english": "deadlock",
+    "turkish": "karşılıklı kilitlenme (deadlock)",
+    "example": "Two jobs wait for each other, so we get a deadlock.",
+    "exampleTr": "İki iş birbirini bekliyor, o yüzden deadlock oluşuyor.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "english": "replica",
+    "turkish": "(veritabanının) kopyası, replika",
+    "example": "The reports read from a replica, not the main database.",
+    "exampleTr": "Raporlar ana veritabanından değil, bir replikadan okuyor.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "english": "integrity",
+    "turkish": "(veri) bütünlüğü",
+    "example": "Foreign keys protect the integrity of our data.",
+    "exampleTr": "Foreign key'ler verimizin bütünlüğünü korur.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "english": "batch",
+    "turkish": "toplu iş grubu, batch",
+    "example": "We update the records in batches of a thousand.",
+    "exampleTr": "Kayıtları biner biner, batch hâlinde güncelliyoruz.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "english": "operating system",
+    "turkish": "işletim sistemi",
+    "example": "Which operating system does the server run?",
+    "exampleTr": "Sunucuda hangi işletim sistemi var?",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ],
+    "tipTr": "Kısaltması OS; harf harf okunur: \"ou-es\"."
+  },
+  {
+    "english": "process",
+    "turkish": "(çalışan) süreç, işlem, process",
+    "example": "One process is using all the memory.",
+    "exampleTr": "Bir process bütün belleği kullanıyor.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "english": "thread",
+    "turkish": "iş parçacığı, thread",
+    "example": "The app does the download on a separate thread.",
+    "exampleTr": "Uygulama indirmeyi ayrı bir thread'de yapıyor.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "english": "kernel",
+    "turkish": "çekirdek (kernel)",
+    "example": "The kernel decides which process can use the hardware.",
+    "exampleTr": "Donanımı hangi process'in kullanacağına kernel karar verir.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "english": "syscall",
+    "turkish": "sistem çağrısı (system call)",
+    "example": "Opening a file is a syscall.",
+    "exampleTr": "Dosya açmak bir sistem çağrısıdır.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ],
+    "tipTr": "\"system call\"un kısası; \"sis-kol\" diye okunur."
+  },
+  {
+    "english": "scheduler",
+    "turkish": "zamanlayıcı (işleri sıraya koyan bileşen)",
+    "example": "The scheduler gives each thread a little CPU time.",
+    "exampleTr": "Zamanlayıcı her thread'e biraz işlemci süresi verir.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ],
+    "tipTr": "ABD'de \"ske-cu-lır\" diye okunur."
+  },
+  {
+    "english": "virtual memory",
+    "turkish": "sanal bellek",
+    "example": "Virtual memory lets programs use more than the physical RAM.",
+    "exampleTr": "Sanal bellek, programların fiziksel RAM'den fazlasını kullanabilmesini sağlar.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "english": "virtualization",
+    "turkish": "sanallaştırma",
+    "example": "With virtualization, one server runs ten separate systems.",
+    "exampleTr": "Sanallaştırmayla tek sunucuda on ayrı sistem çalışıyor.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "english": "container",
+    "turkish": "konteyner",
+    "example": "We run each service in its own container.",
+    "exampleTr": "Her servisi kendi konteynerinde çalıştırıyoruz.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ],
+    "tipTr": "Konteynerler ana makinenin kernel'ini paylaşır; sanal makinenin kendi kernel'i vardır."
+  },
+  {
+    "english": "allocate",
+    "turkish": "(bellek, kaynak) ayırmak",
+    "example": "The program allocates memory and never frees it.",
+    "exampleTr": "Program bellek ayırıyor ama hiç geri vermiyor.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "english": "terminate",
+    "turkish": "(süreci) sonlandırmak",
+    "example": "The system terminated the process because memory ran out.",
+    "exampleTr": "Bellek bittiği için sistem process'i sonlandırdı.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "english": "hang",
+    "turkish": "takılıp kalmak, donmak",
+    "example": "The app hangs for a few seconds after login.",
+    "exampleTr": "Uygulama girişten sonra birkaç saniye takılıyor.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "english": "router",
+    "turkish": "yönlendirici, router",
+    "example": "The office router needs a new configuration.",
+    "exampleTr": "Ofisteki router'ın yeni bir ayara ihtiyacı var.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ],
+    "tipTr": "ABD'de çoğunlukla \"RAU-tır\" diye okunur."
+  },
+  {
+    "english": "switch",
+    "turkish": "(ağda) anahtar cihaz, switch",
+    "example": "All the desks are connected to one switch.",
+    "exampleTr": "Bütün masalar tek bir switch'e bağlı.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "english": "IP address",
+    "turkish": "IP adresi",
+    "example": "The domain points to the wrong IP address.",
+    "exampleTr": "Alan adı yanlış IP adresini gösteriyor.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "english": "DNS",
+    "turkish": "DNS (alan adını IP adresine çeviren sistem)",
+    "example": "The DNS change can take a few hours.",
+    "exampleTr": "DNS değişikliğinin yayılması birkaç saat sürebilir.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ],
+    "tipTr": "Harf harf okunur: \"di-en-es\"."
+  },
+  {
+    "english": "TCP",
+    "turkish": "TCP (veriyi eksiksiz ve sırayla ulaştıran protokol)",
+    "example": "TCP sends a packet again if it gets lost.",
+    "exampleTr": "Bir paket kaybolursa TCP onu yeniden gönderir.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "english": "HTTP",
+    "turkish": "HTTP (web'in istek ve cevap protokolü)",
+    "example": "The page still loads over HTTP, not HTTPS.",
+    "exampleTr": "Sayfa hâlâ HTTPS ile değil, HTTP ile yükleniyor.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "english": "VPN",
+    "turkish": "VPN (şirket ağına güvenli bağlantı)",
+    "example": "You need the VPN to reach the test server.",
+    "exampleTr": "Test sunucusuna ulaşmak için VPN gerekiyor.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "english": "packet",
+    "turkish": "(ağda) paket",
+    "example": "We're losing about five percent of the packets.",
+    "exampleTr": "Paketlerin yaklaşık yüzde beşini kaybediyoruz.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "english": "port",
+    "turkish": "(ağda) port",
+    "example": "The database port should never be open to the internet.",
+    "exampleTr": "Veritabanı portu asla internete açık olmamalı.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "english": "latency",
+    "turkish": "gecikme (süresi)",
+    "example": "Latency is high because the server is on another continent.",
+    "exampleTr": "Sunucu başka kıtada olduğu için gecikme yüksek.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ],
+    "tipTr": "Latency tek isteğin yolda geçen süresi, bandwidth ise birim zamanda taşınabilen veri miktarıdır."
+  },
+  {
+    "english": "bandwidth",
+    "turkish": "bant genişliği",
+    "example": "Video calls need a lot of bandwidth.",
+    "exampleTr": "Görüntülü görüşmeler çok bant genişliği ister.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "english": "firewall",
+    "turkish": "güvenlik duvarı, firewall",
+    "example": "Our firewall blocks everything except two ports.",
+    "exampleTr": "Güvenlik duvarımız iki port dışında her şeyi engelliyor.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "english": "unreachable",
+    "turkish": "ulaşılamayan",
+    "example": "The server is unreachable from the Berlin office.",
+    "exampleTr": "Sunucuya Berlin ofisinden ulaşılamıyor.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "english": "frontend",
+    "turkish": "önyüz, frontend",
+    "example": "The frontend shows the price, but the backend calculates it.",
+    "exampleTr": "Fiyatı frontend gösteriyor ama backend hesaplıyor.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "english": "backend",
+    "turkish": "arka uç, backend",
+    "example": "It's a backend problem; the button works fine.",
+    "exampleTr": "Sorun backend'de, düğme düzgün çalışıyor.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "english": "API",
+    "turkish": "API (programların birbiriyle konuştuğu arayüz)",
+    "example": "The mobile app uses the same API as the website.",
+    "exampleTr": "Mobil uygulama web sitesiyle aynı API'yi kullanıyor.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ],
+    "tipTr": "Harf harf okunur: \"ey-pi-ay\"."
+  },
+  {
+    "english": "REST",
+    "turkish": "REST (HTTP üzerine kurulu API tarzı)",
+    "example": "We have a simple REST API with ten endpoints.",
+    "exampleTr": "On endpoint'li basit bir REST API'miz var.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "english": "JSON",
+    "turkish": "JSON (veri biçimi)",
+    "example": "The server sends the user's data as JSON.",
+    "exampleTr": "Sunucu kullanıcının verisini JSON olarak gönderiyor.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ],
+    "tipTr": "\"CEY-sın\" diye okunur."
+  },
+  {
+    "english": "endpoint",
+    "turkish": "uç nokta, endpoint",
+    "example": "This endpoint returns the last ten orders.",
+    "exampleTr": "Bu endpoint son on siparişi döndürüyor.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "english": "request",
+    "turkish": "(sunucuya giden) istek",
+    "example": "The page sends forty requests when it opens.",
+    "exampleTr": "Sayfa açılırken kırk istek gönderiyor.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "english": "response",
+    "turkish": "(sunucudan gelen) cevap, yanıt",
+    "example": "The response is empty, but there's no error.",
+    "exampleTr": "Cevap boş ama hata yok.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "english": "framework",
+    "turkish": "yazılım çatısı, framework",
+    "example": "We picked this framework because the team knows it.",
+    "exampleTr": "Bu framework'ü ekip bildiği için seçtik.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "english": "dependency",
+    "turkish": "bağımlılık",
+    "example": "One old dependency stops us from upgrading.",
+    "exampleTr": "Eski bir bağımlılık yükseltme yapmamızı engelliyor.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "english": "render",
+    "turkish": "(ekrana) çizmek, işlemek, render etmek",
+    "example": "The list renders slowly on older phones.",
+    "exampleTr": "Liste eski telefonlarda yavaş render ediliyor.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "english": "client",
+    "turkish": "istemci",
+    "example": "The client sends the token with every request.",
+    "exampleTr": "İstemci her istekle birlikte token'ı gönderiyor.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ],
+    "tipTr": "Kodda \"client\" sunucuya istek atan taraftır; iş dilinde müşteri demek."
+  },
+  {
+    "english": "server",
+    "turkish": "sunucu",
+    "example": "The server answers in about fifty milliseconds.",
+    "exampleTr": "Sunucu yaklaşık elli milisaniyede cevap veriyor.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "english": "cache",
+    "turkish": "önbellek; önbelleğe almak",
+    "example": "Clear the cache and load the page again.",
+    "exampleTr": "Önbelleği temizleyip sayfayı yeniden yükle.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ],
+    "tipTr": "\"keş\" diye okunur, \"cash\" ile aynı."
+  },
+  {
+    "english": "code review",
+    "turkish": "kod incelemesi, code review",
+    "example": "Code review usually takes me an hour a day.",
+    "exampleTr": "Kod incelemesi genelde günde bir saatimi alıyor.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "english": "reviewer",
+    "turkish": "(kodu) inceleyen kişi, reviewer",
+    "example": "Who can be the reviewer for this change?",
+    "exampleTr": "Bu değişikliği kim inceleyebilir?",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "english": "refactor",
+    "turkish": "(davranışı değiştirmeden) kodu düzenlemek, refactor etmek",
+    "example": "I refactored this file, so the diff looks big.",
+    "exampleTr": "Bu dosyayı refactor ettim, diff o yüzden büyük görünüyor.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "english": "readability",
+    "turkish": "okunabilirlik",
+    "example": "I split the function to improve readability.",
+    "exampleTr": "Okunabilirliği artırmak için fonksiyonu böldüm.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "english": "side effect",
+    "turkish": "yan etki (kodun beklenmedik etkisi)",
+    "example": "This method has a side effect: it also sends an email.",
+    "exampleTr": "Bu metodun bir yan etkisi var: e-posta da gönderiyor.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "english": "nitpick",
+    "turkish": "ufak, önemsiz kusur bulmak; ufak düzeltme notu",
+    "example": "This is a nitpick, so feel free to ignore it.",
+    "exampleTr": "Bu ufak bir ayrıntı, dikkate almayabilirsin.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ],
+    "tipTr": "Yorumlarda kısaltması \"nit:\"; \"düzeltsen iyi olur ama şart değil\" demektir."
+  },
+  {
+    "english": "naming",
+    "turkish": "adlandırma",
+    "example": "The naming is confusing; both functions are called \"load.\"",
+    "exampleTr": "Adlandırma kafa karıştırıyor; iki fonksiyonun da adı \"load\".",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "english": "convention",
+    "turkish": "(kodda) ortak yazım kuralı",
+    "example": "Our convention is to use short names in tests.",
+    "exampleTr": "Testlerde kısa ad kullanmak bizim kuralımız.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "english": "duplication",
+    "turkish": "(kod) tekrarı",
+    "example": "There's a lot of duplication between these two files.",
+    "exampleTr": "Bu iki dosya arasında çok tekrar var.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "english": "overkill",
+    "turkish": "gereğinden fazlası, abartı",
+    "example": "A new service for this small job is overkill.",
+    "exampleTr": "Bu küçük iş için yeni bir servis abartı olur.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "english": "unit test",
+    "turkish": "birim testi",
+    "example": "I wrote a unit test for each discount rule.",
+    "exampleTr": "Her indirim kuralı için bir birim testi yazdım.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "english": "integration test",
+    "turkish": "entegrasyon testi",
+    "example": "The integration test uses a real database.",
+    "exampleTr": "Entegrasyon testi gerçek bir veritabanı kullanıyor.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "english": "mock",
+    "turkish": "(testte) taklit nesne, mock; mocklamak",
+    "example": "We mock the payment service in our tests.",
+    "exampleTr": "Testlerimizde ödeme servisini mockluyoruz.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "english": "test coverage",
+    "turkish": "test kapsamı",
+    "example": "Test coverage is high, but we still missed this case.",
+    "exampleTr": "Test kapsamı yüksek ama bu durumu yine de kaçırdık.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "english": "flaky",
+    "turkish": "bazen geçip bazen kalan (test)",
+    "example": "That test is flaky; just run it again.",
+    "exampleTr": "O test bazen geçip bazen kalıyor, bir daha çalıştır.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "english": "build",
+    "turkish": "derleme (kodu çalışır hâle getirme), build",
+    "example": "The build failed because of a missing file.",
+    "exampleTr": "Eksik bir dosya yüzünden build başarısız oldu.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "english": "pipeline",
+    "turkish": "(derleme, test ve yayın) hattı, pipeline",
+    "example": "The pipeline runs all the tests before every merge.",
+    "exampleTr": "Pipeline her merge'den önce bütün testleri çalıştırıyor.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "english": "environment",
+    "turkish": "(test, canlı) ortam",
+    "example": "It only fails in the test environment.",
+    "exampleTr": "Yalnız test ortamında hata veriyor.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "english": "production",
+    "turkish": "canlı ortam, production",
+    "example": "Never test on production with real customers.",
+    "exampleTr": "Gerçek müşterilerin olduğu canlı ortamda asla deneme yapma.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ],
+    "tipTr": "Konuşurken kısaca \"prod\" denir."
+  },
+  {
+    "english": "release",
+    "turkish": "sürüm; yayımlamak",
+    "example": "This fix will go out with the next release.",
+    "exampleTr": "Bu düzeltme bir sonraki sürümle çıkacak.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "english": "authentication",
+    "turkish": "kimlik doğrulama",
+    "example": "Authentication answers one question: who are you?",
+    "exampleTr": "Kimlik doğrulama tek bir soruyu cevaplar: Sen kimsin?",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ],
+    "tipTr": "Authentication kim olduğunu, authorization ne yapabileceğini belirler."
+  },
+  {
+    "english": "authorization",
+    "turkish": "yetkilendirme",
+    "example": "Authorization decides which pages this user can open.",
+    "exampleTr": "Bu kullanıcının hangi sayfaları açabileceğine yetkilendirme karar verir.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "english": "credentials",
+    "turkish": "kimlik bilgileri (kullanıcı adı, şifre, anahtar)",
+    "example": "Never keep credentials in the source code.",
+    "exampleTr": "Kimlik bilgilerini asla kaynak kodda tutma.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ],
+    "tipTr": "Bu anlamda hep çoğuldur."
+  },
+  {
+    "english": "encryption",
+    "turkish": "şifreleme",
+    "example": "We use encryption for all customer data.",
+    "exampleTr": "Bütün müşteri verisinde şifreleme kullanıyoruz.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "english": "hash",
+    "turkish": "özet (hash); hash'lemek",
+    "example": "We store a hash of the password, never the password itself.",
+    "exampleTr": "Şifrenin kendisini asla değil, hash'ini saklıyoruz.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ],
+    "tipTr": "Şifrelenen veri anahtarla geri açılır; hash geri çevrilmez."
+  },
+  {
+    "english": "token",
+    "turkish": "jeton, token (geçici erişim anahtarı)",
+    "example": "The token is only valid for fifteen minutes.",
+    "exampleTr": "Token yalnız on beş dakika geçerli.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "english": "OAuth",
+    "turkish": "OAuth (şifreyi paylaşmadan erişim izni verme standardı)",
+    "example": "With OAuth, the app never sees the user's password.",
+    "exampleTr": "OAuth ile uygulama kullanıcının şifresini hiç görmez.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ],
+    "tipTr": "\"OU-oth\" diye okunur. \"Şu hesapla giriş yap\" düğmelerinin arkasında o vardır."
+  },
+  {
+    "english": "JWT",
+    "turkish": "JWT (imzalı JSON token)",
+    "example": "The JWT carries the user's ID and role.",
+    "exampleTr": "JWT kullanıcının ID'sini ve rolünü taşır.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ],
+    "tipTr": "İçeriği imzalıdır ama gizli değildir: Alan herkes okuyabilir."
+  },
+  {
+    "english": "OWASP",
+    "turkish": "OWASP (web güvenliği rehberleri yayımlayan kuruluş)",
+    "example": "We check every release against the OWASP Top Ten.",
+    "exampleTr": "Her sürümü OWASP Top Ten listesine göre kontrol ediyoruz.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ],
+    "tipTr": "\"OU-wasp\" diye okunur."
+  },
+  {
+    "english": "vulnerability",
+    "turkish": "güvenlik açığı, zafiyet",
+    "example": "The scanner found a vulnerability in an old library.",
+    "exampleTr": "Tarayıcı eski bir kütüphanede güvenlik açığı buldu.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "english": "exploit",
+    "turkish": "(güvenlik açığını) kullanmak, istismar etmek",
+    "example": "Someone could exploit this bug to read private messages.",
+    "exampleTr": "Biri bu hatayı kullanıp özel mesajları okuyabilir.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "english": "injection",
+    "turkish": "(güvenlikte) enjeksiyon: girdinin komut gibi çalıştırılması",
+    "example": "Parameterized queries protect us from SQL injection.",
+    "exampleTr": "Parametreli sorgular bizi SQL enjeksiyonundan korur.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "english": "validate",
+    "turkish": "(girdinin) geçerliliğini kontrol etmek",
+    "example": "We validate every form on the server too.",
+    "exampleTr": "Her formu sunucuda da kontrol ediyoruz.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "english": "cloud",
+    "turkish": "bulut",
+    "example": "We moved our backups to the cloud last year.",
+    "exampleTr": "Geçen yıl yedeklerimizi buluta taşıdık.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "english": "cloud provider",
+    "turkish": "bulut sağlayıcısı",
+    "example": "Our cloud provider had problems in one region.",
+    "exampleTr": "Bulut sağlayıcımız bir bölgede sorun yaşadı.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "english": "on-premises",
+    "turkish": "şirketin kendi binasında, kendi sunucusunda",
+    "example": "The bank still runs this system on-premises.",
+    "exampleTr": "Banka bu sistemi hâlâ kendi sunucularında çalıştırıyor.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ],
+    "tipTr": "Konuşurken kısaca \"on-prem\" denir."
+  },
+  {
+    "english": "data center",
+    "turkish": "veri merkezi",
+    "example": "The data center lost power for ten minutes.",
+    "exampleTr": "Veri merkezinde on dakika elektrik kesildi.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "english": "region",
+    "turkish": "(bulutta) bölge",
+    "example": "Pick the region closest to your customers.",
+    "exampleTr": "Müşterilerine en yakın bölgeyi seç.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "english": "virtual machine",
+    "turkish": "sanal makine",
+    "example": "Each customer gets a separate virtual machine.",
+    "exampleTr": "Her müşteriye ayrı bir sanal makine veriliyor.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "english": "orchestration",
+    "turkish": "(konteynerleri) otomatik yönetme, orkestrasyon",
+    "example": "With forty containers, you need some kind of orchestration.",
+    "exampleTr": "Kırk konteynerin varsa bir tür orkestrasyona ihtiyacın olur.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "english": "serverless",
+    "turkish": "sunucusuz (sunucuyu sağlayıcının yönettiği), serverless",
+    "example": "Serverless is cheap for jobs that run once a day.",
+    "exampleTr": "Günde bir kez çalışan işler için serverless ucuzdur.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ],
+    "tipTr": "Sunucu yok demek değildir; sunucuyla sen uğraşmazsın."
+  },
+  {
+    "english": "autoscaling",
+    "turkish": "(yüke göre) otomatik ölçeklenme",
+    "example": "Autoscaling added five servers during the sale.",
+    "exampleTr": "Kampanya sırasında otomatik ölçeklenme beş sunucu ekledi.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "english": "infrastructure",
+    "turkish": "(sunucu, ağ gibi) altyapı",
+    "example": "Our infrastructure costs doubled this year.",
+    "exampleTr": "Altyapı masraflarımız bu yıl ikiye katlandı.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "english": "migrate",
+    "turkish": "(sistemi, veriyi) taşımak, geçirmek",
+    "example": "We'll migrate the database over a weekend.",
+    "exampleTr": "Veritabanını bir hafta sonu taşıyacağız.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "english": "quota",
+    "turkish": "kota, kullanım sınırı",
+    "example": "We reached our storage quota last night.",
+    "exampleTr": "Dün gece depolama kotamızı doldurduk.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "english": "outage",
+    "turkish": "(hizmette) kesinti",
+    "example": "The outage started at two and lasted forty minutes.",
+    "exampleTr": "Kesinti ikide başladı, kırk dakika sürdü.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "english": "incident",
+    "turkish": "(hizmeti bozan) olay, vaka",
+    "example": "We opened an incident as soon as payments failed.",
+    "exampleTr": "Ödemeler bozulur bozulmaz olay kaydı açtık.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "english": "monitoring",
+    "turkish": "(sistemi) izleme",
+    "example": "Our monitoring didn't notice the problem for ten minutes.",
+    "exampleTr": "İzleme sistemimiz sorunu on dakika fark etmedi.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "english": "alert",
+    "turkish": "(sistemden gelen) uyarı, alarm",
+    "example": "I got an alert on my phone at three a.m.",
+    "exampleTr": "Gece üçte telefonuma alarm geldi.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "english": "on-call",
+    "turkish": "nöbetçi, nöbette",
+    "example": "I'm the on-call engineer this week.",
+    "exampleTr": "Bu hafta nöbetçi mühendis benim.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ],
+    "tipTr": "İsimden önce tireli yazılır (the on-call engineer); fiilden sonra tiresiz: \"I'm on call.\""
+  },
+  {
+    "english": "spike",
+    "turkish": "ani yükselme, sıçrama",
+    "example": "We saw a spike in errors right after the deploy.",
+    "exampleTr": "Deploy'dan hemen sonra hatalarda ani bir yükselme gördük.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "english": "dashboard",
+    "turkish": "gösterge paneli, dashboard",
+    "example": "The dashboard shows errors for each service.",
+    "exampleTr": "Panel her servis için hataları gösteriyor.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "english": "degraded",
+    "turkish": "performansı düşmüş, kısmen çalışan",
+    "example": "Search is degraded, but the rest of the site works.",
+    "exampleTr": "Arama tam çalışmıyor ama sitenin gerisi çalışıyor.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ],
+    "tipTr": "Durum sayfalarında sık geçer: \"degraded performance\", yani tam kesinti değil."
+  },
+  {
+    "english": "escalate",
+    "turkish": "(sorunu) bir üst ekibe taşımak",
+    "example": "If it isn't fixed in ten minutes, escalate it.",
+    "exampleTr": "On dakikada düzelmezse bir üst ekibe taşı.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "english": "restore",
+    "turkish": "(hizmeti) yeniden çalışır hâle getirmek; (yedekten) geri yüklemek",
+    "example": "We restored the service at two forty.",
+    "exampleTr": "Hizmeti iki kırkta yeniden ayağa kaldırdık.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "english": "contributing factor",
+    "turkish": "payı olan etken",
+    "example": "The missing alert was a contributing factor, not the root cause.",
+    "exampleTr": "Eksik alarm kök neden değildi, payı olan bir etkendi.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "english": "blameless",
+    "turkish": "suçlu aramayan",
+    "example": "We keep our postmortems blameless so people speak openly.",
+    "exampleTr": "İnsanlar açık konuşsun diye incelemelerimizde suçlu aramıyoruz.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "english": "gap",
+    "turkish": "eksik, açık (korumada, süreçte)",
+    "example": "The real gap was in our release process.",
+    "exampleTr": "Asıl eksik yayın sürecimizdeydi.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "english": "action item",
+    "turkish": "yapılacak iş, aksiyon maddesi",
+    "example": "Every action item needs a name and a date.",
+    "exampleTr": "Her aksiyon maddesinin bir sorumlusu ve bir tarihi olmalı.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "english": "owner",
+    "turkish": "(işin) sorumlusu",
+    "example": "Who's the owner of this action item?",
+    "exampleTr": "Bu aksiyonun sorumlusu kim?",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ],
+    "tipTr": "\"own\" fiili de böyle kullanılır: \"I'll own this\", bu iş bende."
+  },
+  {
+    "english": "recurrence",
+    "turkish": "tekrarlanma, yeniden yaşanma",
+    "example": "What would prevent a recurrence of this outage?",
+    "exampleTr": "Bu kesintinin tekrarlanmasını ne önler?",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "english": "hindsight",
+    "turkish": "sonradan bakınca görülen, olay bittikten sonraki bakış",
+    "example": "In hindsight, we should have stopped the release earlier.",
+    "exampleTr": "Şimdi dönüp bakınca yayını daha erken durdurmalıymışız.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "english": "machine learning",
+    "turkish": "makine öğrenmesi",
+    "example": "We don't need machine learning for this; two rules are enough.",
+    "exampleTr": "Bunun için makine öğrenmesine gerek yok, iki kural yeter.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "english": "model",
+    "turkish": "(yapay zekâda) model",
+    "example": "The new model is smaller but almost as good.",
+    "exampleTr": "Yeni model daha küçük ama neredeyse aynı derecede iyi.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "english": "dataset",
+    "turkish": "veri kümesi, veri seti",
+    "example": "Half of the dataset came from one country.",
+    "exampleTr": "Veri setinin yarısı tek bir ülkeden geldi.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "english": "training",
+    "turkish": "(modeli) eğitme, eğitim",
+    "example": "Training took three days on eight GPUs.",
+    "exampleTr": "Eğitim sekiz GPU'da üç gün sürdü.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "english": "inference",
+    "turkish": "çıkarım (eğitilmiş modeli çalıştırma)",
+    "example": "Inference is cheap; training was the expensive part.",
+    "exampleTr": "Çıkarım ucuz, pahalı olan eğitimdi.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "english": "neural network",
+    "turkish": "sinir ağı, yapay sinir ağı",
+    "example": "A small neural network was enough for this task.",
+    "exampleTr": "Bu iş için küçük bir sinir ağı yetti.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "english": "gradient",
+    "turkish": "gradyan (hatanın hangi yönde azaldığını gösteren değer)",
+    "example": "The gradient tells the model which way to adjust.",
+    "exampleTr": "Gradyan modele hangi yönde ayarlanacağını söyler.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "english": "overfitting",
+    "turkish": "aşırı öğrenme (veriyi ezberleme)",
+    "example": "It was perfect in training but failed on new data: classic overfitting.",
+    "exampleTr": "Eğitimde kusursuzdu ama yeni veride çuvalladı: tipik aşırı öğrenme.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "english": "embedding",
+    "turkish": "gömme (anlamı sayılarla temsil etme), embedding",
+    "example": "Similar sentences have embeddings that are close together.",
+    "exampleTr": "Benzer cümlelerin embedding'leri birbirine yakındır.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "english": "transformer",
+    "turkish": "transformer (dil modellerinin mimarisi)",
+    "example": "Most language models today are based on the transformer.",
+    "exampleTr": "Bugünkü dil modellerinin çoğu transformer'a dayanıyor.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "english": "fine-tune",
+    "turkish": "(hazır modeli kendi verinle) ince ayar yapmak",
+    "example": "We fine-tuned an existing model on our own tickets.",
+    "exampleTr": "Hazır bir modele kendi kayıtlarımızla ince ayar yaptık.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "english": "prompt",
+    "turkish": "(modele verilen) komut, istem, prompt",
+    "example": "A clearer prompt fixed half of the mistakes.",
+    "exampleTr": "Daha açık bir prompt hataların yarısını düzeltti.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "english": "hallucination",
+    "turkish": "(modelin) uydurması, halüsinasyon",
+    "example": "The model gave us a book that doesn't exist: a hallucination.",
+    "exampleTr": "Model bize var olmayan bir kitap önerdi: uydurma.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "english": "overview",
+    "turkish": "genel bakış",
+    "example": "I'll start with a short overview of the system.",
+    "exampleTr": "Sisteme kısa bir genel bakışla başlayacağım.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "english": "slide",
+    "turkish": "slayt",
+    "example": "I only have six slides, so we'll be quick.",
+    "exampleTr": "Yalnız altı slaytım var, hızlı bitireceğiz.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "english": "demo",
+    "turkish": "canlı gösterim, demo",
+    "example": "Let me show you a two-minute demo.",
+    "exampleTr": "Size iki dakikalık bir demo göstereyim.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "english": "jargon",
+    "turkish": "(alana özgü) teknik dil, jargon",
+    "example": "Skip the jargon; half the room is from sales.",
+    "exampleTr": "Jargonu bırak, salonun yarısı satış ekibinden.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "english": "benchmark",
+    "turkish": "kıyaslama testi, benchmark",
+    "example": "In our benchmark, the new version was twice as fast.",
+    "exampleTr": "Kıyaslama testimizde yeni sürüm iki kat hızlıydı.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "english": "rephrase",
+    "turkish": "başka sözlerle söylemek",
+    "example": "Let me rephrase that without the technical words.",
+    "exampleTr": "Bunu teknik sözler olmadan bir daha söyleyeyim.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "english": "recap",
+    "turkish": "kısa özet; kısaca özetlemek",
+    "example": "Before the questions, here's a quick recap.",
+    "exampleTr": "Sorulardan önce kısa bir özet.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "english": "takeaway",
+    "turkish": "akılda kalması gereken ana nokta",
+    "example": "The main takeaway is simple: measure before you change anything.",
+    "exampleTr": "Akılda kalması gereken basit: Bir şeyi değiştirmeden önce ölç.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ],
+    "tipTr": "ABD'de \"alıp götürülen yemek\" için \"takeout\" denir; sunumda \"takeaway\" hep ana fikirdir."
+  },
+  {
+    "english": "scalable",
+    "turkish": "ölçeklenebilir, yük artınca büyüyebilen",
+    "example": "The design is simple today and scalable tomorrow.",
+    "exampleTr": "Tasarım bugün basit, yarın büyüyebilir.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "english": "monolith",
+    "turkish": "tek parça uygulama, monolit",
+    "example": "Our monolith has served us well for five years.",
+    "exampleTr": "Tek parça uygulamamız beş yıldır işimizi gördü.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "english": "microservice",
+    "turkish": "mikroservis",
+    "example": "Each microservice has its own database.",
+    "exampleTr": "Her mikroservisin kendi veritabanı var.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "english": "load balancer",
+    "turkish": "yük dengeleyici",
+    "example": "The load balancer sends traffic to the healthy servers.",
+    "exampleTr": "Yük dengeleyici trafiği sağlıklı sunuculara gönderiyor.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "english": "sharding",
+    "turkish": "(veriyi) parçalara bölme, sharding",
+    "example": "Sharding by customer ID splits the data across four databases.",
+    "exampleTr": "Müşteri ID'sine göre sharding, veriyi dört veritabanına bölüyor.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "english": "replication",
+    "turkish": "kopyalama, replikasyon",
+    "example": "Replication protects us if one database fails.",
+    "exampleTr": "Bir veritabanı çökerse replikasyon bizi korur.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "english": "availability",
+    "turkish": "erişilebilirlik (hizmetin ayakta olması)",
+    "example": "For a hospital system, availability comes first.",
+    "exampleTr": "Bir hastane sisteminde önce erişilebilirlik gelir.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "english": "consistency",
+    "turkish": "(veride) tutarlılık",
+    "example": "For bank balances, we need strong consistency.",
+    "exampleTr": "Banka bakiyelerinde güçlü tutarlılık gerekiyor.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "english": "eventual consistency",
+    "turkish": "nihai tutarlılık (verinin kısa süre sonra eşitlenmesi)",
+    "example": "Eventual consistency is fine for the number of likes.",
+    "exampleTr": "Beğeni sayısı için nihai tutarlılık yeterli.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ],
+    "tipTr": "\"eventual\" yalancı eş dosttur: \"eventually\" eninde sonunda demek, \"muhtemelen\" değil."
+  },
+  {
+    "english": "single point of failure",
+    "turkish": "tek arıza noktası (o çökerse her şey durur)",
+    "example": "That one server is a single point of failure.",
+    "exampleTr": "O tek sunucu, çökerse her şeyi durdurur.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "english": "message queue",
+    "turkish": "mesaj kuyruğu",
+    "example": "Orders wait in a message queue during busy hours.",
+    "exampleTr": "Yoğun saatlerde siparişler mesaj kuyruğunda bekliyor.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "english": "drawback",
+    "turkish": "olumsuz yan, sakınca",
+    "example": "The only drawback is the extra cost.",
+    "exampleTr": "Tek olumsuz yanı ek maliyet.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "english": "outweigh",
+    "turkish": "…den ağır basmak",
+    "example": "The benefits outweigh the risks in this case.",
+    "exampleTr": "Bu durumda yararları risklerinden ağır basıyor.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "english": "overhead",
+    "turkish": "ek yük (fazladan iş, zaman, kaynak)",
+    "example": "Every new service adds some overhead for the team.",
+    "exampleTr": "Her yeni servis ekibe biraz ek yük getiriyor.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "english": "simplicity",
+    "turkish": "sadelik, basitlik",
+    "example": "We chose simplicity over speed here.",
+    "exampleTr": "Burada hız yerine sadeliği seçtik.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "english": "phased",
+    "turkish": "aşamalı",
+    "example": "A phased rollout lets us stop after any step.",
+    "exampleTr": "Aşamalı geçiş, herhangi bir adımdan sonra durabilmemizi sağlar.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "english": "revisit",
+    "turkish": "(konuyu) yeniden ele almak",
+    "example": "Let's revisit this decision in six months.",
+    "exampleTr": "Bu kararı altı ay sonra yeniden ele alalım.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "english": "race condition",
+    "turkish": "yarış durumu (işlemlerin sırasına bağlı hata)",
+    "example": "Two people booked the same seat because of a race condition.",
+    "exampleTr": "Bir yarış durumu yüzünden iki kişi aynı koltuğu ayırttı.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ]
+  },
+  {
+    "english": "technical debt",
+    "turkish": "teknik borç",
+    "example": "We copied this code five times, and now it's technical debt.",
+    "exampleTr": "Bu kodu beş kez kopyaladık, şimdi teknik borç oldu.",
+    "level": "TECH",
+    "tags": [
+      "tech"
+    ],
+    "tipTr": "Bugün kestirmeden gidince ileride ödenen bedel. \"pay down technical debt\" (teknik borcu azaltmak) biçiminde sık geçer."
+  }
+]

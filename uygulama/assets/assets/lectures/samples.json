@@ -1,0 +1,1167 @@
+[
+ {
+  "id": "forgetting",
+  "level": "B1",
+  "courseTr": "Psikoloji",
+  "courseEn": "Psychology",
+  "title": "Why we forget",
+  "terms": [
+   {
+    "term": "forgetting curve",
+    "tr": "unutma eğrisi",
+    "definition": "a line that shows how fast we lose what we learned"
+   },
+   {
+    "term": "retrieval",
+    "tr": "geri çağırma",
+    "definition": "bringing something back from memory without looking"
+   },
+   {
+    "term": "spacing",
+    "tr": "aralıklı çalışma",
+    "definition": "leaving some time between study sessions"
+   },
+   {
+    "term": "psychologist",
+    "tr": "psikolog",
+    "definition": "a person who studies how the mind works"
+   },
+   {
+    "term": "syllable",
+    "tr": "hece",
+    "definition": "a short sound that is one part of a word",
+    "aliases": [
+     "syllables"
+    ]
+   }
+  ],
+  "lines": [
+   {
+    "en": "Good morning, everyone.",
+    "tr": "Herkese günaydın."
+   },
+   {
+    "en": "Today I want to start with a question: why do we forget things that we studied only yesterday?",
+    "tr": "Bugün bir soruyla başlamak istiyorum: Daha dün çalıştığımız şeyleri neden unutuyoruz?"
+   },
+   {
+    "en": "More than a hundred years ago, a psychologist called Hermann Ebbinghaus tested his own memory.",
+    "tr": "Yüz yıldan uzun süre önce Hermann Ebbinghaus adlı bir psikolog kendi belleğini sınadı."
+   },
+   {
+    "en": "He learned lists of syllables that had no meaning, and later he checked how much was left in his head.",
+    "tr": "Anlamı olmayan hece listeleri ezberledi, sonra aklında ne kadarının kaldığına baktı."
+   },
+   {
+    "en": "He found that we forget very quickly at first, and then more and more slowly.",
+    "tr": "Başta çok hızlı, sonra gittikçe daha yavaş unuttuğumuzu gördü."
+   },
+   {
+    "en": "If you draw this on paper, you get a line that falls fast and then becomes almost flat.",
+    "tr": "Bunu kâğıda çizerseniz önce hızla düşen, sonra neredeyse düzleşen bir çizgi çıkar."
+   },
+   {
+    "en": "We call this line the forgetting curve. Please write that down.",
+    "tr": "Bu çizgiye unutma eğrisi diyoruz. Lütfen bunu not alın."
+   },
+   {
+    "en": "So, what can we do about it?",
+    "tr": "Peki buna karşı ne yapabiliriz?"
+   },
+   {
+    "en": "Most students read their notes again and again.",
+    "tr": "Çoğu öğrenci notlarını tekrar tekrar okur."
+   },
+   {
+    "en": "It feels good, because the page looks familiar.",
+    "tr": "İyi hissettirir, çünkü sayfa tanıdık gelir."
+   },
+   {
+    "en": "But be careful here: familiar does not mean learned.",
+    "tr": "Ama burada dikkat edin: Tanıdık gelmesi, öğrendiğiniz anlamına gelmez."
+   },
+   {
+    "en": "You know the page when you see it, but can you remember it when the book is closed?",
+    "tr": "Sayfayı görünce tanıyorsunuz, ama kitap kapalıyken hatırlayabiliyor musunuz?"
+   },
+   {
+    "en": "Bringing something back from memory, without looking, is called retrieval.",
+    "tr": "Bir şeyi bakmadan bellekten geri getirmeye geri çağırma denir."
+   },
+   {
+    "en": "And retrieval is a very strong way to learn.",
+    "tr": "Ve geri çağırma çok güçlü bir öğrenme yoludur."
+   },
+   {
+    "en": "Let me give you an example.",
+    "tr": "Size bir örnek vereyim."
+   },
+   {
+    "en": "Two friends, Anna and Tom, study the same chapter for one hour.",
+    "tr": "Anna ve Tom adında iki arkadaş aynı bölüme bir saat çalışıyor."
+   },
+   {
+    "en": "Anna reads it three times.",
+    "tr": "Anna bölümü üç kez okuyor."
+   },
+   {
+    "en": "Tom reads it once, closes the book, and tries to write down everything he remembers.",
+    "tr": "Tom bir kez okuyor, kitabı kapatıyor ve hatırladığı her şeyi yazmaya çalışıyor."
+   },
+   {
+    "en": "Tom thinks he is doing badly, because it is hard.",
+    "tr": "Tom kötü gittiğini düşünüyor, çünkü bu zor."
+   },
+   {
+    "en": "But a week later, Tom will probably remember more.",
+    "tr": "Ama bir hafta sonra büyük ihtimalle Tom daha çok şey hatırlayacak."
+   },
+   {
+    "en": "The hard part is exactly what makes his memory stronger.",
+    "tr": "Belleğini güçlendiren şey tam da işin zor kısmı."
+   },
+   {
+    "en": "There is one more thing you can do: leave some time between your study sessions.",
+    "tr": "Yapabileceğiniz bir şey daha var: Çalışmalarınızın arasına biraz zaman koyun."
+   },
+   {
+    "en": "We call this spacing.",
+    "tr": "Buna aralıklı çalışma diyoruz."
+   },
+   {
+    "en": "One hour today and one hour on Friday is usually better than two hours in one night.",
+    "tr": "Bugün bir saat, cuma günü bir saat çalışmak genellikle bir gecede iki saatten iyidir."
+   },
+   {
+    "en": "So, let me sum up.",
+    "tr": "Şimdi toparlayayım."
+   },
+   {
+    "en": "We forget fast at the beginning, reading again is not enough, and testing yourself works better, with a few days in between.",
+    "tr": "Başta hızlı unuturuz, yeniden okumak yetmez, araya birkaç gün koyarak kendinizi sınamak daha iyi sonuç verir."
+   },
+   {
+    "en": "Tonight, close your notebook and write down three things from this lecture. See you next week.",
+    "tr": "Bu akşam defterinizi kapatın ve bu dersten üç şey yazın. Haftaya görüşürüz."
+   }
+  ],
+  "questions": [
+   {
+    "en": "What did Ebbinghaus find out about forgetting?",
+    "tr": "Ebbinghaus unutma hakkında ne buldu?",
+    "options": [
+     "It is slow at first and then very fast",
+     "It is fast at first and then slows down",
+     "It starts about a week after we study"
+    ],
+    "optionsTr": [
+     "Başta yavaş, sonra çok hızlı",
+     "Başta hızlı, sonra yavaşlar",
+     "Çalıştıktan bir hafta kadar sonra başlar"
+    ],
+    "answer": 1,
+    "line": 4
+   },
+   {
+    "en": "Why does it feel good to read your notes again?",
+    "tr": "Notları yeniden okumak neden iyi hissettirir?",
+    "options": [
+     "The page looks familiar",
+     "It makes your memory stronger",
+     "It is hard work"
+    ],
+    "optionsTr": [
+     "Sayfa tanıdık gelir",
+     "Belleği güçlendirir",
+     "Zor bir iştir"
+    ],
+    "answer": 0,
+    "line": 9
+   },
+   {
+    "en": "Why will Tom probably remember more than Anna?",
+    "tr": "Tom neden büyük ihtimalle Anna'dan çok hatırlayacak?",
+    "options": [
+     "He read the chapter three times",
+     "He studied for two hours in one night",
+     "He closed the book and tried to remember"
+    ],
+    "optionsTr": [
+     "Bölümü üç kez okudu",
+     "Bir gecede iki saat çalıştı",
+     "Kitabı kapatıp hatırlamaya çalıştı"
+    ],
+    "answer": 2,
+    "line": 17
+   }
+  ],
+  "tell": {
+   "en": "What will you do differently the next time you study?",
+   "tr": "Bir dahaki çalışmanda neyi farklı yapacaksın?"
+  }
+ },
+ {
+  "id": "opportunity-cost",
+  "level": "B2",
+  "courseTr": "İktisat",
+  "courseEn": "Economics",
+  "title": "The real price of a free ticket",
+  "terms": [
+   {
+    "term": "opportunity cost",
+    "tr": "fırsat maliyeti",
+    "definition": "the value of the best alternative you give up"
+   },
+   {
+    "term": "sunk cost",
+    "tr": "batık maliyet",
+    "definition": "money you have already spent and can't get back"
+   },
+   {
+    "term": "trade-off",
+    "tr": "ödünleşme",
+    "definition": "giving up some of one thing to get more of another"
+   },
+   {
+    "term": "scarcity",
+    "tr": "kıtlık",
+    "definition": "having limited time and money but endless wants"
+   },
+   {
+    "term": "shift",
+    "tr": "vardiya",
+    "definition": "a fixed period of time when you work"
+   }
+  ],
+  "lines": [
+   {
+    "en": "All right, let's get started.",
+    "tr": "Peki, başlayalım."
+   },
+   {
+    "en": "Last time we talked about scarcity: our time and money are limited, but our wants have no clear limit.",
+    "tr": "Geçen sefer kıtlıktan söz ettik: Zamanımız ve paramız sınırlı, ama isteklerimizin belli bir sınırı yok."
+   },
+   {
+    "en": "Today we look at what follows from that, and it's one of the most useful ideas in this course.",
+    "tr": "Bugün bunun sonucuna bakıyoruz; bu dersin en işe yarar fikirlerinden biri."
+   },
+   {
+    "en": "When you have to give up some of one thing to get more of another, you face a trade-off.",
+    "tr": "Bir şeyden daha çok almak için başka bir şeyin bir kısmından vazgeçmeniz gerekiyorsa bir ödünleşmeyle karşı karşıyasınız demektir."
+   },
+   {
+    "en": "The value of the best alternative you give up is called the opportunity cost.",
+    "tr": "Vazgeçtiğiniz en iyi seçeneğin değerine fırsat maliyeti denir."
+   },
+   {
+    "en": "Notice that I said the best alternative, not all of them.",
+    "tr": "Dikkat edin, en iyi seçenek dedim, hepsi demedim."
+   },
+   {
+    "en": "If you spend Saturday at the beach, you miss a day's work, a movie, and a soccer game.",
+    "tr": "Cumartesiyi plajda geçirirseniz bir günlük işi, bir filmi ve bir futbol maçını kaçırırsınız."
+   },
+   {
+    "en": "But you could only have done one of those, so you count the one you valued most.",
+    "tr": "Ama bunlardan yalnız birini yapabilirdiniz; o yüzden sizin için en değerli olanı sayarsınız."
+   },
+   {
+    "en": "Let me give you a concrete example.",
+    "tr": "Somut bir örnek vereyim."
+   },
+   {
+    "en": "Suppose a friend gives you a free concert ticket for tonight.",
+    "tr": "Diyelim ki bir arkadaşınız size bu akşam için bedava bir konser bileti verdi."
+   },
+   {
+    "en": "Is the evening free? Not quite.",
+    "tr": "Akşam bedava mı? Tam olarak değil."
+   },
+   {
+    "en": "You could have worked a four-hour shift and earned eighty dollars.",
+    "tr": "Dört saatlik bir vardiyada çalışıp seksen dolar kazanabilirdiniz."
+   },
+   {
+    "en": "So the ticket has a price of zero, but the evening has an opportunity cost of about eighty dollars.",
+    "tr": "Yani biletin fiyatı sıfır, ama akşamın fırsat maliyeti yaklaşık seksen dolar."
+   },
+   {
+    "en": "That doesn't mean you should stay home.",
+    "tr": "Bu, evde oturmalısınız demek değil."
+   },
+   {
+    "en": "It means you should go only if the concert is worth more than that to you.",
+    "tr": "Konser sizin için bundan daha değerliyse gidin demek."
+   },
+   {
+    "en": "Now, here's a mistake that almost everybody makes.",
+    "tr": "Şimdi, neredeyse herkesin yaptığı bir hataya gelelim."
+   },
+   {
+    "en": "People count money that they have already spent and can't get back.",
+    "tr": "İnsanlar çoktan harcadıkları ve geri alamayacakları parayı hesaba katar."
+   },
+   {
+    "en": "Economists call that a sunk cost.",
+    "tr": "İktisatçılar buna batık maliyet der."
+   },
+   {
+    "en": "Imagine you paid for a gym membership in January, and you hate the place.",
+    "tr": "Ocakta bir spor salonuna üyelik parası verdiğinizi ve oradan nefret ettiğinizi düşünün."
+   },
+   {
+    "en": "You say, \"I paid for it, so I have to go.\"",
+    "tr": "\"Parasını verdim, gitmek zorundayım\" dersiniz."
+   },
+   {
+    "en": "But the money is gone whether you go or not, so it shouldn't affect what you do today.",
+    "tr": "Ama gitseniz de gitmeseniz de o para gitti; bugün ne yapacağınızı etkilememeli."
+   },
+   {
+    "en": "The only question is what else you could do with the next hour.",
+    "tr": "Tek soru şu: Önünüzdeki bir saatte başka ne yapabilirsiniz?"
+   },
+   {
+    "en": "This is also why a company may close a project that has already cost millions.",
+    "tr": "Bir şirketin milyonlara mal olmuş bir projeyi kapatabilmesinin nedeni de budur."
+   },
+   {
+    "en": "From the outside it looks like waste, but continuing might be the bigger waste.",
+    "tr": "Dışarıdan israf gibi görünür, ama sürdürmek daha büyük israf olabilir."
+   },
+   {
+    "en": "So, to wrap up: look forward, not back, ask what your best alternative is, and remember that free things are rarely free.",
+    "tr": "Toparlarsak: Geriye değil ileriye bakın, en iyi seçeneğinizin ne olduğunu sorun ve bedava şeylerin nadiren bedava olduğunu unutmayın."
+   },
+   {
+    "en": "For Thursday, find one decision from your own week and write down its opportunity cost.",
+    "tr": "Perşembeye kadar kendi haftanızdan bir karar bulun ve fırsat maliyetini yazın."
+   }
+  ],
+  "questions": [
+   {
+    "en": "What is the opportunity cost of the free concert?",
+    "tr": "Bedava konserin fırsat maliyeti ne?",
+    "options": [
+     "The price of the ticket",
+     "The money from the shift",
+     "A Saturday at the beach"
+    ],
+    "optionsTr": [
+     "Biletin fiyatı",
+     "Vardiyadan kazanılacak para",
+     "Plajda bir cumartesi"
+    ],
+    "answer": 1,
+    "line": 12
+   },
+   {
+    "en": "Why shouldn't the gym payment affect your decision?",
+    "tr": "Spor salonuna verilen para kararı neden etkilememeli?",
+    "options": [
+     "The money is gone either way",
+     "The membership was free",
+     "You could earn it back in one shift"
+    ],
+    "optionsTr": [
+     "Para her durumda gitti",
+     "Üyelik bedavaydı",
+     "Bir vardiyada geri kazanabilirsin"
+    ],
+    "answer": 0,
+    "line": 20
+   },
+   {
+    "en": "You give up three things for a day at the beach. Which one is the opportunity cost?",
+    "tr": "Plajda bir gün için üç şeyden vazgeçtin. Fırsat maliyeti hangisi?",
+    "options": [
+     "All three together",
+     "The one that costs the most money",
+     "The one you valued most"
+    ],
+    "optionsTr": [
+     "Üçü birden",
+     "En pahalı olan",
+     "Senin için en değerli olan"
+    ],
+    "answer": 2,
+    "line": 7
+   }
+  ],
+  "tell": {
+   "en": "Describe a choice from your own week and its opportunity cost.",
+   "tr": "Kendi haftandan bir seçimi ve fırsat maliyetini anlat."
+  }
+ },
+ {
+  "id": "printing-press",
+  "level": "B2",
+  "courseTr": "Tarih",
+  "courseEn": "History",
+  "title": "What the printing press changed",
+  "terms": [
+   {
+    "term": "movable type",
+    "tr": "hareketli harf",
+    "definition": "small letters you can arrange, print with, and use again"
+   },
+   {
+    "term": "scribe",
+    "tr": "yazman",
+    "definition": "a person who copied books by hand",
+    "aliases": [
+     "scribes"
+    ]
+   },
+   {
+    "term": "pamphlet",
+    "tr": "risale",
+    "definition": "a short, cheap printed text"
+   },
+   {
+    "term": "censorship",
+    "tr": "sansür",
+    "definition": "controlling what people are allowed to read"
+   },
+   {
+    "term": "printing press",
+    "tr": "matbaa",
+    "definition": "a machine that makes many copies of a page"
+   }
+  ],
+  "lines": [
+   {
+    "en": "Let's go back to the middle of the fifteenth century.",
+    "tr": "On beşinci yüzyılın ortasına dönelim."
+   },
+   {
+    "en": "If you wanted a book in Europe, somebody usually had to copy it by hand, page by page.",
+    "tr": "Avrupa'da bir kitap istiyorsanız birinin onu genellikle elle, sayfa sayfa kopyalaması gerekirdi."
+   },
+   {
+    "en": "A person who did this work was called a scribe.",
+    "tr": "Bu işi yapan kişiye yazman denirdi."
+   },
+   {
+    "en": "A long book could take many months, so books were rare and expensive.",
+    "tr": "Uzun bir kitap aylar sürebilirdi; bu yüzden kitaplar az ve pahalıydı."
+   },
+   {
+    "en": "Then, around 1450, in the German city of Mainz, Johannes Gutenberg began printing with a new system.",
+    "tr": "Sonra, 1450 dolaylarında, Almanya'nın Mainz şehrinde Johannes Gutenberg yeni bir düzenle basmaya başladı."
+   },
+   {
+    "en": "The key idea was movable type: small metal letters that you could arrange, print with, and then use again.",
+    "tr": "Asıl fikir hareketli harfti: Dizebileceğiniz, baskı yapabileceğiniz ve sonra yeniden kullanabileceğiniz küçük metal harfler."
+   },
+   {
+    "en": "He combined these letters with an oily ink and a wooden press.",
+    "tr": "Bu harfleri yağlı bir mürekkeple ve ahşap bir presle birleştirdi."
+   },
+   {
+    "en": "I want to be careful here, because Gutenberg is often called the inventor of printing, and that isn't accurate.",
+    "tr": "Burada dikkatli olmak istiyorum, çünkü Gutenberg'e sık sık baskının mucidi denir ve bu doğru değil."
+   },
+   {
+    "en": "Printers in China had used movable type about four centuries earlier, and in Korea people were printing with metal type before Gutenberg was born.",
+    "tr": "Çin'de basımcılar yaklaşık dört yüzyıl önce hareketli harf kullanmıştı; Kore'de de Gutenberg doğmadan önce metal harfle baskı yapılıyordu."
+   },
+   {
+    "en": "What was new in Europe was the whole system, and the speed at which it spread.",
+    "tr": "Avrupa'da yeni olan, düzenin bütünü ve yayılma hızıydı."
+   },
+   {
+    "en": "Within fifty years, there were print shops in cities across the continent.",
+    "tr": "Elli yıl içinde kıtanın dört bir yanındaki şehirlerde basımevleri vardı."
+   },
+   {
+    "en": "So what actually changed?",
+    "tr": "Peki gerçekte ne değişti?"
+   },
+   {
+    "en": "First, the price of books fell, and more people could own one.",
+    "tr": "Birincisi, kitap fiyatları düştü ve daha çok insan kitap sahibi olabildi."
+   },
+   {
+    "en": "Second, and this is the point students often miss, the copies were now nearly identical.",
+    "tr": "İkincisi, ki öğrencilerin sık sık atladığı nokta budur, kopyalar artık neredeyse birbirinin aynısıydı."
+   },
+   {
+    "en": "When scribes copied a text, new mistakes could enter with every copy.",
+    "tr": "Yazmanlar bir metni kopyalarken her kopyada yeni hatalar girebiliyordu."
+   },
+   {
+    "en": "With print, a scholar in Paris and a scholar in Krakow could discuss the same line on the same page.",
+    "tr": "Baskıyla birlikte Paris'teki bir bilgin ile Krakow'daki bir bilgin aynı sayfadaki aynı satırı tartışabiliyordu."
+   },
+   {
+    "en": "Think about maps, or tables of numbers, and you can see how useful that was for science.",
+    "tr": "Haritaları ya da sayı tablolarını düşünün; bunun bilim için ne kadar yararlı olduğunu görürsünüz."
+   },
+   {
+    "en": "Third, ideas could now travel faster than the people who wanted to stop them.",
+    "tr": "Üçüncüsü, fikirler artık onları durdurmak isteyenlerden hızlı yol alabiliyordu."
+   },
+   {
+    "en": "In 1517, Martin Luther criticized the Church, and soon his short, cheap texts were being read in many German cities.",
+    "tr": "1517'de Martin Luther Kilise'yi eleştirdi; kısa ve ucuz metinleri çok geçmeden pek çok Alman şehrinde okunuyordu."
+   },
+   {
+    "en": "A text like that is called a pamphlet.",
+    "tr": "Böyle bir metne risale denir."
+   },
+   {
+    "en": "But please don't write in your essay that the printing press caused the Reformation.",
+    "tr": "Ama lütfen yazınızda Reform'a matbaanın yol açtığını yazmayın."
+   },
+   {
+    "en": "People already had reasons to be angry; the press helped their arguments spread.",
+    "tr": "İnsanların öfkelenmek için zaten nedenleri vardı; matbaa savlarının yayılmasına yardım etti."
+   },
+   {
+    "en": "A technology makes something possible, but people decide what to do with it.",
+    "tr": "Bir teknoloji bir şeyi olanaklı kılar, onunla ne yapılacağına insanlar karar verir."
+   },
+   {
+    "en": "So, to sum up: print made books cheaper, made copies more reliable, and made ideas harder to control.",
+    "tr": "Özetle: Baskı kitapları ucuzlattı, kopyaları daha güvenilir yaptı ve fikirleri denetlemeyi zorlaştırdı."
+   },
+   {
+    "en": "Next time, we'll look at how rulers answered with censorship, that is, by controlling what people were allowed to read.",
+    "tr": "Gelecek derste yöneticilerin sansürle, yani insanların neyi okuyabileceğini denetleyerek nasıl karşılık verdiğine bakacağız."
+   }
+  ],
+  "questions": [
+   {
+    "en": "Why isn't it accurate to call Gutenberg the inventor of printing?",
+    "tr": "Gutenberg'e baskının mucidi demek neden doğru değil?",
+    "options": [
+     "Scribes used his letters first",
+     "Movable type was used earlier in Asia",
+     "He only worked with a wooden press"
+    ],
+    "optionsTr": [
+     "Harflerini önce yazmanlar kullandı",
+     "Hareketli harf Asya'da daha önce kullanıldı",
+     "Yalnız ahşap presle çalıştı"
+    ],
+    "answer": 1,
+    "line": 8
+   },
+   {
+    "en": "Which change do students often miss?",
+    "tr": "Öğrenciler hangi değişimi sık sık atlar?",
+    "options": [
+     "Copies became nearly the same",
+     "Books became cheaper",
+     "Ideas traveled faster"
+    ],
+    "optionsTr": [
+     "Kopyalar neredeyse aynı oldu",
+     "Kitaplar ucuzladı",
+     "Fikirler daha hızlı yayıldı"
+    ],
+    "answer": 0,
+    "line": 13
+   },
+   {
+    "en": "What does the lecturer say about the Reformation?",
+    "tr": "Hoca Reform hakkında ne diyor?",
+    "options": [
+     "The printing press caused it",
+     "Censorship stopped it",
+     "The press only helped it spread"
+    ],
+    "optionsTr": [
+     "Ona matbaa yol açtı",
+     "Sansür onu durdurdu",
+     "Matbaa yalnız yayılmasına yardım etti"
+    ],
+    "answer": 2,
+    "line": 21
+   }
+  ],
+  "tell": {
+   "en": "How did the printing press change books or ideas?",
+   "tr": "Matbaa kitapları ya da fikirleri nasıl değiştirdi?"
+  }
+ },
+ {
+  "id": "antibiotic-resistance",
+  "level": "C1",
+  "courseTr": "Biyoloji",
+  "courseEn": "Biology",
+  "title": "How bacteria become resistant",
+  "terms": [
+   {
+    "term": "mutation",
+    "tr": "mutasyon",
+    "definition": "an error made when a cell copies its DNA",
+    "aliases": [
+     "mutations"
+    ]
+   },
+   {
+    "term": "selective pressure",
+    "tr": "seçilim baskısı",
+    "definition": "something that lets some cells survive and removes others"
+   },
+   {
+    "term": "plasmid",
+    "tr": "plazmit",
+    "definition": "a small ring of DNA that bacteria can share",
+    "aliases": [
+     "plasmids"
+    ]
+   },
+   {
+    "term": "horizontal gene transfer",
+    "tr": "yatay gen aktarımı",
+    "definition": "passing genes directly to a neighbor instead of to offspring"
+   },
+   {
+    "term": "antibiotic resistance",
+    "tr": "antibiyotik direnci",
+    "definition": "when a drug no longer works against the bacteria it used to kill"
+   }
+  ],
+  "lines": [
+   {
+    "en": "Okay, let's pick up where we left off: natural selection.",
+    "tr": "Tamam, kaldığımız yerden, doğal seçilimden sürdürelim."
+   },
+   {
+    "en": "So far we've used finches and moths, which makes evolution look slow and a little distant.",
+    "tr": "Şimdiye kadar ispinozları ve güveleri kullandık; bu da evrimi yavaş ve biraz uzak gösteriyor."
+   },
+   {
+    "en": "Today's example is neither, because it may be happening in a hospital near you.",
+    "tr": "Bugünkü örnek ikisi de değil, çünkü yakınınızdaki bir hastanede yaşanıyor olabilir."
+   },
+   {
+    "en": "Let's talk about antibiotic resistance.",
+    "tr": "Antibiyotik direncini konuşalım."
+   },
+   {
+    "en": "Take a population of bacteria, say a few million cells in an infected wound.",
+    "tr": "Bir bakteri topluluğu alın, diyelim iltihaplı bir yaradaki birkaç milyon hücre."
+   },
+   {
+    "en": "They divide quickly, and each time a cell copies its DNA, there's a small chance of an error, that is, a mutation.",
+    "tr": "Hızla bölünürler ve bir hücre DNA'sını her kopyaladığında küçük bir hata, yani mutasyon olasılığı vardır."
+   },
+   {
+    "en": "Most mutations do nothing useful, and many are harmful to the cell.",
+    "tr": "Mutasyonların çoğu bir işe yaramaz, birçoğu da hücreye zararlıdır."
+   },
+   {
+    "en": "But every now and then, one of them happens to make a cell less sensitive to a particular drug.",
+    "tr": "Ama arada bir, içlerinden biri tesadüfen hücreyi belirli bir ilaca karşı daha az duyarlı kılar."
+   },
+   {
+    "en": "I said \"happens to,\" and I said it on purpose.",
+    "tr": "\"Tesadüfen\" dedim ve bunu bilerek söyledim."
+   },
+   {
+    "en": "The mutation doesn't appear because the bacteria need it; very often it was there before the drug arrived.",
+    "tr": "Mutasyon, bakterilerin ona ihtiyacı olduğu için ortaya çıkmaz; çoğu zaman ilaç gelmeden önce de oradadır."
+   },
+   {
+    "en": "This is one of the most common mistakes in exam papers, so let me put it another way.",
+    "tr": "Sınav kâğıtlarında en sık görülen hatalardan biri budur, o yüzden başka türlü söyleyeyim."
+   },
+   {
+    "en": "The antibiotic doesn't teach the bacteria anything; it removes the ones that aren't protected.",
+    "tr": "Antibiyotik bakterilere bir şey öğretmez; korunmasız olanları ortadan kaldırır."
+   },
+   {
+    "en": "Once the sensitive cells are gone, the survivors have the food and the space to themselves, and they multiply.",
+    "tr": "Duyarlı hücreler gidince besin ve yer hayatta kalanlara kalır, onlar da çoğalır."
+   },
+   {
+    "en": "A few days later, you may have a population that looks the same under the microscope but no longer responds to the treatment.",
+    "tr": "Birkaç gün sonra, mikroskop altında aynı görünen ama artık tedaviye yanıt vermeyen bir topluluğunuz olabilir."
+   },
+   {
+    "en": "The drug, in other words, acts as a selective pressure.",
+    "tr": "Başka bir deyişle ilaç, seçilim baskısı olarak iş görür."
+   },
+   {
+    "en": "There's a further complication that finches don't have.",
+    "tr": "İspinozlarda olmayan bir zorluk daha var."
+   },
+   {
+    "en": "Bacteria can pass genes directly to their neighbors, even to a different species, often on small rings of DNA called plasmids.",
+    "tr": "Bakteriler genleri doğrudan komşularına, hatta başka bir türe aktarabilir; bunu çoğu zaman plazmit denen küçük DNA halkalarıyla yaparlar."
+   },
+   {
+    "en": "We call this horizontal gene transfer, as opposed to inheritance from parent to offspring.",
+    "tr": "Ebeveynden yavruya kalıtımdan ayırmak için buna yatay gen aktarımı diyoruz."
+   },
+   {
+    "en": "So resistance that evolved in a harmless species can end up in a dangerous one.",
+    "tr": "Yani zararsız bir türde evrilen direnç, tehlikeli bir türe geçebilir."
+   },
+   {
+    "en": "What follows from all this in practice?",
+    "tr": "Bütün bunlardan uygulamada ne çıkar?"
+   },
+   {
+    "en": "Every unnecessary course of antibiotics is another round of selection, which is why doctors shouldn't prescribe them for a cold: colds are caused by viruses.",
+    "tr": "Gereksiz her antibiyotik kürü yeni bir seçilim turudur; doktorların soğuk algınlığına antibiyotik yazmaması da bundandır: Soğuk algınlığına virüsler yol açar."
+   },
+   {
+    "en": "It also means that a new drug buys us time rather than a permanent solution.",
+    "tr": "Bu aynı zamanda yeni bir ilacın bize kalıcı çözüm değil, zaman kazandırdığı anlamına gelir."
+   },
+   {
+    "en": "Let me pull the threads together.",
+    "tr": "Şimdi parçaları birleştireyim."
+   },
+   {
+    "en": "Variation arises by chance, the antibiotic selects, the survivors multiply, and plasmids can carry the result across species.",
+    "tr": "Çeşitlilik rastlantıyla doğar, antibiyotik seçer, hayatta kalanlar çoğalır ve plazmitler sonucu türler arasında taşıyabilir."
+   },
+   {
+    "en": "Before the next lecture, try explaining that to someone without using the word \"want.\" If you can, you've understood it.",
+    "tr": "Bir sonraki dersten önce bunu birine \"istemek\" sözcüğünü kullanmadan anlatmayı deneyin. Yapabiliyorsanız anlamışsınız demektir."
+   }
+  ],
+  "questions": [
+   {
+    "en": "How does a cell usually become less sensitive to a drug?",
+    "tr": "Bir hücre genellikle nasıl ilaca daha az duyarlı olur?",
+    "options": [
+     "By a chance error in copying DNA",
+     "By learning from the antibiotic",
+     "By developing what it needs"
+    ],
+    "optionsTr": [
+     "DNA kopyalanırken rastlantısal bir hatayla",
+     "Antibiyotikten öğrenerek",
+     "İhtiyacı olanı geliştirerek"
+    ],
+    "answer": 0,
+    "line": 7
+   },
+   {
+    "en": "Why do the resistant cells multiply after treatment?",
+    "tr": "Dirençli hücreler tedaviden sonra neden çoğalır?",
+    "options": [
+     "The drug makes them divide faster",
+     "They receive genes from their parents",
+     "Their competitors are gone"
+    ],
+    "optionsTr": [
+     "İlaç daha hızlı bölünmelerini sağlar",
+     "Ebeveynlerinden gen alırlar",
+     "Rakipleri ortadan kalkmıştır"
+    ],
+    "answer": 2,
+    "line": 12
+   },
+   {
+    "en": "How can a harmless species make a dangerous one resistant?",
+    "tr": "Zararsız bir tür tehlikeli bir türü nasıl dirençli yapabilir?",
+    "options": [
+     "By inheritance from parent to offspring",
+     "By passing on a plasmid",
+     "By removing its sensitive cells"
+    ],
+    "optionsTr": [
+     "Ebeveynden yavruya kalıtımla",
+     "Bir plazmit aktararak",
+     "Duyarlı hücrelerini yok ederek"
+    ],
+    "answer": 1,
+    "line": 16
+   }
+  ],
+  "tell": {
+   "en": "Explain why resistance spreads when antibiotics are used.",
+   "tr": "Antibiyotik kullanılınca direncin neden yayıldığını anlat."
+  }
+ },
+ {
+  "id": "binary-search",
+  "level": "C1",
+  "courseTr": "Bilgisayar",
+  "courseEn": "Computer Science",
+  "title": "Growth, not speed",
+  "terms": [
+   {
+    "term": "linear search",
+    "tr": "doğrusal arama",
+    "definition": "checking every item from the start until you find the right one"
+   },
+   {
+    "term": "binary search",
+    "tr": "ikili arama",
+    "definition": "cutting a sorted list in half again and again"
+   },
+   {
+    "term": "big O notation",
+    "tr": "büyük O gösterimi",
+    "definition": "a way to describe how work grows as the input grows",
+    "aliases": [
+     "big O"
+    ]
+   },
+   {
+    "term": "precondition",
+    "tr": "ön koşul",
+    "definition": "something that must be true before you can use a method"
+   },
+   {
+    "term": "constant factor",
+    "tr": "sabit çarpan",
+    "definition": "a fixed cost, such as the time one comparison takes",
+    "aliases": [
+     "constant factors"
+    ]
+   }
+  ],
+  "lines": [
+   {
+    "en": "Right, let's look at the question I left on the board last time.",
+    "tr": "Evet, geçen sefer tahtada bıraktığım soruya bakalım."
+   },
+   {
+    "en": "Two students write a program that finds a name in a list, and both programs feel instant.",
+    "tr": "İki öğrenci bir listede isim bulan birer program yazıyor ve ikisi de anında çalışıyor gibi geliyor."
+   },
+   {
+    "en": "Are they equally good?",
+    "tr": "İkisi eşit derecede iyi mi?"
+   },
+   {
+    "en": "With a hundred names, you honestly can't tell. With a billion names and thousands of searches, you certainly can.",
+    "tr": "Yüz isimle gerçekten anlayamazsınız. Bir milyar isim ve binlerce aramayla kesinlikle anlarsınız."
+   },
+   {
+    "en": "The first student uses linear search: start at the top and check every name until you find the right one.",
+    "tr": "Birinci öğrenci doğrusal arama kullanıyor: Baştan başla ve doğrusunu bulana kadar her ismi yokla."
+   },
+   {
+    "en": "In the worst case, the name is last or missing, and you look at all of them.",
+    "tr": "En kötü durumda isim sondadır ya da yoktur ve hepsine bakarsınız."
+   },
+   {
+    "en": "So if the list doubles, the work doubles.",
+    "tr": "Yani liste iki katına çıkarsa iş de iki katına çıkar."
+   },
+   {
+    "en": "The second student keeps the list sorted and opens it in the middle, the way you'd use a paper dictionary.",
+    "tr": "İkinci öğrenci listeyi sıralı tutuyor ve kâğıt sözlük kullanır gibi ortadan açıyor."
+   },
+   {
+    "en": "If the name you want comes earlier in the alphabet, you throw away the second half; if it comes later, you throw away the first.",
+    "tr": "Aradığınız isim alfabede daha öndeyse ikinci yarıyı atarsınız; daha sonraysa birinciyi."
+   },
+   {
+    "en": "Then you repeat the same step on the half that's left.",
+    "tr": "Sonra aynı adımı kalan yarıda yinelersiniz."
+   },
+   {
+    "en": "This is binary search, and here's the surprising part: if the list doubles, you need only one extra step.",
+    "tr": "Bu ikili aramadır ve şaşırtıcı yanı şu: Liste iki katına çıkarsa yalnız bir adım daha gerekir."
+   },
+   {
+    "en": "For a million names, that's about twenty comparisons instead of up to a million.",
+    "tr": "Bir milyon isim için bu, bir milyona varan karşılaştırma yerine yaklaşık yirmi karşılaştırma demek."
+   },
+   {
+    "en": "When we describe how the work grows as the input grows, we use big O notation.",
+    "tr": "Girdi büyüdükçe işin nasıl büyüdüğünü anlatırken büyük O gösterimini kullanırız."
+   },
+   {
+    "en": "Linear search is O of n; binary search is O of log n.",
+    "tr": "Doğrusal arama O(n), ikili arama O(log n)'dir."
+   },
+   {
+    "en": "Now, a warning, because people leave this lecture believing that big O measures speed.",
+    "tr": "Şimdi bir uyarı, çünkü insanlar bu dersten büyük O'nun hızı ölçtüğünü sanarak çıkıyor."
+   },
+   {
+    "en": "It doesn't. It ignores constant factors, such as how long a single comparison takes.",
+    "tr": "Ölçmez. Tek bir karşılaştırmanın ne kadar sürdüğü gibi sabit çarpanları yok sayar."
+   },
+   {
+    "en": "For a small list, the simple loop may well be faster in practice.",
+    "tr": "Küçük bir listede basit döngü uygulamada pekâlâ daha hızlı olabilir."
+   },
+   {
+    "en": "Big O tells you who wins eventually, not who wins today.",
+    "tr": "Büyük O size bugün kimin değil, eninde sonunda kimin kazanacağını söyler."
+   },
+   {
+    "en": "And there's a second catch: binary search has a precondition. The list must be sorted.",
+    "tr": "Bir de ikinci pürüz var: İkili aramanın bir ön koşulu vardır. Liste sıralı olmalıdır."
+   },
+   {
+    "en": "If yours isn't, you have to sort it first, and sorting a long list costs more than one linear search.",
+    "tr": "Sizinki sıralı değilse önce sıralamanız gerekir ve uzun bir listeyi sıralamak tek bir doğrusal aramadan pahalıdır."
+   },
+   {
+    "en": "So if you're going to search once, don't bother; if you're going to search thousands of times, sort it once and enjoy the benefit.",
+    "tr": "Yani bir kez arayacaksanız hiç uğraşmayın; binlerce kez arayacaksanız bir kez sıralayın ve yararını görün."
+   },
+   {
+    "en": "That's really the habit I want you to take away.",
+    "tr": "Asıl edinmenizi istediğim alışkanlık bu."
+   },
+   {
+    "en": "Don't ask, \"Which algorithm is best?\" Ask, \"How big is the input, how often will I do this, and what can I assume about the data?\"",
+    "tr": "\"Hangi algoritma en iyisi?\" diye sormayın. \"Girdi ne kadar büyük, bunu ne sıklıkla yapacağım ve veri hakkında neyi varsayabilirim?\" diye sorun."
+   },
+   {
+    "en": "To recap: linear search checks everything, binary search halves the problem, and big O describes growth rather than speed.",
+    "tr": "Özetlersek: Doğrusal arama her şeyi yoklar, ikili arama sorunu yarıya böler, büyük O hızı değil büyümeyi anlatır."
+   },
+   {
+    "en": "In the lab, you'll time both of them yourselves, so bring a laptop.",
+    "tr": "Laboratuvarda ikisinin süresini kendiniz ölçeceksiniz, o yüzden dizüstü bilgisayar getirin."
+   }
+  ],
+  "questions": [
+   {
+    "en": "The list doubles in size. What happens to binary search?",
+    "tr": "Liste iki katına çıkıyor. İkili aramaya ne olur?",
+    "options": [
+     "It has to look at every name",
+     "Its work doubles",
+     "It needs one more step"
+    ],
+    "optionsTr": [
+     "Her isme bakması gerekir",
+     "İşi iki katına çıkar",
+     "Bir adım daha gerekir"
+    ],
+    "answer": 2,
+    "line": 10
+   },
+   {
+    "en": "What does big O not tell you?",
+    "tr": "Büyük O sana neyi söylemez?",
+    "options": [
+     "How the work grows with the input",
+     "How fast a program runs on a small list",
+     "Which algorithm wins eventually"
+    ],
+    "optionsTr": [
+     "İşin girdiyle nasıl büyüdüğünü",
+     "Bir programın küçük listede ne kadar hızlı çalıştığını",
+     "Eninde sonunda hangi algoritmanın kazandığını"
+    ],
+    "answer": 1,
+    "line": 17
+   },
+   {
+    "en": "When does it pay to sort the list first?",
+    "tr": "Listeyi önce sıralamak ne zaman kazandırır?",
+    "options": [
+     "When you will search it many times",
+     "When you will search it once",
+     "When the name you want is missing"
+    ],
+    "optionsTr": [
+     "Çok kez arayacaksan",
+     "Bir kez arayacaksan",
+     "Aradığın isim listede yoksa"
+    ],
+    "answer": 0,
+    "line": 20
+   }
+  ],
+  "tell": {
+   "en": "When would you choose binary search, and why?",
+   "tr": "İkili aramayı ne zaman ve neden seçersin?"
+  }
+ },
+ {
+  "id": "factor-of-safety",
+  "level": "C1",
+  "courseTr": "Mühendislik",
+  "courseEn": "Engineering",
+  "title": "How strong is strong enough?",
+  "terms": [
+   {
+    "term": "factor of safety",
+    "tr": "güvenlik katsayısı",
+    "definition": "the load that breaks a part, divided by the load it normally carries"
+   },
+   {
+    "term": "fatigue",
+    "tr": "yorulma",
+    "definition": "damage that grows when a load is repeated many times"
+   },
+   {
+    "term": "payload",
+    "tr": "faydalı yük",
+    "definition": "the people and goods an aircraft carries"
+   },
+   {
+    "term": "margin",
+    "tr": "pay",
+    "definition": "extra strength beyond what you expect to need"
+   },
+   {
+    "term": "weld",
+    "tr": "kaynak",
+    "definition": "a place where two pieces of metal are melted together",
+    "aliases": [
+     "welds"
+    ]
+   }
+  ],
+  "lines": [
+   {
+    "en": "Good afternoon. Let's begin with a slightly uncomfortable fact.",
+    "tr": "İyi günler. Biraz rahatsız edici bir gerçekle başlayalım."
+   },
+   {
+    "en": "No engineer knows exactly how strong a real bridge is.",
+    "tr": "Hiçbir mühendis gerçek bir köprünün tam olarak ne kadar sağlam olduğunu bilmez."
+   },
+   {
+    "en": "We know the strength of the steel we tested in the lab, and we know the loads we planned for.",
+    "tr": "Laboratuvarda denediğimiz çeliğin dayanımını ve hesapladığımız yükleri biliriz."
+   },
+   {
+    "en": "But steel varies from batch to batch, welds have tiny flaws, and people don't always use things the way we expect.",
+    "tr": "Ama çelik partiden partiye değişir, kaynaklarda küçücük kusurlar olur ve insanlar her şeyi beklediğimiz gibi kullanmaz."
+   },
+   {
+    "en": "So how do we design responsibly under that much uncertainty?",
+    "tr": "Peki bu kadar belirsizlik altında nasıl sorumlu tasarım yaparız?"
+   },
+   {
+    "en": "We leave a margin, and we give that margin a number.",
+    "tr": "Bir pay bırakırız ve o paya bir sayı veririz."
+   },
+   {
+    "en": "The factor of safety is the load at which a part would fail, divided by the load we expect it to carry.",
+    "tr": "Güvenlik katsayısı, bir parçanın kırılacağı yükün taşımasını beklediğimiz yüke bölümüdür."
+   },
+   {
+    "en": "Suppose a steel cable breaks at fifty kilonewtons, and in normal use it will carry ten.",
+    "tr": "Diyelim ki bir çelik halat elli kilonewtonda kopuyor ve olağan kullanımda on taşıyacak."
+   },
+   {
+    "en": "Fifty divided by ten gives a factor of safety of five.",
+    "tr": "Elli bölü on, beşlik bir güvenlik katsayısı verir."
+   },
+   {
+    "en": "Now, you might think that a bigger number is always better. It isn't.",
+    "tr": "Şimdi, daha büyük sayının her zaman daha iyi olduğunu düşünebilirsiniz. Değildir."
+   },
+   {
+    "en": "In a building, extra material mostly costs money.",
+    "tr": "Bir binada fazladan malzeme çoğunlukla paraya mal olur."
+   },
+   {
+    "en": "In an aircraft, extra material is extra weight, and weight means more fuel and less payload.",
+    "tr": "Bir uçakta fazladan malzeme fazladan ağırlıktır; ağırlık da daha çok yakıt ve daha az faydalı yük demektir."
+   },
+   {
+    "en": "That's why aircraft parts are often designed with a factor of about one and a half, while a lifting cable may need five or more.",
+    "tr": "Bu yüzden uçak parçaları çoğu zaman bir buçuk dolayında bir katsayıyla tasarlanır; bir kaldırma halatı ise beş ya da daha fazlasını isteyebilir."
+   },
+   {
+    "en": "Aircraft can live with that smaller margin because they are tested and inspected far more strictly.",
+    "tr": "Uçaklar bu küçük payla yaşayabilir, çünkü çok daha sıkı denenir ve denetlenirler."
+   },
+   {
+    "en": "In other words, you can pay for safety with material, or you can pay for it with knowledge.",
+    "tr": "Başka bir deyişle güvenliğin bedelini malzemeyle de ödeyebilirsiniz, bilgiyle de."
+   },
+   {
+    "en": "Let me warn you about one thing the number doesn't cover.",
+    "tr": "Bu sayının kapsamadığı bir şey konusunda sizi uyarayım."
+   },
+   {
+    "en": "A part can fail under a load far below its strength if that load is repeated again and again.",
+    "tr": "Bir parça, dayanımının çok altındaki bir yük tekrar tekrar uygulanırsa o yük altında kırılabilir."
+   },
+   {
+    "en": "This is called fatigue: a tiny crack starts, and it grows a little with every cycle.",
+    "tr": "Buna yorulma denir: Küçücük bir çatlak başlar ve her çevrimde biraz büyür."
+   },
+   {
+    "en": "Bend a paper clip back and forth and you'll see what I mean: no single bend breaks it, but after enough of them, it snaps.",
+    "tr": "Bir ataşı ileri geri bükün, ne demek istediğimi görürsünüz: Tek bir büküş onu kırmaz, ama yeterince bükünce kopar."
+   },
+   {
+    "en": "So \"it held yesterday\" isn't proof that it will hold tomorrow.",
+    "tr": "Yani \"dün dayandı\" sözü yarın da dayanacağının kanıtı değildir."
+   },
+   {
+    "en": "That's why fatigue needs its own calculation, and why inspectors look for cracks instead of waiting for something to bend.",
+    "tr": "Yorulmanın ayrı bir hesap istemesi de, denetçilerin bir şeyin bükülmesini beklemek yerine çatlak araması da bundandır."
+   },
+   {
+    "en": "To bring this together: we accept that we don't know everything, we add a margin, we choose its size by looking at the consequences, and we check repeated loads separately.",
+    "tr": "Toparlarsak: Her şeyi bilmediğimizi kabul ederiz, bir pay ekleriz, büyüklüğünü sonuçlarına bakarak seçeriz ve tekrarlanan yükleri ayrıca denetleriz."
+   },
+   {
+    "en": "For the next session, pick an object at home and ask yourself what would happen if it failed. That answer should guide your factor of safety.",
+    "tr": "Gelecek ders için evden bir eşya seçin ve kırılsa ne olurdu diye sorun. Güvenlik katsayınıza o cevap yön vermeli."
+   }
+  ],
+  "questions": [
+   {
+    "en": "Why are aircraft parts designed with a smaller factor of safety?",
+    "tr": "Uçak parçaları neden daha küçük bir güvenlik katsayısıyla tasarlanır?",
+    "options": [
+     "They carry lighter loads than a cable",
+     "Extra weight costs fuel and payload",
+     "Their steel never has flaws"
+    ],
+    "optionsTr": [
+     "Halattan daha hafif yük taşırlar",
+     "Fazla ağırlık yakıta ve faydalı yüke mal olur",
+     "Çeliklerinde hiç kusur olmaz"
+    ],
+    "answer": 1,
+    "line": 11
+   },
+   {
+    "en": "What finally breaks the paper clip?",
+    "tr": "Ataşı sonunda ne koparır?",
+    "options": [
+     "One very strong bend",
+     "A flaw in a weld",
+     "Many small bends"
+    ],
+    "optionsTr": [
+     "Çok güçlü tek bir büküş",
+     "Kaynaktaki bir kusur",
+     "Çok sayıda küçük büküş"
+    ],
+    "answer": 2,
+    "line": 18
+   },
+   {
+    "en": "Why can aircraft live with a smaller margin?",
+    "tr": "Uçaklar neden daha küçük bir payla yaşayabilir?",
+    "options": [
+     "They are tested and inspected more strictly",
+     "They use more material than buildings",
+     "Fatigue does not affect them"
+    ],
+    "optionsTr": [
+     "Daha sıkı denenir ve denetlenirler",
+     "Binalardan çok malzeme kullanırlar",
+     "Yorulma onları etkilemez"
+    ],
+    "answer": 0,
+    "line": 13
+   }
+  ],
+  "tell": {
+   "en": "Why do engineers leave a margin of safety?",
+   "tr": "Mühendisler neden bir güvenlik payı bırakır?"
+  }
+ }
+]

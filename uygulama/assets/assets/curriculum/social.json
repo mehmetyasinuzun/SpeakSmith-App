@@ -1,0 +1,1680 @@
+{
+  "level": "Social",
+  "track": "social",
+  "version": 1,
+  "units": [
+    {
+      "id": "social-u01",
+      "titleTr": "Sohbeti açmak",
+      "titleEn": "Starting small talk",
+      "words": [
+        "small talk",
+        "stranger",
+        "weather",
+        "weekend",
+        "crowded",
+        "busy",
+        "line",
+        "seat",
+        "mind",
+        "chat",
+        "by the way",
+        "huh"
+      ],
+      "synonyms": {},
+      "phrases": [
+        {
+          "phrase": "how's your day going?",
+          "turkish": "günün nasıl geçiyor?",
+          "example": "Hey, how's your day going?",
+          "exampleTr": "Selam, günün nasıl geçiyor?"
+        },
+        {
+          "phrase": "some weather we're having",
+          "turkish": "şu havaya bak, amma hava var",
+          "example": "Some weather we're having. I didn't even bring an umbrella.",
+          "exampleTr": "Şu havaya bak. Yanıma şemsiye bile almadım."
+        },
+        {
+          "phrase": "is anyone sitting here?",
+          "turkish": "burada oturan var mı?",
+          "example": "Excuse me, is anyone sitting here?",
+          "exampleTr": "Pardon, burada oturan var mı?"
+        },
+        {
+          "phrase": "do you mind if I",
+          "turkish": "… yapmamın sakıncası var mı?",
+          "example": "Do you mind if I sit here? It's really crowded.",
+          "exampleTr": "Buraya otursam sorun olur mu? Çok kalabalık."
+        },
+        {
+          "phrase": "what brings you here?",
+          "turkish": "seni buraya getiren ne?",
+          "example": "So, what brings you here on a Monday night?",
+          "exampleTr": "Peki pazartesi akşamı seni buraya getiren ne?"
+        }
+      ],
+      "sayPrompts": [
+        {
+          "prompt": "You're waiting in a long line for coffee. Say something to the stranger next to you.",
+          "promptTr": "Kahve için uzun bir kuyruktasın. Yanındaki yabancıya bir şey söyle.",
+          "answer": "This line is so long, huh? It's always busy here on the weekend. By the way, is the coffee good?",
+          "answerTr": "Kuyruk da ne uzun, değil mi? Burası hafta sonu hep yoğun. Bu arada, kahvesi güzel mi?"
+        },
+        {
+          "prompt": "You want to sit next to someone on a crowded train. Ask politely.",
+          "promptTr": "Kalabalık bir trende birinin yanına oturmak istiyorsun. Kibarca sor.",
+          "answer": "Excuse me, is anyone sitting here? Do you mind if I take this seat? It's really crowded today.",
+          "answerTr": "Pardon, burada oturan var mı? Bu koltuğa otursam olur mu? Bugün çok kalabalık."
+        },
+        {
+          "prompt": "A stranger at the bus stop says, \"Some weather, huh?\" Answer and keep the chat going.",
+          "promptTr": "Duraktaki bir yabancı \"Amma hava, değil mi?\" diyor. Cevap ver ve sohbeti sürdür.",
+          "answer": "Yeah, the weather is terrible today. I hope it's better on the weekend. Do you have any plans?",
+          "answerTr": "Evet, hava bugün berbat. Umarım hafta sonu daha iyi olur. Bir planınız var mı?"
+        }
+      ]
+    },
+    {
+      "id": "social-u02",
+      "titleTr": "Tanışmak ve ortak nokta bulmak",
+      "titleEn": "Finding common ground",
+      "words": [
+        "break the ice",
+        "introduce",
+        "familiar",
+        "host",
+        "guest",
+        "mutual friend",
+        "coworker",
+        "coincidence",
+        "get to know",
+        "small world",
+        "join",
+        "event"
+      ],
+      "synonyms": {},
+      "phrases": [
+        {
+          "phrase": "have we met before?",
+          "turkish": "daha önce tanışmış mıydık?",
+          "example": "Sorry, have we met before? Your face looks familiar.",
+          "exampleTr": "Pardon, daha önce tanışmış mıydık? Yüzün tanıdık geliyor."
+        },
+        {
+          "phrase": "you look familiar",
+          "turkish": "bir yerden tanıdık geliyorsun",
+          "example": "You look familiar. Do you work downtown?",
+          "exampleTr": "Tanıdık geliyorsun. Şehir merkezinde mi çalışıyorsun?"
+        },
+        {
+          "phrase": "how do you know",
+          "turkish": "…'i nereden tanıyorsun?",
+          "example": "So, how do you know the host?",
+          "exampleTr": "Peki ev sahibini nereden tanıyorsun?"
+        },
+        {
+          "phrase": "I didn't catch your name",
+          "turkish": "adını tam duyamadım",
+          "example": "Sorry, I didn't catch your name. It's loud in here.",
+          "exampleTr": "Pardon, adını tam duyamadım. Burası gürültülü."
+        },
+        {
+          "phrase": "nice to meet you",
+          "turkish": "tanıştığımıza memnun oldum",
+          "example": "Hi, I'm Deniz. Nice to meet you.",
+          "exampleTr": "Selam, ben Deniz. Tanıştığımıza memnun oldum."
+        }
+      ],
+      "sayPrompts": [
+        {
+          "prompt": "At a party, introduce yourself and say how you know the host.",
+          "promptTr": "Bir partide kendini tanıt ve ev sahibini nereden tanıdığını söyle.",
+          "answer": "Hi, I'm Elif. Nice to meet you. I know the host from work. We're coworkers. How do you know her?",
+          "answerTr": "Selam, ben Elif. Tanıştığımıza memnun oldum. Ev sahibini işten tanıyorum, iş arkadaşıyız. Sen onu nereden tanıyorsun?"
+        },
+        {
+          "prompt": "You think you know someone, but you aren't sure. Start a conversation.",
+          "promptTr": "Birini tanıdığını düşünüyorsun ama emin değilsin. Sohbet başlat.",
+          "answer": "Hey, you look familiar. Have we met before? Maybe at an event last year, or through a mutual friend?",
+          "answerTr": "Selam, tanıdık geliyorsun. Daha önce tanışmış mıydık? Belki geçen yıl bir etkinlikte ya da ortak bir arkadaş aracılığıyla?"
+        },
+        {
+          "prompt": "You find out you and a new person have the same friend. React.",
+          "promptTr": "Yeni tanıştığın kişiyle aynı arkadaşı tanıdığınızı öğreniyorsun. Tepki ver.",
+          "answer": "No way, you know Can too? What a coincidence! It's a small world. Come and join us, he's here tonight.",
+          "answerTr": "Hadi canım, sen de mi Can'ı tanıyorsun? Ne tesadüf! Dünya küçük. Gel, bize katıl, bu akşam o da burada."
+        }
+      ]
+    },
+    {
+      "id": "social-u03",
+      "titleTr": "Nerelisin, ne yapıyorsun?",
+      "titleEn": "Where you're from and what you do",
+      "words": [
+        "hometown",
+        "originally",
+        "grow up",
+        "abroad",
+        "move",
+        "sibling",
+        "roommate",
+        "major",
+        "currently",
+        "remote",
+        "freelance",
+        "used to"
+      ],
+      "synonyms": {},
+      "phrases": [
+        {
+          "phrase": "I'm originally from",
+          "turkish": "aslen …'lıyım",
+          "example": "I'm originally from Izmir, but I live in Ankara now.",
+          "exampleTr": "Aslen İzmirliyim ama şimdi Ankara'da yaşıyorum."
+        },
+        {
+          "phrase": "I grew up in",
+          "turkish": "…'de büyüdüm",
+          "example": "I grew up in a small town near the sea.",
+          "exampleTr": "Deniz kenarında küçük bir kasabada büyüdüm."
+        },
+        {
+          "phrase": "what do you do?",
+          "turkish": "ne iş yapıyorsun?",
+          "example": "So, what do you do? Do you work around here?",
+          "exampleTr": "Peki ne iş yapıyorsun? Buralarda mı çalışıyorsun?"
+        },
+        {
+          "phrase": "I work in",
+          "turkish": "… alanında çalışıyorum",
+          "example": "I work in marketing for a small company.",
+          "exampleTr": "Küçük bir şirkette pazarlama alanında çalışıyorum."
+        },
+        {
+          "phrase": "how about you?",
+          "turkish": "ya sen?",
+          "example": "I'm from Bursa. How about you?",
+          "exampleTr": "Ben Bursalıyım. Ya sen?"
+        }
+      ],
+      "sayPrompts": [
+        {
+          "prompt": "Someone asks, \"Where are you from?\" Give more than one word.",
+          "promptTr": "Biri \"Nerelisin?\" diye soruyor. Tek kelimeden fazlasını söyle.",
+          "answer": "I'm originally from Adana, but I grew up in Istanbul. I moved there with my family when I was five.",
+          "answerTr": "Aslen Adanalıyım ama İstanbul'da büyüdüm. Beş yaşındayken ailemle oraya taşındım."
+        },
+        {
+          "prompt": "Tell a new friend about your work or studies.",
+          "promptTr": "Yeni bir arkadaşa işinden ya da okulundan söz et.",
+          "answer": "I currently have a remote job with a software company. My major was math. I used to teach, but I like this more.",
+          "answerTr": "Şu anda bir yazılım şirketinde uzaktan çalışıyorum. Bölümüm matematikti. Eskiden öğretmenlik yapardım ama bunu daha çok seviyorum."
+        },
+        {
+          "prompt": "Describe the people you live with or grew up with.",
+          "promptTr": "Birlikte yaşadığın ya da büyüdüğün kişileri anlat.",
+          "answer": "I grew up with two siblings. Now I live with a roommate from my hometown. She does freelance work at home.",
+          "answerTr": "İki kardeşle büyüdüm. Şimdi memleketimden bir ev arkadaşıyla yaşıyorum. O evden serbest çalışıyor."
+        }
+      ]
+    },
+    {
+      "id": "social-u04",
+      "titleTr": "İlgi alanlarından söz etmek",
+      "titleEn": "Talking about your interests",
+      "words": [
+        "be into",
+        "free time",
+        "lately",
+        "hiking",
+        "outdoors",
+        "relaxing",
+        "series",
+        "binge-watch",
+        "playlist",
+        "fan",
+        "passionate",
+        "get into"
+      ],
+      "synonyms": {},
+      "phrases": [
+        {
+          "phrase": "I'm really into",
+          "turkish": "… bana çok keyif veriyor, …'e çok meraklıyım",
+          "example": "I'm really into cooking these days.",
+          "exampleTr": "Bu aralar yemek yapmaya çok meraklıyım."
+        },
+        {
+          "phrase": "what do you do for fun?",
+          "turkish": "eğlenmek için ne yaparsın?",
+          "example": "You work a lot. What do you do for fun?",
+          "exampleTr": "Çok çalışıyorsun. Eğlenmek için ne yaparsın?"
+        },
+        {
+          "phrase": "in my free time",
+          "turkish": "boş zamanlarımda",
+          "example": "In my free time, I play guitar with some friends.",
+          "exampleTr": "Boş zamanlarımda birkaç arkadaşımla gitar çalıyorum."
+        },
+        {
+          "phrase": "I'm a big fan of",
+          "turkish": "-in büyük hayranıyım",
+          "example": "I'm a big fan of old movies.",
+          "exampleTr": "Eski filmlerin büyük hayranıyım."
+        },
+        {
+          "phrase": "it's not really my thing",
+          "turkish": "pek bana göre değil",
+          "example": "I tried yoga, but it's not really my thing.",
+          "exampleTr": "Yogayı denedim ama pek bana göre değil."
+        }
+      ],
+      "sayPrompts": [
+        {
+          "prompt": "What do you do in your free time? Add one detail.",
+          "promptTr": "Boş zamanlarında ne yaparsın? Bir ayrıntı ekle.",
+          "answer": "I'm really into hiking. I love being outdoors, and it's so relaxing after a long week at work.",
+          "answerTr": "Doğa yürüyüşünü çok seviyorum. Açık havada olmaya bayılıyorum ve yoğun bir iş haftasından sonra çok dinlendirici."
+        },
+        {
+          "prompt": "What have you been watching or listening to lately?",
+          "promptTr": "Son zamanlarda ne izliyor ya da dinliyorsun?",
+          "answer": "Lately, I've been watching a crime series. I binge-watched five episodes last night. I'm also making a new playlist for the gym.",
+          "answerTr": "Son zamanlarda bir polisiye dizi izliyorum. Dün gece art arda beş bölüm izledim. Bir de spor salonu için yeni bir çalma listesi yapıyorum."
+        },
+        {
+          "prompt": "A friend loves something you don't like. Be honest but friendly.",
+          "promptTr": "Arkadaşın senin sevmediğin bir şeyi çok seviyor. Dürüst ama sıcak ol.",
+          "answer": "I can see you're passionate about soccer. It's not really my thing, but how did you get into it?",
+          "answerTr": "Futbola tutkun olduğunu görüyorum. Pek bana göre değil ama sen nasıl merak saldın?"
+        }
+      ]
+    },
+    {
+      "id": "social-u05",
+      "titleTr": "İltifat etmek ve karşılamak",
+      "titleEn": "Giving and taking compliments",
+      "words": [
+        "compliment",
+        "outfit",
+        "suit",
+        "haircut",
+        "taste",
+        "gorgeous",
+        "impressive",
+        "talented",
+        "thoughtful",
+        "sweet",
+        "sincere",
+        "flattered",
+        "modest"
+      ],
+      "synonyms": {},
+      "phrases": [
+        {
+          "phrase": "I love how you",
+          "turkish": "… yapma biçimine bayılıyorum",
+          "example": "I love how you explain things so simply.",
+          "exampleTr": "Her şeyi bu kadar sade anlatmana bayılıyorum."
+        },
+        {
+          "phrase": "that really suits you",
+          "turkish": "bu sana çok yakışmış",
+          "example": "Is that a new jacket? That really suits you.",
+          "exampleTr": "O yeni ceket mi? Sana çok yakışmış."
+        },
+        {
+          "phrase": "you have great taste in",
+          "turkish": "… zevkin çok iyi",
+          "example": "You have great taste in restaurants.",
+          "exampleTr": "Restoran zevkin çok iyi."
+        },
+        {
+          "phrase": "that means a lot",
+          "turkish": "bunu duymak benim için çok değerli",
+          "example": "Thank you. That means a lot, coming from you.",
+          "exampleTr": "Teşekkür ederim. Senden duymak benim için çok değerli."
+        },
+        {
+          "phrase": "thanks for noticing",
+          "turkish": "fark ettiğin için sağ ol",
+          "example": "Yeah, I got a haircut. Thanks for noticing!",
+          "exampleTr": "Evet, saçımı kestirdim. Fark ettiğin için sağ ol!"
+        },
+        {
+          "phrase": "I had a lot of help",
+          "turkish": "çok yardım aldım",
+          "example": "Thanks, but I had a lot of help from my team.",
+          "exampleTr": "Teşekkürler ama ekibimden çok yardım aldım."
+        }
+      ],
+      "sayPrompts": [
+        {
+          "prompt": "Your friend is wearing something new. Give a compliment and ask a question.",
+          "promptTr": "Arkadaşının üzerinde yeni bir şey var. İltifat et ve bir soru sor.",
+          "answer": "I love your outfit. That color really suits you. You have great taste in clothes. Where did you get it?",
+          "answerTr": "Kıyafetine bayıldım. O renk sana çok yakışmış. Giyim zevkin çok iyi. Nereden aldın?"
+        },
+        {
+          "prompt": "Compliment someone on something they did, not on how they look.",
+          "promptTr": "Birine görünüşü için değil, yaptığı bir şey için iltifat et.",
+          "answer": "Your talk today was really impressive. I love how you answered every question so calmly. You're a talented speaker.",
+          "answerTr": "Bugünkü konuşman gerçekten etkileyiciydi. Bütün soruları öyle sakin cevaplamana bayıldım. Yetenekli bir konuşmacısın."
+        },
+        {
+          "prompt": "Someone gives you a big compliment. Accept it without saying \"no, no.\"",
+          "promptTr": "Biri sana büyük bir iltifat ediyor. \"Yok canım\" demeden kabul et.",
+          "answer": "Thank you, I'm flattered. That's really sweet of you. I worked hard on it, so that means a lot to me.",
+          "answerTr": "Teşekkür ederim, gururum okşandı. Çok incesin. Üzerinde çok çalıştım, o yüzden benim için çok değerli."
+        }
+      ]
+    },
+    {
+      "id": "social-u06",
+      "titleTr": "Sohbeti sürdürmek ve bitirmek",
+      "titleEn": "Keeping it going and wrapping up",
+      "words": [
+        "curious",
+        "seriously",
+        "no way",
+        "hilarious",
+        "guess",
+        "relate",
+        "silence",
+        "interrupt",
+        "run into",
+        "catch up",
+        "keep in touch",
+        "get going",
+        "head out"
+      ],
+      "synonyms": {
+        "get going": "head out"
+      },
+      "phrases": [
+        {
+          "phrase": "tell me more about",
+          "turkish": "bana … hakkında biraz daha anlat",
+          "example": "You lived in Japan? Tell me more about that.",
+          "exampleTr": "Japonya'da mı yaşadın? Biraz daha anlat."
+        },
+        {
+          "phrase": "no kidding",
+          "turkish": "ciddi misin, sahi mi",
+          "example": "No kidding! My sister works there too.",
+          "exampleTr": "Sahi mi! Kız kardeşim de orada çalışıyor."
+        },
+        {
+          "phrase": "that reminds me of",
+          "turkish": "bu bana …'i hatırlattı",
+          "example": "That reminds me of a trip I took last year.",
+          "exampleTr": "Bu bana geçen yıl çıktığım bir geziyi hatırlattı."
+        },
+        {
+          "phrase": "it was great talking to you",
+          "turkish": "seninle konuşmak çok güzeldi",
+          "example": "It was great talking to you. Enjoy the party!",
+          "exampleTr": "Seninle konuşmak çok güzeldi. Partinin tadını çıkar!"
+        },
+        {
+          "phrase": "I'll let you go",
+          "turkish": "seni daha fazla tutmayayım",
+          "example": "You look busy, so I'll let you go.",
+          "exampleTr": "Meşgul görünüyorsun, seni daha fazla tutmayayım."
+        }
+      ],
+      "sayPrompts": [
+        {
+          "prompt": "A friend says she moved to a new city last month. Show interest and ask for more.",
+          "promptTr": "Bir arkadaşın geçen ay yeni bir şehre taşındığını söylüyor. İlgi göster ve devamını iste.",
+          "answer": "No way, seriously? I'm so curious. Tell me more about the city. Was it hard to leave your friends?",
+          "answerTr": "Yok artık, ciddi misin? Çok merak ettim. Biraz şehri anlat. Arkadaşlarından ayrılmak zor oldu mu?"
+        },
+        {
+          "prompt": "There's a long silence. Restart the conversation with something you remembered.",
+          "promptTr": "Uzun bir sessizlik oldu. Aklına gelen bir şeyle sohbeti yeniden başlat.",
+          "answer": "Oh, guess who I ran into yesterday? Our old math teacher! He told me a hilarious story about our class.",
+          "answerTr": "Ha, bil bakalım dün kime rastladım? Eski matematik hocamıza! Bana bizim sınıfla ilgili çok komik bir şey anlattı."
+        },
+        {
+          "prompt": "You need to leave a party. End the conversation in a warm way.",
+          "promptTr": "Bir partiden ayrılman gerekiyor. Sohbeti sıcak bir şekilde bitir.",
+          "answer": "I should get going, I have an early start tomorrow. It was great to catch up. Let's keep in touch, okay?",
+          "answerTr": "Artık kalkayım, yarın erken kalkacağım. Hasret gidermek çok iyi geldi. Haberleşelim, olur mu?"
+        }
+      ]
+    },
+    {
+      "id": "social-u07",
+      "titleTr": "Davet etmek ve plan yapmak",
+      "titleEn": "Inviting and making plans",
+      "words": [
+        "invite",
+        "hang out",
+        "get together",
+        "available",
+        "make it",
+        "up for",
+        "come over",
+        "drop by",
+        "brunch",
+        "grab",
+        "show up",
+        "potluck",
+        "plus-one",
+        "RSVP"
+      ],
+      "synonyms": {
+        "drop by": "come over"
+      },
+      "phrases": [
+        {
+          "phrase": "are you free on",
+          "turkish": "… günü boş musun?",
+          "example": "Are you free on Friday night?",
+          "exampleTr": "Cuma akşamı boş musun?"
+        },
+        {
+          "phrase": "would you like to join us?",
+          "turkish": "bize katılmak ister misin?",
+          "example": "We're having dinner at seven. Would you like to join us?",
+          "exampleTr": "Yedide yemek yiyoruz. Bize katılmak ister misin?"
+        },
+        {
+          "phrase": "let me know if you can make it",
+          "turkish": "gelebilirsen haber ver",
+          "example": "Let me know if you can make it. No pressure.",
+          "exampleTr": "Gelebilirsen haber ver. Kendini zorunlu hissetme."
+        },
+        {
+          "phrase": "it's my treat",
+          "turkish": "bu benden, ben ısmarlıyorum",
+          "example": "Put your card away. It's my treat.",
+          "exampleTr": "Kartını kaldır. Bu benden."
+        },
+        {
+          "phrase": "works for me",
+          "turkish": "bana uyar",
+          "example": "Sunday at noon? Works for me.",
+          "exampleTr": "Pazar on ikide mi? Bana uyar."
+        },
+        {
+          "phrase": "should I bring anything?",
+          "turkish": "bir şey getireyim mi?",
+          "example": "Sounds great. Should I bring anything?",
+          "exampleTr": "Çok güzel. Bir şey getireyim mi?"
+        }
+      ],
+      "sayPrompts": [
+        {
+          "prompt": "Invite a friend to do something this weekend. Say when and where.",
+          "promptTr": "Bir arkadaşını bu hafta sonu bir şey yapmaya davet et. Zamanını ve yerini söyle.",
+          "answer": "Hey, are you free on Sunday? A few of us are getting together for brunch near the park. Are you up for it?",
+          "answerTr": "Selam, pazar boş musun? Birkaç kişi parkın yakınında geç bir kahvaltı için buluşuyoruz. Var mısın?"
+        },
+        {
+          "prompt": "A friend invites you to a potluck. Accept and ask two questions.",
+          "promptTr": "Bir arkadaşın seni herkesin yemek getirdiği bir davete çağırıyor. Kabul et ve iki soru sor.",
+          "answer": "A potluck sounds great, I can make it. Should I bring a dessert? And is it okay if I bring a plus-one?",
+          "answerTr": "Herkesin bir şey getirmesi güzel fikir, gelebilirim. Tatlı getireyim mi? Bir de yanımda birini getirsem olur mu?"
+        },
+        {
+          "prompt": "Your plan has no time or place yet. Settle the details.",
+          "promptTr": "Planınızın henüz saati ve yeri yok. Planı netleştir.",
+          "answer": "So Friday at seven, my place? You can come over right after work. If you can't make it by seven, just show up when you're done.",
+          "answerTr": "O zaman cuma yedide bizde mi? İşten sonra doğruca gelebilirsin. Yediye yetişemezsen işin bitince gel."
+        }
+      ]
+    },
+    {
+      "id": "social-u08",
+      "titleTr": "Nazikçe reddetmek ve ertelemek",
+      "titleEn": "Turning things down politely",
+      "words": [
+        "turn down",
+        "decline",
+        "polite",
+        "excuse",
+        "rain check",
+        "tempting",
+        "swamped",
+        "commitment",
+        "reschedule",
+        "postpone",
+        "cancel",
+        "last minute",
+        "bail on",
+        "disappointed"
+      ],
+      "synonyms": {
+        "postpone": "reschedule"
+      },
+      "phrases": [
+        {
+          "phrase": "I'd love to, but",
+          "turkish": "çok isterdim ama",
+          "example": "I'd love to, but I have to get up early tomorrow.",
+          "exampleTr": "Çok isterdim ama yarın erken kalkmam gerekiyor."
+        },
+        {
+          "phrase": "something came up",
+          "turkish": "bir işim çıktı",
+          "example": "I'm so sorry, something came up at work.",
+          "exampleTr": "Çok özür dilerim, işte bir şey çıktı."
+        },
+        {
+          "phrase": "thanks for thinking of me",
+          "turkish": "beni düşündüğün için sağ ol",
+          "example": "I can't make it, but thanks for thinking of me.",
+          "exampleTr": "Gelemiyorum ama beni düşündüğün için sağ ol."
+        },
+        {
+          "phrase": "maybe another time",
+          "turkish": "belki başka zaman",
+          "example": "I'm not up for karaoke tonight. Maybe another time?",
+          "exampleTr": "Bu akşam karaoke havamda değilim. Belki başka zaman?"
+        },
+        {
+          "phrase": "I hope you understand",
+          "turkish": "umarım anlarsın",
+          "example": "I need a quiet weekend. I hope you understand.",
+          "exampleTr": "Sakin bir hafta sonuna ihtiyacım var. Umarım anlarsın."
+        }
+      ],
+      "sayPrompts": [
+        {
+          "prompt": "Your friend invites you out, but you're too tired. Say no without a long excuse.",
+          "promptTr": "Arkadaşın seni dışarı çağırıyor ama çok yorgunsun. Uzun bahane anlatmadan hayır de.",
+          "answer": "That's tempting, but I'm swamped at work and I need some sleep. Can I take a rain check? Maybe next Friday?",
+          "answerTr": "Çok cazip ama işim başımdan aşkın ve uyumam lazım. Başka zamana bıraksak olur mu? Belki gelecek cuma?"
+        },
+        {
+          "prompt": "You have to cancel dinner two hours before. Apologize and suggest a new time.",
+          "promptTr": "Yemeği iki saat kala iptal etmen gerekiyor. Özür dile ve yeni bir zaman öner.",
+          "answer": "I'm so sorry to cancel at the last minute. Something came up with my family. Could we reschedule for Thursday?",
+          "answerTr": "Son dakikada iptal ettiğim için çok özür dilerim. Ailemle ilgili bir şey çıktı. Perşembeye alabilir miyiz?"
+        },
+        {
+          "prompt": "A friend cancels on you for the third time. Say how you feel, but stay kind.",
+          "promptTr": "Bir arkadaşın üçüncü kez iptal ediyor. Ne hissettiğini söyle ama kırıcı olma.",
+          "answer": "I get that you have other commitments, but I'm a little disappointed. It's the third time you've had to bail on me.",
+          "answerTr": "Başka işlerin olduğunu anlıyorum ama biraz hayal kırıklığına uğradım. Beni üçüncü kez ekiyorsun."
+        }
+      ]
+    },
+    {
+      "id": "social-u09",
+      "titleTr": "Mesajlaşma dili",
+      "titleEn": "Texting like a local",
+      "words": [
+        "text",
+        "reply",
+        "group chat",
+        "voice message",
+        "screenshot",
+        "typo",
+        "autocorrect",
+        "emoji",
+        "tone",
+        "notification",
+        "mute",
+        "leave on read",
+        "no worries"
+      ],
+      "synonyms": {},
+      "phrases": [
+        {
+          "phrase": "sorry for the late reply",
+          "turkish": "geç cevap verdiğim için kusura bakma",
+          "example": "Sorry for the late reply. Crazy day at work.",
+          "exampleTr": "Geç cevap verdiğim için kusura bakma. İşte çok yoğun bir gündü."
+        },
+        {
+          "phrase": "on my way",
+          "turkish": "yoldayım, geliyorum",
+          "example": "On my way! Be there in ten.",
+          "exampleTr": "Yoldayım! On dakikaya oradayım."
+        },
+        {
+          "phrase": "running late",
+          "turkish": "gecikiyorum",
+          "example": "I'm running late. Can you save me a seat?",
+          "exampleTr": "Gecikiyorum. Bana yer tutar mısın?"
+        },
+        {
+          "phrase": "wrong chat",
+          "turkish": "yanlış sohbete yazdım",
+          "example": "Oops, wrong chat! Please ignore that.",
+          "exampleTr": "Eyvah, yanlış yere yazdım! Lütfen boş ver."
+        },
+        {
+          "phrase": "talk to you later",
+          "turkish": "sonra konuşuruz",
+          "example": "I have to go into a meeting. Talk to you later.",
+          "exampleTr": "Toplantıya girmem lazım. Sonra konuşuruz."
+        }
+      ],
+      "sayPrompts": [
+        {
+          "prompt": "You saw a message two days ago but forgot to answer. Fix it.",
+          "promptTr": "Bir mesajı iki gün önce gördün ama cevap vermeyi unuttun. Durumu düzelt.",
+          "answer": "Sorry for the late reply! I didn't mean to leave you on read. I saw your text at work and then forgot.",
+          "answerTr": "Geç cevap verdiğim için kusura bakma! Seni görüldüde bırakmak istemedim. Mesajını işte gördüm, sonra unuttum."
+        },
+        {
+          "prompt": "Your short message sounded angry, but you weren't angry. Explain.",
+          "promptTr": "Kısa mesajın kızgın gibi durdu ama kızgın değildin. Açıkla.",
+          "answer": "Oh no, my tone was wrong in that text. I wasn't upset, just in a hurry. I should've added an emoji.",
+          "answerTr": "Eyvah, o mesajda tonum yanlış olmuş. Kızgın değildim, acelem vardı. Bir emoji eklemeliydim."
+        },
+        {
+          "prompt": "You're late to meet your friends. Say what message you'd send to the group.",
+          "promptTr": "Arkadaşlarınla buluşmaya geç kaldın. Gruba ne yazacağını söyle.",
+          "answer": "I'm running late, but I'm on my way. Can someone put a screenshot of the menu in the group chat?",
+          "answerTr": "Gecikiyorum ama yoldayım. Biri menünün ekran görüntüsünü gruba atabilir mi?"
+        }
+      ]
+    },
+    {
+      "id": "social-u10",
+      "titleTr": "İlgini belli etmek",
+      "titleEn": "Showing you're interested",
+      "words": [
+        "flirt",
+        "crush",
+        "single",
+        "shy",
+        "confident",
+        "chemistry",
+        "spark",
+        "vibe",
+        "eye contact",
+        "butterflies",
+        "blush",
+        "hit it off",
+        "ask out"
+      ],
+      "synonyms": {},
+      "phrases": [
+        {
+          "phrase": "are you seeing anyone?",
+          "turkish": "görüştüğün biri var mı?",
+          "example": "Can I ask you something? Are you seeing anyone?",
+          "exampleTr": "Sana bir şey sorabilir miyim? Görüştüğün biri var mı?"
+        },
+        {
+          "phrase": "I'd love to get to know you",
+          "turkish": "seni tanımayı çok isterim",
+          "example": "I'd love to get to know you better.",
+          "exampleTr": "Seni daha yakından tanımayı çok isterim."
+        },
+        {
+          "phrase": "would you like to grab coffee sometime?",
+          "turkish": "bir ara kahve içmek ister misin?",
+          "example": "You're fun to talk to. Would you like to grab coffee sometime?",
+          "exampleTr": "Seninle konuşmak keyifli. Bir ara kahve içmek ister misin?"
+        },
+        {
+          "phrase": "I really enjoy talking to you",
+          "turkish": "seninle konuşmayı çok seviyorum",
+          "example": "I really enjoy talking to you. Time goes so fast.",
+          "exampleTr": "Seninle konuşmayı çok seviyorum. Zaman nasıl geçiyor anlamıyorum."
+        },
+        {
+          "phrase": "no pressure at all",
+          "turkish": "hiç zorunda değilsin",
+          "example": "If you're busy, that's fine. No pressure at all.",
+          "exampleTr": "Meşgulsen sorun değil. Hiç zorunda değilsin."
+        }
+      ],
+      "sayPrompts": [
+        {
+          "prompt": "You like someone in your class. Tell a friend about it.",
+          "promptTr": "Kursundaki birinden hoşlanıyorsun. Bunu bir arkadaşına anlat.",
+          "answer": "Okay, I have a crush on someone in my class. We hit it off on the first day, and I get butterflies every time we talk.",
+          "answerTr": "Tamam, söylüyorum: Kurstan birinden hoşlanıyorum. Daha ilk gün kaynaştık, ne zaman konuşsak içim kıpır kıpır oluyor."
+        },
+        {
+          "prompt": "Ask someone out in a way that makes it easy to say no.",
+          "promptTr": "Birine, hayır demesini de kolaylaştıran bir biçimde çıkma teklif et.",
+          "answer": "I really enjoy talking to you, and I feel like there's some chemistry here. Can I take you out for coffee this week? No pressure at all.",
+          "answerTr": "Seninle konuşmayı çok seviyorum, aramızda bir elektrik var gibi de geliyor. Bu hafta seni kahveye çıkarabilir miyim? Hiç zorunda değilsin."
+        },
+        {
+          "prompt": "How can you tell that someone is interested and not just being nice?",
+          "promptTr": "Birinin yalnızca kibar mı davrandığını, yoksa ilgilendiğini mi nasıl anlarsın?",
+          "answer": "It's hard to say. Eye contact and a good vibe aren't enough. Shy people blush with everyone. So I just ask.",
+          "answerTr": "Söylemesi zor. Göz teması ve iyi bir elektrik yetmez. Çekingen insanlar herkesin yanında kızarır. O yüzden doğrudan soruyorum."
+        }
+      ]
+    },
+    {
+      "id": "social-u11",
+      "titleTr": "İlk buluşma",
+      "titleEn": "Going on a date",
+      "words": [
+        "first date",
+        "dating app",
+        "profile",
+        "match",
+        "nervous",
+        "public place",
+        "split the bill",
+        "relationship",
+        "serious",
+        "casual",
+        "intention",
+        "exclusive",
+        "take it slow"
+      ],
+      "synonyms": {},
+      "phrases": [
+        {
+          "phrase": "what are you looking for?",
+          "turkish": "(ilişkide) ne arıyorsun?",
+          "example": "Can I be direct? What are you looking for?",
+          "exampleTr": "Açık olabilir miyim? Nasıl bir şey arıyorsun?"
+        },
+        {
+          "phrase": "I had a great time",
+          "turkish": "çok güzel vakit geçirdim",
+          "example": "I had a great time tonight. Let's do this again.",
+          "exampleTr": "Bu akşam çok güzel vakit geçirdim. Bunu yine yapalım."
+        },
+        {
+          "phrase": "text me when you get home",
+          "turkish": "eve varınca yaz",
+          "example": "It's late. Text me when you get home.",
+          "exampleTr": "Geç oldu. Eve varınca yaz."
+        },
+        {
+          "phrase": "this one's on me",
+          "turkish": "bu benden",
+          "example": "You got the tickets, so this one's on me.",
+          "exampleTr": "Biletleri sen aldın, bu da benden."
+        },
+        {
+          "phrase": "where do you see this going?",
+          "turkish": "bunun nereye gittiğini düşünüyorsun?",
+          "example": "We've been on five dates. Where do you see this going?",
+          "exampleTr": "Beş kez buluştuk. Sence bu nereye gidiyor?"
+        }
+      ],
+      "sayPrompts": [
+        {
+          "prompt": "You matched with someone online. Suggest a safe first date.",
+          "promptTr": "İnternette biriyle eşleştin. Güvenli bir ilk buluşma öner.",
+          "answer": "Your profile made me laugh, so I'm glad we matched. Do you want to meet for coffee downtown? I prefer a public place for a first date.",
+          "answerTr": "Profilin beni güldürdü, iyi ki eşleştik. Merkezde bir kahve içmeye ne dersin? İlk buluşma için herkese açık bir yeri tercih ederim."
+        },
+        {
+          "prompt": "On a date, someone asks what you're looking for. Be honest.",
+          "promptTr": "Bir buluşmada karşındaki ne aradığını soruyor. Dürüst ol.",
+          "answer": "Honestly, I'm looking for a serious relationship, not something casual. But I like to take it slow and get to know the person first.",
+          "answerTr": "Açıkçası ciddi bir ilişki arıyorum, gelip geçici bir şey değil. Ama ağırdan alıp önce kişiyi tanımayı seviyorum."
+        },
+        {
+          "prompt": "The date went well. End the evening and talk about the bill.",
+          "promptTr": "Buluşma iyi geçti. Hesap konusunu konuş ve akşamı bitir.",
+          "answer": "Do you want to split the bill, or can I get this one? I was so nervous before, but I had a great time.",
+          "answerTr": "Hesabı bölüşelim mi, yoksa ben alayım mı? Gelmeden önce çok gergindim ama çok güzel vakit geçirdim."
+        }
+      ]
+    },
+    {
+      "id": "social-u12",
+      "titleTr": "Sınır koymak ve hayırı kabul etmek",
+      "titleEn": "Boundaries and taking no for an answer",
+      "words": [
+        "boundary",
+        "comfortable",
+        "uncomfortable",
+        "respect",
+        "pressure",
+        "consent",
+        "mutual",
+        "rejection",
+        "pushy",
+        "mixed signals",
+        "lead on",
+        "ghost",
+        "gently"
+      ],
+      "synonyms": {},
+      "phrases": [
+        {
+          "phrase": "I'm not comfortable with",
+          "turkish": "… beni rahatsız ediyor, …'e hazır değilim",
+          "example": "I'm not comfortable with that. Let's stay here.",
+          "exampleTr": "Bu beni rahatsız ediyor. Burada kalalım."
+        },
+        {
+          "phrase": "I'd rather not",
+          "turkish": "yapmasam daha iyi",
+          "example": "I'd rather not share my address yet.",
+          "exampleTr": "Adresimi şimdilik paylaşmasam daha iyi."
+        },
+        {
+          "phrase": "I don't feel the same way",
+          "turkish": "ben aynı şeyleri hissetmiyorum",
+          "example": "You're great, but I don't feel the same way.",
+          "exampleTr": "Çok iyi birisin ama ben aynı şeyleri hissetmiyorum."
+        },
+        {
+          "phrase": "thanks for being honest",
+          "turkish": "dürüst olduğun için teşekkürler",
+          "example": "That's hard to hear, but thanks for being honest.",
+          "exampleTr": "Duymak kolay değil ama dürüst olduğun için teşekkürler."
+        },
+        {
+          "phrase": "no hard feelings",
+          "turkish": "kırgınlık yok",
+          "example": "No hard feelings. I'm glad you told me.",
+          "exampleTr": "Kırgınlık yok. Söylediğine sevindim."
+        },
+        {
+          "phrase": "I said no",
+          "turkish": "hayır dedim",
+          "example": "I said no, and I need you to respect that.",
+          "exampleTr": "Hayır dedim ve buna saygı duyman gerekiyor."
+        }
+      ],
+      "sayPrompts": [
+        {
+          "prompt": "Someone you like says they only want to be friends. Answer with respect.",
+          "promptTr": "Hoşlandığın kişi yalnızca arkadaş kalmak istediğini söylüyor. Saygıyla cevap ver.",
+          "answer": "Thanks for being honest. I hoped it was mutual, but I respect that, and I won't put any pressure on you. No hard feelings.",
+          "answerTr": "Dürüst olduğun için teşekkürler. Karşılıklı olduğunu umuyordum ama buna saygı duyuyorum ve sana baskı yapmam. Kırgınlık yok."
+        },
+        {
+          "prompt": "A person keeps asking you out after you said no. Set a clear boundary.",
+          "promptTr": "Hayır demene rağmen biri sana çıkma teklif etmeyi sürdürüyor. Net bir sınır koy.",
+          "answer": "I already said no, and this is making me uncomfortable. Please respect my boundary and stop asking.",
+          "answerTr": "Zaten hayır dedim ve bu beni rahatsız ediyor. Lütfen sınırıma saygı duy ve sormayı bırak."
+        },
+        {
+          "prompt": "What does respect look like when two people start dating?",
+          "promptTr": "İki insan yeni görüşmeye başladığında saygı nasıl belli olur?",
+          "answer": "You ask, and you listen to the answer. Consent has to be clear. If someone isn't comfortable, you stop, and you don't get pushy.",
+          "answerTr": "Sorarsın ve cevabı dinlersin. Rıza açık olmalı. Biri rahat değilse durursun ve ısrarcı olmazsın."
+        }
+      ]
+    },
+    {
+      "id": "social-u13",
+      "titleTr": "Hikâye anlatmak",
+      "titleEn": "Telling a good story",
+      "words": [
+        "set the scene",
+        "suddenly",
+        "out of nowhere",
+        "realize",
+        "panic",
+        "meanwhile",
+        "embarrassing",
+        "reaction",
+        "twist",
+        "turn out",
+        "end up",
+        "eventually",
+        "long story short",
+        "punchline"
+      ],
+      "synonyms": {},
+      "phrases": [
+        {
+          "phrase": "so there I was",
+          "turkish": "neyse, ben orada öylece …",
+          "example": "So there I was, in my pajamas, in front of my boss.",
+          "exampleTr": "Neyse, ben orada, pijamayla patronumun karşısındayım."
+        },
+        {
+          "phrase": "you won't believe what happened",
+          "turkish": "ne olduğuna inanamayacaksın",
+          "example": "You won't believe what happened on the bus today.",
+          "exampleTr": "Bugün otobüste ne olduğuna inanamayacaksın."
+        },
+        {
+          "phrase": "the next thing I knew",
+          "turkish": "bir de baktım ki",
+          "example": "I closed my eyes, and the next thing I knew, it was noon.",
+          "exampleTr": "Gözümü kapattım, bir de baktım öğlen olmuş."
+        },
+        {
+          "phrase": "to make matters worse",
+          "turkish": "bu yetmezmiş gibi",
+          "example": "To make matters worse, my phone died.",
+          "exampleTr": "Bu yetmezmiş gibi telefonumun şarjı bitti."
+        },
+        {
+          "phrase": "that's when",
+          "turkish": "işte tam o anda",
+          "example": "That's when I realized it wasn't my suitcase.",
+          "exampleTr": "İşte tam o anda bavulun benim olmadığını fark ettim."
+        },
+        {
+          "phrase": "you had to be there",
+          "turkish": "orada olman lazımdı",
+          "example": "It sounds silly now. I guess you had to be there.",
+          "exampleTr": "Şimdi saçma geliyor. Orada olman lazımdı galiba."
+        }
+      ],
+      "sayPrompts": [
+        {
+          "prompt": "Tell a short story about an embarrassing moment.",
+          "promptTr": "Utandığın bir anı kısaca anlat.",
+          "answer": "So there I was, waving at an old friend across the street. Suddenly I realized it was a total stranger. It was so embarrassing.",
+          "answerTr": "Neyse, yolun karşısındaki eski bir arkadaşıma el sallıyorum. Birden onun hiç tanımadığım biri olduğunu fark ettim. Çok utandım."
+        },
+        {
+          "prompt": "Tell a story in which everything went wrong, but the ending was good.",
+          "promptTr": "Her şeyin ters gittiği ama sonu iyi biten bir hikâye anlat.",
+          "answer": "We missed our train, and to make matters worse, it started raining. Long story short, we ended up in a tiny café and met two people who are now our best friends.",
+          "answerTr": "Treni kaçırdık, bu yetmezmiş gibi yağmur başladı. Uzun lafın kısası kendimizi küçücük bir kafede bulduk ve şimdi en yakın arkadaşımız olan iki kişiyle orada tanıştık."
+        },
+        {
+          "prompt": "Your friend's story has a surprising twist. React and ask what happened next.",
+          "promptTr": "Arkadaşının hikâyesinde şaşırtıcı bir gelişme var. Tepki ver ve sonra ne olduğunu sor.",
+          "answer": "Wait, it turned out he was your neighbor? What a twist! What was his reaction? And did you eventually get your keys back?",
+          "answerTr": "Dur, meğer komşun muymuş? Sürprize bak! Tepkisi ne oldu? Peki anahtarlarını sonunda geri alabildin mi?"
+        }
+      ]
+    },
+    {
+      "id": "social-u14",
+      "titleTr": "Derin sohbet",
+      "titleEn": "Going deeper",
+      "words": [
+        "turning point",
+        "passion",
+        "meaningful",
+        "value",
+        "childhood",
+        "influence",
+        "struggle",
+        "courage",
+        "regret",
+        "grateful",
+        "vulnerable",
+        "open up",
+        "look back",
+        "fulfilling"
+      ],
+      "synonyms": {},
+      "phrases": [
+        {
+          "phrase": "if you don't mind me asking",
+          "turkish": "sormamda sakınca yoksa",
+          "example": "Why did you leave, if you don't mind me asking?",
+          "exampleTr": "Neden ayrıldın, sormamda sakınca yoksa?"
+        },
+        {
+          "phrase": "it made me who I am",
+          "turkish": "beni ben yapan bu oldu",
+          "example": "It was a hard year, but it made me who I am.",
+          "exampleTr": "Zor bir yıldı ama beni ben yapan o oldu."
+        },
+        {
+          "phrase": "it taught me that",
+          "turkish": "bana …'i öğretti",
+          "example": "It taught me that asking for help isn't weak.",
+          "exampleTr": "Bana yardım istemenin zayıflık olmadığını öğretti."
+        },
+        {
+          "phrase": "what matters most to me",
+          "turkish": "benim için en önemli olan",
+          "example": "What matters most to me is having time for my family.",
+          "exampleTr": "Benim için en önemli olan, aileme vakit ayırabilmek."
+        },
+        {
+          "phrase": "I used to think",
+          "turkish": "eskiden … sanırdım",
+          "example": "I used to think success meant money.",
+          "exampleTr": "Eskiden başarının para olduğunu sanırdım."
+        }
+      ],
+      "sayPrompts": [
+        {
+          "prompt": "Tell me about a turning point in your life.",
+          "promptTr": "Hayatındaki bir dönüm noktasını anlat.",
+          "answer": "Moving to a new city alone was a turning point. It took a lot of courage, but looking back, it made me who I am.",
+          "answerTr": "Tek başıma yeni bir şehre taşınmak bir dönüm noktasıydı. Çok cesaret istedi ama geriye bakınca beni ben yapan o oldu."
+        },
+        {
+          "prompt": "What's something you're passionate about, and where does it come from?",
+          "promptTr": "Tutkuyla bağlı olduğun bir şey ne ve nereden geliyor?",
+          "answer": "My passion is music. My grandmother was a big influence on me. She sang all through my childhood, and I'm so grateful for that.",
+          "answerTr": "Tutkum müzik. Büyükannemin üzerimde büyük etkisi var. Çocukluğum boyunca şarkı söylerdi ve buna çok minnettarım."
+        },
+        {
+          "prompt": "A friend shares something very personal. Show that you value it.",
+          "promptTr": "Bir arkadaşın çok özel bir şey paylaşıyor. Buna değer verdiğini göster.",
+          "answer": "Thank you for opening up to me. I know it isn't easy to be vulnerable. I struggled with something similar, if you ever want to talk.",
+          "answerTr": "Bana içini açtığın için teşekkür ederim. Kırılgan yanını göstermek kolay değil, biliyorum. Ben de benzer bir şeyle zorlandım, konuşmak istersen buradayım."
+        }
+      ]
+    },
+    {
+      "id": "social-u15",
+      "titleTr": "Zor gününde yanında olmak",
+      "titleEn": "Being there for a friend",
+      "words": [
+        "support",
+        "supportive",
+        "comfort",
+        "reassure",
+        "cheer up",
+        "vent",
+        "overwhelmed",
+        "heartbroken",
+        "breakup",
+        "burden",
+        "lean on",
+        "loss",
+        "grief",
+        "condolences"
+      ],
+      "synonyms": {},
+      "phrases": [
+        {
+          "phrase": "I'm here for you",
+          "turkish": "yanındayım",
+          "example": "Call me anytime, even at night. I'm here for you.",
+          "exampleTr": "İstediğin zaman ara, gece bile. Yanındayım."
+        },
+        {
+          "phrase": "that sounds really hard",
+          "turkish": "bu gerçekten zor olmalı",
+          "example": "That sounds really hard. How are you holding up?",
+          "exampleTr": "Bu gerçekten zor olmalı. Nasıl dayanıyorsun?"
+        },
+        {
+          "phrase": "do you want advice, or",
+          "turkish": "tavsiye mi istersin, yoksa …",
+          "example": "Do you want advice, or do you just want me to listen?",
+          "exampleTr": "Tavsiye mi istersin, yoksa yalnızca dinlememi mi?"
+        },
+        {
+          "phrase": "I'm so sorry for your loss",
+          "turkish": "başın sağ olsun",
+          "example": "I'm so sorry for your loss. She was a wonderful person.",
+          "exampleTr": "Başın sağ olsun. Harika bir insandı."
+        },
+        {
+          "phrase": "take all the time you need",
+          "turkish": "ne kadar zamana ihtiyacın varsa al",
+          "example": "Don't worry about work. Take all the time you need.",
+          "exampleTr": "İşi düşünme. Ne kadar zamana ihtiyacın varsa al."
+        },
+        {
+          "phrase": "hang in there",
+          "turkish": "dayan, sık dişini",
+          "example": "Hang in there. This week is almost over.",
+          "exampleTr": "Dayan biraz. Bu hafta bitmek üzere."
+        }
+      ],
+      "sayPrompts": [
+        {
+          "prompt": "Your friend just went through a breakup. What do you say first?",
+          "promptTr": "Arkadaşın yeni bir ayrılık yaşadı. İlk ne dersin?",
+          "answer": "Oh no, you must be heartbroken. I'm here for you. Do you want to vent, or should I come over and try to cheer you up?",
+          "answerTr": "Ah, yıkılmış olmalısın. Yanındayım. İçini dökmek ister misin, yoksa gelip neşelendirmeye mi çalışayım?"
+        },
+        {
+          "prompt": "A coworker's father has died. Speak to her for a minute.",
+          "promptTr": "Bir iş arkadaşının babası vefat etti. Onunla kısaca konuş.",
+          "answer": "I'm so sorry for your loss. Grief takes time, so please don't rush back. If you need support with anything here, lean on us.",
+          "answerTr": "Başın sağ olsun. Yas zaman ister, lütfen dönmek için acele etme. Buradaki işlerde desteğe ihtiyacın olursa biz varız."
+        },
+        {
+          "prompt": "Your friend says, \"I don't want to be a burden.\" Reassure him.",
+          "promptTr": "Arkadaşın \"Sana yük olmak istemiyorum\" diyor. İçini rahatlat.",
+          "answer": "You're not a burden at all. You've always been so supportive of me. If you feel overwhelmed, just call. That's what friends are for.",
+          "answerTr": "Hiç yük değilsin. Sen bana hep destek oldun. Bunaldığını hissedersen ara. Arkadaşlık bunun için var."
+        }
+      ]
+    },
+    {
+      "id": "social-u16",
+      "titleTr": "Özür dilemek ve barışmak",
+      "titleEn": "Apologizing and making up",
+      "words": [
+        "apologize",
+        "apology",
+        "fault",
+        "blame",
+        "guilty",
+        "misunderstanding",
+        "overreact",
+        "ignore",
+        "let down",
+        "own up",
+        "grudge",
+        "clear the air",
+        "forgive",
+        "make up"
+      ],
+      "synonyms": {},
+      "phrases": [
+        {
+          "phrase": "I owe you an apology",
+          "turkish": "sana bir özür borçluyum",
+          "example": "I owe you an apology for what I said last night.",
+          "exampleTr": "Dün gece söylediklerim için sana bir özür borçluyum."
+        },
+        {
+          "phrase": "that was my fault",
+          "turkish": "o benim hatamdı",
+          "example": "You didn't do anything wrong. That was my fault.",
+          "exampleTr": "Sen yanlış bir şey yapmadın. O benim hatamdı."
+        },
+        {
+          "phrase": "I didn't mean to",
+          "turkish": "… istemedim, niyetim bu değildi",
+          "example": "I didn't mean to hurt you.",
+          "exampleTr": "Seni kırmak istemedim."
+        },
+        {
+          "phrase": "I should have",
+          "turkish": "… yapmalıydım",
+          "example": "I should have called you right away.",
+          "exampleTr": "Seni hemen aramalıydım."
+        },
+        {
+          "phrase": "let me make it up to you",
+          "turkish": "telafi etmeme izin ver",
+          "example": "Let me make it up to you. Dinner's on me.",
+          "exampleTr": "Telafi etmeme izin ver. Yemek benden."
+        },
+        {
+          "phrase": "it won't happen again",
+          "turkish": "bir daha olmayacak",
+          "example": "I was late again, and it won't happen again.",
+          "exampleTr": "Yine geç kaldım ve bu bir daha olmayacak."
+        }
+      ],
+      "sayPrompts": [
+        {
+          "prompt": "You forgot your best friend's birthday. Apologize without making excuses.",
+          "promptTr": "En yakın arkadaşının doğum gününü unuttun. Bahane bulmadan özür dile.",
+          "answer": "I owe you an apology. I forgot your birthday, and that was my fault. I know I let you down. Let me make it up to you.",
+          "answerTr": "Sana bir özür borçluyum. Doğum gününü unuttum ve bu benim hatamdı. Seni yüzüstü bıraktım, biliyorum. Telafi etmeme izin ver."
+        },
+        {
+          "prompt": "You and a friend haven't spoken since an argument. Start the talk.",
+          "promptTr": "Bir tartışmadan beri arkadaşınla konuşmuyorsunuz. Konuşmayı başlat.",
+          "answer": "Can we clear the air? I feel guilty about last week. I overreacted, and then I ignored your calls. That wasn't fair to you.",
+          "answerTr": "Aramızdaki gerginliği giderebilir miyiz? Geçen hafta için suçluluk duyuyorum. Aşırı tepki verdim, sonra da aramalarını görmezden geldim. Sana haksızlık ettim."
+        },
+        {
+          "prompt": "A friend apologizes to you. Accept it and move on.",
+          "promptTr": "Bir arkadaşın senden özür diliyor. Kabul et ve konuyu kapat.",
+          "answer": "Thanks for owning up to it. I was hurt, but I forgive you, and I'm not going to hold a grudge. Let's just make up.",
+          "answerTr": "Hatanı üstlendiğin için teşekkürler. Kırılmıştım ama seni affediyorum, kin de tutmayacağım. Barışalım gitsin."
+        }
+      ]
+    },
+    {
+      "id": "social-u17",
+      "titleTr": "Kibarca itiraz etmek",
+      "titleEn": "Disagreeing without a fight",
+      "words": [
+        "point of view",
+        "valid",
+        "partly",
+        "respectfully",
+        "assumption",
+        "generalize",
+        "exception",
+        "biased",
+        "stubborn",
+        "open-minded",
+        "heated",
+        "middle ground",
+        "compromise",
+        "agree to disagree"
+      ],
+      "synonyms": {},
+      "phrases": [
+        {
+          "phrase": "I see what you mean, but",
+          "turkish": "ne demek istediğini anlıyorum ama",
+          "example": "I see what you mean, but it's not that simple.",
+          "exampleTr": "Ne demek istediğini anlıyorum ama o kadar basit değil."
+        },
+        {
+          "phrase": "have you considered",
+          "turkish": "…'i düşündün mü?",
+          "example": "Have you considered how much time it takes?",
+          "exampleTr": "Ne kadar zaman aldığını düşündün mü?"
+        },
+        {
+          "phrase": "that's a fair point",
+          "turkish": "bu konuda haklısın",
+          "example": "That's a fair point. I hadn't thought about the cost.",
+          "exampleTr": "Bu konuda haklısın. Maliyeti düşünmemiştim."
+        },
+        {
+          "phrase": "with all due respect",
+          "turkish": "kusura bakma ama, saygım sonsuz ama",
+          "example": "With all due respect, that isn't what happened.",
+          "exampleTr": "Kusura bakma ama olan bu değil."
+        },
+        {
+          "phrase": "it depends on",
+          "turkish": "…'e bağlı",
+          "example": "It depends on the person and the job.",
+          "exampleTr": "Kişiye ve işe bağlı."
+        },
+        {
+          "phrase": "I'm not sure I agree",
+          "turkish": "buna katıldığımdan emin değilim",
+          "example": "I'm not sure I agree. Can I explain why?",
+          "exampleTr": "Buna katıldığımdan emin değilim. Nedenini anlatabilir miyim?"
+        }
+      ],
+      "sayPrompts": [
+        {
+          "prompt": "Your friend says, \"Everyone in big cities is rude.\" Disagree kindly.",
+          "promptTr": "Arkadaşın \"Büyük şehirlerde herkes kaba\" diyor. Kırmadan karşı çık.",
+          "answer": "I see what you mean, but I think you're generalizing. There are a lot of exceptions. My neighbors are kind, though I'm probably a bit biased.",
+          "answerTr": "Ne demek istediğini anlıyorum ama bence genelliyorsun. Bir sürü istisna var. Benim komşularım nazik, gerçi ben de biraz taraflıyım galiba."
+        },
+        {
+          "prompt": "The talk at dinner is getting heated. Calm things down.",
+          "promptTr": "Yemekte konuşma hararetleniyor. Ortamı yatıştır.",
+          "answer": "Okay, this is getting heated. You both have valid points. Maybe there's a middle ground, or maybe we just agree to disagree and eat.",
+          "answerTr": "Tamam, ortam ısınıyor. İkinizin de haklı yanları var. Belki bir orta yol vardır, belki de farklı düşündüğümüzü kabul edip yemeğimizi yeriz."
+        },
+        {
+          "prompt": "Agree with part of an idea and question the rest.",
+          "promptTr": "Bir fikrin bir kısmına katıl, geri kalanını sorgula.",
+          "answer": "You're partly right, and I respect your point of view. But that's a big assumption. Have you considered people who can't work from home?",
+          "answerTr": "Kısmen haklısın ve bakış açına saygı duyuyorum. Ama bu büyük bir varsayım. Evden çalışamayanları düşündün mü?"
+        }
+      ]
+    },
+    {
+      "id": "social-u18",
+      "titleTr": "Münazarada sav kurmak",
+      "titleEn": "Building a case in a debate",
+      "words": [
+        "motion",
+        "stance",
+        "argument",
+        "premise",
+        "claim",
+        "evidence",
+        "anecdote",
+        "relevant",
+        "persuade",
+        "counterargument",
+        "devil's advocate",
+        "refute",
+        "undermine",
+        "outweigh"
+      ],
+      "synonyms": {},
+      "phrases": [
+        {
+          "phrase": "first and foremost",
+          "turkish": "her şeyden önce",
+          "example": "First and foremost, this is about safety.",
+          "exampleTr": "Her şeyden önce bu, güvenlikle ilgili."
+        },
+        {
+          "phrase": "on the contrary",
+          "turkish": "tam tersine",
+          "example": "On the contrary, prices went down.",
+          "exampleTr": "Tam tersine, fiyatlar düştü."
+        },
+        {
+          "phrase": "let me play devil's advocate",
+          "turkish": "izninle şeytanın avukatlığını yapayım",
+          "example": "Let me play devil's advocate for a second.",
+          "exampleTr": "Bir an için şeytanın avukatlığını yapayım."
+        },
+        {
+          "phrase": "the evidence suggests",
+          "turkish": "kanıtlar …'i gösteriyor",
+          "example": "The evidence suggests that shorter meetings work better.",
+          "exampleTr": "Kanıtlar kısa toplantıların daha iyi işlediğini gösteriyor."
+        },
+        {
+          "phrase": "that doesn't necessarily mean",
+          "turkish": "bu, illa … demek değil",
+          "example": "It's popular, but that doesn't necessarily mean it's good.",
+          "exampleTr": "Çok seviliyor ama bu, illa iyi olduğu anlamına gelmez."
+        },
+        {
+          "phrase": "let me finish my point",
+          "turkish": "sözümü tamamlayayım",
+          "example": "Let me finish my point, and then I'll take your question.",
+          "exampleTr": "Sözümü tamamlayayım, sonra sorunu alırım."
+        }
+      ],
+      "sayPrompts": [
+        {
+          "prompt": "Give a thirty-second opening: phones should be banned in schools.",
+          "promptTr": "Otuz saniyelik bir açılış yap: Telefonlar okullarda yasaklanmalı.",
+          "answer": "Our stance is clear: phones don't belong in class. First and foremost, they steal attention. The evidence suggests that a single notification can break a student's focus. That's our central claim.",
+          "answerTr": "Tutumumuz açık: Telefonların derste yeri yok. Her şeyden önce dikkati çalıyorlar. Kanıtlar tek bir bildirimin bile öğrencinin odağını bozabildiğini gösteriyor. Temel iddiamız bu."
+        },
+        {
+          "prompt": "Your opponent tells a personal story as proof. Respond.",
+          "promptTr": "Rakibin kanıt diye kişisel bir hikâye anlatıyor. Karşılık ver.",
+          "answer": "That's a moving anecdote, but one story doesn't refute the evidence. It isn't really relevant to the motion either. Do you have numbers that support your claim?",
+          "answerTr": "Etkileyici bir örnek ama tek bir hikâye kanıtları çürütmez. Önermeyle de pek ilgisi yok. İddianı destekleyen rakamların var mı?"
+        },
+        {
+          "prompt": "Argue against something you actually believe.",
+          "promptTr": "Aslında inandığın bir şeye karşı sav geliştir.",
+          "answer": "Let me play devil's advocate. I love travel, but the damage to the planet may outweigh the benefits. And the claim that it opens your mind isn't always true. Many tourists never talk to a local.",
+          "answerTr": "İzninle şeytanın avukatlığını yapayım. Seyahati seviyorum ama gezegene verdiği zarar yararından ağır basabilir. Ufku açtığı iddiası da her zaman doğru değil. Birçok turist oranın insanıyla hiç konuşmuyor."
+        }
+      ]
+    },
+    {
+      "id": "social-u19",
+      "titleTr": "Hak vermek ve fikir değiştirmek",
+      "titleEn": "Conceding and changing your mind",
+      "words": [
+        "admit",
+        "acknowledge",
+        "concede",
+        "reconsider",
+        "convincing",
+        "insight",
+        "blind spot",
+        "sway",
+        "come around",
+        "double down",
+        "stand corrected",
+        "hindsight",
+        "rethink"
+      ],
+      "synonyms": {},
+      "phrases": [
+        {
+          "phrase": "I hadn't thought of it that way",
+          "turkish": "hiç böyle düşünmemiştim",
+          "example": "Hmm, I hadn't thought of it that way.",
+          "exampleTr": "Hmm, hiç böyle düşünmemiştim."
+        },
+        {
+          "phrase": "point taken",
+          "turkish": "anlaşıldı, haklısın",
+          "example": "Point taken. I'll be more careful next time.",
+          "exampleTr": "Haklısın. Bir dahakine daha dikkatli olurum."
+        },
+        {
+          "phrase": "I'll give you that",
+          "turkish": "orada hakkını veriyorum",
+          "example": "It's cheaper, I'll give you that.",
+          "exampleTr": "Daha ucuz, orada hakkını veriyorum."
+        },
+        {
+          "phrase": "that being said",
+          "turkish": "bununla birlikte, yine de",
+          "example": "You're right about the cost. That being said, quality matters more.",
+          "exampleTr": "Maliyet konusunda haklısın. Yine de kalite daha önemli."
+        },
+        {
+          "phrase": "you've changed my mind",
+          "turkish": "fikrimi değiştirdin",
+          "example": "Honestly, you've changed my mind about this.",
+          "exampleTr": "Açıkçası bu konuda fikrimi değiştirdin."
+        }
+      ],
+      "sayPrompts": [
+        {
+          "prompt": "Someone corrects a fact you got wrong. Respond gracefully.",
+          "promptTr": "Biri yanlış söylediğin bir bilgiyi düzeltiyor. Alınmadan, kibarca karşılık ver.",
+          "answer": "Really? I stand corrected. I admit I never checked it myself. That's clearly a blind spot of mine, so thanks for pointing it out.",
+          "answerTr": "Öyle mi? Yanılmışım. İtiraf edeyim, kendim hiç kontrol etmedim. Bu benim kör noktam, söylediğin için sağ ol."
+        },
+        {
+          "prompt": "Admit that the other side has a point, but keep your main position.",
+          "promptTr": "Karşı tarafın haklı olduğu yanı kabul et ama ana görüşünü koru.",
+          "answer": "I'll concede that your example is convincing, and I acknowledge the cost. That being said, I'm not completely swayed. The basic problem is still there.",
+          "answerTr": "Örneğinin inandırıcı olduğunu ve maliyeti kabul ediyorum. Yine de tam ikna olmadım. Asıl sorun hâlâ ortada."
+        },
+        {
+          "prompt": "Tell a friend about a time you changed your mind about something important.",
+          "promptTr": "Bir arkadaşına önemli bir konuda fikrini değiştirdiğin bir zamanı anlat.",
+          "answer": "I used to think therapy was pointless. In hindsight, I was just scared. My sister made me reconsider, and I slowly came around.",
+          "answerTr": "Eskiden terapinin boşuna olduğunu düşünürdüm. Dönüp bakınca yalnızca korkuyormuşum. Kız kardeşim yeniden düşünmemi sağladı ve yavaş yavaş ikna oldum."
+        }
+      ]
+    },
+    {
+      "id": "social-u20",
+      "titleTr": "Mizah türleri ve sınırı",
+      "titleEn": "Humor and where to stop",
+      "words": [
+        "sarcasm",
+        "sarcastic",
+        "irony",
+        "dry humor",
+        "deadpan",
+        "self-deprecating",
+        "witty",
+        "tease",
+        "pun",
+        "inside joke",
+        "timing",
+        "lighten the mood",
+        "offensive",
+        "cross the line"
+      ],
+      "synonyms": {},
+      "phrases": [
+        {
+          "phrase": "I'm just kidding",
+          "turkish": "şaka yapıyorum",
+          "example": "I'm just kidding. Your cooking is great.",
+          "exampleTr": "Şaka yapıyorum. Yemeklerin harika."
+        },
+        {
+          "phrase": "tell me about it",
+          "turkish": "sorma, bana mı anlatıyorsun",
+          "example": "You're tired? Tell me about it. I've been up since five.",
+          "exampleTr": "Yorgun musun? Bana mı anlatıyorsun! Ben beşten beri ayaktayım."
+        },
+        {
+          "phrase": "that joke didn't land",
+          "turkish": "o espri tutmadı",
+          "example": "Okay, that joke didn't land. Moving on.",
+          "exampleTr": "Tamam, o espri tutmadı. Devam edelim."
+        },
+        {
+          "phrase": "read the room",
+          "turkish": "ortamı okumak, havayı sezmek",
+          "example": "Read the room. Nobody's laughing.",
+          "exampleTr": "Ortamı bir oku. Kimse gülmüyor."
+        },
+        {
+          "phrase": "no offense, but",
+          "turkish": "alınma ama",
+          "example": "No offense, but your singing is awful.",
+          "exampleTr": "Alınma ama sesin berbat."
+        }
+      ],
+      "sayPrompts": [
+        {
+          "prompt": "Your joke hurt someone. Fix it quickly.",
+          "promptTr": "Esprin birini kırdı. Hemen düzelt.",
+          "answer": "Sorry, I was only trying to lighten the mood, but that crossed the line. My timing is terrible. I didn't mean to be offensive.",
+          "answerTr": "Kusura bakma, yalnızca havayı dağıtmaya çalışıyordum ama sınırı aştım. Zamanlamam berbat. Kırıcı olmak istemedim."
+        },
+        {
+          "prompt": "Describe your own sense of humor and someone else's.",
+          "promptTr": "Kendi mizah anlayışını ve bir başkasınınkini anlat.",
+          "answer": "Mine is mostly self-deprecating, plus terrible puns. My brother has this dry humor, totally deadpan. People never know whether he's being sarcastic.",
+          "answerTr": "Benimki daha çok kendimle dalga geçmek, bir de berbat kelime oyunları. Kardeşim ciddi ciddi, yüzü hiç oynamadan espri yapar. İnsanlar alay edip etmediğini hiç anlamaz."
+        },
+        {
+          "prompt": "Your friends laugh at something, and a new person looks lost. Bring her in.",
+          "promptTr": "Arkadaşların bir şeye gülüyor ve yeni gelen kişi hiçbir şey anlamıyor. Onu sohbete kat.",
+          "answer": "Sorry, that's an inside joke. We tease Ali because he once got lost in his own building. The irony is that he's an architect.",
+          "answerTr": "Kusura bakma, bu aramızdaki bir şaka. Ali'ye takılıyoruz çünkü bir keresinde kendi binasında kayboldu. İşin tuhafı, adam mimar."
+        }
+      ]
+    },
+    {
+      "id": "social-u21",
+      "titleTr": "İma ve satır arası",
+      "titleEn": "Hints and reading between the lines",
+      "words": [
+        "hint",
+        "take the hint",
+        "imply",
+        "subtle",
+        "read between the lines",
+        "pick up on",
+        "connotation",
+        "blunt",
+        "sugarcoat",
+        "euphemism",
+        "understatement",
+        "beat around the bush",
+        "backhanded compliment",
+        "passive-aggressive"
+      ],
+      "synonyms": {},
+      "phrases": [
+        {
+          "phrase": "what are you getting at?",
+          "turkish": "lafı nereye getiriyorsun?",
+          "example": "I'm confused. What are you getting at?",
+          "exampleTr": "Kafam karıştı. Lafı nereye getiriyorsun?"
+        },
+        {
+          "phrase": "are you trying to say",
+          "turkish": "… mi demek istiyorsun?",
+          "example": "Are you trying to say I talk too much?",
+          "exampleTr": "Çok konuştuğumu mu söylemeye çalışıyorsun?"
+        },
+        {
+          "phrase": "that came out wrong",
+          "turkish": "yanlış ifade ettim",
+          "example": "Sorry, that came out wrong. Let me try again.",
+          "exampleTr": "Kusura bakma, yanlış ifade ettim. Baştan alayım."
+        },
+        {
+          "phrase": "don't take this the wrong way",
+          "turkish": "yanlış anlama ama",
+          "example": "Don't take this the wrong way, but you look tired.",
+          "exampleTr": "Yanlış anlama ama yorgun görünüyorsun."
+        },
+        {
+          "phrase": "I get the feeling that",
+          "turkish": "bana öyle geliyor ki",
+          "example": "I get the feeling that you're upset with me.",
+          "exampleTr": "Bana öyle geliyor ki bana kırgınsın."
+        }
+      ],
+      "sayPrompts": [
+        {
+          "prompt": "Your roommate says, \"Wow, someone finally did the dishes.\" What does she mean, and what do you say?",
+          "promptTr": "Ev arkadaşın \"Vay, sonunda biri bulaşıkları yıkamış\" diyor. Ne demek istiyor, sen ne dersin?",
+          "answer": "That sounded a little passive-aggressive. I get the feeling that you're annoyed about the kitchen. You don't have to drop hints. Just be blunt with me.",
+          "answerTr": "Bu biraz laf sokmak gibi geldi. Bana öyle geliyor ki mutfak yüzünden rahatsızsın. İma etmene gerek yok, bana açık açık söyle."
+        },
+        {
+          "prompt": "A guest won't leave, and it's midnight. Give a subtle hint, then a clearer one.",
+          "promptTr": "Bir misafir kalkmıyor ve gece yarısı oldu. Önce ince, sonra daha açık bir ima yap.",
+          "answer": "Wow, is it midnight already? I have such an early start tomorrow. Okay, I won't beat around the bush: I need to go to bed.",
+          "answerTr": "Vay, gece yarısı olmuş mu? Yarın çok erken kalkacağım. Tamam, lafı dolandırmayayım: Yatmam lazım."
+        },
+        {
+          "prompt": "Someone gives you a backhanded compliment. Respond with a smile.",
+          "promptTr": "Biri sana iltifat kılığında laf sokuyor. Gülümseyerek karşılık ver.",
+          "answer": "I'm trying to read between the lines here. Are you trying to say I usually look bad? As backhanded compliments go, that one wasn't very subtle.",
+          "answerTr": "Burada satır arasını okumaya çalışıyorum. Genelde kötü göründüğümü mü söylüyorsun? İltifat kılığında laf sokmak için pek de ince değildi."
+        }
+      ]
+    },
+    {
+      "id": "social-u22",
+      "titleTr": "Doğal akış ve tepkiler",
+      "titleEn": "Natural flow",
+      "words": [
+        "filler",
+        "flow",
+        "rhythm",
+        "basically",
+        "hesitate",
+        "rephrase",
+        "digress",
+        "tangent",
+        "train of thought",
+        "trail off",
+        "cut in",
+        "chime in",
+        "bring up",
+        "spontaneous"
+      ],
+      "synonyms": {},
+      "phrases": [
+        {
+          "phrase": "speaking of which",
+          "turkish": "lafı açılmışken",
+          "example": "Speaking of which, how was your interview?",
+          "exampleTr": "Lafı açılmışken, görüşmen nasıl geçti?"
+        },
+        {
+          "phrase": "come to think of it",
+          "turkish": "şimdi düşününce",
+          "example": "Come to think of it, I've never been there either.",
+          "exampleTr": "Şimdi düşününce, ben de oraya hiç gitmedim."
+        },
+        {
+          "phrase": "now that you mention it",
+          "turkish": "sen söyleyince fark ettim",
+          "example": "Now that you mention it, he was a bit quiet.",
+          "exampleTr": "Sen söyleyince fark ettim, biraz sessizdi."
+        },
+        {
+          "phrase": "where was I?",
+          "turkish": "nerede kalmıştım?",
+          "example": "Sorry about the phone. Okay, where was I?",
+          "exampleTr": "Telefon için kusura bakma. Evet, nerede kalmıştım?"
+        },
+        {
+          "phrase": "let me put it another way",
+          "turkish": "şöyle anlatayım",
+          "example": "Let me put it another way: I like it, but not today.",
+          "exampleTr": "Şöyle anlatayım: Seviyorum ama bugün değil."
+        },
+        {
+          "phrase": "you know what I mean?",
+          "turkish": "anlatabiliyor muyum?",
+          "example": "It was fun but kind of sad, you know what I mean?",
+          "exampleTr": "Eğlenceliydi ama biraz da hüzünlüydü, anlatabiliyor muyum?"
+        }
+      ],
+      "sayPrompts": [
+        {
+          "prompt": "You lost your train of thought in the middle of a story. Get back to it.",
+          "promptTr": "Bir hikâyenin ortasında ne diyeceğini unuttun. Konuya dön.",
+          "answer": "Sorry, I went off on a tangent and lost my train of thought. Where was I? Oh right, basically, we were stuck at the airport.",
+          "answerTr": "Kusura bakma, konudan saptım ve ne diyeceğimi unuttum. Nerede kalmıştım? Ha evet, kısacası havaalanında mahsur kalmıştık."
+        },
+        {
+          "prompt": "Two friends are talking about travel. Join the conversation smoothly.",
+          "promptTr": "İki arkadaşın seyahatten konuşuyor. Sohbete pürüzsüzce katıl.",
+          "answer": "Speaking of travel, can I chime in? I just got back from Greece. It was a totally spontaneous trip: no hotel, no plan.",
+          "answerTr": "Seyahat demişken, araya girebilir miyim? Yunanistan'dan yeni döndüm. Tamamen plansız bir geziydi: otel yok, program yok."
+        },
+        {
+          "prompt": "Your friend looks confused by what you said. Say it another way.",
+          "promptTr": "Arkadaşın söylediğini anlamamış görünüyor. Başka türlü anlat.",
+          "answer": "Okay, let me rephrase that. I don't hate parties. I just hesitate to go when I don't know anyone, you know what I mean?",
+          "answerTr": "Tamam, başka türlü söyleyeyim. Partilerden nefret etmiyorum. Kimseyi tanımayınca gitmeye çekiniyorum, anlatabiliyor muyum?"
+        }
+      ]
+    }
+  ]
+}

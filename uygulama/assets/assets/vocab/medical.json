@@ -1,0 +1,1366 @@
+[
+  {
+    "english": "lower back",
+    "turkish": "bel",
+    "example": "My lower back hurts when I sit too long.",
+    "exampleTr": "Uzun oturunca belim ağrıyor.",
+    "level": "MEDICAL",
+    "tags": [
+      "medical"
+    ],
+    "tipTr": "Türkçedeki \"bel ağrısı\" için \"waist\" denmez; \"waist\" pantolonun geldiği yerdir. \"I have lower back pain\" doğrusudur."
+  },
+  {
+    "english": "sore",
+    "turkish": "(kas, boğaz için) ağrıyan, tutulmuş",
+    "example": "My legs are sore after the gym.",
+    "exampleTr": "Spordan sonra bacaklarım tutuldu.",
+    "level": "MEDICAL",
+    "tags": [
+      "medical"
+    ],
+    "tipTr": "Hafif, sızlayan ağrı içindir: \"sore muscles\", \"a sore throat\". Keskin ağrıya \"sore\" denmez."
+  },
+  {
+    "english": "nausea",
+    "turkish": "mide bulantısı",
+    "example": "I have a little nausea in the morning.",
+    "exampleTr": "Sabahları biraz mide bulantım oluyor.",
+    "level": "MEDICAL",
+    "tags": [
+      "medical"
+    ],
+    "tipTr": "Konuşurken \"I feel nauseous\" ya da \"I feel sick to my stomach\" daha sık duyulur."
+  },
+  {
+    "english": "rash",
+    "turkish": "(ciltte) döküntü, kızarıklık",
+    "example": "I have a red rash on my arm.",
+    "exampleTr": "Kolumda kırmızı bir döküntü var.",
+    "level": "MEDICAL",
+    "tags": [
+      "medical"
+    ]
+  },
+  {
+    "english": "itchy",
+    "turkish": "kaşınan, kaşıntılı",
+    "example": "My skin is dry and itchy.",
+    "exampleTr": "Cildim kuru ve kaşınıyor.",
+    "level": "MEDICAL",
+    "tags": [
+      "medical"
+    ]
+  },
+  {
+    "english": "throw up",
+    "turkish": "kusmak",
+    "example": "I threw up twice last night.",
+    "exampleTr": "Dün gece iki kez kustum.",
+    "level": "MEDICAL",
+    "tags": [
+      "medical"
+    ],
+    "tipTr": "Günlük dildir ve doktora da rahatça söylenir. \"vomit\" daha tıbbidir."
+  },
+  {
+    "english": "sharp pain",
+    "turkish": "keskin, bıçak gibi ağrı",
+    "example": "I feel a sharp pain when I breathe in.",
+    "exampleTr": "Nefes alınca bıçak gibi bir ağrı hissediyorum.",
+    "level": "MEDICAL",
+    "tags": [
+      "medical"
+    ]
+  },
+  {
+    "english": "dull pain",
+    "turkish": "künt, sürekli hafif ağrı",
+    "example": "It's a dull pain, but it never stops.",
+    "exampleTr": "Hafif bir ağrı ama hiç geçmiyor.",
+    "level": "MEDICAL",
+    "tags": [
+      "medical"
+    ],
+    "tipTr": "\"dull\" burada \"sıkıcı\" değil, keskin olmayan demektir."
+  },
+  {
+    "english": "receptionist",
+    "turkish": "danışma, kayıt görevlisi",
+    "example": "The receptionist found me a time tomorrow.",
+    "exampleTr": "Danışmadaki görevli bana yarın için bir saat buldu.",
+    "level": "MEDICAL",
+    "tags": [
+      "medical"
+    ]
+  },
+  {
+    "english": "last name",
+    "turkish": "soyadı",
+    "example": "My last name is Şahin.",
+    "exampleTr": "Soyadım Şahin.",
+    "level": "MEDICAL",
+    "tags": [
+      "medical"
+    ],
+    "tipTr": "\"surname\" ve \"family name\" de aynıdır. Ad için \"first name\" denir."
+  },
+  {
+    "english": "date of birth",
+    "turkish": "doğum tarihi",
+    "example": "My date of birth is May third, 1990.",
+    "exampleTr": "Doğum tarihim 3 Mayıs 1990.",
+    "level": "MEDICAL",
+    "tags": [
+      "medical"
+    ],
+    "tipTr": "ABD'de formda önce ay yazılır: 5/3/1990, üç Mayıs demektir."
+  },
+  {
+    "english": "urgent care",
+    "turkish": "randevusuz, acil olmayan durumlara bakan klinik",
+    "example": "Go to urgent care if the clinic is closed.",
+    "exampleTr": "Poliklinik kapalıysa randevusuz kliniğe git.",
+    "level": "MEDICAL",
+    "tags": [
+      "medical"
+    ],
+    "tipTr": "\"emergency room\" değildir: Hayati tehlike olmayan ama bekleyemeyecek sorunlar içindir."
+  },
+  {
+    "english": "walk-in",
+    "turkish": "randevusuz (hasta, klinik)",
+    "example": "Do you take walk-in patients?",
+    "exampleTr": "Randevusuz hasta alıyor musunuz?",
+    "level": "MEDICAL",
+    "tags": [
+      "medical"
+    ]
+  },
+  {
+    "english": "reschedule",
+    "turkish": "başka bir zamana almak",
+    "example": "I need to reschedule my appointment for Friday.",
+    "exampleTr": "Randevumu cumaya almam gerekiyor.",
+    "level": "MEDICAL",
+    "tags": [
+      "medical"
+    ]
+  },
+  {
+    "english": "on hold",
+    "turkish": "(telefonda) hatta bekler durumda",
+    "example": "I was on hold for twenty minutes.",
+    "exampleTr": "Hatta yirmi dakika bekledim.",
+    "level": "MEDICAL",
+    "tags": [
+      "medical"
+    ],
+    "tipTr": "\"Can I put you on hold?\" sorusu \"Sizi biraz bekletebilir miyim?\" demektir."
+  },
+  {
+    "english": "fill out",
+    "turkish": "(form) doldurmak",
+    "example": "Please fill out this form while you wait.",
+    "exampleTr": "Beklerken lütfen bu formu doldurun.",
+    "level": "MEDICAL",
+    "tags": [
+      "medical"
+    ]
+  },
+  {
+    "english": "photo ID",
+    "turkish": "fotoğraflı kimlik",
+    "example": "Is my passport okay as photo ID?",
+    "exampleTr": "Fotoğraflı kimlik olarak pasaportum olur mu?",
+    "level": "MEDICAL",
+    "tags": [
+      "medical"
+    ]
+  },
+  {
+    "english": "health insurance",
+    "turkish": "sağlık sigortası",
+    "example": "I have health insurance from my job.",
+    "exampleTr": "İşimden sağlık sigortam var.",
+    "level": "MEDICAL",
+    "tags": [
+      "medical"
+    ]
+  },
+  {
+    "english": "insurance card",
+    "turkish": "sigorta kartı",
+    "example": "I forgot my insurance card at home.",
+    "exampleTr": "Sigorta kartımı evde unuttum.",
+    "level": "MEDICAL",
+    "tags": [
+      "medical"
+    ]
+  },
+  {
+    "english": "policy number",
+    "turkish": "poliçe numarası",
+    "example": "The policy number is on the back.",
+    "exampleTr": "Poliçe numarası arkasında yazıyor.",
+    "level": "MEDICAL",
+    "tags": [
+      "medical"
+    ]
+  },
+  {
+    "english": "cover",
+    "turkish": "(sigorta) karşılamak",
+    "example": "Does my insurance cover this visit?",
+    "exampleTr": "Sigortam bu muayeneyi karşılıyor mu?",
+    "level": "MEDICAL",
+    "tags": [
+      "medical"
+    ]
+  },
+  {
+    "english": "copay",
+    "turkish": "(sigortalının) katkı payı",
+    "example": "My copay is twenty dollars.",
+    "exampleTr": "Katkı payım yirmi dolar.",
+    "level": "MEDICAL",
+    "tags": [
+      "medical"
+    ],
+    "tipTr": "ABD'ye özgüdür: Sigortan olsa da çoğu muayenede belli bir tutarı sen ödersin."
+  },
+  {
+    "english": "bill",
+    "turkish": "fatura",
+    "example": "They will send the bill to my address.",
+    "exampleTr": "Faturayı adresime gönderecekler.",
+    "level": "MEDICAL",
+    "tags": [
+      "medical"
+    ],
+    "tipTr": "ABD'de fatura çoğu zaman muayeneden haftalar sonra gelir. Anlamadığın kalemi sormak hakkındır."
+  },
+  {
+    "english": "medical history",
+    "turkish": "sağlık geçmişi",
+    "example": "The nurse asked about my medical history.",
+    "exampleTr": "Hemşire sağlık geçmişimi sordu.",
+    "level": "MEDICAL",
+    "tags": [
+      "medical"
+    ]
+  },
+  {
+    "english": "emergency contact",
+    "turkish": "acil durumda aranacak kişi",
+    "example": "My brother is my emergency contact.",
+    "exampleTr": "Acil durumda aranacak kişi kardeşim.",
+    "level": "MEDICAL",
+    "tags": [
+      "medical"
+    ]
+  },
+  {
+    "english": "interpreter",
+    "turkish": "(sözlü) çevirmen",
+    "example": "Could I have a Turkish interpreter, please?",
+    "exampleTr": "Bir Türkçe çevirmen rica edebilir miyim?",
+    "level": "MEDICAL",
+    "tags": [
+      "medical"
+    ],
+    "tipTr": "Yazılı çeviri yapana \"translator\" denir. Hastanede ücretsiz çevirmen olup olmadığını sor."
+  },
+  {
+    "english": "waiting room",
+    "turkish": "bekleme odası",
+    "example": "Please take a seat in the waiting room.",
+    "exampleTr": "Lütfen bekleme odasında oturun.",
+    "level": "MEDICAL",
+    "tags": [
+      "medical"
+    ]
+  },
+  {
+    "english": "condition",
+    "turkish": "rahatsızlık, sağlık sorunu",
+    "example": "Do you have any medical conditions?",
+    "exampleTr": "Bilinen bir rahatsızlığınız var mı?",
+    "level": "MEDICAL",
+    "tags": [
+      "medical"
+    ],
+    "tipTr": "Doktorun \"Any conditions?\" sorusu süregelen hastalıkları sorar: astım, şeker, tansiyon gibi."
+  },
+  {
+    "english": "penicillin",
+    "turkish": "penisilin",
+    "example": "I'm allergic to penicillin.",
+    "exampleTr": "Penisiline alerjim var.",
+    "level": "MEDICAL",
+    "tags": [
+      "medical"
+    ]
+  },
+  {
+    "english": "high blood pressure",
+    "turkish": "yüksek tansiyon",
+    "example": "My father has high blood pressure.",
+    "exampleTr": "Babamın yüksek tansiyonu var.",
+    "level": "MEDICAL",
+    "tags": [
+      "medical"
+    ],
+    "tipTr": "\"high tension\" denmez; \"tension\" gerginliktir."
+  },
+  {
+    "english": "family history",
+    "turkish": "aile (hastalık) geçmişi",
+    "example": "There's a family history of heart disease.",
+    "exampleTr": "Ailede kalp hastalığı öyküsü var.",
+    "level": "MEDICAL",
+    "tags": [
+      "medical"
+    ]
+  },
+  {
+    "english": "run in the family",
+    "turkish": "(hastalık, özellik) ailede olmak",
+    "example": "Migraines run in the family.",
+    "exampleTr": "Migren bizim ailede var.",
+    "level": "MEDICAL",
+    "tags": [
+      "medical"
+    ],
+    "tipTr": "Özneye göre çekilir: \"It runs in my family.\""
+  },
+  {
+    "english": "blood pressure",
+    "turkish": "tansiyon",
+    "example": "The nurse checked my blood pressure twice.",
+    "exampleTr": "Hemşire tansiyonuma iki kez baktı.",
+    "level": "MEDICAL",
+    "tags": [
+      "medical"
+    ]
+  },
+  {
+    "english": "sleeve",
+    "turkish": "(giyside) kol",
+    "example": "Can you roll up your sleeve, please?",
+    "exampleTr": "Kolunuzu sıvar mısınız lütfen?",
+    "level": "MEDICAL",
+    "tags": [
+      "medical"
+    ],
+    "tipTr": "Giysinin koludur. Vücuttaki kol \"arm\"."
+  },
+  {
+    "english": "gown",
+    "turkish": "(hastanede) önlük",
+    "example": "Do I need to wear the gown?",
+    "exampleTr": "Önlüğü giymem gerekiyor mu?",
+    "level": "MEDICAL",
+    "tags": [
+      "medical"
+    ]
+  },
+  {
+    "english": "lie down",
+    "turkish": "uzanmak",
+    "example": "Please lie down on your back.",
+    "exampleTr": "Lütfen sırtüstü uzanın.",
+    "level": "MEDICAL",
+    "tags": [
+      "medical"
+    ]
+  },
+  {
+    "english": "deep breath",
+    "turkish": "derin nefes",
+    "example": "Take a deep breath through your mouth.",
+    "exampleTr": "Ağzınızdan derin bir nefes alın.",
+    "level": "MEDICAL",
+    "tags": [
+      "medical"
+    ]
+  },
+  {
+    "english": "hold your breath",
+    "turkish": "nefesini tutmak",
+    "example": "Hold your breath for three seconds.",
+    "exampleTr": "Nefesinizi üç saniye tutun.",
+    "level": "MEDICAL",
+    "tags": [
+      "medical"
+    ]
+  },
+  {
+    "english": "breathe out",
+    "turkish": "nefes vermek",
+    "example": "Now breathe out slowly.",
+    "exampleTr": "Şimdi yavaşça nefes verin.",
+    "level": "MEDICAL",
+    "tags": [
+      "medical"
+    ],
+    "tipTr": "Karşıtı \"breathe in\". Doktor çoğu zaman yalnız \"In… and out\" der."
+  },
+  {
+    "english": "press",
+    "turkish": "bastırmak",
+    "example": "Tell me if it hurts when I press.",
+    "exampleTr": "Bastırınca acırsa söyleyin.",
+    "level": "MEDICAL",
+    "tags": [
+      "medical"
+    ]
+  },
+  {
+    "english": "tender",
+    "turkish": "dokununca ağrıyan, hassas",
+    "example": "It's tender right under my ribs.",
+    "exampleTr": "Tam kaburgalarımın altı dokununca ağrıyor.",
+    "level": "MEDICAL",
+    "tags": [
+      "medical"
+    ],
+    "tipTr": "Doktor \"Is it tender?\" diyorsa bastırınca acıyıp acımadığını soruyor."
+  },
+  {
+    "english": "pharmacist",
+    "turkish": "eczacı",
+    "example": "Ask the pharmacist before you mix medicines.",
+    "exampleTr": "İlaçları birlikte kullanmadan önce eczacıya sor.",
+    "level": "MEDICAL",
+    "tags": [
+      "medical"
+    ]
+  },
+  {
+    "english": "over-the-counter",
+    "turkish": "reçetesiz satılan",
+    "example": "Is this over-the-counter, or do I need a prescription?",
+    "exampleTr": "Bu reçetesiz mi, yoksa reçete mi gerekiyor?",
+    "level": "MEDICAL",
+    "tags": [
+      "medical"
+    ],
+    "tipTr": "Türkiye'de reçetesiz alabildiğin bir ilaç başka ülkede reçeteli olabilir; sormadan emin olma."
+  },
+  {
+    "english": "pain reliever",
+    "turkish": "ağrı kesici",
+    "example": "I'm looking for a mild pain reliever.",
+    "exampleTr": "Hafif bir ağrı kesici arıyorum.",
+    "level": "MEDICAL",
+    "tags": [
+      "medical"
+    ],
+    "tipTr": "\"painkiller\" da doğrudur; kutuların üstünde \"pain reliever\" yazar."
+  },
+  {
+    "english": "tablet",
+    "turkish": "tablet, hap (ilaç)",
+    "example": "These tablets are easy to swallow.",
+    "exampleTr": "Bu tabletleri yutmak kolay.",
+    "level": "MEDICAL",
+    "tags": [
+      "medical"
+    ]
+  },
+  {
+    "english": "syrup",
+    "turkish": "şurup",
+    "example": "Do you have a cough syrup for children?",
+    "exampleTr": "Çocuklar için öksürük şurubunuz var mı?",
+    "level": "MEDICAL",
+    "tags": [
+      "medical"
+    ]
+  },
+  {
+    "english": "cough drop",
+    "turkish": "boğaz pastili",
+    "example": "A cough drop helps when my throat is dry.",
+    "exampleTr": "Boğazım kuruyunca pastil iyi geliyor.",
+    "level": "MEDICAL",
+    "tags": [
+      "medical"
+    ]
+  },
+  {
+    "english": "ointment",
+    "turkish": "merhem",
+    "example": "Put the ointment on clean, dry skin.",
+    "exampleTr": "Merhemi temiz ve kuru cilde sürün.",
+    "level": "MEDICAL",
+    "tags": [
+      "medical"
+    ]
+  },
+  {
+    "english": "eye drops",
+    "turkish": "göz damlası",
+    "example": "I need eye drops for my dry eyes.",
+    "exampleTr": "Göz kuruluğum için göz damlasına ihtiyacım var.",
+    "level": "MEDICAL",
+    "tags": [
+      "medical"
+    ]
+  },
+  {
+    "english": "antibiotic",
+    "turkish": "antibiyotik",
+    "example": "Antibiotics don't work on a cold.",
+    "exampleTr": "Antibiyotikler soğuk algınlığına etki etmez.",
+    "level": "MEDICAL",
+    "tags": [
+      "medical"
+    ],
+    "tipTr": "Virüslere değil, bakterilere karşı kullanılır. Hap ya da şurup hâlinde olanı ABD'de reçeteyle verilir."
+  },
+  {
+    "english": "refill",
+    "turkish": "reçeteyi yenileme, ilacın yeniden verilmesi",
+    "example": "How many refills do I have left?",
+    "exampleTr": "Bu reçeteyle kaç kez daha ilaç alabilirim?",
+    "level": "MEDICAL",
+    "tags": [
+      "medical"
+    ],
+    "tipTr": "Reçetede \"refills: 2\" yazıyorsa yeni reçete olmadan iki kez daha alabilirsin."
+  },
+  {
+    "english": "brand name",
+    "turkish": "markalı (ilaç); marka adı",
+    "example": "The brand name costs twice as much.",
+    "exampleTr": "Markalı olanı iki kat pahalı.",
+    "level": "MEDICAL",
+    "tags": [
+      "medical"
+    ]
+  },
+  {
+    "english": "as needed",
+    "turkish": "gerektikçe",
+    "example": "The label says to use it as needed.",
+    "exampleTr": "Etikette gerektikçe kullanılması yazıyor.",
+    "level": "MEDICAL",
+    "tags": [
+      "medical"
+    ],
+    "tipTr": "\"Ne kadar istersen\" demek değildir; etiketteki üst sınır yine geçerlidir."
+  },
+  {
+    "english": "empty stomach",
+    "turkish": "aç karın, boş mide",
+    "example": "Can I take it on an empty stomach?",
+    "exampleTr": "Aç karnına alabilir miyim?",
+    "level": "MEDICAL",
+    "tags": [
+      "medical"
+    ],
+    "tipTr": "\"on an empty stomach\" kalıbıyla kullanılır. Karşıtı \"with food\"."
+  },
+  {
+    "english": "drowsy",
+    "turkish": "uykulu, sersem (ilaç yüzünden)",
+    "example": "This one can make you drowsy, so don't drive.",
+    "exampleTr": "Bu ilaç uyku yapabilir, araba kullanmayın.",
+    "level": "MEDICAL",
+    "tags": [
+      "medical"
+    ]
+  },
+  {
+    "english": "interact",
+    "turkish": "(ilaçlar) etkileşmek",
+    "example": "Does this interact with my other medication?",
+    "exampleTr": "Bu, kullandığım öbür ilaçla etkileşir mi?",
+    "level": "MEDICAL",
+    "tags": [
+      "medical"
+    ]
+  },
+  {
+    "english": "expiration date",
+    "turkish": "son kullanma tarihi",
+    "example": "Check the expiration date on the box.",
+    "exampleTr": "Kutudaki son kullanma tarihine bak.",
+    "level": "MEDICAL",
+    "tags": [
+      "medical"
+    ]
+  },
+  {
+    "english": "dispatcher",
+    "turkish": "acil çağrı görevlisi",
+    "example": "The dispatcher told me what to do.",
+    "exampleTr": "Acil çağrı görevlisi bana ne yapacağımı söyledi.",
+    "level": "MEDICAL",
+    "tags": [
+      "medical"
+    ]
+  },
+  {
+    "english": "collapse",
+    "turkish": "yere yığılmak",
+    "example": "He collapsed right in front of me.",
+    "exampleTr": "Tam önümde yere yığıldı.",
+    "level": "MEDICAL",
+    "tags": [
+      "medical"
+    ]
+  },
+  {
+    "english": "chest pain",
+    "turkish": "göğüs ağrısı",
+    "example": "My father has chest pain and he's sweating.",
+    "exampleTr": "Babamın göğsü ağrıyor ve terliyor.",
+    "level": "MEDICAL",
+    "tags": [
+      "medical"
+    ],
+    "tipTr": "Göğüs ağrısı acil belirti sayılır; telefonda ilk cümlede söyle."
+  },
+  {
+    "english": "heart attack",
+    "turkish": "kalp krizi",
+    "example": "I think he's having a heart attack.",
+    "exampleTr": "Sanırım kalp krizi geçiriyor.",
+    "level": "MEDICAL",
+    "tags": [
+      "medical"
+    ],
+    "tipTr": "O anda oluyorsa \"is having\", geçmişte olduysa \"had a heart attack\"."
+  },
+  {
+    "english": "seizure",
+    "turkish": "(epilepsi gibi) nöbet",
+    "example": "She's having a seizure. What should I do?",
+    "exampleTr": "Nöbet geçiriyor. Ne yapmalıyım?",
+    "level": "MEDICAL",
+    "tags": [
+      "medical"
+    ]
+  },
+  {
+    "english": "choke",
+    "turkish": "(boğazına bir şey kaçıp) boğulmak, tıkanmak",
+    "example": "He's choking on a piece of meat.",
+    "exampleTr": "Boğazına bir et parçası kaçtı, boğuluyor.",
+    "level": "MEDICAL",
+    "tags": [
+      "medical"
+    ],
+    "tipTr": "Suda boğulmak ayrıdır: \"drown\"."
+  },
+  {
+    "english": "allergic reaction",
+    "turkish": "alerjik reaksiyon",
+    "example": "It's a bad allergic reaction. Her face is swollen.",
+    "exampleTr": "Ağır bir alerjik reaksiyon. Yüzü şişti.",
+    "level": "MEDICAL",
+    "tags": [
+      "medical"
+    ]
+  },
+  {
+    "english": "stay on the line",
+    "turkish": "telefonu kapatmamak",
+    "example": "Please stay on the line until help arrives.",
+    "exampleTr": "Yardım gelene kadar lütfen telefonu kapatmayın.",
+    "level": "MEDICAL",
+    "tags": [
+      "medical"
+    ]
+  },
+  {
+    "english": "emergency room",
+    "turkish": "acil servis",
+    "example": "We spent the whole night in the emergency room.",
+    "exampleTr": "Bütün geceyi acil serviste geçirdik.",
+    "level": "MEDICAL",
+    "tags": [
+      "medical"
+    ],
+    "tipTr": "Kısaca \"ER\" denir: \"They took him to the ER.\""
+  },
+  {
+    "english": "cut",
+    "turkish": "kesik",
+    "example": "The cut on my hand isn't deep.",
+    "exampleTr": "Elimdeki kesik derin değil.",
+    "level": "MEDICAL",
+    "tags": [
+      "medical"
+    ]
+  },
+  {
+    "english": "bleeding",
+    "turkish": "kanama",
+    "example": "Press here to stop the bleeding.",
+    "exampleTr": "Kanamayı durdurmak için buraya bastır.",
+    "level": "MEDICAL",
+    "tags": [
+      "medical"
+    ]
+  },
+  {
+    "english": "stitch",
+    "turkish": "dikiş (yarada)",
+    "example": "The cut was deep, so I got six stitches.",
+    "exampleTr": "Kesik derindi, altı dikiş atıldı.",
+    "level": "MEDICAL",
+    "tags": [
+      "medical"
+    ],
+    "tipTr": "Çoğu zaman çoğuldur: \"get stitches\" (dikiş atılmak)."
+  },
+  {
+    "english": "bandage",
+    "turkish": "sargı, sargı bezi",
+    "example": "Change the bandage every morning.",
+    "exampleTr": "Sargıyı her sabah değiştirin.",
+    "level": "MEDICAL",
+    "tags": [
+      "medical"
+    ]
+  },
+  {
+    "english": "X-ray",
+    "turkish": "röntgen",
+    "example": "They took an X-ray of my wrist.",
+    "exampleTr": "El bileğimin röntgenini çektiler.",
+    "level": "MEDICAL",
+    "tags": [
+      "medical"
+    ],
+    "tipTr": "\"take an X-ray\" çekmek, \"get an X-ray\" çektirmek."
+  },
+  {
+    "english": "cast",
+    "turkish": "alçı",
+    "example": "I'll have the cast on for six weeks.",
+    "exampleTr": "Alçı altı hafta kalacak.",
+    "level": "MEDICAL",
+    "tags": [
+      "medical"
+    ],
+    "tipTr": "Alçılı kol için \"My arm is in a cast\" denir."
+  },
+  {
+    "english": "crutches",
+    "turkish": "koltuk değneği",
+    "example": "I walked on crutches for a month.",
+    "exampleTr": "Bir ay koltuk değneğiyle yürüdüm.",
+    "level": "MEDICAL",
+    "tags": [
+      "medical"
+    ],
+    "tipTr": "Çift olduğu için çoğul söylenir, tek değnek \"a crutch\"."
+  },
+  {
+    "english": "blood test",
+    "turkish": "kan tahlili",
+    "example": "Do I have to fast before the blood test?",
+    "exampleTr": "Kan tahlilinden önce aç mı kalmam gerekiyor?",
+    "level": "MEDICAL",
+    "tags": [
+      "medical"
+    ]
+  },
+  {
+    "english": "CT scan",
+    "turkish": "tomografi",
+    "example": "The CT scan took about ten minutes.",
+    "exampleTr": "Tomografi on dakika kadar sürdü.",
+    "level": "MEDICAL",
+    "tags": [
+      "medical"
+    ],
+    "tipTr": "Harf harf okunur: \"si-ti sken\"."
+  },
+  {
+    "english": "MRI",
+    "turkish": "MR, emar",
+    "example": "You have to lie still during an MRI.",
+    "exampleTr": "MR sırasında kıpırdamadan yatman gerekiyor.",
+    "level": "MEDICAL",
+    "tags": [
+      "medical"
+    ],
+    "tipTr": "\"have an MRI\" denir. Harf harf okunduğu için \"an\" alır."
+  },
+  {
+    "english": "ultrasound",
+    "turkish": "ultrason",
+    "example": "The ultrasound didn't hurt at all.",
+    "exampleTr": "Ultrason hiç acıtmadı.",
+    "level": "MEDICAL",
+    "tags": [
+      "medical"
+    ]
+  },
+  {
+    "english": "normal range",
+    "turkish": "normal aralık",
+    "example": "Is my result within the normal range?",
+    "exampleTr": "Sonucum normal aralıkta mı?",
+    "level": "MEDICAL",
+    "tags": [
+      "medical"
+    ],
+    "tipTr": "Aralığın biraz dışında olmak her zaman hastalık demek değildir; ne anlama geldiğini doktora sor."
+  },
+  {
+    "english": "inflammation",
+    "turkish": "iltihaplanma (şişlik, kızarıklık)",
+    "example": "There's some inflammation in your knee.",
+    "exampleTr": "Dizinizde biraz iltihaplanma var.",
+    "level": "MEDICAL",
+    "tags": [
+      "medical"
+    ],
+    "tipTr": "\"infection\" mikropla olur; \"inflammation\" vücudun tepkisidir ve mikropsuz da olabilir. Türkçede ikisine de \"iltihap\" dendiği için karışır."
+  },
+  {
+    "english": "immune system",
+    "turkish": "bağışıklık sistemi",
+    "example": "Stress can affect your immune system.",
+    "exampleTr": "Stres bağışıklık sistemini etkileyebilir.",
+    "level": "MEDICAL",
+    "tags": [
+      "medical"
+    ]
+  },
+  {
+    "english": "referral",
+    "turkish": "sevk",
+    "example": "You'll need a referral to see a specialist.",
+    "exampleTr": "Uzmana görünmek için sevk gerekiyor.",
+    "level": "MEDICAL",
+    "tags": [
+      "medical"
+    ]
+  },
+  {
+    "english": "follow-up",
+    "turkish": "kontrol (muayenesi)",
+    "example": "My follow-up is in three weeks.",
+    "exampleTr": "Kontrolüm üç hafta sonra.",
+    "level": "MEDICAL",
+    "tags": [
+      "medical"
+    ]
+  },
+  {
+    "english": "second opinion",
+    "turkish": "ikinci bir doktorun görüşü",
+    "example": "Before surgery, I'd like a second opinion.",
+    "exampleTr": "Ameliyattan önce ikinci bir doktorun görüşünü almak isterim.",
+    "level": "MEDICAL",
+    "tags": [
+      "medical"
+    ],
+    "tipTr": "Bunu istemek kabalık sayılmaz, olağan bir haktır."
+  },
+  {
+    "english": "manage",
+    "turkish": "(hastalığı) idare etmek, kontrol altında tutmak",
+    "example": "I manage my asthma well most of the year.",
+    "exampleTr": "Yılın çoğunda astımımı iyi idare ediyorum.",
+    "level": "MEDICAL",
+    "tags": [
+      "medical"
+    ]
+  },
+  {
+    "english": "flare-up",
+    "turkish": "(kronik hastalıkta) alevlenme, atak",
+    "example": "I had a flare-up last week and couldn't work.",
+    "exampleTr": "Geçen hafta hastalığım alevlendi ve çalışamadım.",
+    "level": "MEDICAL",
+    "tags": [
+      "medical"
+    ]
+  },
+  {
+    "english": "fatigue",
+    "turkish": "(hastalıktan gelen) bitkinlik",
+    "example": "The fatigue is worse than the pain.",
+    "exampleTr": "Bitkinlik, ağrıdan beter.",
+    "level": "MEDICAL",
+    "tags": [
+      "medical"
+    ],
+    "tipTr": "\"I'm tired\" günlük yorgunluktur; \"fatigue\" uyumakla geçmeyen bitkinliktir."
+  },
+  {
+    "english": "blood sugar",
+    "turkish": "kan şekeri",
+    "example": "I check my blood sugar every morning.",
+    "exampleTr": "Her sabah kan şekerime bakıyorum.",
+    "level": "MEDICAL",
+    "tags": [
+      "medical"
+    ]
+  },
+  {
+    "english": "cholesterol",
+    "turkish": "kolesterol",
+    "example": "My cholesterol is a little high.",
+    "exampleTr": "Kolesterolüm biraz yüksek.",
+    "level": "MEDICAL",
+    "tags": [
+      "medical"
+    ]
+  },
+  {
+    "english": "sedentary",
+    "turkish": "hareketsiz (yaşam, iş)",
+    "example": "I have a sedentary job. I sit all day.",
+    "exampleTr": "Hareketsiz bir işim var. Bütün gün oturuyorum.",
+    "level": "MEDICAL",
+    "tags": [
+      "medical"
+    ]
+  },
+  {
+    "english": "exhausted",
+    "turkish": "bitkin, tükenmiş",
+    "example": "I sleep nine hours and still wake up exhausted.",
+    "exampleTr": "Dokuz saat uyuyorum, yine de bitkin uyanıyorum.",
+    "level": "MEDICAL",
+    "tags": [
+      "medical"
+    ]
+  },
+  {
+    "english": "overwhelmed",
+    "turkish": "bunalmış, altından kalkamayan",
+    "example": "I feel overwhelmed by really small things.",
+    "exampleTr": "Çok küçük şeyler bile beni bunaltıyor.",
+    "level": "MEDICAL",
+    "tags": [
+      "medical"
+    ]
+  },
+  {
+    "english": "on edge",
+    "turkish": "diken üstünde, sürekli gergin",
+    "example": "I've been on edge since the accident.",
+    "exampleTr": "Kazadan beri diken üstündeyim.",
+    "level": "MEDICAL",
+    "tags": [
+      "medical"
+    ]
+  },
+  {
+    "english": "irritable",
+    "turkish": "çabuk sinirlenen",
+    "example": "I'm irritable with my kids, and I hate it.",
+    "exampleTr": "Çocuklarıma çabuk sinirleniyorum ve bundan nefret ediyorum.",
+    "level": "MEDICAL",
+    "tags": [
+      "medical"
+    ]
+  },
+  {
+    "english": "panic attack",
+    "turkish": "panik atak",
+    "example": "I had a panic attack on the train.",
+    "exampleTr": "Trende panik atak geçirdim.",
+    "level": "MEDICAL",
+    "tags": [
+      "medical"
+    ]
+  },
+  {
+    "english": "burnout",
+    "turkish": "tükenmişlik",
+    "example": "It isn't laziness. It's burnout.",
+    "exampleTr": "Bu tembellik değil, tükenmişlik.",
+    "level": "MEDICAL",
+    "tags": [
+      "medical"
+    ],
+    "tipTr": "İsimdir. Fiil ayrı yazılır: \"I'm burned out\", \"I burned out last year.\""
+  },
+  {
+    "english": "reach out",
+    "turkish": "(yardım için) ulaşmak, yazmak ya da aramak",
+    "example": "I'm glad you reached out to me.",
+    "exampleTr": "Bana ulaştığına sevindim.",
+    "level": "MEDICAL",
+    "tags": [
+      "medical"
+    ],
+    "tipTr": "\"to\" alır: \"reach out to someone\". Hem yardım istemek hem yardım önermek için kullanılır."
+  },
+  {
+    "english": "open up",
+    "turkish": "içini açmak",
+    "example": "It took me weeks to open up in therapy.",
+    "exampleTr": "Terapide içimi açmam haftalar sürdü.",
+    "level": "MEDICAL",
+    "tags": [
+      "medical"
+    ]
+  },
+  {
+    "english": "confidential",
+    "turkish": "gizli (kimseyle paylaşılmayan)",
+    "example": "Everything you say here is confidential.",
+    "exampleTr": "Burada söylediğiniz her şey gizli kalır.",
+    "level": "MEDICAL",
+    "tags": [
+      "medical"
+    ],
+    "tipTr": "Güvenlik tehlikesi varsa istisnalar olabilir; danışmana baştan sorabilirsin."
+  },
+  {
+    "english": "psychiatrist",
+    "turkish": "psikiyatrist",
+    "example": "Only the psychiatrist can prescribe medication here.",
+    "exampleTr": "Burada ilacı yalnızca psikiyatrist yazabiliyor.",
+    "level": "MEDICAL",
+    "tags": [
+      "medical"
+    ],
+    "tipTr": "\"therapist\" ve \"counselor\" konuşarak destek verir; \"psychiatrist\" tıp doktorudur."
+  },
+  {
+    "english": "support group",
+    "turkish": "destek grubu",
+    "example": "The support group meets every Tuesday evening.",
+    "exampleTr": "Destek grubu her salı akşamı toplanıyor.",
+    "level": "MEDICAL",
+    "tags": [
+      "medical"
+    ]
+  },
+  {
+    "english": "crisis line",
+    "turkish": "(ruhsal) kriz hattı",
+    "example": "The crisis line is open all night.",
+    "exampleTr": "Kriz hattı bütün gece açık.",
+    "level": "MEDICAL",
+    "tags": [
+      "medical"
+    ],
+    "tipTr": "Biri hemen tehlikedeyse kriz hattı değil, bulunduğun ülkenin acil numarası aranır."
+  },
+  {
+    "english": "stigma",
+    "turkish": "damgalanma, toplumsal önyargı",
+    "example": "There's still a stigma around therapy in my town.",
+    "exampleTr": "Benim kasabamda terapiye hâlâ önyargıyla bakılıyor.",
+    "level": "MEDICAL",
+    "tags": [
+      "medical"
+    ]
+  },
+  {
+    "english": "self-care",
+    "turkish": "kendine iyi bakma",
+    "example": "Self-care can be as simple as going to bed early.",
+    "exampleTr": "Kendine bakmak erken yatmak kadar basit olabilir.",
+    "level": "MEDICAL",
+    "tags": [
+      "medical"
+    ]
+  },
+  {
+    "english": "bedside manner",
+    "turkish": "hekimin hastaya yaklaşımı",
+    "example": "She's brilliant, and she has a great bedside manner.",
+    "exampleTr": "Çok bilgili, hastaya yaklaşımı da çok iyi.",
+    "level": "MEDICAL",
+    "tags": [
+      "medical"
+    ]
+  },
+  {
+    "english": "plain language",
+    "turkish": "sade dil",
+    "example": "Explain the scan in plain language, not medical terms.",
+    "exampleTr": "Görüntülemeyi tıbbi terimlerle değil, sade bir dille anlat.",
+    "level": "MEDICAL",
+    "tags": [
+      "medical"
+    ]
+  },
+  {
+    "english": "jargon",
+    "turkish": "meslek dili, dışarıdan anlaşılmayan terimler",
+    "example": "\"Benign\" is jargon. Say \"not cancer.\"",
+    "exampleTr": "\"Benign\" meslek dilidir. \"Kanser değil\" de.",
+    "level": "MEDICAL",
+    "tags": [
+      "medical"
+    ]
+  },
+  {
+    "english": "open-ended question",
+    "turkish": "açık uçlu soru",
+    "example": "Start with an open-ended question, then ask for details.",
+    "exampleTr": "Açık uçlu bir soruyla başla, sonra ayrıntı sor.",
+    "level": "MEDICAL",
+    "tags": [
+      "medical"
+    ],
+    "tipTr": "\"Does it hurt?\" kapalıdır, evet ya da hayır alır. \"Tell me about the pain\" açık uçludur."
+  },
+  {
+    "english": "misconception",
+    "turkish": "yaygın yanlış inanış",
+    "example": "It's a common misconception that antibiotics cure the flu.",
+    "exampleTr": "Antibiyotiğin gribi geçirdiği yaygın bir yanlış inanıştır.",
+    "level": "MEDICAL",
+    "tags": [
+      "medical"
+    ]
+  },
+  {
+    "english": "informed consent",
+    "turkish": "aydınlatılmış onam",
+    "example": "We can't start without your informed consent.",
+    "exampleTr": "Aydınlatılmış onamınız olmadan başlayamayız.",
+    "level": "MEDICAL",
+    "tags": [
+      "medical"
+    ],
+    "tipTr": "Yalnız imza değildir: Hastanın işlemi, risklerini ve seçeneklerini anlamış olması gerekir."
+  },
+  {
+    "english": "hesitant",
+    "turkish": "kararsız, çekinen",
+    "example": "She's hesitant about surgery, and that's understandable.",
+    "exampleTr": "Ameliyat konusunda çekiniyor ve bu anlaşılır bir şey.",
+    "level": "MEDICAL",
+    "tags": [
+      "medical"
+    ]
+  },
+  {
+    "english": "adherence",
+    "turkish": "tedaviye uyum",
+    "example": "Adherence is low when the plan is too complicated.",
+    "exampleTr": "Plan fazla karışık olunca tedaviye uyum düşüyor.",
+    "level": "MEDICAL",
+    "tags": [
+      "medical"
+    ],
+    "tipTr": "Meslektaşla konuşurken kullanılır. Hastaya \"Is it hard to remember your medicine?\" diye sormak daha iyidir."
+  },
+  {
+    "english": "present with",
+    "turkish": "(hasta) … şikâyetiyle başvurmak",
+    "example": "She presented with fever and a stiff neck.",
+    "exampleTr": "Ateş ve ense sertliğiyle başvurdu.",
+    "level": "MEDICAL",
+    "tags": [
+      "medical"
+    ]
+  },
+  {
+    "english": "chief complaint",
+    "turkish": "ana şikâyet, başvuru nedeni",
+    "example": "His chief complaint is chest pain.",
+    "exampleTr": "Ana şikâyeti göğüs ağrısı.",
+    "level": "MEDICAL",
+    "tags": [
+      "medical"
+    ]
+  },
+  {
+    "english": "onset",
+    "turkish": "(belirtinin) başlangıcı",
+    "example": "The onset was sudden, around midnight.",
+    "exampleTr": "Ani başladı, gece yarısı civarında.",
+    "level": "MEDICAL",
+    "tags": [
+      "medical"
+    ]
+  },
+  {
+    "english": "radiate",
+    "turkish": "(ağrı) yayılmak",
+    "example": "The pain radiates to his left arm.",
+    "exampleTr": "Ağrı sol koluna yayılıyor.",
+    "level": "MEDICAL",
+    "tags": [
+      "medical"
+    ]
+  },
+  {
+    "english": "shortness of breath",
+    "turkish": "nefes darlığı",
+    "example": "She has shortness of breath when she lies flat.",
+    "exampleTr": "Düz yatınca nefes darlığı oluyor.",
+    "level": "MEDICAL",
+    "tags": [
+      "medical"
+    ]
+  },
+  {
+    "english": "deny",
+    "turkish": "(hasta) … olmadığını söylemek",
+    "example": "He denies any fever or weight loss.",
+    "exampleTr": "Ateşi ya da kilo kaybı olmadığını söylüyor.",
+    "level": "MEDICAL",
+    "tags": [
+      "medical"
+    ],
+    "tipTr": "Vaka sunumunda suçlayıcı değildir; hastaya sordun ve \"yok\" dedi demektir. Hastanın yanında \"He says he hasn't had a fever\" daha doğrudur."
+  },
+  {
+    "english": "past medical history",
+    "turkish": "özgeçmiş (geçirilmiş hastalıklar)",
+    "example": "Her past medical history includes asthma.",
+    "exampleTr": "Özgeçmişinde astım var.",
+    "level": "MEDICAL",
+    "tags": [
+      "medical"
+    ]
+  },
+  {
+    "english": "vital signs",
+    "turkish": "yaşamsal bulgular",
+    "example": "His vital signs are normal except for a mild fever.",
+    "exampleTr": "Hafif ateş dışında yaşamsal bulguları normal.",
+    "level": "MEDICAL",
+    "tags": [
+      "medical"
+    ],
+    "tipTr": "Ateş, nabız, solunum, tansiyon. Kısaca \"vitals\" denir."
+  },
+  {
+    "english": "physical exam",
+    "turkish": "fizik muayene",
+    "example": "The physical exam showed tenderness on the right.",
+    "exampleTr": "Fizik muayenede sağda hassasiyet saptandı.",
+    "level": "MEDICAL",
+    "tags": [
+      "medical"
+    ]
+  },
+  {
+    "english": "unremarkable",
+    "turkish": "normal, dikkat çeken bir bulgu yok",
+    "example": "The chest X-ray was unremarkable.",
+    "exampleTr": "Akciğer grafisinde dikkat çeken bir bulgu yoktu.",
+    "level": "MEDICAL",
+    "tags": [
+      "medical"
+    ],
+    "tipTr": "İyi haberdir: Bakılan yerde anormal bir şey görülmemiştir."
+  },
+  {
+    "english": "differential diagnosis",
+    "turkish": "ayırıcı tanı",
+    "example": "Appendicitis is first on my differential diagnosis.",
+    "exampleTr": "Ayırıcı tanımda ilk sırada apandisit var.",
+    "level": "MEDICAL",
+    "tags": [
+      "medical"
+    ],
+    "tipTr": "Konuşurken kısaca \"differential\" denir."
+  },
+  {
+    "english": "admit",
+    "turkish": "(hastaneye) yatırmak",
+    "example": "I think we should admit her overnight.",
+    "exampleTr": "Bence onu bu gece yatırmalıyız.",
+    "level": "MEDICAL",
+    "tags": [
+      "medical"
+    ]
+  },
+  {
+    "english": "handoff",
+    "turkish": "(nöbette) hasta devri",
+    "example": "A good handoff takes two minutes, not ten.",
+    "exampleTr": "İyi bir hasta devri on değil, iki dakika sürer.",
+    "level": "MEDICAL",
+    "tags": [
+      "medical"
+    ],
+    "tipTr": "Sık kullanılan bir sıra SBAR'dır: Situation, Background, Assessment, Recommendation."
+  },
+  {
+    "english": "attending",
+    "turkish": "(ABD'de) sorumlu uzman hekim",
+    "example": "Let me check with the attending first.",
+    "exampleTr": "Önce sorumlu uzman hekime sorayım.",
+    "level": "MEDICAL",
+    "tags": [
+      "medical"
+    ],
+    "tipTr": "Uzmanlığını bitirmiş, hastadan son sözle sorumlu hekimdir. İngiltere'de \"consultant\" denir."
+  },
+  {
+    "english": "resident",
+    "turkish": "asistan hekim",
+    "example": "The resident on call answers within minutes.",
+    "exampleTr": "Nöbetçi asistan dakikalar içinde cevap verir.",
+    "level": "MEDICAL",
+    "tags": [
+      "medical"
+    ],
+    "tipTr": "Günlük İngilizcede \"bir yerde oturan kişi\" demektir; hastanede uzmanlık eğitimi alan hekimdir."
+  },
+  {
+    "english": "rounds",
+    "turkish": "(hastanede) vizit",
+    "example": "We start rounds at seven every morning.",
+    "exampleTr": "Her sabah yedide vizite başlıyoruz.",
+    "level": "MEDICAL",
+    "tags": [
+      "medical"
+    ]
+  },
+  {
+    "english": "stable",
+    "turkish": "(hastanın durumu) stabil",
+    "example": "She's stable, and her fever is down.",
+    "exampleTr": "Durumu stabil, ateşi de düştü.",
+    "level": "MEDICAL",
+    "tags": [
+      "medical"
+    ]
+  },
+  {
+    "english": "baseline",
+    "turkish": "(hastanın) her zamanki hâli, başlangıç değeri",
+    "example": "He's a bit confused, but that's his baseline.",
+    "exampleTr": "Biraz bilinci bulanık ama her zamanki hâli bu.",
+    "level": "MEDICAL",
+    "tags": [
+      "medical"
+    ]
+  },
+  {
+    "english": "pending",
+    "turkish": "sonucu beklenen",
+    "example": "Two blood cultures are still pending.",
+    "exampleTr": "İki kan kültürünün sonucu hâlâ bekleniyor.",
+    "level": "MEDICAL",
+    "tags": [
+      "medical"
+    ]
+  },
+  {
+    "english": "consult",
+    "turkish": "konsültasyon",
+    "example": "I asked for a surgery consult an hour ago.",
+    "exampleTr": "Bir saat önce cerrahi konsültasyonu istedim.",
+    "level": "MEDICAL",
+    "tags": [
+      "medical"
+    ],
+    "tipTr": "Hastanede isim olarak çok geçer ve vurgu ilk hecededir: \"a CONsult\"."
+  }
+]

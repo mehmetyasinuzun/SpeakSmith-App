@@ -1,0 +1,411 @@
+{"version": 1, "items": [
+{
+  "unit": "medical-u01", "kind": "dialog",
+  "titleTr": "Saklambaçtan sonra", "titleEn": "After a game with Lily",
+  "speakers": ["Doctor", "Mr. Gray"],
+  "lines": [
+    {"s": 0, "en": "Hello, Mr. Gray. Where does it hurt?", "tr": "Merhaba, Bay Gray. Nereniz ağrıyor?"},
+    {"s": 1, "en": "My neck, my shoulder, my lower back, and one ankle.", "tr": "Boynum, omzum, belim, bir de ayak bileğim."},
+    {"s": 0, "en": "And what hurts most?", "tr": "En çok nereniz ağrıyor?"},
+    {"s": 1, "en": "My knee. Right here.", "tr": "Dizim. Tam burası."},
+    {"s": 0, "en": "Did you fall in the park?", "tr": "Parkta mı düştünüz?"},
+    {"s": 1, "en": "No, at home. I lifted a bed. I played hide and seek with my granddaughter, Lily, and she was under it.", "tr": "Yok, evde oldu. Bir yatak kaldırdım. Torunum Lily ile saklambaç oynadım, o da altındaydı."},
+    {"s": 0, "en": "You lifted a bed?", "tr": "Yatak mı kaldırdınız?"},
+    {"s": 1, "en": "I won the game! Lily was angry, so she went to lunch without me.", "tr": "Oyunu kazandım! Lily kızdı, yemeğe bensiz gitti."}
+  ],
+  "questions": [
+    {"en": "What hurts the most?", "tr": "En çok neresi ağrıyor?",
+     "options": ["His neck.", "His ankle.", "His knee."],
+     "optionsTr": ["Boynu.", "Ayak bileği.", "Dizi."], "answer": 2, "line": 3},
+    {"en": "Why does Mr. Gray hurt?", "tr": "Bay Gray'in neden ağrısı var?",
+     "options": ["He fell in the game.", "He was in a small place.", "He lifted something heavy."],
+     "optionsTr": ["Oyunda düştü.", "Dar bir yerde kaldı.", "Ağır bir şey kaldırdı."], "answer": 2, "line": 5},
+    {"en": "What did Lily do right after the game?", "tr": "Lily oyundan hemen sonra ne yaptı?",
+     "options": ["She went to the park.", "She had lunch.", "She slept."],
+     "optionsTr": ["Parka gitti.", "Yemek yedi.", "Uyudu."], "answer": 1, "line": 7}
+  ]
+},
+{
+  "unit": "medical-u02", "kind": "dialog",
+  "titleTr": "Kırmızı noktalar", "titleEn": "Red spots",
+  "speakers": ["Nurse", "Tony"],
+  "lines": [
+    {"s": 1, "en": "Hi. My six-year-old son has a rash. Red spots, on his neck and arms. His face and legs are fine.", "tr": "Merhaba. Altı yaşındaki oğlumda döküntü var. Boynunda ve kollarında kırmızı noktalar. Yüzünde ve bacaklarında yok."},
+    {"s": 0, "en": "Is it itchy?", "tr": "Kaşınıyor mu?"},
+    {"s": 1, "en": "No, and he has no fever or cough.", "tr": "Hayır, ateşi ya da öksürüğü de yok."},
+    {"s": 0, "en": "Any other symptoms?", "tr": "Başka belirti var mı?"},
+    {"s": 1, "en": "Just a sore throat. The spots are new. He was fine last night. It started this morning, after his art class. He has swimming this afternoon.", "tr": "Yalnız boğazı ağrıyor. Noktalar yeni. Dün gece iyiydi. Bu sabah, resim dersinin ardından başladı. Öğleden sonra da yüzmesi var."},
+    {"s": 0, "en": "Art class? Can you wash one spot with soap?", "tr": "Resim dersi mi? Bir noktayı sabunla yıkar mısınız?"},
+    {"s": 1, "en": "Oh. It's paint.", "tr": "Aa. Boyaymış."},
+    {"s": 0, "en": "Then call us again if his throat gets worse.", "tr": "O zaman boğazı kötüleşirse bizi yine arayın."}
+  ],
+  "questions": [
+    {"en": "What else is wrong with the boy?", "tr": "Çocuğun başka nesi var?",
+     "options": ["He has a sore throat.", "Nothing.", "He has a fever."],
+     "optionsTr": ["Boğazı ağrıyor.", "Hiçbir şeyi yok.", "Ateşi var."], "answer": 0, "line": 4},
+    {"en": "When did the spots start?", "tr": "Noktalar ne zaman çıktı?",
+     "options": ["This afternoon.", "Last night.", "This morning."],
+     "optionsTr": ["Bugün öğleden sonra.", "Dün gece.", "Bu sabah."], "answer": 2, "line": 4},
+    {"en": "Which class did the boy have today before the call?", "tr": "Çocuk bugün telefondan önce hangi derse girdi?",
+     "options": ["Music.", "Art.", "Swimming."],
+     "optionsTr": ["Müzik.", "Resim.", "Yüzme."], "answer": 1, "line": 4}
+  ]
+},
+{
+  "unit": "medical-u03", "kind": "monolog",
+  "titleTr": "Klinikten sesli mesaj", "titleEn": "A message from the clinic",
+  "speakers": ["Receptionist"],
+  "lines": [
+    {"s": 0, "en": "Hello, Mr. Park. This is Anna, the receptionist at Green Street Clinic.", "tr": "Merhaba, Bay Park. Ben Anna, Green Street Kliniği'nin kayıt görevlisiyim."},
+    {"s": 0, "en": "I'm calling about your checkup on Thursday. We need to reschedule it. We're getting a new floor, so the clinic is closed that day. Doctor Lee is fine, don't worry.", "tr": "Perşembe günkü kontrolünüz için arıyorum. Başka bir zamana almamız gerekiyor. Yerler yenileniyor, o yüzden klinik o gün kapalı. Merak etmeyin, Doktor Lee iyi."},
+    {"s": 0, "en": "He's available on Friday at ten thirty or on Monday at two.", "tr": "Cuma on buçukta ya da pazartesi ikide müsait."},
+    {"s": 0, "en": "Please call us back as soon as possible.", "tr": "Lütfen bizi en kısa zamanda arayın."},
+    {"s": 0, "en": "If we put you on hold, please don't hang up. We have free parking and good coffee, but our music is bad. Sorry!", "tr": "Sizi hatta bekletirsek lütfen kapatmayın. Otoparkımız ücretsiz, kahvemiz güzel ama müziğimiz kötü. Kusura bakmayın!"}
+  ],
+  "questions": [
+    {"en": "Why is there a new time?", "tr": "Neden yeni bir zaman veriliyor?",
+     "options": ["The clinic is closed.", "Mr. Park was late.", "The doctor is sick."],
+     "optionsTr": ["Klinik kapalı.", "Bay Park geç kaldı.", "Doktor hasta."], "answer": 0, "line": 1},
+    {"en": "What day was the first appointment?", "tr": "İlk randevu hangi gündü?",
+     "options": ["Thursday.", "Friday.", "Monday."],
+     "optionsTr": ["Perşembe.", "Cuma.", "Pazartesi."], "answer": 0, "line": 1},
+    {"en": "What does Anna say is bad?", "tr": "Anna neyin kötü olduğunu söylüyor?",
+     "options": ["The music.", "The parking.", "The coffee."],
+     "optionsTr": ["Müziğin.", "Otoparkın.", "Kahvenin."], "answer": 0, "line": 4}
+  ]
+},
+{
+  "unit": "medical-u04", "kind": "dialog",
+  "titleTr": "Kayıt formu", "titleEn": "The new patient form",
+  "speakers": ["Receptionist", "Mr. Lund"],
+  "lines": [
+    {"s": 0, "en": "Did you fill out the form, Mr. Lund?", "tr": "Formu doldurdunuz mu, Bay Lund?"},
+    {"s": 1, "en": "Almost. I need an emergency contact. My daughter never answers her phone.", "tr": "Neredeyse. Acil durumda aranacak birini yazmam lazım. Kızım telefonunu hiç açmıyor."},
+    {"s": 0, "en": "Do you have any other family?", "tr": "Başka yakınınız var mı?"},
+    {"s": 1, "en": "A brother in Spain. Can it be my neighbor?", "tr": "Bir kardeşim var, İspanya'da. Komşum olabilir mi?"},
+    {"s": 0, "en": "Of course. What's his last name?", "tr": "Tabii. Soyadı nedir?"},
+    {"s": 1, "en": "Olsen. Peter Olsen. I've known him for twelve years.", "tr": "Olsen. Peter Olsen. Onu on iki yıldır tanıyorum."},
+    {"s": 0, "en": "Twelve years!", "tr": "On iki yıl mı!"},
+    {"s": 1, "en": "I know his dog, too. Her name is Coco. Wait, he's in the waiting room. The bus was late, so he drove me here.", "tr": "Köpeğini de tanırım. Adı Coco. Durun, kendisi bekleme odasında. Otobüs gecikince beni o getirdi."},
+    {"s": 0, "en": "Great. And I need your insurance card.", "tr": "Harika. Bir de sigorta kartınız lazım."},
+    {"s": 1, "en": "Oh. Where did I put it? I really don't know.", "tr": "Ha. Nereye koydum ki? Hiç bilmiyorum."}
+  ],
+  "questions": [
+    {"en": "Who will be the emergency contact?", "tr": "Acil durumda kim aranacak?",
+     "options": ["Mr. Lund's brother.", "Mr. Lund's neighbor.", "Mr. Lund's daughter."],
+     "optionsTr": ["Bay Lund'un kardeşi.", "Bay Lund'un komşusu.", "Bay Lund'un kızı."], "answer": 1, "line": 3},
+    {"en": "How did Mr. Lund get to the clinic?", "tr": "Bay Lund kliniğe nasıl geldi?",
+     "options": ["On foot.", "By bus.", "By car."],
+     "optionsTr": ["Yürüyerek.", "Otobüsle.", "Arabayla."], "answer": 2, "line": 7},
+    {"en": "What doesn't Mr. Lund know?", "tr": "Bay Lund neyi bilmiyor?",
+     "options": ["Where his insurance card is.", "His neighbor's last name.", "The name of the dog."],
+     "optionsTr": ["Sigorta kartının yerini.", "Komşusunun soyadını.", "Köpeğin adını."], "answer": 0, "line": 9}
+  ]
+},
+{
+  "unit": "medical-u05", "kind": "dialog",
+  "titleTr": "Bitmeyen öksürük", "titleEn": "A cough that won't stop",
+  "speakers": ["Doctor", "Mrs. Fields"],
+  "lines": [
+    {"s": 0, "en": "Are you allergic to any medication?", "tr": "Herhangi bir ilaca alerjiniz var mı?"},
+    {"s": 1, "en": "No, not even to penicillin. Just eggs and nuts. And I had asthma as a child, but nothing since then.", "tr": "Hayır, penisiline bile yok. Yalnız yumurtaya ve kuruyemişe. Bir de çocukken astımım vardı ama ondan sonra bir şey olmadı."},
+    {"s": 0, "en": "When is this cough worst?", "tr": "Bu öksürük en çok ne zaman artıyor?"},
+    {"s": 1, "en": "In the morning. I wake up at six and can't stop. At work I'm fine, and in the evening it's just a little cough.", "tr": "Sabahları. Altıda uyanıyorum ve bir türlü kesilmiyor. İşte iyiyim, akşamları da hafif bir öksürük oluyor."},
+    {"s": 0, "en": "Has anything changed at home lately?", "tr": "Son zamanlarda evde değişen bir şey oldu mu?"},
+    {"s": 1, "en": "Well, we painted the kitchen last week. And my daughter moved back last month, with two cats. Can cats trigger asthma?", "tr": "Geçen hafta mutfağı boyadık. Geçen ay da kızım iki kediyle geri taşındı. Kediler astımı tetikler mi?"},
+    {"s": 0, "en": "They can, for some people. Where do they sleep?", "tr": "Bazı kişilerde tetikleyebilir. Nerede uyuyorlar?"},
+    {"s": 1, "en": "On my pillow. But my daughter says it's my cooking.", "tr": "Yastığımda. Ama kızım yemeklerimden olduğunu söylüyor."},
+    {"s": 0, "en": "Let's do some tests before we blame anyone.", "tr": "Kimseyi suçlamadan önce birkaç test yapalım."}
+  ],
+  "questions": [
+    {"en": "When is the cough worst?",
+     "options": ["In the evening.", "At work.", "In the morning."], "answer": 2, "line": 3},
+    {"en": "What is Mrs. Fields allergic to?",
+     "options": ["A medicine.", "Some kinds of food.", "Cats."], "answer": 1, "line": 1},
+    {"en": "What does her daughter blame for the cough?",
+     "options": ["The food.", "The pillow.", "The cats."], "answer": 0, "line": 7}
+  ]
+},
+{
+  "unit": "medical-u06", "kind": "dialog",
+  "titleTr": "Tansiyon ölçümü", "titleEn": "Checking his blood pressure",
+  "speakers": ["Nurse", "Victor"],
+  "lines": [
+    {"s": 0, "en": "Please roll up your sleeve. I'm going to check your blood pressure.", "tr": "Kolunuzu sıvar mısınız? Tansiyonunuzu ölçeceğim."},
+    {"s": 1, "en": "Is everything okay? Why are you making that face?", "tr": "Her şey yolunda mı? Neden yüzünüz değişti?"},
+    {"s": 0, "en": "It's a little high, and your pulse is fast. Did you run up the stairs? The elevator's broken.", "tr": "Biraz yüksek, nabzınız da hızlı. Merdivenleri koşarak mı çıktınız? Asansör bozuk."},
+    {"s": 1, "en": "No, I took my time. But I slept badly last night. My neighbor had a party.", "tr": "Hayır, yavaş yavaş çıktım. Ama dün gece kötü uyudum. Komşumda parti vardı."},
+    {"s": 0, "en": "Ah. Then take a deep breath, and breathe out slowly. Do you want some water? We'll try again in ten minutes.", "tr": "Ha. O zaman derin bir nefes alın ve yavaşça verin. Su ister misiniz? On dakika sonra tekrar bakarız."},
+    {"s": 1, "en": "No water, thanks. Can't we try in five? I have to see Doctor Cruz.", "tr": "Su istemem, sağ olun. Beş dakika sonra baksak olmaz mı? Doktor Cruz'u görmem lazım."},
+    {"s": 0, "en": "Ten is better. And Doctor Cruz's office is on the first floor. Only his lab is up here on the third.", "tr": "On daha iyi. Hem Doktor Cruz'un muayenehanesi birinci katta. Burada, üçüncü katta yalnız laboratuvarı var."},
+    {"s": 1, "en": "Please check my temperature, too. I'm not going back down yet.", "tr": "Ateşimi de ölçün lütfen. Hemen aşağı inmeyeceğim."}
+  ],
+  "questions": [
+    {"en": "On which floor is Doctor Cruz's office?",
+     "options": ["On the first floor.", "On the fifth floor.", "On the third floor."], "answer": 0, "line": 6},
+    {"en": "When will the nurse check Victor again?",
+     "options": ["In twenty minutes.", "In five minutes.", "In ten minutes."], "answer": 2, "line": 4},
+    {"en": "How does Victor explain his fast pulse?",
+     "options": ["He slept badly last night.", "He's worried about his temperature.", "He ran up the stairs."], "answer": 0, "line": 3}
+  ]
+},
+{
+  "unit": "medical-u07", "kind": "dialog",
+  "titleTr": "Eczanede bir reçete", "titleEn": "Picking up a prescription",
+  "speakers": ["Pharmacist", "Mr. Harris"],
+  "lines": [
+    {"s": 1, "en": "Hi, I'm picking up a prescription for Charlie Harris.", "tr": "Merhaba, Charlie Harris adına bir reçete alacaktım."},
+    {"s": 0, "en": "Let me see. Here it is, eye drops. The tablets are for another Charlie. Do you want the brand name or the generic?", "tr": "Bakayım. İşte, göz damlası. Tabletler başka bir Charlie'nin. Markalısını mı, jeneriğini mi istersiniz?"},
+    {"s": 1, "en": "What's the difference?", "tr": "Aralarında ne fark var?"},
+    {"s": 0, "en": "Same ingredient. The generic is nine dollars, the other one is thirty.", "tr": "Aynı etken madde. Jenerik dokuz dolar, öbürü otuz."},
+    {"s": 1, "en": "The brand name, then. He hates surprises. He can't read, but he knows the box.", "tr": "O zaman markalısını. Sürprizden nefret eder. Okuyamıyor ama kutuyu tanıyor."},
+    {"s": 0, "en": "How old is he?", "tr": "Kaç yaşında?"},
+    {"s": 1, "en": "Seven. Or forty-nine, in dog years.", "tr": "Yedi. Köpek yaşıyla kırk dokuz."},
+    {"s": 0, "en": "Oh! Well, he has two refills left. Just follow the label, and call your vet if you're not sure.", "tr": "Aa! Reçetesinde iki yenileme hakkı daha var. Etikete uyun, emin olamazsanız veterinerinizi arayın."}
+  ],
+  "questions": [
+    {"en": "What is the pharmacist giving Mr. Harris?",
+     "options": ["A cream.", "Eye drops.", "Tablets."], "answer": 1, "line": 1},
+    {"en": "How much does Mr. Harris pay?",
+     "options": ["Seven dollars.", "Thirty dollars.", "Nine dollars."], "answer": 1, "line": 3},
+    {"en": "How many refills are left?",
+     "options": ["Two.", "Seven.", "Nine."], "answer": 0, "line": 7}
+  ]
+},
+{
+  "unit": "medical-u08", "kind": "dialog",
+  "titleTr": "Etiketin fotoğrafı", "titleEn": "A photo of the label",
+  "speakers": ["Oscar", "Mom"],
+  "lines": [
+    {"s": 1, "en": "Oscar, did you get my photo? I can't read this label. The letters are tiny.", "tr": "Oscar, fotoğrafım geldi mi? Bu etiketi okuyamıyorum. Harfler minicik."},
+    {"s": 0, "en": "I've got it. It says don't take it on an empty stomach.", "tr": "Geldi. Aç karnına almayın yazıyor."},
+    {"s": 1, "en": "Good, I just had some toast. The soup is for tonight.", "tr": "İyi, az önce kızarmış ekmek yedim. Çorba akşama."},
+    {"s": 0, "en": "It can make you drowsy, and there's a warning to avoid alcohol. Wait. Mom, look at the expiration date.", "tr": "Uyku yapabilir, alkolden kaçının diye de bir uyarı var. Dur. Anne, son kullanma tarihine bak."},
+    {"s": 1, "en": "I told you, I can't read it.", "tr": "Okuyamıyorum dedim ya."},
+    {"s": 0, "en": "It was three years ago. Don't take it. Your doctor's on vacation, so call the pharmacist, and ask what to do.", "tr": "Üç yıl geçmiş. Alma onu. Doktorun tatilde, o yüzden eczacıyı ara, ne yapman gerektiğini sor."},
+    {"s": 1, "en": "I can ask Aunt Helen. But the box is still half full! Your father will be so upset.", "tr": "Helen teyzene sorarım. Ama kutunun yarısı duruyor! Baban çok üzülecek."},
+    {"s": 0, "en": "The pharmacist, Mom. And why? Because he hates throwing things away?", "tr": "Eczacıya anne. Hem babam neden üzülsün? Bir şey atmaktan nefret ettiği için mi?"},
+    {"s": 1, "en": "No. He's sick, too, and he wanted some.", "tr": "Hayır. O da hasta, biraz da o alacaktı."},
+    {"s": 0, "en": "Then ask the pharmacist about both of you.", "tr": "O zaman eczacıya ikinizi de sor."}
+  ],
+  "questions": [
+    {"en": "What did Oscar's mother just eat?",
+     "options": ["Toast.", "Soup.", "Eggs."], "answer": 0, "line": 2},
+    {"en": "Who should Oscar's mother call?",
+     "options": ["The doctor.", "Aunt Helen.", "The pharmacist."], "answer": 2, "line": 5},
+    {"en": "Why will Oscar's father be upset?",
+     "options": ["He doesn't like to waste things.", "He can't read the label, either.", "He's sick and needs it, too."], "answer": 2, "line": 8}
+  ]
+},
+{
+  "unit": "medical-u09", "kind": "dialog",
+  "titleTr": "Duraktaki yaşlı adam", "titleEn": "The man at the bus stop",
+  "speakers": ["Dispatcher", "Amy"],
+  "lines": [
+    {"s": 0, "en": "Emergency services. Where are you?", "tr": "Acil çağrı merkezi. Neredesiniz?"},
+    {"s": 1, "en": "At the bus stop on Hill Street. No, sorry, Pine Street, across from the bank. An old man just collapsed!", "tr": "Hill Caddesi'ndeki durakta. Yok, pardon, Pine Caddesi, bankanın karşısı. Yaşlı bir adam az önce yere yığıldı!"},
+    {"s": 0, "en": "Is he conscious?", "tr": "Bilinci yerinde mi?"},
+    {"s": 1, "en": "He is now. He says he has chest pain, and his right hand feels strange.", "tr": "Şimdi yerinde. Göğsünün ağrıdığını, sağ elinin de tuhaf olduğunu söylüyor."},
+    {"s": 0, "en": "The ambulance is on its way. Stay on the line with me. Does his left arm hurt? Is he breathing normally?", "tr": "Ambulans yolda. Telefonu kapatmayın. Sol kolu ağrıyor mu? Normal nefes alıyor mu?"},
+    {"s": 1, "en": "His arm's fine. He's breathing a little fast. The bus driver is holding his hand.", "tr": "Kolunda bir şey yok. Biraz hızlı nefes alıyor. Otobüs şoförü elini tutuyor."},
+    {"s": 0, "en": "That's good. Is there anyone else who can stand at the corner and wave?", "tr": "Çok iyi. Köşede durup el sallayabilecek başka biri var mı?"},
+    {"s": 1, "en": "Yes. A woman from the bank wanted to go, but there's a boy here, and he's faster. He's there now. Oh, I can hear it!", "tr": "Var. Bankadan bir kadın gitmek istedi ama burada bir oğlan var, o daha hızlı. Şimdi orada. Sesini duyuyorum!"},
+    {"s": 0, "en": "Great. Don't hang up until they're next to you.", "tr": "Güzel. Ekip yanınıza gelene kadar kapatmayın."}
+  ],
+  "questions": [
+    {"en": "Which street is Amy on?",
+     "options": ["Pine Street.", "Hill Street.", "King Street."], "answer": 0, "line": 1},
+    {"en": "What feels strange to the man?",
+     "options": ["His left leg.", "His right hand.", "His left arm."], "answer": 1, "line": 3},
+    {"en": "What is the boy doing?",
+     "options": ["Waving at the corner.", "Holding the man's hand.", "Calling the ambulance."], "answer": 0, "line": 7}
+  ]
+},
+{
+  "unit": "medical-u10", "kind": "dialog",
+  "titleTr": "Ayak bileği", "titleEn": "Greg's ankle",
+  "speakers": ["Doctor", "Greg"],
+  "lines": [
+    {"s": 0, "en": "I've looked at your X-ray. The ankle isn't broken. It's a bad sprain.", "tr": "Röntgeninize baktım. Bilek kırık değil. Kötü bir burkulma."},
+    {"s": 1, "en": "So no cast?", "tr": "Yani alçı yok mu?"},
+    {"s": 0, "en": "No, just a bandage and crutches. Your knee is fine, and the cut on your elbow doesn't need a stitch. How did you fall?", "tr": "Yok, yalnız sargı ve koltuk değneği. Diziniz iyi, dirseğinizdeki kesiğe de dikiş gerekmiyor. Nasıl düştünüz?"},
+    {"s": 1, "en": "I slipped at work, right after my coffee break. I didn't even get to have lunch. Do you have to write that down?", "tr": "İşte kaydım, kahve molasından hemen sonra. Öğle yemeği bile yiyemedim. Bunu yazmak zorunda mısınız?"},
+    {"s": 0, "en": "I do. Was the floor wet?", "tr": "Zorundayım. Yer ıslak mıydı?"},
+    {"s": 1, "en": "Yes. There was a sign, and I walked right past it. It said, be careful.", "tr": "Evet. Bir levha vardı, yanından geçip gitmişim. Üstünde dikkat yazıyordu."},
+    {"s": 0, "en": "And what do you do there?", "tr": "Orada ne iş yapıyorsunuz?"},
+    {"s": 1, "en": "I teach the safety class. On Mondays, usually. This week it's on Friday, if I can walk.", "tr": "İş güvenliği dersi veriyorum. Genelde pazartesileri. Bu hafta cuma günü, yürüyebilirsem."}
+  ],
+  "questions": [
+    {"en": "What made Greg fall?",
+     "options": ["A pair of crutches.", "A wet floor.", "A sign."], "answer": 1, "line": 5},
+    {"en": "When did Greg fall?",
+     "options": ["During the safety class.", "After lunch.", "After his coffee break."], "answer": 2, "line": 3},
+    {"en": "When is Greg's class this week?",
+     "options": ["On Friday.", "On Wednesday.", "On Monday."], "answer": 0, "line": 7}
+  ]
+},
+{
+  "unit": "medical-u11", "kind": "monolog",
+  "titleTr": "Tahlil sonuçları", "titleEn": "News from the lab",
+  "speakers": ["Nurse Joan"],
+  "lines": [
+    {"s": 0, "en": "Hello, Mr. Ortiz. This is Nurse Joan from Doctor Patel's office. You said to call even if the news was boring. It's boring.", "tr": "Merhaba, Bay Ortiz. Ben Doktor Patel'in ofisinden hemşire Joan. Haber sıkıcı bile olsa arayın demiştiniz. Haber sıkıcı."},
+    {"s": 0, "en": "Your blood test is back, and all but one of the numbers are in the normal range.", "tr": "Kan tahliliniz geldi, biri dışında bütün değerler normal aralıkta."},
+    {"s": 0, "en": "In simple terms, it shows a little inflammation. It's probably not from the cold you told us about. It fits the problem with your shoulder better.", "tr": "Basitçe söylersek hafif bir iltihap var. Büyük ihtimalle bahsettiğiniz soğuk algınlığından değil. Omzunuzdaki sorunla daha çok uyuşuyor."},
+    {"s": 0, "en": "The doctor isn't worried, but she'd like to rule out an infection, so please repeat the test in four weeks. Two weeks would be too soon.", "tr": "Doktor kaygılı değil ama enfeksiyon olasılığını elemek istiyor, o yüzden lütfen dört hafta sonra tahlili tekrarlatın. İki hafta çok erken olur."},
+    {"s": 0, "en": "The lab opens at seven, and you don't need an appointment.", "tr": "Laboratuvar yedide açılıyor, randevu gerekmiyor."},
+    {"s": 0, "en": "Your referral for the shoulder is ready, too. You can pick it up at our front desk. We close at five.", "tr": "Omzunuz için sevk kâğıdınız da hazır. Bizim danışmadan alabilirsiniz. Biz beşte kapatıyoruz."},
+    {"s": 0, "en": "If you feel worse in the next four weeks, don't wait for the test. Call us.", "tr": "Önümüzdeki dört haftada kendinizi daha kötü hissederseniz tahlili beklemeyin. Bizi arayın."}
+  ],
+  "questions": [
+    {"en": "When should Mr. Ortiz repeat the test?",
+     "options": ["In two weeks.", "In four weeks.", "In six weeks."], "answer": 1, "line": 3},
+    {"en": "What probably caused the unusual number?",
+     "options": ["A cold.", "An infection.", "A shoulder problem."], "answer": 2, "line": 2},
+    {"en": "Where can Mr. Ortiz pick up the paper?",
+     "options": ["At the lab.", "At the front desk.", "At the pharmacy."], "answer": 1, "line": 5}
+  ]
+},
+{
+  "unit": "medical-u12", "kind": "dialog",
+  "titleTr": "Şoför Walt radyoda", "titleEn": "Walt on the radio",
+  "speakers": ["Host", "Walt"],
+  "lines": [
+    {"s": 0, "en": "Walt, you've driven a city bus for twenty years, and you were diagnosed with diabetes three years ago.", "tr": "Walt, yirmi yıldır belediye otobüsü sürüyorsunuz, üç yıl önce de size şeker hastalığı teşhisi konmuş."},
+    {"s": 1, "en": "That's right. It's a sedentary job. My doctor and I looked for a realistic goal, one I could stick to.", "tr": "Doğru. Hareketsiz bir iş bu. Doktorumla gerçekçi bir hedef aradık, bırakmadan sürdürebileceğim bir şey."},
+    {"s": 0, "en": "And what did you come up with?", "tr": "Ne buldunuz peki?"},
+    {"s": 1, "en": "At the end of every route, I get off and walk around the bus. Six times.", "tr": "Her seferin sonunda inip otobüsün etrafında yürüyorum. Altı tur."},
+    {"s": 0, "en": "What did the passengers think?", "tr": "Yolcular ne dedi?"},
+    {"s": 1, "en": "At first, they complained about the wait. Then a nurse got off and joined me. Then a student, then another driver.", "tr": "Başta beklemekten yakındılar. Sonra bir hemşire inip bana katıldı. Sonra bir öğrenci, sonra başka bir şoför."},
+    {"s": 0, "en": "Was that the hardest change?", "tr": "En zor değişiklik bu muydu?"},
+    {"s": 1, "en": "No, that was cutting down on cookies. Bread was easy, and I never liked cake.", "tr": "Hayır, en zoru kurabiyeyi azaltmaktı. Ekmek kolaydı, pastayı da hiç sevmem."},
+    {"s": 0, "en": "And how do you manage on a bad day, when the fatigue hits?", "tr": "Peki kötü bir günde, bitkinlik çökünce nasıl idare ediyorsunuz?"},
+    {"s": 1, "en": "I still walk. All six times. But that evening, I have one small cookie, and no guilt.", "tr": "Yine yürüyorum. Altı turun hepsini. Ama o akşam küçük bir kurabiye yiyorum, vicdan azabı da yok."}
+  ],
+  "questions": [
+    {"en": "Who was the first to walk with Walt?",
+     "options": ["A nurse.", "A student.", "Another driver."], "answer": 0, "line": 5},
+    {"en": "What does Walt do on a bad day?",
+     "options": ["He does a shorter walk.", "He asks the nurse for help.", "He eats a small cookie."], "answer": 2, "line": 9},
+    {"en": "How did the passengers react at first?",
+     "options": ["They all wanted to join in.", "They didn't like waiting.", "They laughed at Walt."], "answer": 1, "line": 5}
+  ]
+},
+{
+  "unit": "medical-u13", "kind": "dialog",
+  "titleTr": "Sabahın altısında telefon", "titleEn": "Six in the morning",
+  "speakers": ["Nick", "Ray"],
+  "lines": [
+    {"s": 0, "en": "Ray, it's six in the morning. That's the fourth time this week. You hate mornings.", "tr": "Ray, sabahın altısı. Bu hafta dördüncü oldu. Sen sabahları sevmezsin."},
+    {"s": 1, "en": "I was up anyway. The insomnia is back. I haven't been myself lately.", "tr": "Zaten uyanıktım. Uykusuzluk yine başladı. Son zamanlarda kendimde değilim."},
+    {"s": 0, "en": "How long has it been going on? Since the holidays? Since the project started?", "tr": "Ne zamandır böyle? Tatilden beri mi? Proje başladığından beri mi?"},
+    {"s": 1, "en": "Since it ended. I can't concentrate. I'm fine with Laura, and people at work don't notice. But I'm so irritable with the kids.", "tr": "Bittiğinden beri. Dikkatimi toplayamıyorum. Laura'yla iyiyim, işteki insanlar da fark etmiyor. Ama çocuklara çok çabuk sinirleniyorum."},
+    {"s": 0, "en": "I thought you were just exhausted. Burnout from the project.", "tr": "Ben yalnız yorgunsun sanıyordum. Proje seni tüketti diye."},
+    {"s": 1, "en": "So did I. I kept waiting for it to be over. Now it's over, and I don't feel anything.", "tr": "Ben de öyle sanıyordum. Bitsin diye bekleyip durdum. Şimdi bitti ve hiçbir şey hissetmiyorum."},
+    {"s": 0, "en": "Have you told anyone? Laura? Your doctor?", "tr": "Birine söyledin mi? Laura'ya? Doktoruna?"},
+    {"s": 1, "en": "You're the first.", "tr": "İlk sana söylüyorum."},
+    {"s": 0, "en": "I'm glad you called. Here's an idea. You tell Laura, and I'll call your doctor for you at nine. Then I'll come over with breakfast.", "tr": "İyi ki aradın. Şöyle yapalım. Sen Laura'ya söyle, ben de dokuzda senin için doktorunu ararım. Sonra kahvaltılık alıp gelirim."},
+    {"s": 1, "en": "Okay. But no breakfast. Just coffee.", "tr": "Tamam. Ama kahvaltı istemem. Yalnız kahve."}
+  ],
+  "questions": [
+    {"en": "When did Ray's trouble start?",
+     "options": ["After the holidays.", "When the project started.", "When the project ended."], "answer": 2, "line": 3},
+    {"en": "What does Nick offer to do?",
+     "options": ["Call the doctor for Ray.", "Sit next to Ray during a call.", "Talk to Laura about Ray."], "answer": 0, "line": 8},
+    {"en": "What does Ray want Nick to bring?",
+     "options": ["Breakfast.", "Coffee.", "Nothing."], "answer": 1, "line": 9}
+  ]
+},
+{
+  "unit": "medical-u14", "kind": "monolog",
+  "titleTr": "Vinç operatörünün konuşması", "titleEn": "A talk at the building site",
+  "speakers": ["Carlos"],
+  "lines": [
+    {"s": 0, "en": "Morning, everyone. I'm Carlos, and most of you know me. I used to drive the forklift, and now I drive the big crane.", "tr": "Herkese günaydın. Ben Carlos, çoğunuz beni tanır. Eskiden forklift kullanırdım, şimdi büyük vinci kullanıyorum."},
+    {"s": 0, "en": "Two years ago, I took six weeks of sick leave. Some of you thought it was my knee, and I told you all I was scared of the crane. It was depression.", "tr": "İki yıl önce altı hafta hastalık izni aldım. Bazılarınız dizimden sandı, ben de hepinize vinçten korktuğumu söyledim. Depresyondu."},
+    {"s": 0, "en": "I finally called the counselor. I looked for the number on my ID card, but it's on the back of your parking pass. It's confidential. Your boss won't know.", "tr": "Sonunda danışmanı aradım. Numarasını kimlik kartımda aradım ama otopark kartınızın arkasında yazıyor. Gizli kalıyor. Müdürünüzün haberi olmaz."},
+    {"s": 0, "en": "In the first session, I talked about my truck for twenty minutes, and then about my boss. She let me. Then I opened up.", "tr": "İlk seansta yirmi dakika kamyonetimi, sonra müdürümü anlattım. Sesini çıkarmadı. Sonra içimi döktüm."},
+    {"s": 0, "en": "I was scared of the stigma. But when I came back, three of you told me, quietly, that you'd been scared of the crane, too.", "tr": "Damgalanmaktan korkuyordum. Ama döndüğümde üçünüz yanıma gelip usulca \"Ben de vinçten korkuyordum\" dediniz."},
+    {"s": 0, "en": "So if you're scared of the crane, turn that pass over and reach out.", "tr": "Yani vinçten korkuyorsanız o kartın arkasını çevirin ve yardım isteyin."}
+  ],
+  "questions": [
+    {"en": "Where can workers find the number?",
+     "options": ["On their ID card.", "On their parking pass.", "On their pay slip."], "answer": 1, "line": 2},
+    {"en": "What did Carlos talk about first with the counselor?",
+     "options": ["His truck.", "His knee.", "His boss."], "answer": 0, "line": 3},
+    {"en": "What did Carlos tell everyone two years ago?",
+     "options": ["He had depression.", "He had a knee problem.", "He was scared of the crane."], "answer": 2, "line": 1}
+  ]
+},
+{
+  "unit": "medical-u15", "kind": "monolog",
+  "titleTr": "Vizitten önce asistanlara", "titleEn": "Before morning rounds",
+  "speakers": ["Doctor Adler"],
+  "lines": [
+    {"s": 0, "en": "Before rounds, a word about yesterday. One of you explained a procedure to Mrs. Hale and asked, do you understand? She nodded. Everyone nods.", "tr": "Vizitten önce dünle ilgili bir çift söz. Biriniz Bayan Hale'e bir işlemi anlatıp anladınız mı diye sordu. Başını salladı. Herkes başını sallar."},
+    {"s": 0, "en": "An hour later, I stopped by and asked her to tell me, in her own words, what would happen today.", "tr": "Bir saat sonra uğradım ve bugün ne olacağını kendi sözleriyle anlatmasını istedim."},
+    {"s": 0, "en": "She thought we were going to open her chest. We're putting a thin tube into her wrist. She had called her sister, and she had spent that hour writing letters to her grandchildren.", "tr": "Göğsünü açacağımızı sanıyordu. Oysa bileğinden ince bir tüp geçireceğiz. Kız kardeşini aramış, o bir saati de torunlarına mektup yazarak geçirmişti."},
+    {"s": 0, "en": "Nobody was unkind. The risks were listed, and she'd signed the informed consent. But she signed a form, not an understanding.", "tr": "Kimse ona kaba davranmadı. Riskler sayılmış, o da onam formunu imzalamıştı. Ama imzaladığı bir kâğıttı, anladığı bir şey değil."},
+    {"s": 0, "en": "So this morning, no jargon. Sit down, ask one open-ended question, and write down your question, word for word.", "tr": "O yüzden bu sabah meslek dili yok. Oturun, tek bir açık uçlu soru sorun ve sorunuzu kelimesi kelimesine yazın."},
+    {"s": 0, "en": "The answer I can get from the patient. I want to read what you asked.", "tr": "Cevabı hastadan öğrenirim. Ben sizin ne sorduğunuzu okumak istiyorum."}
+  ],
+  "questions": [
+    {"en": "Which part of the body is the procedure on?",
+     "options": ["Her wrist.", "Her neck.", "Her chest."], "answer": 0, "line": 2},
+    {"en": "Who did Mrs. Hale write to?",
+     "options": ["Her sister.", "Her doctor.", "Her grandchildren."], "answer": 2, "line": 2},
+    {"en": "What should the doctors write down today?",
+     "options": ["The patient's answer.", "Their own question.", "The risks."], "answer": 1, "line": 4}
+  ]
+},
+{
+  "unit": "medical-u16", "kind": "dialog",
+  "titleTr": "Bay Cole'un vakası", "titleEn": "Mr. Cole's case",
+  "speakers": ["Dr. Shaw", "Dr. Kim"],
+  "lines": [
+    {"s": 1, "en": "Mr. Cole is fifty-eight. He presents with chest pain, onset two hours ago. He'd just washed his car, and he was digging in the garden.", "tr": "Bay Cole elli sekiz yaşında. İki saat önce başlayan göğüs ağrısıyla başvurdu. Arabasını yeni yıkamış, bahçede kazı yapıyormuş."},
+    {"s": 0, "en": "Does it radiate?", "tr": "Yayılıyor mu?"},
+    {"s": 1, "en": "No. He denies shortness of breath. Vital signs are normal, and the physical exam is unremarkable, except that he's tender on the left side.", "tr": "Hayır. Nefes darlığı yok diyor. Yaşamsal bulgular normal, fizik muayenede sol taraftaki hassasiyet dışında bir özellik yok."},
+    {"s": 0, "en": "What's at the top of your list?", "tr": "Listenin başında ne var?"},
+    {"s": 1, "en": "A pulled muscle. I was going to send him home.", "tr": "Kas zorlanması. Eve gönderecektim."},
+    {"s": 0, "en": "Who told you he isn't short of breath?", "tr": "Nefesinin daralmadığını sana kim söyledi?"},
+    {"s": 1, "en": "He did. He said he'd never felt better.", "tr": "Kendisi. Hiç bu kadar iyi olmamıştım dedi."},
+    {"s": 0, "en": "His wife left the waiting room. She's by the elevator. Go and ask her.", "tr": "Eşi bekleme odasından çıktı. Asansörün yanında. Git, ona sor."},
+    {"s": 1, "en": "I'm back. On Sunday, he worked in the garden for two hours. But this morning, he had to stop twice on the way back from the mailbox.", "tr": "Geldim. Pazar günü bahçede iki saat çalışmış. Ama bu sabah posta kutusundan dönerken iki kez durmak zorunda kalmış."},
+    {"s": 0, "en": "Does your list still look the same?", "tr": "Listen hâlâ aynı mı?"},
+    {"s": 1, "en": "No. He needs an ECG and a troponin test now, and I'd like to admit him.", "tr": "Hayır. Hemen EKG ve troponin testi gerekiyor, sonra da yatırmak istiyorum."}
+  ],
+  "questions": [
+    {"en": "What was Mr. Cole doing when the pain began?",
+     "options": ["Working in the garden.", "Walking to the mailbox.", "Washing his car."], "answer": 0, "line": 0},
+    {"en": "Where is Mr. Cole's wife now?",
+     "options": ["In the cafeteria.", "In the waiting room.", "By the elevator."], "answer": 2, "line": 7},
+    {"en": "What did the wife say about last Sunday?",
+     "options": ["He washed the car.", "He worked in the garden for two hours.", "He needed to rest on a short walk."], "answer": 1, "line": 8}
+  ]
+},
+{
+  "unit": "medical-u17", "kind": "dialog",
+  "titleTr": "Gece nöbetine devir", "titleEn": "Handing over bed four",
+  "speakers": ["Diane", "Marcus"],
+  "lines": [
+    {"s": 0, "en": "Last one, bed four. Mrs. Abbott, eighty-one, three days after shoulder surgery. She's stable, but I'm not happy.", "tr": "Sonuncusu, dört numaralı yatak. Bayan Abbott, seksen bir yaşında, omuz ameliyatının üçüncü günü. Durumu stabil ama içim rahat değil."},
+    {"s": 1, "en": "What's the main concern?", "tr": "Seni asıl kaygılandıran ne?"},
+    {"s": 0, "en": "Her baseline is very sharp. She does the crossword in pen. Tonight she knew my name, and she knew where she was. But she asked me twice what day it was.", "tr": "Normalde zihni çok açık. Bulmacayı tükenmez kalemle çözer. Bu akşam adımı da nerede olduğunu da biliyordu. Ama iki kez hangi gün olduğunu sordu."},
+    {"s": 1, "en": "Did you tell the resident?", "tr": "Asistana söyledin mi?"},
+    {"s": 0, "en": "At seven. He said that people her age get confused at night. He's never met her.", "tr": "Yedide söyledim. O yaştakilerin geceleri kafası karışır dedi. Onu hiç görmedi."},
+    {"s": 1, "en": "Anything pending?", "tr": "Beklenen bir sonuç var mı?"},
+    {"s": 0, "en": "A blood test, due by ten. If it's off, don't wait for rounds. The attending's away tonight, so go straight to the surgeon.", "tr": "Kan tahlili, en geç onda çıkar. Bozuk gelirse viziti bekleme. Sorumlu hekim bu gece yok, doğrudan cerraha git."},
+    {"s": 1, "en": "Blood test by ten, watch for confusion, escalate to the surgeon.", "tr": "Kan tahlili onda, kafa karışıklığını izle, cerraha haber ver."},
+    {"s": 0, "en": "Exactly. And bring her a crossword. If she can't sleep, call the resident. If she asks for a pencil, call me.", "tr": "Aynen. Bir de ona bulmaca götür. Uyuyamazsa asistanı ara. Kurşun kalem isterse beni ara."}
+  ],
+  "questions": [
+    {"en": "Who should Marcus go to if the test is bad?",
+     "options": ["The surgeon.", "The resident.", "The attending."], "answer": 0, "line": 6},
+    {"en": "What did Mrs. Abbott ask Diane tonight?",
+     "options": ["What Diane's name was.", "What day it was.", "Where she was."], "answer": 1, "line": 2},
+    {"en": "When does Diane want a call?",
+     "options": ["If Mrs. Abbott can't sleep.", "If the blood test is bad.", "If Mrs. Abbott asks for a pencil."], "answer": 2, "line": 8}
+  ]
+}
+]}

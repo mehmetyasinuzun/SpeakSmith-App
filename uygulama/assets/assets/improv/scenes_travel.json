@@ -328,7 +328,7 @@
     "titleTr": "Para üstü eksik",
     "titleEn": "Short-changed",
     "briefTr": "Hediyelik eşya dükkanında dokuz euroluk bir kupa aldın, yirmi euro verdin ama kasiyer sana yalnızca bir euro geri verdi. Hangi banknotu verdiğini kibarca hatırlatıp eksik parayı isteyeceksin.",
-    "sceneEn": "In a souvenir shop the learner pays for a 9-euro mug with a 20-euro note but gets only 1 euro back.",
+    "sceneEn": "In a souvenir shop the learner pays for a 9-euro mug with a 20-euro bill but gets only 1 euro back.",
     "goalEn": "politely point out that you paid with a twenty and ask for the correct change",
     "partnerRole": "a distracted cashier",
     "userRole": "a customer in a souvenir shop",
@@ -351,9 +351,9 @@
     "titleTr": "Çanta otobüste kaldı",
     "titleEn": "Bag left on the bus",
     "briefTr": "Şehir gezisinden dönerken sırt çantanı 42 numaralı otobüste unuttun; içinde dizüstü bilgisayarın var. Otobüs şirketinin kayıp eşya hattını arayıp hattı, saati ve çantanın görünüşünü tarif edecek, onu nasıl geri alabileceğini öğreneceksin.",
-    "sceneEn": "The learner left a backpack with a laptop inside on a city bus (line 42) and phones the bus company's lost property line.",
+    "sceneEn": "The learner left a backpack with a laptop inside on a city bus (line 42) and calls the bus company's lost and found line.",
     "goalEn": "give the bus line, the time and a clear description of the bag, and find out how to get it back",
-    "partnerRole": "a lost property officer at the bus company",
+    "partnerRole": "a lost and found clerk at the bus company",
     "userRole": "a traveler who left a bag on a bus",
     "level": "B1",
     "tags": [
@@ -364,7 +364,7 @@
     "turns": 4,
     "usefulPhrases": [
       "I left my backpack on the number 42.",
-      "It was around half past five.",
+      "It was around five thirty.",
       "It's dark blue with a laptop inside.",
       "Where can I pick it up?"
     ]
@@ -399,7 +399,7 @@
     "titleTr": "Tur grubunu kaybettin",
     "titleEn": "Lost your tour group",
     "briefTr": "Eski şehirde fotoğraf çekerken tur grubundan ayrı düştün ve otobüs yarım saat sonra kalkıyor. Rehberi arayıp çevrende gördüklerini tarif edecek ve buluşacağınız yeri ve saati netleştireceksin.",
-    "sceneEn": "While taking photos in an old town the learner lost their tour group; the coach leaves in thirty minutes, so they call the guide.",
+    "sceneEn": "While taking photos in an old town the learner lost their tour group; the tour bus leaves in thirty minutes, so they call the guide.",
     "goalEn": "describe where you are using the landmarks around you and agree on a clear meeting point and time",
     "partnerRole": "a slightly stressed tour guide",
     "userRole": "a tourist separated from the group",
@@ -686,7 +686,7 @@
     "titleTr": "Otoparkta sürtme",
     "titleEn": "Parking lot collision",
     "briefTr": "Kiralık arabayla otoparktan çıkarken geri manevra yapan bir araçla hafifçe sürtüştünüz; sürücü bütün suçu sana yükleyip işi hemen nakit parayla kapatmak istiyor. Sakin kalıp suçu üstlenmeden olayı olgularla anlatacak, bilgi alışverişinde ve resmî kaza tutanağı tutulmasında ısrar edeceksin.",
-    "sceneEn": "While leaving a parking lot in a rental car, the learner has a minor bump with a reversing car; the other driver loudly blames the learner and wants to settle it in cash on the spot.",
+    "sceneEn": "While leaving a parking lot in a rental car, the learner has a minor bump with a car that is backing up; the other driver loudly blames the learner and wants to settle it in cash on the spot.",
     "goalEn": "stay calm, describe what happened factually without admitting fault, and insist on exchanging details and filling in an official accident report",
     "partnerRole": "an angry local driver",
     "userRole": "a tourist driving a rental car",
@@ -699,9 +699,197 @@
     "turns": 6,
     "usefulPhrases": [
       "Let's both calm down for a second.",
-      "You were reversing when we touched.",
+      "You were backing up when we touched.",
       "I'd rather not settle this in cash.",
-      "We need to fill in an accident report."
+      "We need to fill out an accident report."
+    ]
+  },
+  {
+    "id": "travel_buy_bus_ticket",
+    "emoji": "🎫",
+    "titleTr": "Otobüs bileti",
+    "titleEn": "A bus ticket",
+    "briefTr": "Otogardasın ve havaalanına gitmen gerekiyor. Bir bilet iste ve otobüsün kaçta kalktığını sor.",
+    "sceneEn": "The learner is at a bus station and needs one ticket to the airport.",
+    "goalEn": "buy one ticket to the airport and ask what time the bus leaves",
+    "partnerRole": "ticket seller at the bus station",
+    "userRole": "traveler going to the airport",
+    "level": "A1",
+    "tags": [
+      "travel",
+      "transport",
+      "tickets"
+    ],
+    "turns": 3,
+    "usefulPhrases": [
+      "One ticket, please.",
+      "To the airport.",
+      "What time is the bus?"
+    ]
+  },
+  {
+    "id": "travel_breakfast_time",
+    "emoji": "🍳",
+    "titleTr": "Kahvaltı kaçta?",
+    "titleEn": "What time is breakfast?",
+    "briefTr": "Oteldesin ve yarın erken çıkacaksın. Resepsiyona kahvaltının kaçta başladığını ve nerede olduğunu sor.",
+    "sceneEn": "The learner is at a hotel, leaves early tomorrow and asks about breakfast.",
+    "goalEn": "ask what time breakfast starts and where it is",
+    "partnerRole": "hotel clerk at the front desk",
+    "userRole": "guest who leaves early tomorrow",
+    "level": "A1",
+    "tags": [
+      "travel",
+      "hotel",
+      "questions"
+    ],
+    "turns": 3,
+    "usefulPhrases": [
+      "What time is breakfast?",
+      "Where is it?",
+      "I leave at eight."
+    ]
+  },
+  {
+    "id": "travel_take_a_photo",
+    "emoji": "📷",
+    "titleTr": "Fotoğrafını çektirme",
+    "titleEn": "A photo, please",
+    "briefTr": "Güzel bir köprünün önündesin ve yalnızsın. Yoldan geçen birinden fotoğrafını çekmesini iste, sonra teşekkür et.",
+    "sceneEn": "The learner is alone in front of a famous bridge and wants a photo.",
+    "goalEn": "ask a stranger to take your photo and say thank you",
+    "partnerRole": "friendly person walking by",
+    "userRole": "tourist traveling alone",
+    "level": "A1",
+    "tags": [
+      "travel",
+      "requests",
+      "small-talk"
+    ],
+    "turns": 3,
+    "usefulPhrases": [
+      "Excuse me.",
+      "Can you take my photo?",
+      "One more, please."
+    ]
+  },
+  {
+    "id": "travel_room_is_cold",
+    "emoji": "🥶",
+    "titleTr": "Oda soğuk",
+    "titleEn": "A cold room",
+    "briefTr": "Otel odan çok soğuk ve yalnız bir battaniyen var. Resepsiyonu ara, sorunu söyle ve bir battaniye daha iste.",
+    "sceneEn": "The learner's hotel room is cold and they call the front desk for another blanket.",
+    "goalEn": "say that your room is cold and ask for one more blanket",
+    "partnerRole": "hotel clerk on the phone",
+    "userRole": "guest in a cold room",
+    "level": "A1",
+    "tags": [
+      "travel",
+      "hotel",
+      "requests"
+    ],
+    "turns": 3,
+    "usefulPhrases": [
+      "My room is cold.",
+      "I need a blanket.",
+      "Room ten."
+    ]
+  },
+  {
+    "id": "travel_friend_overplans",
+    "emoji": "🧳",
+    "titleTr": "Yol arkadaşıyla kopan plan",
+    "titleEn": "Traveling with a friend",
+    "briefTr": "On günlük gezinin dördüncü gününde yol arkadaşın her şeyi dakika dakika planlıyor ve sen boğuluyorsun. Akşam yemeğinde konuyu aç: geziyi zehir etmeden biraz ayrı zaman istediğini anlat ve yeni bir düzen kur.",
+    "sceneEn": "On day four of a ten-day trip the learner tells a friend that the minute-by-minute schedule is too much.",
+    "goalEn": "ask for some time apart without spoiling the trip and agree on a new way to plan the days",
+    "partnerRole": "friend who spent weeks on the itinerary",
+    "userRole": "traveler who needs some space",
+    "level": "C1",
+    "tags": [
+      "travel",
+      "friends",
+      "difficult-conversation"
+    ],
+    "turns": 6,
+    "usefulPhrases": [
+      "I love that you planned all this.",
+      "Can I be honest about something?",
+      "It's not about you.",
+      "How about we split up in the mornings?"
+    ]
+  },
+  {
+    "id": "travel_guide_wrong_story",
+    "emoji": "🏺",
+    "titleTr": "Rehberle tarih tartışması",
+    "titleEn": "Correcting the guide",
+    "briefTr": "Müzede rehber, senin ülkenin tarihiyle ilgili yanlış ve biraz da kırıcı bir şey anlattı. Tur bitince yanına git: onu utandırmadan yanlışı düzelt ve konuya sizin nasıl baktığınızı anlat.",
+    "sceneEn": "After a museum tour the learner tells the guide that a story about their country was wrong and a little hurtful.",
+    "goalEn": "correct the mistake without embarrassing the guide and explain how people in your country see it",
+    "partnerRole": "guide who has told that story for ten years",
+    "userRole": "visitor who knows the history well",
+    "level": "C1",
+    "tags": [
+      "travel",
+      "culture",
+      "persuasion"
+    ],
+    "turns": 6,
+    "usefulPhrases": [
+      "I really enjoyed the tour.",
+      "There's one thing I see differently.",
+      "Where I come from, we learn that...",
+      "Would you consider adding that?"
+    ]
+  },
+  {
+    "id": "travel_medical_bill_abroad",
+    "emoji": "🧾",
+    "titleTr": "Yurt dışında hastane faturası",
+    "titleEn": "A hospital bill abroad",
+    "briefTr": "Yurt dışında bileğini burktun; on dakikalık muayene için çok yüksek bir fatura geldi ve içinde yapılmayan bir film de var. Faturayı kalem kalem sorgula, yanlış kısmı sildir ve kalanı için taksit iste.",
+    "sceneEn": "Abroad, the learner receives a huge hospital bill for a sprained wrist that includes an X-ray nobody took.",
+    "goalEn": "question the bill line by line, get the wrong charge removed and arrange to pay the rest over time",
+    "partnerRole": "patient but firm billing clerk",
+    "userRole": "visitor with an unexpected hospital bill",
+    "level": "C1",
+    "tags": [
+      "travel",
+      "health",
+      "negotiation"
+    ],
+    "turns": 6,
+    "usefulPhrases": [
+      "Could you walk me through this?",
+      "I never had an X-ray.",
+      "Is there any flexibility on the rest?",
+      "Can I get a corrected copy?"
+    ]
+  },
+  {
+    "id": "travel_homestay_politics",
+    "emoji": "🗳️",
+    "titleTr": "Sofrada siyaset",
+    "titleEn": "Politics at the table",
+    "briefTr": "Evinde kaldığın aile yemekte siyaset konuşmaya başladı ve ev sahibi senin ülken hakkında ne düşündüğünü ısrarla soruyor. Dürüst ol ama taraf tutmaya zorlanma; konuyu kimseyi kırmadan herkesin konuşabileceği bir yere taşı.",
+    "sceneEn": "At dinner the host keeps asking what the learner thinks about politics back home.",
+    "goalEn": "give an honest but careful answer and steer the talk somewhere everyone can enjoy",
+    "partnerRole": "curious host who loves a good argument",
+    "userRole": "guest who doesn't want to take sides at dinner",
+    "level": "C1",
+    "tags": [
+      "travel",
+      "culture",
+      "diplomacy"
+    ],
+    "turns": 6,
+    "usefulPhrases": [
+      "It's complicated, to be honest.",
+      "People back home are split on that.",
+      "I can only speak for myself.",
+      "What about here?"
     ]
   }
 ]

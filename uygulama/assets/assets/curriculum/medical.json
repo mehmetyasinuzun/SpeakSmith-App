@@ -1,0 +1,1276 @@
+{
+  "level": "Medical",
+  "track": "medical",
+  "version": 1,
+  "units": [
+    {
+      "id": "medical-u01",
+      "titleTr": "Neresi ağrıyor?",
+      "titleEn": "Where does it hurt?",
+      "words": [
+        "head",
+        "neck",
+        "throat",
+        "chest",
+        "shoulder",
+        "elbow",
+        "wrist",
+        "stomach",
+        "lower back",
+        "hip",
+        "knee",
+        "ankle",
+        "muscle",
+        "skin"
+      ],
+      "synonyms": {},
+      "phrases": [
+        {
+          "phrase": "my knee hurts",
+          "turkish": "dizim ağrıyor",
+          "example": "I ran yesterday, and now my knee hurts.",
+          "exampleTr": "Dün koştum, şimdi dizim ağrıyor."
+        },
+        {
+          "phrase": "I have a pain in",
+          "turkish": "…'imde bir ağrı var",
+          "example": "I have a pain in my chest.",
+          "exampleTr": "Göğsümde bir ağrı var."
+        },
+        {
+          "phrase": "it hurts when I",
+          "turkish": "… yapınca ağrıyor",
+          "example": "It hurts when I lift my arm.",
+          "exampleTr": "Kolumu kaldırınca ağrıyor."
+        },
+        {
+          "phrase": "right here",
+          "turkish": "tam burası",
+          "example": "The pain is right here, next to my elbow.",
+          "exampleTr": "Ağrı tam burada, dirseğimin yanında."
+        },
+        {
+          "phrase": "on the left side",
+          "turkish": "sol tarafta",
+          "example": "My neck is stiff on the left side.",
+          "exampleTr": "Boynumun sol tarafı tutulmuş."
+        }
+      ],
+      "sayPrompts": [
+        {
+          "prompt": "Point to one place and say how it hurts.",
+          "promptTr": "Bir yeri göster ve nasıl ağrıdığını söyle.",
+          "answer": "It's right here, on the left side of my neck. It hurts when I turn my head to look back.",
+          "answerTr": "Tam burası, boynumun sol tarafı. Arkaya bakmak için başımı çevirince ağrıyor."
+        },
+        {
+          "prompt": "You worked in the garden all day. Say which parts of your body hurt.",
+          "promptTr": "Bütün gün bahçede çalıştın. Vücudunun nerelerinin ağrıdığını söyle.",
+          "answer": "My lower back hurts, and I have a pain in my shoulder. My knees are okay, but every muscle is tired.",
+          "answerTr": "Belim ağrıyor, omzumda da bir ağrı var. Dizlerim iyi ama bütün kaslarım yorgun."
+        },
+        {
+          "prompt": "Your friend fell while running. Ask what hurts.",
+          "promptTr": "Arkadaşın koşarken düştü. Nerelerinin ağrıdığını sor.",
+          "answer": "Are you okay? Don't stand up yet. Did you hit your head? Is it your ankle that hurts, or your knee?",
+          "answerTr": "İyi misin? Hemen ayağa kalkma. Başını çarptın mı? Ağrıyan ayak bileğin mi, dizin mi?"
+        }
+      ]
+    },
+    {
+      "id": "medical-u02",
+      "titleTr": "Belirtileri anlatmak",
+      "titleEn": "Describing your symptoms",
+      "words": [
+        "symptom",
+        "headache",
+        "fever",
+        "cough",
+        "sore throat",
+        "sore",
+        "nausea",
+        "dizzy",
+        "swollen",
+        "rash",
+        "itchy",
+        "throw up",
+        "sharp pain",
+        "dull pain"
+      ],
+      "synonyms": {},
+      "phrases": [
+        {
+          "phrase": "I've had it since",
+          "turkish": "…'den beri var",
+          "example": "I've had it since Monday morning.",
+          "exampleTr": "Pazartesi sabahından beri var."
+        },
+        {
+          "phrase": "it comes and goes",
+          "turkish": "gelip geçiyor",
+          "example": "The pain isn't constant. It comes and goes.",
+          "exampleTr": "Ağrı sürekli değil. Gelip geçiyor."
+        },
+        {
+          "phrase": "it's getting worse",
+          "turkish": "gittikçe kötüleşiyor",
+          "example": "My cough isn't better. It's getting worse.",
+          "exampleTr": "Öksürüğüm geçmedi. Gittikçe kötüleşiyor."
+        },
+        {
+          "phrase": "on a scale of one to ten",
+          "turkish": "birden ona kadar bir ölçekte",
+          "example": "On a scale of one to ten, it's about a six.",
+          "exampleTr": "Birden ona kadar desem altı civarı."
+        },
+        {
+          "phrase": "I don't feel well",
+          "turkish": "kendimi iyi hissetmiyorum",
+          "example": "I'm sorry, I don't feel well. Can I sit down?",
+          "exampleTr": "Kusura bakmayın, kendimi iyi hissetmiyorum. Oturabilir miyim?"
+        }
+      ],
+      "sayPrompts": [
+        {
+          "prompt": "You feel sick at work. Tell a coworker what's wrong.",
+          "promptTr": "İşte kendini kötü hissediyorsun. Bir iş arkadaşına neyin olduğunu anlat.",
+          "answer": "I don't feel well. I have a headache and a sore throat, and I think I have a fever too. I'm going home.",
+          "answerTr": "Kendimi iyi hissetmiyorum. Başım ve boğazım ağrıyor, sanırım ateşim de var. Eve gidiyorum."
+        },
+        {
+          "prompt": "Describe a pain: what kind, how strong, and since when.",
+          "promptTr": "Bir ağrıyı anlat: nasıl, ne kadar şiddetli ve ne zamandan beri.",
+          "answer": "It's a dull pain in my stomach. I've had it since last night. It comes and goes, and sometimes there's a sharp pain too.",
+          "answerTr": "Midemde künt bir ağrı var. Dün geceden beri sürüyor. Gelip geçiyor, bazen keskin bir ağrı da oluyor."
+        },
+        {
+          "prompt": "You ate something, and now your skin looks strange and your lips are swollen. Tell someone fast.",
+          "promptTr": "Bir şey yedin, şimdi cildin tuhaf görünüyor ve dudakların şişti. Birine hemen anlat.",
+          "answer": "I ate some nuts, and now I have an itchy rash on my neck. My lips are swollen, and I feel dizzy. Please call an ambulance!",
+          "answerTr": "Kuruyemiş yedim, şimdi boynumda kaşıntılı bir döküntü var. Dudaklarım şişti, başım dönüyor. Lütfen ambulans çağırın!"
+        }
+      ]
+    },
+    {
+      "id": "medical-u03",
+      "titleTr": "Telefonla randevu almak",
+      "titleEn": "Making an appointment by phone",
+      "words": [
+        "appointment",
+        "clinic",
+        "checkup",
+        "receptionist",
+        "last name",
+        "spell",
+        "date of birth",
+        "available",
+        "urgent",
+        "urgent care",
+        "walk-in",
+        "reschedule",
+        "on hold",
+        "as soon as possible"
+      ],
+      "synonyms": {},
+      "phrases": [
+        {
+          "phrase": "I'd like to make an appointment",
+          "turkish": "randevu almak istiyorum",
+          "example": "Hello, I'd like to make an appointment with a doctor.",
+          "exampleTr": "Merhaba, bir doktordan randevu almak istiyorum."
+        },
+        {
+          "phrase": "what's the earliest",
+          "turkish": "en erken … ne zaman?",
+          "example": "What's the earliest time you have?",
+          "exampleTr": "En erken ne zaman var?"
+        },
+        {
+          "phrase": "I'm calling about",
+          "turkish": "… için arıyorum",
+          "example": "I'm calling about my test results.",
+          "exampleTr": "Tahlil sonuçlarım için arıyorum."
+        },
+        {
+          "phrase": "mornings are better for me",
+          "turkish": "sabahlar bana daha uygun",
+          "example": "I work late, so mornings are better for me.",
+          "exampleTr": "Geç saate kadar çalışıyorum, sabahlar bana daha uygun."
+        },
+        {
+          "phrase": "can I see someone today?",
+          "turkish": "bugün birine görünebilir miyim?",
+          "example": "It's quite urgent. Can I see someone today?",
+          "exampleTr": "Biraz acil. Bugün birine görünebilir miyim?"
+        }
+      ],
+      "sayPrompts": [
+        {
+          "prompt": "Call a clinic and make an appointment. Say why.",
+          "promptTr": "Bir polikliniği arayıp randevu al. Nedenini söyle.",
+          "answer": "Hello, I'd like to make an appointment. I've had a cough for two weeks. Do you have anything available this week?",
+          "answerTr": "Merhaba, randevu almak istiyorum. İki haftadır öksürüyorum. Bu hafta boş bir saatiniz var mı?"
+        },
+        {
+          "prompt": "The receptionist asks for your name and date of birth. Answer.",
+          "promptTr": "Görevli adını ve doğum tarihini soruyor. Cevap ver.",
+          "answer": "My first name is Oya, and my last name is Güneş. I can spell it: G, U, N, E, S. My date of birth is June 12, 1988.",
+          "answerTr": "Adım Oya, soyadım Güneş. Harf harf söyleyeyim: G, U, N, E, S. Doğum tarihim 12 Haziran 1988."
+        },
+        {
+          "prompt": "You can't go to your appointment. Call and change it.",
+          "promptTr": "Randevuna gidemeyeceksin. Arayıp değiştir.",
+          "answer": "Hi, I have a checkup tomorrow at three, but I need to reschedule. Are you available on Monday? Mornings are better for me.",
+          "answerTr": "Merhaba, yarın saat üçte kontrolüm var ama değiştirmem gerekiyor. Pazartesi boş musunuz? Sabahlar bana daha uygun."
+        }
+      ]
+    },
+    {
+      "id": "medical-u04",
+      "titleTr": "Kayıt ve sigorta",
+      "titleEn": "Registration and insurance",
+      "words": [
+        "form",
+        "fill out",
+        "photo ID",
+        "health insurance",
+        "insurance card",
+        "policy number",
+        "cover",
+        "copay",
+        "bill",
+        "medical history",
+        "emergency contact",
+        "interpreter",
+        "privacy",
+        "waiting room"
+      ],
+      "synonyms": {},
+      "phrases": [
+        {
+          "phrase": "this is my first visit",
+          "turkish": "ilk gelişim",
+          "example": "Hi, this is my first visit to this clinic.",
+          "exampleTr": "Merhaba, bu polikliniğe ilk gelişim."
+        },
+        {
+          "phrase": "does my insurance cover",
+          "turkish": "sigortam …'i karşılıyor mu?",
+          "example": "Does my insurance cover blood tests?",
+          "exampleTr": "Sigortam kan tahlillerini karşılıyor mu?"
+        },
+        {
+          "phrase": "how much will it be?",
+          "turkish": "ne kadar tutacak?",
+          "example": "I don't have insurance here. How much will it be?",
+          "exampleTr": "Burada sigortam yok. Ne kadar tutacak?"
+        },
+        {
+          "phrase": "where do I sign?",
+          "turkish": "nereyi imzalayacağım?",
+          "example": "I read the form. Where do I sign?",
+          "exampleTr": "Formu okudum. Nereyi imzalayacağım?"
+        },
+        {
+          "phrase": "what does this word mean?",
+          "turkish": "bu kelime ne demek?",
+          "example": "Sorry, what does this word mean?",
+          "exampleTr": "Pardon, bu kelime ne demek?"
+        }
+      ],
+      "sayPrompts": [
+        {
+          "prompt": "It's your first visit. Talk to the person at the front desk.",
+          "promptTr": "İlk gelişin. Danışmadaki kişiyle konuş.",
+          "answer": "Hi, this is my first visit. Here's my photo ID and my insurance card. Do I need to fill out a form?",
+          "answerTr": "Merhaba, ilk gelişim. Fotoğraflı kimliğim ve sigorta kartım burada. Form doldurmam gerekiyor mu?"
+        },
+        {
+          "prompt": "You don't have insurance in this country. Ask about the price.",
+          "promptTr": "Bu ülkede sigortan yok. Ücreti sor.",
+          "answer": "I'm a visitor, and I only have travel health insurance. Does it cover this visit? If not, how much will it be?",
+          "answerTr": "Ziyaretçiyim ve yalnızca seyahat sağlık sigortam var. Bu muayeneyi karşılıyor mu? Karşılamıyorsa ne kadar tutar?"
+        },
+        {
+          "prompt": "You don't understand part of the form. Ask for help.",
+          "promptTr": "Formun bir bölümünü anlamıyorsun. Yardım iste.",
+          "answer": "Sorry, what does this word mean? Is this part about my medical history? I'd like to have an interpreter, if you have one.",
+          "answerTr": "Pardon, bu kelime ne demek? Bu bölüm sağlık geçmişimle mi ilgili? Varsa bir çevirmen rica ediyorum."
+        }
+      ]
+    },
+    {
+      "id": "medical-u05",
+      "titleTr": "Doktorun soruları",
+      "titleEn": "Answering the doctor's questions",
+      "words": [
+        "medication",
+        "condition",
+        "allergic",
+        "penicillin",
+        "asthma",
+        "diabetes",
+        "high blood pressure",
+        "surgery",
+        "pregnant",
+        "family history",
+        "run in the family",
+        "appetite",
+        "weight",
+        "trigger"
+      ],
+      "synonyms": {},
+      "phrases": [
+        {
+          "phrase": "I'm allergic to",
+          "turkish": "…'e alerjim var",
+          "example": "I'm allergic to some antibiotics.",
+          "exampleTr": "Bazı antibiyotiklere alerjim var."
+        },
+        {
+          "phrase": "I'm currently taking",
+          "turkish": "şu anda … kullanıyorum",
+          "example": "I'm currently taking something for my blood pressure.",
+          "exampleTr": "Şu anda tansiyonum için bir ilaç kullanıyorum."
+        },
+        {
+          "phrase": "I've never had",
+          "turkish": "daha önce hiç … geçirmedim",
+          "example": "I've never had surgery before.",
+          "exampleTr": "Daha önce hiç ameliyat olmadım."
+        },
+        {
+          "phrase": "nothing seems to help",
+          "turkish": "hiçbir şey işe yaramıyor gibi",
+          "example": "I've tried resting, but nothing seems to help.",
+          "exampleTr": "Dinlenmeyi denedim ama hiçbir şey işe yaramıyor gibi."
+        },
+        {
+          "phrase": "is it something serious?",
+          "turkish": "ciddi bir şey mi?",
+          "example": "I'm a little worried. Is it something serious?",
+          "exampleTr": "Biraz endişeliyim. Ciddi bir şey mi?"
+        }
+      ],
+      "sayPrompts": [
+        {
+          "prompt": "The doctor asks, \"Any conditions or medications?\" Give a full answer.",
+          "promptTr": "Doktor \"Bir rahatsızlığınız ya da kullandığınız ilaç var mı?\" diyor. Eksiksiz cevap ver.",
+          "answer": "I have asthma, and I'm currently taking medication for it. I'm also allergic to penicillin. I've never had surgery.",
+          "answerTr": "Astımım var ve onun için ilaç kullanıyorum. Penisiline de alerjim var. Hiç ameliyat olmadım."
+        },
+        {
+          "prompt": "Talk about your family's health.",
+          "promptTr": "Ailenin sağlık durumunu anlat.",
+          "answer": "Diabetes runs in the family. My mother and my uncle both have it. My father has high blood pressure, but he's active and feels fine.",
+          "answerTr": "Ailemizde şeker hastalığı var. Hem annemde hem dayımda var. Babamın yüksek tansiyonu var ama hareketli biri ve kendini iyi hissediyor."
+        },
+        {
+          "prompt": "Explain how your body has changed in the last month.",
+          "promptTr": "Son bir ayda vücudunda neyin değiştiğini anlat.",
+          "answer": "I've lost my appetite, and I've lost some weight too. I'm tired all the time, and nothing seems to help. Is it something serious?",
+          "answerTr": "İştahım kesildi, biraz da kilo verdim. Sürekli yorgunum ve hiçbir şey işe yaramıyor gibi. Ciddi bir şey mi?"
+        }
+      ]
+    },
+    {
+      "id": "medical-u06",
+      "titleTr": "Muayene sırasında",
+      "titleEn": "During the exam",
+      "words": [
+        "examine",
+        "temperature",
+        "blood pressure",
+        "pulse",
+        "sleeve",
+        "gown",
+        "lie down",
+        "deep breath",
+        "hold your breath",
+        "breathe out",
+        "press",
+        "tender",
+        "bend",
+        "swallow"
+      ],
+      "synonyms": {},
+      "phrases": [
+        {
+          "phrase": "roll up your sleeve",
+          "turkish": "kolunu sıva",
+          "example": "Could you roll up your sleeve for me?",
+          "exampleTr": "Kolunuzu sıvar mısınız?"
+        },
+        {
+          "phrase": "does it hurt when I",
+          "turkish": "… yapınca acıyor mu?",
+          "example": "Does it hurt when I press here?",
+          "exampleTr": "Buraya bastırınca acıyor mu?"
+        },
+        {
+          "phrase": "it hurts more on",
+          "turkish": "… tarafı daha çok acıyor",
+          "example": "It hurts more on the right side.",
+          "exampleTr": "Sağ taraf daha çok acıyor."
+        },
+        {
+          "phrase": "could you tell me before you",
+          "turkish": "… yapmadan önce söyler misiniz?",
+          "example": "Could you tell me before you touch it?",
+          "exampleTr": "Dokunmadan önce söyler misiniz?"
+        },
+        {
+          "phrase": "what are you checking for?",
+          "turkish": "neye bakıyorsunuz?",
+          "example": "Can I ask, what are you checking for?",
+          "exampleTr": "Sorabilir miyim, neye bakıyorsunuz?"
+        }
+      ],
+      "sayPrompts": [
+        {
+          "prompt": "The doctor presses on your stomach. Describe what you feel.",
+          "promptTr": "Doktor karnına bastırıyor. Ne hissettiğini anlat.",
+          "answer": "It's tender there. It hurts more on the right side when you press. It's a bit better when I bend my knees.",
+          "answerTr": "Orası hassas. Bastırınca sağ taraf daha çok acıyor. Dizlerimi bükünce biraz rahatlıyor."
+        },
+        {
+          "prompt": "You're nervous about the exam. Tell the nurse and ask a question.",
+          "promptTr": "Muayene seni geriyor. Hemşireye söyle ve bir soru sor.",
+          "answer": "I'm a little nervous, sorry. My pulse is probably fast. Do I need to wear a gown? And could you tell me before you touch my throat?",
+          "answerTr": "Biraz gerginim, kusura bakmayın. Nabzım hızlıdır herhâlde. Önlük giymem gerekiyor mu? Boğazıma dokunmadan önce de söyler misiniz?"
+        },
+        {
+          "prompt": "You're a nurse. Give a patient three simple instructions.",
+          "promptTr": "Sen hemşiresin. Bir hastaya üç basit yönerge ver.",
+          "answer": "Please roll up your sleeve so I can take your blood pressure. Now lie down, take a deep breath, and breathe out slowly.",
+          "answerTr": "Tansiyonunuzu ölçebilmem için kolunuzu sıvayın lütfen. Şimdi uzanın, derin nefes alın ve yavaşça verin."
+        }
+      ]
+    },
+    {
+      "id": "medical-u07",
+      "titleTr": "Eczanede",
+      "titleEn": "At the pharmacy",
+      "words": [
+        "pharmacy",
+        "pharmacist",
+        "prescription",
+        "over-the-counter",
+        "pain reliever",
+        "tablet",
+        "syrup",
+        "cough drop",
+        "ointment",
+        "eye drops",
+        "antibiotic",
+        "refill",
+        "generic",
+        "brand name"
+      ],
+      "synonyms": {},
+      "phrases": [
+        {
+          "phrase": "do you have anything for",
+          "turkish": "… için bir şeyiniz var mı?",
+          "example": "Do you have anything for a sore throat?",
+          "exampleTr": "Boğaz ağrısı için bir şeyiniz var mı?"
+        },
+        {
+          "phrase": "I'm picking up a prescription",
+          "turkish": "reçeteli ilacımı almaya geldim",
+          "example": "Hi, I'm picking up a prescription for Aydın.",
+          "exampleTr": "Merhaba, Aydın adına reçeteli ilacı almaya geldim."
+        },
+        {
+          "phrase": "do I need a prescription for",
+          "turkish": "… için reçete gerekiyor mu?",
+          "example": "Do I need a prescription for these eye drops?",
+          "exampleTr": "Bu göz damlası için reçete gerekiyor mu?"
+        },
+        {
+          "phrase": "is there a cheaper option?",
+          "turkish": "daha ucuz bir seçenek var mı?",
+          "example": "That's a lot. Is there a cheaper option?",
+          "exampleTr": "Epey pahalıymış. Daha ucuz bir seçenek var mı?"
+        },
+        {
+          "phrase": "when will it be ready?",
+          "turkish": "ne zaman hazır olur?",
+          "example": "I can come back later. When will it be ready?",
+          "exampleTr": "Sonra gelebilirim. Ne zaman hazır olur?"
+        }
+      ],
+      "sayPrompts": [
+        {
+          "prompt": "Ask for something for a small health problem. Give useful information.",
+          "promptTr": "Küçük bir sağlık sorunu için bir şey iste. İşe yarayacak bilgi ver.",
+          "answer": "Do you have anything for a dry cough? I'd prefer cough drops, not syrup. I'm allergic to penicillin, if that matters.",
+          "answerTr": "Kuru öksürük için bir şeyiniz var mı? Şurup değil, pastil tercih ederim. Penisiline alerjim var, önemi varsa söyleyeyim."
+        },
+        {
+          "prompt": "You're picking up a prescription, but it's expensive. Ask about a cheaper option.",
+          "promptTr": "Reçeteli ilacını alıyorsun ama pahalı. Daha ucuz bir seçenek sor.",
+          "answer": "Hi, I'm picking up a prescription. Oh, that's more than I expected. Is there a generic, or is this brand name the only option?",
+          "answerTr": "Merhaba, reçeteli ilacımı almaya geldim. Ah, beklediğimden pahalıymış. Eş değeri var mı, yoksa tek seçenek bu markalı ilaç mı?"
+        },
+        {
+          "prompt": "Your medicine is almost finished. Ask what to do.",
+          "promptTr": "İlacın bitmek üzere. Ne yapacağını sor.",
+          "answer": "My tablets will run out on Friday. Can you check if I have a refill left? If not, should I call my doctor for a new prescription?",
+          "answerTr": "Tabletlerim cuma günü bitiyor. Reçeteyle bir kez daha alma hakkım var mı, bakar mısınız? Yoksa yeni reçete için doktorumu mu arayayım?"
+        }
+      ]
+    },
+    {
+      "id": "medical-u08",
+      "titleTr": "İlacı doğru kullanmak",
+      "titleEn": "Understanding the label",
+      "words": [
+        "label",
+        "dose",
+        "as needed",
+        "empty stomach",
+        "side effect",
+        "drowsy",
+        "warning",
+        "avoid",
+        "alcohol",
+        "interact",
+        "skip",
+        "exceed",
+        "expiration date"
+      ],
+      "synonyms": {},
+      "phrases": [
+        {
+          "phrase": "how often should I take it?",
+          "turkish": "ne sıklıkla almalıyım?",
+          "example": "How often should I take it, and for how long?",
+          "exampleTr": "Ne sıklıkla ve ne kadar süre almalıyım?"
+        },
+        {
+          "phrase": "what if I miss a dose?",
+          "turkish": "bir dozu kaçırırsam ne olur?",
+          "example": "What if I miss a dose? Should I call you?",
+          "exampleTr": "Bir dozu kaçırırsam ne olur? Sizi mi arayayım?"
+        },
+        {
+          "phrase": "is it safe to take with",
+          "turkish": "… ile birlikte almak güvenli mi?",
+          "example": "Is it safe to take with my allergy tablets?",
+          "exampleTr": "Alerji tabletlerimle birlikte almak güvenli mi?"
+        },
+        {
+          "phrase": "let me repeat that",
+          "turkish": "tekrar edeyim",
+          "example": "Let me repeat that to make sure I understood.",
+          "exampleTr": "Doğru anladığımdan emin olmak için tekrar edeyim."
+        },
+        {
+          "phrase": "who should I call if",
+          "turkish": "… olursa kimi aramalıyım?",
+          "example": "Who should I call if I get a rash?",
+          "exampleTr": "Döküntü olursa kimi aramalıyım?"
+        }
+      ],
+      "sayPrompts": [
+        {
+          "prompt": "Ask the pharmacist three things about a new medicine.",
+          "promptTr": "Eczacıya yeni bir ilaçla ilgili üç şey sor.",
+          "answer": "How often should I take it? Is it okay on an empty stomach? And are there any side effects? I drive for work, so I can't be drowsy.",
+          "answerTr": "Ne sıklıkla almalıyım? Aç karnına olur mu? Yan etkisi var mı? İşim gereği araba kullanıyorum, uykulu olmamam lazım."
+        },
+        {
+          "prompt": "You already take another medicine. Check that it's safe.",
+          "promptTr": "Zaten başka bir ilaç kullanıyorsun. Güvenli olup olmadığını sor.",
+          "answer": "I already take something for my blood pressure. Does this interact with it? The label has a warning, but I don't understand it.",
+          "answerTr": "Zaten tansiyonum için bir ilaç kullanıyorum. Bu, onunla etkileşir mi? Etikette bir uyarı var ama anlamıyorum."
+        },
+        {
+          "prompt": "Repeat the pharmacist's advice in your own words.",
+          "promptTr": "Eczacının söylediklerini kendi sözlerinle tekrarla.",
+          "answer": "Let me repeat that. I follow the dose on the label, I never exceed it, and I avoid alcohol. If I have a side effect, I call my doctor.",
+          "answerTr": "Tekrar edeyim. Etiketteki doza uyuyorum, onu hiç aşmıyorum ve alkolden uzak duruyorum. Yan etki olursa doktorumu arıyorum."
+        }
+      ]
+    },
+    {
+      "id": "medical-u09",
+      "titleTr": "Acil yardım çağırmak",
+      "titleEn": "Calling for emergency help",
+      "words": [
+        "emergency",
+        "ambulance",
+        "dispatcher",
+        "conscious",
+        "breathing",
+        "faint",
+        "collapse",
+        "chest pain",
+        "heart attack",
+        "stroke",
+        "seizure",
+        "choke",
+        "allergic reaction",
+        "stay on the line"
+      ],
+      "synonyms": {},
+      "phrases": [
+        {
+          "phrase": "we need an ambulance at",
+          "turkish": "…'e ambulans lazım",
+          "example": "We need an ambulance at 14 Lake Street.",
+          "exampleTr": "Lake Street 14 numaraya ambulans lazım."
+        },
+        {
+          "phrase": "he isn't responding",
+          "turkish": "tepki vermiyor",
+          "example": "I'm talking to him, but he isn't responding.",
+          "exampleTr": "Onunla konuşuyorum ama tepki vermiyor."
+        },
+        {
+          "phrase": "she's having trouble breathing",
+          "turkish": "nefes almakta zorlanıyor",
+          "example": "Please hurry, she's having trouble breathing.",
+          "exampleTr": "Lütfen acele edin, nefes almakta zorlanıyor."
+        },
+        {
+          "phrase": "what should I do until",
+          "turkish": "… gelene kadar ne yapmalıyım?",
+          "example": "What should I do until the ambulance comes?",
+          "exampleTr": "Ambulans gelene kadar ne yapmalıyım?"
+        },
+        {
+          "phrase": "he passed out",
+          "turkish": "bayıldı",
+          "example": "He stood up, and then he passed out.",
+          "exampleTr": "Ayağa kalktı, sonra bayıldı."
+        }
+      ],
+      "sayPrompts": [
+        {
+          "prompt": "A man collapses on the street. Make the emergency call.",
+          "promptTr": "Sokakta bir adam yere yığılıyor. Acil çağrıyı yap.",
+          "answer": "We need an ambulance at Central Park, near the main gate. A man collapsed. He's breathing, but he isn't conscious.",
+          "answerTr": "Central Park'a, ana kapının yakınına ambulans lazım. Bir adam yere yığıldı. Nefes alıyor ama bilinci kapalı."
+        },
+        {
+          "prompt": "Your friend ate something and is having an allergic reaction. Explain it to the dispatcher.",
+          "promptTr": "Arkadaşın bir şey yedi ve alerjik reaksiyon geçiriyor. Çağrı görevlisine anlat.",
+          "answer": "It's an emergency. My friend is having an allergic reaction to nuts. Her throat is swollen, and she's having trouble breathing. Please send an ambulance.",
+          "answerTr": "Acil bir durum var. Arkadaşım kuruyemişe alerjik reaksiyon gösteriyor. Boğazı şişti ve nefes almakta zorlanıyor. Lütfen ambulans gönderin."
+        },
+        {
+          "prompt": "The dispatcher asks what happened. Say what you saw and ask what to do.",
+          "promptTr": "Görevli ne olduğunu soruyor. Gördüğünü anlat ve ne yapacağını sor.",
+          "answer": "He said he had chest pain, and then he fainted. I don't know if it's a heart attack. I'll stay on the line. What should I do?",
+          "answerTr": "Göğsünün ağrıdığını söyledi, sonra bayıldı. Kalp krizi mi, bilmiyorum. Telefonu kapatmıyorum. Ne yapmalıyım?"
+        }
+      ]
+    },
+    {
+      "id": "medical-u10",
+      "titleTr": "Yaralanma ve acil servis",
+      "titleEn": "Injuries and the emergency room",
+      "words": [
+        "emergency room",
+        "injury",
+        "slip",
+        "broken",
+        "sprain",
+        "bruise",
+        "cut",
+        "wound",
+        "bleeding",
+        "stitch",
+        "bandage",
+        "X-ray",
+        "cast",
+        "crutches"
+      ],
+      "synonyms": {},
+      "phrases": [
+        {
+          "phrase": "I think I broke",
+          "turkish": "sanırım …'imi kırdım",
+          "example": "I think I broke my arm.",
+          "exampleTr": "Sanırım kolumu kırdım."
+        },
+        {
+          "phrase": "I can't move my",
+          "turkish": "…'imi oynatamıyorum",
+          "example": "I can't move my fingers.",
+          "exampleTr": "Parmaklarımı oynatamıyorum."
+        },
+        {
+          "phrase": "put any weight on it",
+          "turkish": "üstüne basmak",
+          "example": "I can't put any weight on it.",
+          "exampleTr": "Üstüne basamıyorum."
+        },
+        {
+          "phrase": "how long is the wait?",
+          "turkish": "ne kadar bekleyeceğiz?",
+          "example": "He's in a lot of pain. How long is the wait?",
+          "exampleTr": "Çok ağrısı var. Ne kadar bekleyeceğiz?"
+        },
+        {
+          "phrase": "is it broken, or just",
+          "turkish": "kırık mı, yoksa yalnızca …",
+          "example": "Is it broken, or just a sprain?",
+          "exampleTr": "Kırık mı, yoksa yalnızca burkulma mı?"
+        }
+      ],
+      "sayPrompts": [
+        {
+          "prompt": "You hurt yourself. Tell the nurse at the emergency room how it happened.",
+          "promptTr": "Yaralandın. Acil servisteki hemşireye nasıl olduğunu anlat.",
+          "answer": "I slipped on the wet stairs and fell on my hand. My wrist is swollen, and I can't move my fingers. I think it's broken.",
+          "answerTr": "Islak merdivende kaydım ve elimin üstüne düştüm. Bileğim şişti, parmaklarımı oynatamıyorum. Sanırım kırık."
+        },
+        {
+          "prompt": "Your child has a deep cut. Ask the doctor about it.",
+          "promptTr": "Çocuğunun derin bir kesiği var. Doktora sor.",
+          "answer": "The bleeding stopped, but the cut looks deep. Does he need stitches? And how do I keep the wound clean under the bandage?",
+          "answerTr": "Kanama durdu ama kesik derin görünüyor. Dikiş gerekir mi? Sargının altında yarayı nasıl temiz tutacağım?"
+        },
+        {
+          "prompt": "The X-ray is ready. Ask about the next few weeks.",
+          "promptTr": "Röntgen hazır. Önündeki haftaları sor.",
+          "answer": "So it isn't broken, just a sprain? That's good. Do I need crutches, or can I put any weight on it? No cast, right?",
+          "answerTr": "Yani kırık değil, yalnızca burkulma mı? İyi bari. Koltuk değneği gerekiyor mu, yoksa üstüne basabilir miyim? Alçı yok, değil mi?"
+        }
+      ]
+    },
+    {
+      "id": "medical-u11",
+      "titleTr": "Tetkik ve sonuçlar",
+      "titleEn": "Tests and results",
+      "words": [
+        "lab",
+        "blood test",
+        "CT scan",
+        "MRI",
+        "ultrasound",
+        "normal range",
+        "infection",
+        "inflammation",
+        "immune system",
+        "diagnosis",
+        "rule out",
+        "referral",
+        "follow-up",
+        "second opinion"
+      ],
+      "synonyms": {},
+      "phrases": [
+        {
+          "phrase": "when will I get my results?",
+          "turkish": "sonuçlarımı ne zaman alırım?",
+          "example": "Thanks. When will I get my results?",
+          "exampleTr": "Teşekkürler. Sonuçlarımı ne zaman alırım?"
+        },
+        {
+          "phrase": "what does that mean for me?",
+          "turkish": "bu benim için ne anlama geliyor?",
+          "example": "It's a little high. So what does that mean for me?",
+          "exampleTr": "Biraz yüksek. Peki bu benim için ne anlama geliyor?"
+        },
+        {
+          "phrase": "have you ruled out",
+          "turkish": "… ihtimalini elediniz mi?",
+          "example": "Have you ruled out anything serious?",
+          "exampleTr": "Ciddi bir ihtimali elediniz mi?"
+        },
+        {
+          "phrase": "in simple terms",
+          "turkish": "basitçe",
+          "example": "Could you explain that in simple terms?",
+          "exampleTr": "Bunu basitçe anlatır mısınız?"
+        },
+        {
+          "phrase": "what's the next step?",
+          "turkish": "sonraki adım ne?",
+          "example": "If the scan is clear, what's the next step?",
+          "exampleTr": "Görüntüleme temiz çıkarsa sonraki adım ne?"
+        }
+      ],
+      "sayPrompts": [
+        {
+          "prompt": "You just had some tests. Ask what they're for and when you'll hear back.",
+          "promptTr": "Yeni tetkik yaptırdın. Neye bakıldığını ve ne zaman haber alacağını sor.",
+          "answer": "Can I ask what the blood test is for? Are you trying to rule out an infection? And will the lab call me with the results?",
+          "answerTr": "Kan tahliline neden bakıldığını sorabilir miyim? Bir enfeksiyonu mu elemeye çalışıyorsunuz? Sonuçlar için laboratuvar mı arayacak?"
+        },
+        {
+          "prompt": "The doctor uses difficult words. Ask for a simpler explanation.",
+          "promptTr": "Doktor zor kelimeler kullanıyor. Daha basit bir açıklama iste.",
+          "answer": "Sorry, could you explain that in simple terms? You said there's inflammation, but no infection. What does that mean for me?",
+          "answerTr": "Kusura bakmayın, bunu basitçe anlatır mısınız? İltihaplanma var ama enfeksiyon yok dediniz. Bu benim için ne anlama geliyor?"
+        },
+        {
+          "prompt": "You're not sure about the diagnosis. Say so politely.",
+          "promptTr": "Tanıdan emin değilsin. Bunu kibarca söyle.",
+          "answer": "I trust you, but it's a big decision, and I'd feel better with a second opinion. Could you give me a referral and a copy of my MRI?",
+          "answerTr": "Size güveniyorum ama bu büyük bir karar, ikinci bir görüş alırsam içim rahat eder. Bana sevk ve MR'ımın bir kopyasını verebilir misiniz?"
+        }
+      ]
+    },
+    {
+      "id": "medical-u12",
+      "titleTr": "Kronik hastalık ve yaşam biçimi",
+      "titleEn": "Living with a chronic condition",
+      "words": [
+        "chronic",
+        "acute",
+        "manage",
+        "monitor",
+        "flare-up",
+        "fatigue",
+        "blood sugar",
+        "cholesterol",
+        "lifestyle",
+        "diet",
+        "sedentary",
+        "cut down on",
+        "quit",
+        "stick to"
+      ],
+      "synonyms": {},
+      "phrases": [
+        {
+          "phrase": "I was diagnosed with",
+          "turkish": "bana … tanısı kondu",
+          "example": "I was diagnosed with asthma ten years ago.",
+          "exampleTr": "On yıl önce bana astım tanısı kondu."
+        },
+        {
+          "phrase": "it's under control",
+          "turkish": "kontrol altında",
+          "example": "Most of the time, it's under control.",
+          "exampleTr": "Çoğu zaman kontrol altında."
+        },
+        {
+          "phrase": "I find it hard to",
+          "turkish": "… bana zor geliyor",
+          "example": "I find it hard to cook healthy food after work.",
+          "exampleTr": "İşten sonra sağlıklı yemek yapmak bana zor geliyor."
+        },
+        {
+          "phrase": "on a bad day",
+          "turkish": "kötü günümde",
+          "example": "On a bad day, I can't even climb the stairs.",
+          "exampleTr": "Kötü günümde merdiven bile çıkamıyorum."
+        },
+        {
+          "phrase": "a realistic goal",
+          "turkish": "gerçekçi bir hedef",
+          "example": "Two walks a week is a realistic goal for me.",
+          "exampleTr": "Haftada iki yürüyüş benim için gerçekçi bir hedef."
+        }
+      ],
+      "sayPrompts": [
+        {
+          "prompt": "Explain a chronic condition you or someone you know has.",
+          "promptTr": "Sende ya da bir tanıdığında olan kronik bir hastalığı anlat.",
+          "answer": "My mother was diagnosed with diabetes years ago. She manages it well. She monitors her blood sugar, watches her diet, and has a follow-up every three months.",
+          "answerTr": "Anneme yıllar önce şeker hastalığı tanısı kondu. İyi idare ediyor. Kan şekerini takip ediyor, beslenmesine dikkat ediyor ve üç ayda bir kontrole gidiyor."
+        },
+        {
+          "prompt": "Your doctor wants you to change your lifestyle. Be honest about it.",
+          "promptTr": "Doktorun yaşam biçimini değiştirmeni istiyor. Bu konuda dürüst ol.",
+          "answer": "Honestly, I can cut down on sugar, but I won't stick to a strict diet. My job is sedentary, so a short walk at lunch is a realistic goal.",
+          "answerTr": "Açıkçası şekeri azaltabilirim ama katı bir diyete uyamam. İşim hareketsiz, öğle arasında kısa bir yürüyüş gerçekçi bir hedef."
+        },
+        {
+          "prompt": "Explain to your boss how your condition affects your work.",
+          "promptTr": "Hastalığının işini nasıl etkilediğini patronuna anlat.",
+          "answer": "I have a chronic condition. It's usually under control, but during a flare-up, the fatigue is serious. On a bad day, I may need to work from home.",
+          "answerTr": "Kronik bir hastalığım var. Genelde kontrol altında ama alevlendiğinde ciddi bir bitkinlik oluyor. Kötü günlerimde evden çalışmam gerekebilir."
+        }
+      ]
+    },
+    {
+      "id": "medical-u13",
+      "titleTr": "Ruh hâlini anlatmak",
+      "titleEn": "Talking about your mental health",
+      "words": [
+        "mental health",
+        "mood",
+        "exhausted",
+        "overwhelmed",
+        "on edge",
+        "irritable",
+        "insomnia",
+        "concentrate",
+        "anxiety",
+        "panic attack",
+        "depression",
+        "burnout",
+        "isolated",
+        "cope"
+      ],
+      "synonyms": {},
+      "phrases": [
+        {
+          "phrase": "I haven't been myself lately",
+          "turkish": "bu aralar kendimde değilim",
+          "example": "I'm sorry I snapped. I haven't been myself lately.",
+          "exampleTr": "Çıkıştığım için kusura bakma. Bu aralar kendimde değilim."
+        },
+        {
+          "phrase": "it's affecting my",
+          "turkish": "bu, …'imi etkiliyor",
+          "example": "It's affecting my work and my sleep.",
+          "exampleTr": "İşimi ve uykumu etkiliyor."
+        },
+        {
+          "phrase": "I've lost interest in",
+          "turkish": "…'e ilgim kalmadı",
+          "example": "I've lost interest in things I used to love.",
+          "exampleTr": "Eskiden sevdiğim şeylere ilgim kalmadı."
+        },
+        {
+          "phrase": "I can't stop worrying about",
+          "turkish": "… için endişelenmeyi bırakamıyorum",
+          "example": "I can't stop worrying about money.",
+          "exampleTr": "Para için endişelenmeyi bırakamıyorum."
+        },
+        {
+          "phrase": "it's been going on for",
+          "turkish": "…'dır sürüyor",
+          "example": "It's been going on for about three months.",
+          "exampleTr": "Aşağı yukarı üç aydır sürüyor."
+        }
+      ],
+      "sayPrompts": [
+        {
+          "prompt": "Tell a doctor how you've been feeling lately.",
+          "promptTr": "Bir doktora son zamanlarda kendini nasıl hissettiğini anlat.",
+          "answer": "I haven't been myself lately. I have insomnia, I'm irritable, and I can't concentrate at work. It's been going on for about two months.",
+          "answerTr": "Bu aralar kendimde değilim. Uykusuzluk çekiyorum, çabuk sinirleniyorum ve işte dikkatimi toplayamıyorum. Yaklaşık iki aydır sürüyor."
+        },
+        {
+          "prompt": "Describe the difference between a busy week and burnout.",
+          "promptTr": "Yoğun bir hafta ile tükenmişlik arasındaki farkı anlat.",
+          "answer": "After a busy week, I rest and feel fine again. With burnout, rest doesn't help. You're exhausted, you feel isolated, and small tasks leave you overwhelmed.",
+          "answerTr": "Yoğun bir haftadan sonra dinlenir, toparlanırım. Tükenmişlikte dinlenmek işe yaramıyor. Bitkinsin, kendini yalnız hissediyorsun ve küçük işler bile seni bunaltıyor."
+        },
+        {
+          "prompt": "A friend asks how you deal with anxiety. Share something that helps.",
+          "promptTr": "Arkadaşın kaygıyla nasıl başa çıktığını soruyor. İşe yarayan bir şeyi paylaş.",
+          "answer": "When I feel on edge, I go outside and breathe slowly. It doesn't fix my anxiety, but it helps me cope until my mood gets better.",
+          "answerTr": "Kendimi diken üstünde hissedince dışarı çıkıp yavaş yavaş nefes alıyorum. Kaygımı bitirmiyor ama ruh hâlim düzelene kadar dayanmama yardım ediyor."
+        }
+      ]
+    },
+    {
+      "id": "medical-u14",
+      "titleTr": "Destek istemek",
+      "titleEn": "Asking for support",
+      "words": [
+        "reach out",
+        "open up",
+        "confidential",
+        "therapist",
+        "counselor",
+        "psychiatrist",
+        "session",
+        "treatment",
+        "recovery",
+        "support group",
+        "crisis line",
+        "stigma",
+        "self-care",
+        "sick leave"
+      ],
+      "synonyms": {},
+      "phrases": [
+        {
+          "phrase": "I think I need some help",
+          "turkish": "sanırım yardıma ihtiyacım var",
+          "example": "This isn't easy to say, but I think I need some help.",
+          "exampleTr": "Söylemesi kolay değil ama sanırım yardıma ihtiyacım var."
+        },
+        {
+          "phrase": "is this confidential?",
+          "turkish": "bu aramızda kalıyor mu?",
+          "example": "Before I start, is this confidential?",
+          "exampleTr": "Başlamadan önce, bu aramızda kalıyor mu?"
+        },
+        {
+          "phrase": "I'd feel more comfortable with",
+          "turkish": "… ile daha rahat ederim",
+          "example": "I'd feel more comfortable with someone who speaks Turkish.",
+          "exampleTr": "Türkçe konuşan biriyle daha rahat ederim."
+        },
+        {
+          "phrase": "what would that look like?",
+          "turkish": "bu nasıl işler?",
+          "example": "You mentioned therapy. What would that look like?",
+          "exampleTr": "Terapiden söz ettiniz. Bu nasıl işliyor?"
+        },
+        {
+          "phrase": "I don't feel safe",
+          "turkish": "kendimi güvende hissetmiyorum",
+          "example": "I don't feel safe on my own tonight.",
+          "exampleTr": "Bu gece tek başıma kendimi güvende hissetmiyorum."
+        }
+      ],
+      "sayPrompts": [
+        {
+          "prompt": "You decide to talk to a counselor. Say why and ask about privacy.",
+          "promptTr": "Bir danışmanla konuşmaya karar verdin. Nedenini söyle ve gizliliği sor.",
+          "answer": "I think I need some help. I've tried self-care, but it isn't enough. Before I open up, is this confidential, or does my school hear about it?",
+          "answerTr": "Sanırım yardıma ihtiyacım var. Kendime iyi bakmaya çalıştım ama yetmiyor. İçimi açmadan önce, bu gizli mi, yoksa okulum öğreniyor mu?"
+        },
+        {
+          "prompt": "Ask about the different kinds of treatment.",
+          "promptTr": "Farklı tedavi türlerini sor.",
+          "answer": "What's the difference between a therapist and a psychiatrist? How long is each session? And what does recovery usually look like for people like me?",
+          "answerTr": "Terapist ile psikiyatrist arasındaki fark ne? Seanslar ne kadar sürüyor? Benim durumumdakiler genelde nasıl iyileşiyor?"
+        },
+        {
+          "prompt": "A friend is ashamed to ask for help. Encourage him.",
+          "promptTr": "Bir arkadaşın yardım istemeye utanıyor. Onu yüreklendir.",
+          "answer": "I know there's a stigma, but reaching out isn't weak. My first session was awkward, and it still helped. I can sit with you while you call.",
+          "answerTr": "Önyargı olduğunu biliyorum ama yardım istemek zayıflık değil. Benim ilk seansım tuhaftı, yine de işe yaradı. Ararken yanında oturabilirim."
+        }
+      ]
+    },
+    {
+      "id": "medical-u15",
+      "titleTr": "Hastayla konuşmak",
+      "titleEn": "Talking with patients",
+      "words": [
+        "bedside manner",
+        "rapport",
+        "plain language",
+        "jargon",
+        "open-ended question",
+        "acknowledge",
+        "reassure",
+        "concern",
+        "misconception",
+        "procedure",
+        "risk",
+        "informed consent",
+        "hesitant",
+        "adherence"
+      ],
+      "synonyms": {},
+      "phrases": [
+        {
+          "phrase": "what worries you most about",
+          "turkish": "…'de sizi en çok ne endişelendiriyor?",
+          "example": "What worries you most about the procedure?",
+          "exampleTr": "İşlemde sizi en çok ne endişelendiriyor?"
+        },
+        {
+          "phrase": "in your own words",
+          "turkish": "kendi sözlerinizle",
+          "example": "Could you tell me the plan in your own words?",
+          "exampleTr": "Planı kendi sözlerinizle anlatır mısınız?"
+        },
+        {
+          "phrase": "I can see why",
+          "turkish": "neden … anlıyorum",
+          "example": "I can see why you're scared.",
+          "exampleTr": "Neden korktuğunuzu anlıyorum."
+        },
+        {
+          "phrase": "what we know so far is",
+          "turkish": "şu ana kadar bildiğimiz",
+          "example": "What we know so far is that it isn't an infection.",
+          "exampleTr": "Şu ana kadar bildiğimiz, bunun enfeksiyon olmadığı."
+        },
+        {
+          "phrase": "what questions do you have?",
+          "turkish": "hangi sorularınız var?",
+          "example": "That was a lot of information. What questions do you have?",
+          "exampleTr": "Çok bilgi verdim. Hangi sorularınız var?"
+        },
+        {
+          "phrase": "I can't promise that, but",
+          "turkish": "bunun sözünü veremem ama",
+          "example": "I can't promise that, but I'll be here the whole time.",
+          "exampleTr": "Bunun sözünü veremem ama hep burada olacağım."
+        }
+      ],
+      "sayPrompts": [
+        {
+          "prompt": "A patient is afraid of a procedure. Respond before you explain anything.",
+          "promptTr": "Bir hasta işlemden korkuyor. Açıklamaya geçmeden önce karşılık ver.",
+          "answer": "I can see why you're hesitant, and I don't want to rush you. What worries you most about the procedure? Then we'll go through each risk together.",
+          "answerTr": "Neden çekindiğinizi anlıyorum ve sizi aceleye getirmek istemem. İşlemde sizi en çok ne endişelendiriyor? Sonra her riski birlikte konuşuruz."
+        },
+        {
+          "prompt": "Explain \"inflammation\" to a patient without using jargon.",
+          "promptTr": "\"Inflammation\" sözcüğünü meslek dili kullanmadan bir hastaya açıkla.",
+          "answer": "Let me put that in plain language. Your body is trying to protect the joint, so it gets red, warm, and swollen. It's a common misconception that this always means an infection.",
+          "answerTr": "Sade bir dille anlatayım. Vücudunuz eklemi korumaya çalışıyor, o yüzden orası kızarıyor, ısınıyor ve şişiyor. Bunun her zaman mikrop kapmak demek olduğu sanılır ama bu yaygın bir yanlış."
+        },
+        {
+          "prompt": "Check that a patient has understood the plan, without testing them.",
+          "promptTr": "Sınav yapar gibi olmadan, hastanın planı anlayıp anlamadığını kontrol et.",
+          "answer": "I've used a lot of jargon, so I'd like to be sure I was clear. Could you tell me in your own words what we'll do, and any concerns you still have?",
+          "answerTr": "Çok tıbbi terim kullandım, açık anlatabildiğimden emin olmak istiyorum. Ne yapacağımızı kendi sözlerinizle anlatır mısınız, bir de aklınıza takılan bir şey varsa söyler misiniz?"
+        }
+      ]
+    },
+    {
+      "id": "medical-u16",
+      "titleTr": "Vaka sunmak",
+      "titleEn": "Presenting a case",
+      "words": [
+        "present with",
+        "chief complaint",
+        "onset",
+        "radiate",
+        "shortness of breath",
+        "deny",
+        "past medical history",
+        "vital signs",
+        "physical exam",
+        "unremarkable",
+        "differential diagnosis",
+        "assessment",
+        "admit",
+        "pertinent"
+      ],
+      "synonyms": {},
+      "phrases": [
+        {
+          "phrase": "with a history of",
+          "turkish": "… öyküsü olan",
+          "example": "This is a 60-year-old man with a history of diabetes.",
+          "exampleTr": "60 yaşında, şeker hastalığı öyküsü olan bir erkek hasta."
+        },
+        {
+          "phrase": "on exam",
+          "turkish": "muayenede",
+          "example": "On exam, his stomach is soft but tender.",
+          "exampleTr": "Muayenede karnı yumuşak ama hassas."
+        },
+        {
+          "phrase": "at the top of my list is",
+          "turkish": "listemin başında … var",
+          "example": "At the top of my list is a kidney stone.",
+          "exampleTr": "Listemin başında böbrek taşı var."
+        },
+        {
+          "phrase": "that makes it less likely",
+          "turkish": "bu, ihtimali azaltıyor",
+          "example": "There's no fever, so that makes it less likely.",
+          "exampleTr": "Ateş yok, bu ihtimali azaltıyor."
+        },
+        {
+          "phrase": "my plan is to",
+          "turkish": "planım …",
+          "example": "My plan is to repeat the labs in four hours.",
+          "exampleTr": "Planım tahlilleri dört saat sonra tekrarlamak."
+        }
+      ],
+      "sayPrompts": [
+        {
+          "prompt": "Present a patient in three sentences.",
+          "promptTr": "Bir hastayı üç cümleyle sun.",
+          "answer": "This is a 45-year-old woman with a history of asthma who presented with shortness of breath. The onset was sudden. She denies chest pain or fever.",
+          "answerTr": "45 yaşında, astım öyküsü olan, nefes darlığıyla başvuran bir kadın hasta. Ani başlamış. Göğüs ağrısı ya da ateş tarif etmiyor."
+        },
+        {
+          "prompt": "Your senior asks, \"What do you think it is?\" Give your reasoning.",
+          "promptTr": "Kıdemlin \"Sence ne?\" diye soruyor. Gerekçenle anlat.",
+          "answer": "My assessment is that this is probably muscle pain. His vital signs are normal, and the physical exam is unremarkable. A heart problem is still on my differential diagnosis, so I'd do an ECG before we send him home.",
+          "answerTr": "Değerlendirmeme göre bu büyük olasılıkla kas ağrısı. Yaşamsal bulguları normal, fizik muayenede bir şey yok. Kalple ilgili bir sorun hâlâ ayırıcı tanımda, o yüzden eve göndermeden önce EKG çekerdim."
+        },
+        {
+          "prompt": "Explain the same case once to a colleague and once to the patient's wife.",
+          "promptTr": "Aynı vakayı bir kez meslektaşına, bir kez de hastanın eşine anlat.",
+          "answer": "To a colleague: he presented with chest pain that radiates to the jaw, and we're admitting him. To his wife: he has pain in his chest, so we want him to stay here tonight.",
+          "answerTr": "Meslektaşa: Çeneye yayılan göğüs ağrısıyla başvurdu, yatırıyoruz. Eşine: Göğsünde ağrı var, o yüzden bu gece burada kalmasını istiyoruz."
+        }
+      ]
+    },
+    {
+      "id": "medical-u17",
+      "titleTr": "Ekip içinde hasta devri",
+      "titleEn": "Handing off a patient",
+      "words": [
+        "handoff",
+        "attending",
+        "resident",
+        "rounds",
+        "stable",
+        "baseline",
+        "deteriorate",
+        "pending",
+        "consult",
+        "escalate",
+        "administer",
+        "discharge",
+        "concise",
+        "clarify"
+      ],
+      "synonyms": {},
+      "phrases": [
+        {
+          "phrase": "the main concern is",
+          "turkish": "asıl endişemiz",
+          "example": "The main concern is his breathing overnight.",
+          "exampleTr": "Asıl endişemiz geceki solunumu."
+        },
+        {
+          "phrase": "keep an eye on",
+          "turkish": "…'i yakından takip et",
+          "example": "Please keep an eye on her blood pressure.",
+          "exampleTr": "Lütfen tansiyonunu yakından takip et."
+        },
+        {
+          "phrase": "call me right away if",
+          "turkish": "… olursa hemen beni ara",
+          "example": "Call me right away if the pain gets worse.",
+          "exampleTr": "Ağrı artarsa hemen beni ara."
+        },
+        {
+          "phrase": "could you read that back?",
+          "turkish": "tekrar okur musun?",
+          "example": "That's an important number. Could you read that back?",
+          "exampleTr": "Bu önemli bir sayı. Tekrar okur musun?"
+        },
+        {
+          "phrase": "I'm concerned that",
+          "turkish": "… olmasından endişeliyim",
+          "example": "I'm concerned that he's getting worse.",
+          "exampleTr": "Durumunun kötüleşmesinden endişeliyim."
+        },
+        {
+          "phrase": "I'd recommend that we",
+          "turkish": "… yapmamızı öneririm",
+          "example": "I'd recommend that we call surgery now.",
+          "exampleTr": "Şimdi cerrahiyi aramamızı öneririm."
+        }
+      ],
+      "sayPrompts": [
+        {
+          "prompt": "Hand off a patient to the night team. Be concise.",
+          "promptTr": "Bir hastayı gece ekibine devret. Kısa ve net ol.",
+          "answer": "Bed six is stable and close to her baseline. One lab is still pending. The main concern is her blood pressure, so keep an eye on it and call me if she deteriorates.",
+          "answerTr": "Altı numaralı yatak stabil ve her zamanki hâline yakın. Bir tahlil sonucu bekleniyor. Asıl endişemiz tansiyonu; yakından takip edin, kötüleşirse beni arayın."
+        },
+        {
+          "prompt": "You think a patient is getting worse, but your senior isn't worried. Speak up.",
+          "promptTr": "Hastanın kötüleştiğini düşünüyorsun ama kıdemlin endişeli değil. Sözünü söyle.",
+          "answer": "I hear you, but I'm concerned that he's deteriorating. He was stable at noon, and now he's confused. I'd recommend that we escalate this to the attending.",
+          "answerTr": "Anlıyorum ama kötüleşmesinden endişeliyim. Öğlen stabildi, şimdi bilinci bulanık. Bunu sorumlu uzman hekime taşımamızı öneririm."
+        },
+        {
+          "prompt": "A colleague gives you unclear instructions on the phone. Clarify them.",
+          "promptTr": "Bir meslektaşın telefonda belirsiz bir talimat veriyor. Netleştir.",
+          "answer": "Let me clarify, because I don't want to guess. Did you say to administer it now or after rounds? And could you repeat the patient's name and the dose?",
+          "answerTr": "Tahmin yürütmek istemem, netleştireyim. Şimdi mi uygulanacak dediniz, vizitten sonra mı? Bir de hastanın adını ve dozu tekrar söyler misiniz?"
+        }
+      ]
+    }
+  ]
+}

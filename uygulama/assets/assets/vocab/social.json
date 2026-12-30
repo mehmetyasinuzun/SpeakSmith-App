@@ -1,0 +1,1357 @@
+[
+  {
+    "english": "small talk",
+    "turkish": "ayaküstü sohbet, havadan sudan konuşma",
+    "example": "I'm bad at small talk, but I'm trying to get better.",
+    "exampleTr": "Ayaküstü sohbette kötüyüm ama kendimi geliştirmeye çalışıyorum.",
+    "level": "SOCIAL",
+    "tags": [
+      "social"
+    ],
+    "tipTr": "\"make small talk\" denir, \"do small talk\" denmez. Amaç bilgi almak değil, rahat bir başlangıç yapmaktır."
+  },
+  {
+    "english": "huh",
+    "turkish": "(cümle sonunda) değil mi, ha?",
+    "example": "Some weather today, huh?",
+    "exampleTr": "Bugün de amma hava var, değil mi?",
+    "level": "SOCIAL",
+    "tags": [
+      "social"
+    ],
+    "tipTr": "Cümlenin sonuna eklenir ve karşıdakini cevaba çağırır. Tek başına \"Huh?\" ise \"ne dedin?\" demektir, resmî ortamda kaba durur."
+  },
+  {
+    "english": "mutual friend",
+    "turkish": "ortak arkadaş",
+    "example": "We met through a mutual friend two years ago.",
+    "exampleTr": "İki yıl önce ortak bir arkadaş aracılığıyla tanıştık.",
+    "level": "SOCIAL",
+    "tags": [
+      "social"
+    ]
+  },
+  {
+    "english": "coworker",
+    "turkish": "iş arkadaşı",
+    "example": "This is my coworker, Emma. We sit next to each other.",
+    "exampleTr": "Bu iş arkadaşım Emma. Yan yana oturuyoruz.",
+    "level": "SOCIAL",
+    "tags": [
+      "social"
+    ],
+    "tipTr": "İşten tanıdığın kişi için \"work friend\" de denir ama \"coworker\" yalnız aynı yerde çalıştığınızı söyler."
+  },
+  {
+    "english": "small world",
+    "turkish": "dünya küçük",
+    "example": "You know Dan too? Small world!",
+    "exampleTr": "Sen de mi Dan'i tanıyorsun? Dünya küçük!",
+    "level": "SOCIAL",
+    "tags": [
+      "social"
+    ],
+    "tipTr": "Ortak bir tanıdık ya da yer çıkınca söylenir. \"What a small world\" ve \"It's a small world\" da olur."
+  },
+  {
+    "english": "hometown",
+    "turkish": "memleket, büyüdüğün şehir",
+    "example": "My hometown is small, but the food is great.",
+    "exampleTr": "Memleketim küçük ama yemekleri harika.",
+    "level": "SOCIAL",
+    "tags": [
+      "social"
+    ],
+    "tipTr": "Türkçedeki \"memleket\" gibi: doğduğun ya da büyüdüğün yer. Ülke için \"home country\" denir."
+  },
+  {
+    "english": "major",
+    "turkish": "(üniversitede) ana dal, okuduğun bölüm",
+    "example": "My major was history, but now I work in sales.",
+    "exampleTr": "Bölümüm tarihti ama şimdi satışta çalışıyorum.",
+    "level": "SOCIAL",
+    "tags": [
+      "social"
+    ],
+    "tipTr": "\"What's your major?\" ABD'de öğrenciler arasında ilk sorulardandır. Fiil olarak: \"I majored in history.\""
+  },
+  {
+    "english": "freelance",
+    "turkish": "serbest (çalışan), bir işverene bağlı olmadan",
+    "example": "I do freelance design work from home.",
+    "exampleTr": "Evden serbest tasarım işleri yapıyorum.",
+    "level": "SOCIAL",
+    "tags": [
+      "social"
+    ],
+    "tipTr": "Kişi için \"freelancer\" denir: \"I'm a freelancer.\" Fiil olarak da kullanılır: \"I freelance.\""
+  },
+  {
+    "english": "be into",
+    "turkish": "-e meraklı olmak, -i sevmek",
+    "example": "My brother is into cars, but I'm not.",
+    "exampleTr": "Kardeşim arabalara meraklı ama ben değilim.",
+    "level": "SOCIAL",
+    "tags": [
+      "social"
+    ],
+    "tipTr": "\"I like\" yerine en doğal seçenek: \"I'm into jazz.\" Fiil gelirse -ing alır: \"I'm into cooking.\""
+  },
+  {
+    "english": "hiking",
+    "turkish": "doğa yürüyüşü (yapmak)",
+    "example": "We go hiking every Sunday if it doesn't rain.",
+    "exampleTr": "Yağmur yağmazsa her pazar doğa yürüyüşüne gideriz.",
+    "level": "SOCIAL",
+    "tags": [
+      "social"
+    ],
+    "tipTr": "\"go hiking\" denir. Şehirde yürüyüş için \"go for a walk\" kullanılır."
+  },
+  {
+    "english": "binge-watch",
+    "turkish": "(dizinin) bölümlerini art arda izlemek",
+    "example": "I binge-watched the whole season in one night.",
+    "exampleTr": "Bütün sezonu bir gecede bitirdim.",
+    "level": "SOCIAL",
+    "tags": [
+      "social"
+    ]
+  },
+  {
+    "english": "playlist",
+    "turkish": "çalma listesi",
+    "example": "I made a playlist for our road trip.",
+    "exampleTr": "Yolculuğumuz için bir çalma listesi yaptım.",
+    "level": "SOCIAL",
+    "tags": [
+      "social"
+    ]
+  },
+  {
+    "english": "get into",
+    "turkish": "-e merak salmak, -e başlayıp sevmek",
+    "example": "How did you get into photography?",
+    "exampleTr": "Fotoğrafçılığa nasıl merak saldın?",
+    "level": "SOCIAL",
+    "tags": [
+      "social"
+    ],
+    "tipTr": "\"get into\" merakın başlangıcı, \"be into\" bugünkü hâlidir: \"I got into chess last year and now I'm really into it.\""
+  },
+  {
+    "english": "haircut",
+    "turkish": "saç kesimi, yeni saç modeli",
+    "example": "Nice haircut! When did you get it?",
+    "exampleTr": "Saçın güzel olmuş! Ne zaman kestirdin?",
+    "level": "SOCIAL",
+    "tags": [
+      "social"
+    ],
+    "tipTr": "\"I cut my hair\" kendin kestin demektir. Berberde kestirdiysen \"I got a haircut\"."
+  },
+  {
+    "english": "taste",
+    "turkish": "zevk, beğeni",
+    "example": "You have great taste in music.",
+    "exampleTr": "Müzik zevkin çok iyi.",
+    "level": "SOCIAL",
+    "tags": [
+      "social"
+    ],
+    "tipTr": "Alan \"in\" ile gelir: \"good taste in books\". Çoğul yapılmaz."
+  },
+  {
+    "english": "sweet",
+    "turkish": "tatlı, ince (davranış)",
+    "example": "You remembered my birthday. That's so sweet of you.",
+    "exampleTr": "Doğum günümü hatırladın. Çok incesin.",
+    "level": "SOCIAL",
+    "tags": [
+      "social"
+    ],
+    "tipTr": "Kişi ya da davranış için ince, düşünceli demektir: \"She's sweet\", \"That was sweet of him\"."
+  },
+  {
+    "english": "flattered",
+    "turkish": "onur duymuş, gururu okşanmış",
+    "example": "I'm flattered that you asked me.",
+    "exampleTr": "Bana sorman gururumu okşadı.",
+    "level": "SOCIAL",
+    "tags": [
+      "social"
+    ],
+    "tipTr": "İltifatı kabul ederken de, \"I'm flattered, but…\" diye kibarca geri çevirirken de kullanılır."
+  },
+  {
+    "english": "no way",
+    "turkish": "hadi canım, yok artık",
+    "example": "No way! You met him in person?",
+    "exampleTr": "Yok artık! Onunla yüz yüze mi tanıştın?",
+    "level": "SOCIAL",
+    "tags": [
+      "social"
+    ],
+    "tipTr": "Şaşkınlık bildirir. Bir isteğe cevap olarak söylenirse \"asla, hayatta olmaz\" demektir."
+  },
+  {
+    "english": "relate",
+    "turkish": "kendinden bir şey bulmak, aynısını yaşamış olmak",
+    "example": "You hate Mondays? I can totally relate.",
+    "exampleTr": "Pazartesilerden nefret mi ediyorsun? Seni çok iyi anlıyorum.",
+    "level": "SOCIAL",
+    "tags": [
+      "social"
+    ],
+    "tipTr": "Tek başına \"I can relate\" yeter. Nesne gelirse \"to\" alır: \"I can relate to that.\""
+  },
+  {
+    "english": "get going",
+    "turkish": "yola çıkmak, artık kalkmak",
+    "example": "It's late. I should get going.",
+    "exampleTr": "Geç oldu. Artık kalkayım.",
+    "level": "SOCIAL",
+    "tags": [
+      "social"
+    ]
+  },
+  {
+    "english": "head out",
+    "turkish": "çıkmak, ayrılmak",
+    "example": "We're heading out in ten minutes. Are you coming?",
+    "exampleTr": "On dakikaya çıkıyoruz. Geliyor musun?",
+    "level": "SOCIAL",
+    "tags": [
+      "social"
+    ]
+  },
+  {
+    "english": "make it",
+    "turkish": "gelebilmek, yetişebilmek",
+    "example": "I hope you can make it on Saturday.",
+    "exampleTr": "Umarım cumartesi gelebilirsin.",
+    "level": "SOCIAL",
+    "tags": [
+      "social"
+    ],
+    "tipTr": "Davete cevapta \"I can come\" yerine çok kullanılır: \"Sorry, I can't make it.\""
+  },
+  {
+    "english": "up for",
+    "turkish": "-e var, -e hazır",
+    "example": "Are you up for a walk after dinner?",
+    "exampleTr": "Yemekten sonra yürüyüşe var mısın?",
+    "level": "SOCIAL",
+    "tags": [
+      "social"
+    ],
+    "tipTr": "\"Are you up for it?\" enerjin ve isteğin var mı diye sorar. \"Are you down?\" daha gündelik biçimidir."
+  },
+  {
+    "english": "come over",
+    "turkish": "(bizim) eve gelmek",
+    "example": "Do you want to come over and watch the game?",
+    "exampleTr": "Bize gelip maçı izlemek ister misin?",
+    "level": "SOCIAL",
+    "tags": [
+      "social"
+    ],
+    "tipTr": "Gidilen yer konuşanın evidir. Başka bir yer için \"come to\" denir."
+  },
+  {
+    "english": "drop by",
+    "turkish": "kısaca uğramak",
+    "example": "Drop by anytime. I'm home all afternoon.",
+    "exampleTr": "İstediğin zaman uğra. Bütün öğleden sonra evdeyim.",
+    "level": "SOCIAL",
+    "tags": [
+      "social"
+    ]
+  },
+  {
+    "english": "brunch",
+    "turkish": "geç kahvaltı, kahvaltıyla öğle arası yemek",
+    "example": "Let's have brunch on Sunday, around eleven.",
+    "exampleTr": "Pazar on bir gibi geç bir kahvaltı yapalım.",
+    "level": "SOCIAL",
+    "tags": [
+      "social"
+    ]
+  },
+  {
+    "english": "potluck",
+    "turkish": "herkesin yemek getirdiği davet",
+    "example": "It's a potluck, so I'm bringing a salad.",
+    "exampleTr": "Herkes bir şey getiriyor, ben de salata yapacağım.",
+    "level": "SOCIAL",
+    "tags": [
+      "social"
+    ],
+    "tipTr": "ABD'de çok yaygındır: davetteysen \"What can I bring?\" diye sorman beklenir."
+  },
+  {
+    "english": "plus-one",
+    "turkish": "davetlinin yanında getirdiği kişi",
+    "example": "Can I bring a plus-one to the wedding?",
+    "exampleTr": "Düğüne yanımda birini getirebilir miyim?",
+    "level": "SOCIAL",
+    "tags": [
+      "social"
+    ]
+  },
+  {
+    "english": "RSVP",
+    "turkish": "davete gelip gelmeyeceğini bildirmek",
+    "example": "Please RSVP by Friday so we can order the food.",
+    "exampleTr": "Yemeği sipariş edebilmemiz için lütfen cumaya kadar haber ver.",
+    "level": "SOCIAL",
+    "tags": [
+      "social"
+    ],
+    "tipTr": "Harf harf okunur: \"ar-es-vi-pi\". Yalnız gelirken değil, gelmeyeceksen de bildirilir."
+  },
+  {
+    "english": "rain check",
+    "turkish": "(daveti) başka zamana bırakma",
+    "example": "I'm tired tonight. Can I take a rain check?",
+    "exampleTr": "Bu akşam yorgunum. Başka zamana bıraksak olur mu?",
+    "level": "SOCIAL",
+    "tags": [
+      "social"
+    ],
+    "tipTr": "ABD'de çok yaygındır. \"Hayır\" değil, \"başka zaman evet\" demektir; sonra gerçekten bir gün önermen beklenir."
+  },
+  {
+    "english": "tempting",
+    "turkish": "çok cazip, insanın aklını çelen",
+    "example": "That's tempting, but I have to work tomorrow.",
+    "exampleTr": "Çok cazip ama yarın çalışmam gerekiyor.",
+    "level": "SOCIAL",
+    "tags": [
+      "social"
+    ]
+  },
+  {
+    "english": "swamped",
+    "turkish": "işi başından aşkın",
+    "example": "I'm swamped this week. How about next Friday?",
+    "exampleTr": "Bu hafta işim başımdan aşkın. Gelecek cuma nasıl?",
+    "level": "SOCIAL",
+    "tags": [
+      "social"
+    ]
+  },
+  {
+    "english": "reschedule",
+    "turkish": "başka bir zamana almak",
+    "example": "Something came up. Can we reschedule for Sunday?",
+    "exampleTr": "Bir işim çıktı. Pazara alabilir miyiz?",
+    "level": "SOCIAL",
+    "tags": [
+      "social"
+    ]
+  },
+  {
+    "english": "last minute",
+    "turkish": "son dakika",
+    "example": "He always cancels at the last minute.",
+    "exampleTr": "Hep son dakikada iptal ediyor.",
+    "level": "SOCIAL",
+    "tags": [
+      "social"
+    ],
+    "tipTr": "İsmin önünde tireli yazılır: \"a last-minute change\". Zaman söylerken \"at the last minute\"."
+  },
+  {
+    "english": "bail on",
+    "turkish": "(birini) ekmek, yarı yolda bırakmak",
+    "example": "Please don't bail on me again tonight.",
+    "exampleTr": "Lütfen bu akşam beni yine ekme.",
+    "level": "SOCIAL",
+    "tags": [
+      "social"
+    ],
+    "tipTr": "Samimi ve sitemli bir söz. Kendi iptalini söylerken \"I have to cancel\" daha kibardır."
+  },
+  {
+    "english": "group chat",
+    "turkish": "grup sohbeti, mesaj grubu",
+    "example": "I'll put the address in the group chat.",
+    "exampleTr": "Adresi gruba yazarım.",
+    "level": "SOCIAL",
+    "tags": [
+      "social"
+    ]
+  },
+  {
+    "english": "voice message",
+    "turkish": "sesli mesaj",
+    "example": "I can't type now. I'll send you a voice message.",
+    "exampleTr": "Şu an yazamıyorum. Sana sesli mesaj atayım.",
+    "level": "SOCIAL",
+    "tags": [
+      "social"
+    ],
+    "tipTr": "Günlük dilde \"voice note\" ya da \"voice memo\" da duyarsın."
+  },
+  {
+    "english": "screenshot",
+    "turkish": "ekran görüntüsü",
+    "example": "Can you send me a screenshot of the map?",
+    "exampleTr": "Bana haritanın ekran görüntüsünü atar mısın?",
+    "level": "SOCIAL",
+    "tags": [
+      "social"
+    ]
+  },
+  {
+    "english": "typo",
+    "turkish": "yazım hatası (yanlış tuşa basma)",
+    "example": "Sorry, typo. I meant seven, not eleven.",
+    "exampleTr": "Pardon, yanlış yazdım. On bir değil, yedi diyecektim.",
+    "level": "SOCIAL",
+    "tags": [
+      "social"
+    ]
+  },
+  {
+    "english": "autocorrect",
+    "turkish": "otomatik düzeltme",
+    "example": "Autocorrect changed your name again. Sorry!",
+    "exampleTr": "Otomatik düzeltme adını yine değiştirdi. Kusura bakma!",
+    "level": "SOCIAL",
+    "tags": [
+      "social"
+    ]
+  },
+  {
+    "english": "emoji",
+    "turkish": "emoji",
+    "example": "One emoji can make a short text sound friendlier.",
+    "exampleTr": "Tek bir emoji kısa bir mesajı daha sıcak gösterebilir.",
+    "level": "SOCIAL",
+    "tags": [
+      "social"
+    ],
+    "tipTr": "Çoğulu hem \"emojis\" hem \"emoji\" olur."
+  },
+  {
+    "english": "mute",
+    "turkish": "sessize almak",
+    "example": "I muted the group because it never stops.",
+    "exampleTr": "Hiç susmadığı için grubu sessize aldım.",
+    "level": "SOCIAL",
+    "tags": [
+      "social"
+    ]
+  },
+  {
+    "english": "leave on read",
+    "turkish": "(mesajı) görüp cevap vermemek",
+    "example": "I got left on read for two days.",
+    "exampleTr": "Mesajım görüldü, iki gün cevap gelmedi.",
+    "level": "SOCIAL",
+    "tags": [
+      "social"
+    ],
+    "tipTr": "Kişi araya girer: \"He left me on read.\" \"read\" burada \"red\" diye okunur."
+  },
+  {
+    "english": "no worries",
+    "turkish": "sorun değil, dert etme",
+    "example": "No worries, take your time.",
+    "exampleTr": "Sorun değil, acele etme.",
+    "level": "SOCIAL",
+    "tags": [
+      "social"
+    ],
+    "tipTr": "\"You're welcome\" yerine de, özre cevap olarak da kullanılır. Gündeliktir."
+  },
+  {
+    "english": "flirt",
+    "turkish": "flört etmek, kur yapmak",
+    "example": "Is he flirting with me, or is he just friendly?",
+    "exampleTr": "Benimle flört mü ediyor, yoksa yalnızca cana yakın mı?",
+    "level": "SOCIAL",
+    "tags": [
+      "social"
+    ],
+    "tipTr": "Fiildir ve \"with\" alır: \"flirt with someone\". \"We are flirt\" denmez; ilişki için \"We're seeing each other\" denir."
+  },
+  {
+    "english": "chemistry",
+    "turkish": "(iki kişi arasındaki) uyum, çekim",
+    "example": "We talked for hours. There's real chemistry between us.",
+    "exampleTr": "Saatlerce konuştuk. Aramızda gerçek bir çekim var.",
+    "level": "SOCIAL",
+    "tags": [
+      "social"
+    ],
+    "tipTr": "Artikel almaz: \"We have chemistry\" olur, \"a chemistry\" olmaz."
+  },
+  {
+    "english": "vibe",
+    "turkish": "hava, bıraktığı his",
+    "example": "I got a really good vibe from him.",
+    "exampleTr": "Ondan gerçekten iyi bir elektrik aldım.",
+    "level": "SOCIAL",
+    "tags": [
+      "social"
+    ]
+  },
+  {
+    "english": "eye contact",
+    "turkish": "göz teması",
+    "example": "She made eye contact and smiled at me.",
+    "exampleTr": "Benimle göz göze geldi ve gülümsedi.",
+    "level": "SOCIAL",
+    "tags": [
+      "social"
+    ],
+    "tipTr": "\"make eye contact\" (kurmak), \"avoid eye contact\" (kaçınmak)."
+  },
+  {
+    "english": "butterflies",
+    "turkish": "heyecandan karnında kelebekler uçuşması",
+    "example": "I still get butterflies when I see her name.",
+    "exampleTr": "Adını görünce hâlâ karnımda kelebekler uçuşuyor.",
+    "level": "SOCIAL",
+    "tags": [
+      "social"
+    ],
+    "tipTr": "\"get butterflies\" yalnız aşk için değil, sahneye çıkmadan önceki heyecan için de söylenir."
+  },
+  {
+    "english": "blush",
+    "turkish": "yüzü kızarmak",
+    "example": "Stop it, you're making me blush.",
+    "exampleTr": "Yapma, yüzümü kızartıyorsun.",
+    "level": "SOCIAL",
+    "tags": [
+      "social"
+    ]
+  },
+  {
+    "english": "hit it off",
+    "turkish": "hemen kaynaşmak, ilk andan anlaşmak",
+    "example": "We met at a wedding and hit it off right away.",
+    "exampleTr": "Bir düğünde tanıştık ve hemen kaynaştık.",
+    "level": "SOCIAL",
+    "tags": [
+      "social"
+    ]
+  },
+  {
+    "english": "ask out",
+    "turkish": "çıkma teklif etmek",
+    "example": "He finally asked out his neighbor, and she said yes.",
+    "exampleTr": "Sonunda komşusuna çıkma teklif etti ve o da kabul etti.",
+    "level": "SOCIAL",
+    "tags": [
+      "social"
+    ],
+    "tipTr": "Zamir araya girer: \"ask her out\". Yalnız romantik buluşma için kullanılır."
+  },
+  {
+    "english": "first date",
+    "turkish": "ilk buluşma (romantik)",
+    "example": "We went to a museum on our first date.",
+    "exampleTr": "İlk buluşmamızda bir müzeye gittik.",
+    "level": "SOCIAL",
+    "tags": [
+      "social"
+    ],
+    "tipTr": "\"on\" alır: \"on our first date\"."
+  },
+  {
+    "english": "dating app",
+    "turkish": "flört uygulaması",
+    "example": "We met on a dating app last spring.",
+    "exampleTr": "Geçen bahar bir flört uygulamasında tanıştık.",
+    "level": "SOCIAL",
+    "tags": [
+      "social"
+    ]
+  },
+  {
+    "english": "match",
+    "turkish": "(uygulamada) eşleşme; eşleşmek",
+    "example": "We matched last week and we've been texting since then.",
+    "exampleTr": "Geçen hafta eşleştik ve o günden beri yazışıyoruz.",
+    "level": "SOCIAL",
+    "tags": [
+      "social"
+    ]
+  },
+  {
+    "english": "public place",
+    "turkish": "herkese açık yer",
+    "example": "For a first date, always meet in a public place.",
+    "exampleTr": "İlk buluşmada hep herkese açık bir yerde buluş.",
+    "level": "SOCIAL",
+    "tags": [
+      "social"
+    ]
+  },
+  {
+    "english": "split the bill",
+    "turkish": "hesabı bölüşmek",
+    "example": "Should we split the bill, or can I get this?",
+    "exampleTr": "Hesabı bölüşelim mi, yoksa ben mi alayım?",
+    "level": "SOCIAL",
+    "tags": [
+      "social"
+    ],
+    "tipTr": "\"Let's go halves\" ve \"Let's split it\" aynı işi görür. ABD'de hesaba \"check\" de denir."
+  },
+  {
+    "english": "casual",
+    "turkish": "(ilişkide) ciddi olmayan, bağlayıcı olmayan",
+    "example": "I'm not looking for something casual right now.",
+    "exampleTr": "Şu an ciddi olmayan bir şey aramıyorum.",
+    "level": "SOCIAL",
+    "tags": [
+      "social"
+    ]
+  },
+  {
+    "english": "exclusive",
+    "turkish": "(ilişkide) başkasıyla görüşmeyen",
+    "example": "After two months, we decided to be exclusive.",
+    "exampleTr": "İki ayın sonunda başkalarıyla görüşmemeye karar verdik.",
+    "level": "SOCIAL",
+    "tags": [
+      "social"
+    ],
+    "tipTr": "ABD'de birkaç buluşma, tek başına sevgili olmak sayılmaz. Bunu \"Are we exclusive?\" diye açıkça sorarlar."
+  },
+  {
+    "english": "take it slow",
+    "turkish": "ağırdan almak, acele etmemek",
+    "example": "I like you, but I'd rather take it slow.",
+    "exampleTr": "Senden hoşlanıyorum ama ağırdan almayı tercih ederim.",
+    "level": "SOCIAL",
+    "tags": [
+      "social"
+    ]
+  },
+  {
+    "english": "pushy",
+    "turkish": "ısrarcı, üstüne gelen",
+    "example": "He seemed nice, but he got really pushy.",
+    "exampleTr": "İyi birine benziyordu ama çok ısrarcı olmaya başladı.",
+    "level": "SOCIAL",
+    "tags": [
+      "social"
+    ]
+  },
+  {
+    "english": "mixed signals",
+    "turkish": "çelişkili işaretler",
+    "example": "She texts every day but cancels every date. Mixed signals!",
+    "exampleTr": "Her gün yazıyor ama her buluşmayı iptal ediyor. Ne istediği belli değil!",
+    "level": "SOCIAL",
+    "tags": [
+      "social"
+    ],
+    "tipTr": "\"send mixed signals\" ya da \"get mixed signals\" olarak kullanılır."
+  },
+  {
+    "english": "lead on",
+    "turkish": "boş yere umut vermek",
+    "example": "I felt led on when he stopped calling.",
+    "exampleTr": "Aramayı kesince bana boş yere umut verdiğini hissettim.",
+    "level": "SOCIAL",
+    "tags": [
+      "social"
+    ],
+    "tipTr": "Kişi araya girer: \"I don't want to lead you on.\""
+  },
+  {
+    "english": "ghost",
+    "turkish": "haber vermeden iletişimi kesmek",
+    "example": "We had three good dates, and then he ghosted me.",
+    "exampleTr": "Üç güzel buluşma yaşadık, sonra birden ortadan kayboldu.",
+    "level": "SOCIAL",
+    "tags": [
+      "social"
+    ]
+  },
+  {
+    "english": "gently",
+    "turkish": "nazikçe, kırmadan",
+    "example": "Say no gently, but say it clearly.",
+    "exampleTr": "Kırmadan ama açıkça hayır de.",
+    "level": "SOCIAL",
+    "tags": [
+      "social"
+    ]
+  },
+  {
+    "english": "set the scene",
+    "turkish": "sahneyi kurmak, ortamı anlatmak",
+    "example": "Let me set the scene: it's 2 a.m. and I'm locked out.",
+    "exampleTr": "Önce ortamı anlatayım: Saat gece iki ve dışarıda kalmışım.",
+    "level": "SOCIAL",
+    "tags": [
+      "social"
+    ],
+    "tipTr": "Hikâyenin ilk iki cümlesi budur: nerede, ne zaman, kiminle."
+  },
+  {
+    "english": "out of nowhere",
+    "turkish": "durup dururken, birden ortaya çıkıp",
+    "example": "Out of nowhere, a dog jumped into our car.",
+    "exampleTr": "Birden ortaya bir köpek çıktı ve arabamıza atladı.",
+    "level": "SOCIAL",
+    "tags": [
+      "social"
+    ]
+  },
+  {
+    "english": "punchline",
+    "turkish": "(fıkranın, hikâyenin) can alıcı son sözü",
+    "example": "Don't laugh before the punchline.",
+    "exampleTr": "Can alıcı yere gelmeden gülme.",
+    "level": "SOCIAL",
+    "tags": [
+      "social"
+    ]
+  },
+  {
+    "english": "turning point",
+    "turkish": "dönüm noktası",
+    "example": "Losing that job was a turning point for me.",
+    "exampleTr": "O işi kaybetmek benim için bir dönüm noktasıydı.",
+    "level": "SOCIAL",
+    "tags": [
+      "social"
+    ]
+  },
+  {
+    "english": "open up",
+    "turkish": "içini açmak, duygularını paylaşmak",
+    "example": "It takes him a while to open up to people.",
+    "exampleTr": "İnsanlara içini açması zaman alıyor.",
+    "level": "SOCIAL",
+    "tags": [
+      "social"
+    ],
+    "tipTr": "Kişi \"to\" ile, konu \"about\" ile gelir: \"open up to a friend about something\"."
+  },
+  {
+    "english": "look back",
+    "turkish": "geriye dönüp bakmak",
+    "example": "When I look back, I don't regret any of it.",
+    "exampleTr": "Geriye dönüp bakınca hiçbirinden pişman değilim.",
+    "level": "SOCIAL",
+    "tags": [
+      "social"
+    ],
+    "tipTr": "Konu \"on\" ile gelir: \"look back on those years\"."
+  },
+  {
+    "english": "fulfilling",
+    "turkish": "insana doyum veren, içini dolduran",
+    "example": "Teaching doesn't pay much, but it's fulfilling.",
+    "exampleTr": "Öğretmenlik çok kazandırmıyor ama insana doyum veriyor.",
+    "level": "SOCIAL",
+    "tags": [
+      "social"
+    ]
+  },
+  {
+    "english": "vent",
+    "turkish": "içini dökmek",
+    "example": "I don't need advice. I just need to vent.",
+    "exampleTr": "Tavsiye istemiyorum. Yalnızca içimi dökmem lazım.",
+    "level": "SOCIAL",
+    "tags": [
+      "social"
+    ],
+    "tipTr": "Çözüm değil, dinlenmek istediğini söyler. Karşındaki dertliyse \"Do you want advice, or do you just want to vent?\" diye sorabilirsin."
+  },
+  {
+    "english": "overwhelmed",
+    "turkish": "bunalmış, altından kalkamayan",
+    "example": "I'm so overwhelmed that I can't even start.",
+    "exampleTr": "O kadar bunaldım ki başlayamıyorum bile.",
+    "level": "SOCIAL",
+    "tags": [
+      "social"
+    ]
+  },
+  {
+    "english": "heartbroken",
+    "turkish": "kalbi kırık, çok üzgün",
+    "example": "She was heartbroken when her dog died.",
+    "exampleTr": "Köpeği ölünce yıkıldı.",
+    "level": "SOCIAL",
+    "tags": [
+      "social"
+    ]
+  },
+  {
+    "english": "breakup",
+    "turkish": "ayrılık (ilişkide)",
+    "example": "He's still sad about the breakup.",
+    "exampleTr": "Ayrılık yüzünden hâlâ üzgün.",
+    "level": "SOCIAL",
+    "tags": [
+      "social"
+    ],
+    "tipTr": "İsim bitişik, fiil ayrıdır: \"They broke up last month.\""
+  },
+  {
+    "english": "lean on",
+    "turkish": "-e yaslanmak, -den güç almak",
+    "example": "You can always lean on me.",
+    "exampleTr": "Bana her zaman yaslanabilirsin.",
+    "level": "SOCIAL",
+    "tags": [
+      "social"
+    ]
+  },
+  {
+    "english": "condolences",
+    "turkish": "başsağlığı",
+    "example": "Please give my condolences to your family.",
+    "exampleTr": "Ailene başsağlığı dileklerimi ilet.",
+    "level": "SOCIAL",
+    "tags": [
+      "social"
+    ],
+    "tipTr": "Resmîdir ve kartta, mesajda geçer. Yüz yüze \"I'm so sorry for your loss\" daha doğaldır."
+  },
+  {
+    "english": "misunderstanding",
+    "turkish": "yanlış anlaşılma",
+    "example": "I think there was a misunderstanding about the time.",
+    "exampleTr": "Saatle ilgili bir yanlış anlaşılma oldu sanırım.",
+    "level": "SOCIAL",
+    "tags": [
+      "social"
+    ],
+    "tipTr": "Gerçekten hata yaptıysan \"it was a misunderstanding\" demek kaçamak durur; önce hatanı söyle."
+  },
+  {
+    "english": "overreact",
+    "turkish": "aşırı tepki vermek",
+    "example": "I was tired and I overreacted.",
+    "exampleTr": "Yorgundum ve aşırı tepki verdim.",
+    "level": "SOCIAL",
+    "tags": [
+      "social"
+    ],
+    "tipTr": "Kendin için söyle. Karşındakine \"You're overreacting\" demek tartışmayı büyütür."
+  },
+  {
+    "english": "own up",
+    "turkish": "(hatasını) üstlenmek, itiraf etmek",
+    "example": "He owned up to breaking the window.",
+    "exampleTr": "Camı kırdığını itiraf etti.",
+    "level": "SOCIAL",
+    "tags": [
+      "social"
+    ],
+    "tipTr": "\"to\" alır: \"own up to a mistake\"."
+  },
+  {
+    "english": "grudge",
+    "turkish": "kin, içinde tutulan kırgınlık",
+    "example": "We made up, and I don't hold a grudge.",
+    "exampleTr": "Barıştık ve içimde kin tutmuyorum.",
+    "level": "SOCIAL",
+    "tags": [
+      "social"
+    ],
+    "tipTr": "\"hold a grudge\" (kin tutmak) kalıbıyla kullanılır."
+  },
+  {
+    "english": "clear the air",
+    "turkish": "aradaki gerginliği konuşup gidermek",
+    "example": "Can we talk tonight? I'd like to clear the air.",
+    "exampleTr": "Bu akşam konuşabilir miyiz? Aramızdaki gerginliği gidermek istiyorum.",
+    "level": "SOCIAL",
+    "tags": [
+      "social"
+    ]
+  },
+  {
+    "english": "respectfully",
+    "turkish": "saygıyla, saygı çerçevesinde",
+    "example": "I respectfully disagree with that idea.",
+    "exampleTr": "O fikre saygıyla karşı çıkıyorum.",
+    "level": "SOCIAL",
+    "tags": [
+      "social"
+    ],
+    "tipTr": "\"I respectfully disagree\" resmî ve nettir. Arkadaş arasında \"I see it differently\" daha yumuşak kalır."
+  },
+  {
+    "english": "generalize",
+    "turkish": "genellemek",
+    "example": "You can't generalize from one bad experience.",
+    "exampleTr": "Tek bir kötü deneyimden genelleme yapamazsın.",
+    "level": "SOCIAL",
+    "tags": [
+      "social"
+    ]
+  },
+  {
+    "english": "biased",
+    "turkish": "taraflı, yanlı",
+    "example": "I'm a little biased because she's my sister.",
+    "exampleTr": "Biraz taraflıyım çünkü o benim kız kardeşim.",
+    "level": "SOCIAL",
+    "tags": [
+      "social"
+    ]
+  },
+  {
+    "english": "heated",
+    "turkish": "hararetli, gergin (tartışma)",
+    "example": "The talk got heated, so we took a break.",
+    "exampleTr": "Konuşma hararetlendi, biz de ara verdik.",
+    "level": "SOCIAL",
+    "tags": [
+      "social"
+    ]
+  },
+  {
+    "english": "middle ground",
+    "turkish": "orta yol",
+    "example": "There has to be a middle ground here.",
+    "exampleTr": "Bunun bir orta yolu olmalı.",
+    "level": "SOCIAL",
+    "tags": [
+      "social"
+    ]
+  },
+  {
+    "english": "agree to disagree",
+    "turkish": "farklı düşündüğünü kabul edip konuyu kapatmak",
+    "example": "We'll never agree on this, so let's agree to disagree.",
+    "exampleTr": "Bu konuda hiç anlaşamayacağız, farklı düşündüğümüzü kabul edelim.",
+    "level": "SOCIAL",
+    "tags": [
+      "social"
+    ]
+  },
+  {
+    "english": "motion",
+    "turkish": "(münazarada) tartışılan önerme",
+    "example": "The motion is that homework should be banned.",
+    "exampleTr": "Tartıştığımız önerme, ev ödevinin yasaklanması.",
+    "level": "SOCIAL",
+    "tags": [
+      "social"
+    ],
+    "tipTr": "Münazarada \"for the motion\" (lehte) ve \"against the motion\" (aleyhte) denir."
+  },
+  {
+    "english": "argument",
+    "turkish": "sav, gerekçeli görüş",
+    "example": "Your strongest argument should come first.",
+    "exampleTr": "En güçlü savın en başta gelmeli.",
+    "level": "SOCIAL",
+    "tags": [
+      "social"
+    ],
+    "tipTr": "Günlük dilde \"have an argument\" kavga etmektir; münazarada \"make an argument\" bir görüşü gerekçesiyle savunmaktır."
+  },
+  {
+    "english": "anecdote",
+    "turkish": "(kanıt diye sunulan) kişisel örnek",
+    "example": "That's a nice anecdote, but it isn't evidence.",
+    "exampleTr": "Güzel bir örnek ama kanıt değil.",
+    "level": "SOCIAL",
+    "tags": [
+      "social"
+    ],
+    "tipTr": "Tek kişinin yaşadığı şey. Genelleme için yetmediğini söylerken \"That's just an anecdote\" denir."
+  },
+  {
+    "english": "counterargument",
+    "turkish": "karşı sav",
+    "example": "Let me answer the main counterargument first.",
+    "exampleTr": "Önce en önemli karşı savı yanıtlayayım.",
+    "level": "SOCIAL",
+    "tags": [
+      "social"
+    ]
+  },
+  {
+    "english": "devil's advocate",
+    "turkish": "şeytanın avukatı",
+    "example": "Someone has to play devil's advocate here.",
+    "exampleTr": "Birinin burada şeytanın avukatlığını yapması lazım.",
+    "level": "SOCIAL",
+    "tags": [
+      "social"
+    ],
+    "tipTr": "\"play devil's advocate\": inanmasan da tartışmayı sınamak için karşı tarafı savunmak."
+  },
+  {
+    "english": "outweigh",
+    "turkish": "-den ağır basmak",
+    "example": "The benefits clearly outweigh the risks.",
+    "exampleTr": "Faydaları açıkça risklerinden ağır basıyor.",
+    "level": "SOCIAL",
+    "tags": [
+      "social"
+    ]
+  },
+  {
+    "english": "reconsider",
+    "turkish": "yeniden düşünmek, kararını gözden geçirmek",
+    "example": "You've made me reconsider my whole position.",
+    "exampleTr": "Bütün tutumumu yeniden düşünmemi sağladın.",
+    "level": "SOCIAL",
+    "tags": [
+      "social"
+    ]
+  },
+  {
+    "english": "blind spot",
+    "turkish": "(düşüncede) kör nokta",
+    "example": "Money is a blind spot for me. I never plan.",
+    "exampleTr": "Para benim kör noktam. Hiç plan yapmam.",
+    "level": "SOCIAL",
+    "tags": [
+      "social"
+    ]
+  },
+  {
+    "english": "sway",
+    "turkish": "(birinin) fikrini etkilemek, çelmek",
+    "example": "Nothing you say will sway him tonight.",
+    "exampleTr": "Bu akşam ne desen fikrini çelemezsin.",
+    "level": "SOCIAL",
+    "tags": [
+      "social"
+    ],
+    "tipTr": "Çoğu zaman edilgen kullanılır: \"I wasn't swayed by that.\""
+  },
+  {
+    "english": "come around",
+    "turkish": "(itirazdan sonra) sonunda ikna olmak",
+    "example": "Give her time. She'll come around.",
+    "exampleTr": "Ona zaman tanı. Sonunda ikna olur.",
+    "level": "SOCIAL",
+    "tags": [
+      "social"
+    ],
+    "tipTr": "Yeni görüş \"to\" ile gelir: \"He came around to my idea.\""
+  },
+  {
+    "english": "double down",
+    "turkish": "(hatada bile) geri adım atmayıp üstüne gitmek",
+    "example": "He was wrong, but he doubled down anyway.",
+    "exampleTr": "Haksızdı ama yine de geri adım atmadı.",
+    "level": "SOCIAL",
+    "tags": [
+      "social"
+    ]
+  },
+  {
+    "english": "stand corrected",
+    "turkish": "yanıldığını kabul etmek",
+    "example": "It opened in 2010? I stand corrected.",
+    "exampleTr": "2010'da mı açılmış? Yanılmışım, düzelttim.",
+    "level": "SOCIAL",
+    "tags": [
+      "social"
+    ],
+    "tipTr": "Hep \"I stand corrected\" biçiminde, bilgi hatası düzeltilince söylenir. Hafif resmîdir."
+  },
+  {
+    "english": "hindsight",
+    "turkish": "olay bittikten sonra görmek, sonradan gelen akıl",
+    "example": "In hindsight, I should've asked more questions.",
+    "exampleTr": "Dönüp bakınca daha çok soru sormalıymışım.",
+    "level": "SOCIAL",
+    "tags": [
+      "social"
+    ],
+    "tipTr": "\"in hindsight\" ya da \"with hindsight\" olarak kullanılır."
+  },
+  {
+    "english": "rethink",
+    "turkish": "baştan düşünmek",
+    "example": "We need to rethink the whole plan.",
+    "exampleTr": "Bütün planı baştan düşünmemiz lazım.",
+    "level": "SOCIAL",
+    "tags": [
+      "social"
+    ]
+  },
+  {
+    "english": "sarcasm",
+    "turkish": "iğneleme, tersini söyleyerek dalga geçme",
+    "example": "Sarcasm doesn't work well in text messages.",
+    "exampleTr": "İğneleme mesajda pek işe yaramaz.",
+    "level": "SOCIAL",
+    "tags": [
+      "social"
+    ]
+  },
+  {
+    "english": "sarcastic",
+    "turkish": "iğneleyici, alaycı",
+    "example": "Was that sarcastic, or do you really like it?",
+    "exampleTr": "Bunu alay olsun diye mi söyledin, yoksa gerçekten mi beğendin?",
+    "level": "SOCIAL",
+    "tags": [
+      "social"
+    ]
+  },
+  {
+    "english": "dry humor",
+    "turkish": "duygusunu belli etmeden, düz sesle yapılan espri",
+    "example": "It took me months to understand his dry humor.",
+    "exampleTr": "O ciddi ciddi yaptığı esprileri anlamam aylar sürdü.",
+    "level": "SOCIAL",
+    "tags": [
+      "social"
+    ]
+  },
+  {
+    "english": "deadpan",
+    "turkish": "(espri yaparken) yüzü hiç oynamayan",
+    "example": "She told the whole joke with a deadpan face.",
+    "exampleTr": "Bütün fıkrayı hiç yüzünü oynatmadan anlattı.",
+    "level": "SOCIAL",
+    "tags": [
+      "social"
+    ]
+  },
+  {
+    "english": "self-deprecating",
+    "turkish": "kendiyle dalga geçen",
+    "example": "A little self-deprecating humor makes people relax.",
+    "exampleTr": "Biraz kendinle dalga geçmek insanları rahatlatır.",
+    "level": "SOCIAL",
+    "tags": [
+      "social"
+    ],
+    "tipTr": "Fazlası karşındakini \"yok canım, öyle değil\" demek zorunda bırakır; bir iki cümlede bırak."
+  },
+  {
+    "english": "witty",
+    "turkish": "zekice ve komik",
+    "example": "He always has a witty answer ready.",
+    "exampleTr": "Hep hazır, zekice bir cevabı vardır.",
+    "level": "SOCIAL",
+    "tags": [
+      "social"
+    ]
+  },
+  {
+    "english": "pun",
+    "turkish": "kelime oyunu, cinas",
+    "example": "It's a terrible pun, but I laughed anyway.",
+    "exampleTr": "Berbat bir kelime oyunu ama yine de güldüm.",
+    "level": "SOCIAL",
+    "tags": [
+      "social"
+    ]
+  },
+  {
+    "english": "inside joke",
+    "turkish": "yalnız bir grubun anladığı şaka",
+    "example": "Sorry, it's an inside joke. I'll explain.",
+    "exampleTr": "Kusura bakma, bu aramızdaki bir şaka. Anlatayım.",
+    "level": "SOCIAL",
+    "tags": [
+      "social"
+    ],
+    "tipTr": "Yanınızda yeni biri varsa açıklamak kibarlıktır."
+  },
+  {
+    "english": "lighten the mood",
+    "turkish": "ortamı yumuşatmak, havayı dağıtmak",
+    "example": "I made a joke to lighten the mood.",
+    "exampleTr": "Havayı dağıtmak için bir espri yaptım.",
+    "level": "SOCIAL",
+    "tags": [
+      "social"
+    ]
+  },
+  {
+    "english": "cross the line",
+    "turkish": "sınırı aşmak, ileri gitmek",
+    "example": "That joke about his weight crossed the line.",
+    "exampleTr": "Kilosuyla ilgili o şaka sınırı aştı.",
+    "level": "SOCIAL",
+    "tags": [
+      "social"
+    ]
+  },
+  {
+    "english": "take the hint",
+    "turkish": "imayı anlayıp gereğini yapmak",
+    "example": "I yawned three times, but he didn't take the hint.",
+    "exampleTr": "Üç kez esnedim ama imayı anlamadı.",
+    "level": "SOCIAL",
+    "tags": [
+      "social"
+    ],
+    "tipTr": "\"get the hint\" de aynı işi görür."
+  },
+  {
+    "english": "blunt",
+    "turkish": "lafını esirgemeyen, fazla açık",
+    "example": "Can I be blunt? The plan isn't working.",
+    "exampleTr": "Açık konuşabilir miyim? Plan işlemiyor.",
+    "level": "SOCIAL",
+    "tags": [
+      "social"
+    ],
+    "tipTr": "\"direct\" olumlu, \"blunt\" hafif kırıcı bir açıklıktır. \"To be blunt, …\" diye uyararak başlayabilirsin."
+  },
+  {
+    "english": "sugarcoat",
+    "turkish": "(acı gerçeği) tatlandırarak söylemek",
+    "example": "Don't sugarcoat it. Is it bad?",
+    "exampleTr": "Lafı yumuşatma. Kötü mü?",
+    "level": "SOCIAL",
+    "tags": [
+      "social"
+    ]
+  },
+  {
+    "english": "euphemism",
+    "turkish": "örtmece, daha yumuşak söyleyiş",
+    "example": "\"Between jobs\" is a euphemism for unemployed.",
+    "exampleTr": "\"İki iş arasında olmak\" işsizin yumuşatılmış hâlidir.",
+    "level": "SOCIAL",
+    "tags": [
+      "social"
+    ]
+  },
+  {
+    "english": "understatement",
+    "turkish": "olduğundan az gösteren söz",
+    "example": "Saying she was angry is an understatement.",
+    "exampleTr": "Kızgındı demek az kalır.",
+    "level": "SOCIAL",
+    "tags": [
+      "social"
+    ],
+    "tipTr": "Çoğu zaman espri için kullanılır: Fırtınada \"It's a bit windy\" demek gibi."
+  },
+  {
+    "english": "beat around the bush",
+    "turkish": "lafı dolandırmak",
+    "example": "Stop beating around the bush and just tell me.",
+    "exampleTr": "Lafı dolandırma da söyle işte.",
+    "level": "SOCIAL",
+    "tags": [
+      "social"
+    ]
+  },
+  {
+    "english": "backhanded compliment",
+    "turkish": "iltifat gibi görünen iğneleme",
+    "example": "\"You look good for your age\" is a backhanded compliment.",
+    "exampleTr": "\"Yaşına göre iyi görünüyorsun\" iltifat kılığında bir iğnelemedir.",
+    "level": "SOCIAL",
+    "tags": [
+      "social"
+    ]
+  },
+  {
+    "english": "passive-aggressive",
+    "turkish": "kızgınlığını dolaylı yoldan belli eden",
+    "example": "A note on the fridge? That's so passive-aggressive.",
+    "exampleTr": "Buzdolabına not mu bırakmış? Ne dolaylı bir sitem.",
+    "level": "SOCIAL",
+    "tags": [
+      "social"
+    ]
+  },
+  {
+    "english": "filler",
+    "turkish": "dolgu sözcüğü (\"you know\", \"like\")",
+    "example": "One filler is natural. Five in a sentence is too many.",
+    "exampleTr": "Bir dolgu sözcüğü doğaldır. Bir cümlede beş tane fazla.",
+    "level": "SOCIAL",
+    "tags": [
+      "social"
+    ],
+    "tipTr": "\"you know\", \"like\", \"I mean\" düşünürken zaman kazandırır. Türkçedeki \"şey\" ve \"yani\" gibi, azı işe yarar."
+  },
+  {
+    "english": "rephrase",
+    "turkish": "başka türlü söylemek",
+    "example": "Let me rephrase that. It sounded rude.",
+    "exampleTr": "Şunu başka türlü söyleyeyim. Kaba durdu.",
+    "level": "SOCIAL",
+    "tags": [
+      "social"
+    ]
+  },
+  {
+    "english": "tangent",
+    "turkish": "konudan sapma",
+    "example": "Sorry, I went off on a tangent.",
+    "exampleTr": "Kusura bakma, konudan saptım.",
+    "level": "SOCIAL",
+    "tags": [
+      "social"
+    ],
+    "tipTr": "\"go off on a tangent\" kalıbıyla kullanılır."
+  },
+  {
+    "english": "train of thought",
+    "turkish": "düşünce akışı, aklından geçenler",
+    "example": "You interrupted me, and I lost my train of thought.",
+    "exampleTr": "Sözümü kestin, ne diyeceğimi unuttum.",
+    "level": "SOCIAL",
+    "tags": [
+      "social"
+    ]
+  },
+  {
+    "english": "trail off",
+    "turkish": "(cümlenin) sonunu getirmeden susmak",
+    "example": "His voice trailed off when she walked in.",
+    "exampleTr": "O içeri girince cümlesi yarım kaldı.",
+    "level": "SOCIAL",
+    "tags": [
+      "social"
+    ]
+  },
+  {
+    "english": "cut in",
+    "turkish": "araya girmek, sözü kesmek",
+    "example": "Sorry to cut in, but the taxi is here.",
+    "exampleTr": "Araya giriyorum ama taksi geldi.",
+    "level": "SOCIAL",
+    "tags": [
+      "social"
+    ]
+  },
+  {
+    "english": "chime in",
+    "turkish": "söze katılmak, lafa girmek",
+    "example": "Feel free to chime in if I forget something.",
+    "exampleTr": "Bir şeyi unutursam lafa gir, çekinme.",
+    "level": "SOCIAL",
+    "tags": [
+      "social"
+    ],
+    "tipTr": "\"cut in\" sözü keser, \"chime in\" ekler; ikincisi hoş karşılanır."
+  },
+  {
+    "english": "spontaneous",
+    "turkish": "plansız, içinden geldiği gibi",
+    "example": "The best conversations are spontaneous.",
+    "exampleTr": "En iyi sohbetler plansız olanlardır.",
+    "level": "SOCIAL",
+    "tags": [
+      "social"
+    ]
+  }
+]

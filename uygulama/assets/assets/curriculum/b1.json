@@ -59,22 +59,22 @@
       ],
       "sayPrompts": [
         {
-          "prompt": "What kind of things annoy you the most?",
-          "promptTr": "Seni en çok ne tür şeyler sinirlendirir?",
-          "answer": "People who talk loudly on the phone annoy me. It's really annoying on the bus.",
-          "answerTr": "Telefonda yüksek sesle konuşan insanlar beni sinirlendiriyor. Otobüste gerçekten sinir bozucu oluyor."
+          "prompt": "What annoys you the most when you travel by bus or train? Why?",
+          "promptTr": "Otobüsle ya da trenle giderken seni en çok ne sinir eder? Neden?",
+          "answer": "Loud phone calls annoy me the most. After a long day I'm tired out, and I just want some quiet.",
+          "answerTr": "En çok yüksek sesli telefon konuşmaları sinirimi bozar. Uzun bir günün ardından bitkin olurum, tek istediğim biraz sessizliktir."
         },
         {
-          "prompt": "Tell me about a time you felt really embarrassed.",
-          "promptTr": "Gerçekten mahcup olduğun bir zamanı anlat.",
-          "answer": "Once I waved at a stranger because I thought he was my friend. I was so embarrassed!",
-          "answerTr": "Bir keresinde arkadaşım sandığım bir yabancıya el salladım. Çok mahcup oldum!"
+          "prompt": "Tell me about a time you made an embarrassing mistake.",
+          "promptTr": "Utanç verici bir hata yaptığın bir anı anlat.",
+          "answer": "Once I waved at a stranger because I thought he was my friend. I was so embarrassed! Luckily he just smiled, and I was relieved.",
+          "answerTr": "Bir keresinde arkadaşım sandığım için bir yabancıya el salladım. Çok utandım! Neyse ki sadece gülümsedi, içim rahatladı."
         },
         {
           "prompt": "Which is worse for you: feeling disappointed or feeling guilty? Why?",
-          "promptTr": "Senin için hangisi daha kötü: hayal kırıklığı mı, vicdan azabı mı? Neden?",
-          "answer": "Feeling guilty is worse, I think. When I'm disappointed, it passes quickly, but guilt stays with me.",
-          "answerTr": "Bence vicdan azabı daha kötü. Hayal kırıklığına uğradığımda çabuk geçiyor ama suçluluk duygusu bende kalıyor."
+          "promptTr": "Senin için hangisi daha kötü: hayal kırıklığı mı, suçluluk mu? Neden?",
+          "answer": "Feeling guilty is worse. When I'm disappointed, I feel better after a good night's sleep. But when I hurt someone, I'm ashamed for days.",
+          "answerTr": "Suçluluk daha kötü. Hayal kırıklığına uğrayınca iyi bir uykudan sonra düzelirim. Ama birini kırınca günlerce utanırım."
         }
       ]
     },
@@ -133,22 +133,22 @@
       ],
       "sayPrompts": [
         {
-          "prompt": "What do you do to cheer yourself up on a bad day?",
-          "promptTr": "Kötü bir günde kendini neşelendirmek için ne yaparsın?",
-          "answer": "I usually call a friend or listen to music. It's relaxing, and it changes my mood quickly.",
-          "answerTr": "Genelde bir arkadaşımı ararım ya da müzik dinlerim. Rahatlatıcı ve ruh hâlimi çabucak değiştiriyor."
+          "prompt": "Your best friend had a terrible week. What do you do to cheer them up?",
+          "promptTr": "En yakın arkadaşın berbat bir hafta geçirdi. Onu neşelendirmek için ne yaparsın?",
+          "answer": "I cook something and we watch a comedy. It's relaxing, and a good laugh always changes the mood.",
+          "answerTr": "Yemek yaparım, birlikte komedi izleriz. Rahatlatıcı olur, iyi bir kahkaha da havayı hep değiştirir."
         },
         {
           "prompt": "What makes you feel anxious? Why?",
           "promptTr": "Seni ne kaygılandırır? Neden?",
-          "answer": "Exams make me anxious because I'm worried about my grades. I don't like the pressure.",
-          "answerTr": "Sınavlar beni kaygılandırır çünkü notlarım için endişeleniyorum. Baskıyı sevmiyorum."
+          "answer": "Job interviews make me anxious. When they ask a difficult question, I get confused and can't say a word.",
+          "answerTr": "İş görüşmeleri beni kaygılandırır. Zor bir soru sorulunca kafam karışır, tek kelime edemem."
         },
         {
-          "prompt": "Are you usually satisfied with the things you buy online? Why or why not?",
-          "promptTr": "İnternetten aldığın şeylerden genelde memnun musun? Neden?",
-          "answer": "Not always. Sometimes the clothes are uncomfortable or look different, so I feel frustrated.",
-          "answerTr": "Her zaman değil. Bazen kıyafetler rahat olmuyor ya da farklı görünüyor, o yüzden sinirim bozuluyor."
+          "prompt": "Tell me about something you bought online. Were you satisfied with it?",
+          "promptTr": "İnternetten aldığın bir şeyi anlat. Memnun kaldın mı?",
+          "answer": "I bought some shoes, but they were really uncomfortable. I sent them back and got my money in two days, so I was impressed.",
+          "answerTr": "Ayakkabı aldım ama gerçekten rahatsızdı. Geri gönderdim, paramı iki günde aldım; doğrusu etkilendim."
         }
       ]
     },
@@ -211,21 +211,21 @@
       "sayPrompts": [
         {
           "prompt": "How would you describe your best friend's character?",
-          "promptTr": "En yakın arkadaşının karakterini nasıl anlatırsın?",
+          "promptTr": "En yakın arkadaşının karakterini nasıl tarif edersin?",
           "answer": "She's cheerful and reliable, and she has a great sense of humor. She can be a little stubborn, though.",
-          "answerTr": "Neşeli ve güvenilirdir, harika bir mizah anlayışı var. Gerçi biraz inatçı olabilir."
+          "answerTr": "Neşeli ve güvenilir, harika bir mizah anlayışı var. Ama biraz inatçı olabiliyor."
         },
         {
           "prompt": "Do you think it's better to be optimistic or realistic? Why?",
           "promptTr": "Sence iyimser olmak mı daha iyi, gerçekçi olmak mı? Neden?",
-          "answer": "I think it's better to be optimistic, but also sensible. If you're too optimistic, you can be careless.",
-          "answerTr": "Bence iyimser olmak daha iyi ama aynı zamanda sağduyulu da olmalı. Fazla iyimsersen dikkatsiz olabilirsin."
+          "answer": "I think it's better to be optimistic, but also sensible. If you only see the good side, you can be careless with money.",
+          "answerTr": "Bence iyimser ama aynı zamanda aklı başında olmak daha iyi. Hep iyi yanından bakarsan para konusunda dikkatsiz olabilirsin."
         },
         {
           "prompt": "Were your parents strict or easy-going when you were a child? Give an example.",
-          "promptTr": "Çocukken ailen katı mıydı, rahat mıydı? Bir örnek ver.",
-          "answer": "They were pretty strict. I couldn't watch TV on school nights, but they were never cruel.",
-          "answerTr": "Oldukça katılardı. Okul gecelerinde televizyon izleyemezdim ama asla acımasız değillerdi."
+          "promptTr": "Çocukken annenle baban katı mıydı, rahat mıydı? Örnek ver.",
+          "answer": "My dad was strict about bedtime, but he was never cruel. My mom was more easy-going and very gentle with us.",
+          "answerTr": "Babam yatma saati konusunda katıydı ama hiç acımasız olmadı. Annem daha rahattı ve bize çok nazik davranırdı."
         }
       ]
     },
@@ -292,22 +292,22 @@
       ],
       "sayPrompts": [
         {
-          "prompt": "What's something you've achieved that you're proud of?",
-          "promptTr": "Başardığın ve gurur duyduğun bir şey nedir?",
-          "answer": "I've learned to play the guitar by myself. It took a lot of effort, but I didn't give in.",
-          "answerTr": "Kendi kendime gitar çalmayı öğrendim. Çok emek istedi ama pes etmedim."
+          "prompt": "What's something difficult that you're proud of? How did you do it?",
+          "promptTr": "Gurur duyduğun zor bir şey ne? Nasıl başardın?",
+          "answer": "I managed to learn the guitar by myself. My first attempts were terrible, but after a lot of effort I can play ten songs.",
+          "answerTr": "Kendi kendime gitar öğrenmeyi başardım. İlk denemelerim berbattı ama çok emek verince şimdi on şarkı çalabiliyorum."
         },
         {
           "prompt": "Do you think talent or hard work is more important for success? Why?",
-          "promptTr": "Sence başarı için yetenek mi daha önemli, çok çalışmak mı? Neden?",
-          "answer": "I think hard work is more important. Talented people also need motivation, or their talent isn't enough.",
-          "answerTr": "Bence çok çalışmak daha önemli. Yetenekli insanların da motivasyona ihtiyacı var, yoksa yetenekleri yetmez."
+          "promptTr": "Sence başarı için yetenek mi çok çalışmak mı daha önemli? Neden?",
+          "answer": "Hard work, I think. I know talented people who never practiced, and now they regret it. Talent isn't enough without motivation.",
+          "answerTr": "Bence çok çalışmak. Hiç çalışmayan yetenekli insanlar tanıyorum, şimdi pişmanlar. Motivasyon olmadan yetenek yetmez."
         },
         {
-          "prompt": "What's your biggest strength, and what's one weakness you'd like to improve?",
-          "promptTr": "En büyük güçlü yanın ne, geliştirmek istediğin bir zayıf yanın ne?",
-          "answer": "My biggest strength is that I'm determined. My weakness is my confidence when I speak in public.",
-          "answerTr": "En büyük güçlü yanım kararlı olmam. Zayıf yanım topluluk önünde konuşurken özgüvenim."
+          "prompt": "In a job interview they ask about your strengths and weaknesses. What do you say?",
+          "promptTr": "İş görüşmesinde güçlü ve zayıf yönlerini soruyorlar. Ne dersin?",
+          "answer": "My biggest strength is that I'm determined. My weakness is speaking in public, but I'm working on it.",
+          "answerTr": "En güçlü yönüm kararlı olmam. Zayıf yönüm topluluk önünde konuşmak ama bunun üzerinde çalışıyorum."
         }
       ]
     },
@@ -379,22 +379,22 @@
       ],
       "sayPrompts": [
         {
-          "prompt": "Do you think people should be allowed to use phones in class? Why or why not?",
-          "promptTr": "Sence derste telefon kullanmaya izin verilmeli mi? Neden?",
-          "answer": "Personally, I don't think so. In my opinion, phones are a big distraction, and it's obvious that students learn less.",
-          "answerTr": "Şahsen öyle düşünmüyorum. Bence telefonlar dikkati çok dağıtıyor ve öğrencilerin daha az öğrendiği belli."
+          "prompt": "Should people be allowed to use phones in class? Why or why not?",
+          "promptTr": "Derste telefon kullanılmasına izin verilmeli mi? Neden?",
+          "answer": "Personally, I don't think so. It's obvious that students learn less with a phone on the desk.",
+          "answerTr": "Bence hayır. Masada telefon varken öğrencilerin daha az öğrendiği ortada."
         },
         {
           "prompt": "Is it easy to convince you to change your mind? Give an example.",
-          "promptTr": "Seni fikrini değiştirmeye ikna etmek kolay mı? Bir örnek ver.",
-          "answer": "Not really, but I admit I can be wrong. My friend once convinced me to try sushi, and I loved it.",
-          "answerTr": "Pek değil ama yanılabileceğimi kabul ediyorum. Bir arkadaşım bir keresinde beni suşi denemeye ikna etti ve çok sevdim."
+          "promptTr": "Seni fikrini değiştirmeye ikna etmek kolay mı? Örnek ver.",
+          "answer": "Not really, but I admit it when I'm wrong. My friend once persuaded me to try sushi, and she was absolutely right!",
+          "answerTr": "Pek değil ama yanıldığımda kabul ederim. Arkadaşım bir keresinde beni suşi denemeye ikna etti ve kesinlikle haklıydı!"
         },
         {
           "prompt": "Compare what you believed as a child with what you believe now.",
-          "promptTr": "Çocukken neye inandığınla şimdi neye inandığını karşılaştır.",
-          "answer": "As a child, I believed adults knew everything. Now I know the reality: nobody knows the whole truth.",
-          "answerTr": "Çocukken yetişkinlerin her şeyi bildiğine inanırdım. Şimdi gerçeği biliyorum: kimse gerçeğin tamamını bilmiyor."
+          "promptTr": "Çocukken inandıklarınla şimdi inandıklarını karşılaştır.",
+          "answer": "As a child, I never doubted adults. Now I know the truth: they often don't know the answer either!",
+          "answerTr": "Çocukken büyüklerden hiç şüphe etmezdim. Şimdi gerçeği biliyorum: çoğu zaman cevabı onlar da bilmiyor!"
         }
       ]
     },
@@ -465,21 +465,21 @@
       "sayPrompts": [
         {
           "prompt": "What makes a good friendship, in your opinion?",
-          "promptTr": "Sence iyi bir dostluğu ne oluşturur?",
-          "answer": "I think respect is the most important thing. A good friend keeps your secrets, and you can always count on them.",
-          "answerTr": "Bence en önemli şey saygı. İyi bir arkadaş sırlarını saklar ve ona her zaman güvenebilirsin."
+          "promptTr": "Sence iyi bir arkadaşlığı ne sağlar?",
+          "answer": "Respect comes first. In a good friendship, you can count on each other, and you both know how to keep a secret.",
+          "answerTr": "Önce saygı gelir. İyi bir arkadaşlıkta birbirinize güvenebilirsiniz ve ikiniz de sır tutmayı bilirsiniz."
         },
         {
-          "prompt": "Have you ever fallen out with a friend? What happened?",
-          "promptTr": "Hiç bir arkadaşınla bozuştun mu? Ne oldu?",
-          "answer": "Yes, once. My friend didn't keep a promise, so I was angry. We talked about it later and made up.",
-          "answerTr": "Evet, bir kere. Arkadaşım sözünü tutmadı, o yüzden kızgındım. Sonra konuştuk ve barıştık."
+          "prompt": "Have you ever fallen out with someone close to you? What happened?",
+          "promptTr": "Yakın biriyle hiç küstün mü? Ne oldu?",
+          "answer": "Yes, I fell out with my cousin because he let me down on my birthday. We made up a week later.",
+          "answerTr": "Evet, kuzenimle aram bozuldu, çünkü doğum günümde beni yarı yolda bıraktı. Bir hafta sonra barıştık."
         },
         {
-          "prompt": "Is it better to have a lot of friends or a few close friends? Why?",
-          "promptTr": "Çok arkadaşın olması mı daha iyi, az ama yakın arkadaşın mı? Neden?",
-          "answer": "I prefer a few close friends. You can't rely on a hundred people, but you can count on two or three.",
-          "answerTr": "Birkaç yakın arkadaşı tercih ederim. Yüz kişiye güvenemezsin ama iki üç kişiye güvenebilirsin."
+          "prompt": "Do you think people should get engaged before they get married? Why?",
+          "promptTr": "Sence insanlar evlenmeden önce nişanlanmalı mı? Neden?",
+          "answer": "I think so. When a couple gets engaged, they have time to think. It's better to break up then than to get divorced later.",
+          "answerTr": "Bence evet. Bir çift nişanlanınca düşünecek vakti olur. O zaman ayrılmak, sonradan boşanmaktan iyidir."
         }
       ]
     },
@@ -538,21 +538,21 @@
       "sayPrompts": [
         {
           "prompt": "Who do you take after in your family? In what way?",
-          "promptTr": "Ailede kime çekmişsin? Hangi yönden?",
-          "answer": "I take after my mom. We're both outgoing, and we laugh at the same things.",
-          "answerTr": "Anneme çekmişim. İkimiz de dışa dönüğüz ve aynı şeylere güleriz."
+          "promptTr": "Ailende kime çekmişsin? Hangi yönden?",
+          "answer": "I take after my mom. We're both outgoing, and we laugh at the same silly things. My niece is just like us.",
+          "answerTr": "Anneme çekmişim. İkimiz de dışa dönüğüz, aynı saçma şeylere güleriz. Yeğenim de tıpkı bizim gibi."
         },
         {
           "prompt": "How is your childhood different from your parents' childhood?",
-          "promptTr": "Senin çocukluğun ailenin çocukluğundan nasıl farklı?",
-          "answer": "My parents' generation played outside all day. My childhood was different because I had a phone and the internet.",
-          "answerTr": "Annemlerin kuşağı bütün gün dışarıda oynardı. Benim çocukluğum farklıydı çünkü telefonum ve internetim vardı."
+          "promptTr": "Çocukluğun annenle babanın çocukluğundan nasıl farklı?",
+          "answer": "Their generation played outside all day. I had the internet, so I spent half my childhood in front of a screen.",
+          "answerTr": "Onların kuşağı bütün gün dışarıda oynardı. Benim internetim vardı, çocukluğumun yarısı ekran başında geçti."
         },
         {
           "prompt": "Would you prefer to live with roommates or alone? Why?",
-          "promptTr": "Ev arkadaşlarıyla mı yaşamayı tercih edersin, yalnız mı? Neden?",
-          "answer": "I'd prefer to live alone. Roommates can be fun, but I like a quiet household.",
-          "answerTr": "Yalnız yaşamayı tercih ederim. Ev arkadaşları eğlenceli olabilir ama sessiz bir ev severim."
+          "promptTr": "Ev arkadaşlarıyla mı yalnız mı yaşamayı tercih edersin? Neden?",
+          "answer": "I'd choose a roommate now, because the rent is high. One day, when I settle down, I'd like a quiet place of my own.",
+          "answerTr": "Şimdi ev arkadaşını seçerim, çünkü kira yüksek. Bir gün düzenimi kurunca kendime ait sessiz bir evim olsun isterim."
         }
       ]
     },
@@ -618,21 +618,21 @@
       "sayPrompts": [
         {
           "prompt": "What profession would you like to have in ten years? Why?",
-          "promptTr": "On yıl sonra hangi mesleğe sahip olmak istersin? Neden?",
-          "answer": "I'd like to be a nurse. It's hard work, but the job satisfaction is high because you help people every day.",
-          "answerTr": "Hemşire olmak isterim. Zor bir iş ama her gün insanlara yardım ettiğin için işten memnuniyet yüksek."
+          "promptTr": "On yıl sonra hangi mesleği yapmak istersin? Neden?",
+          "answer": "I'd like to be a nurse. It's a hard profession, but the job satisfaction is high because you help people every day.",
+          "answerTr": "Hemşire olmak isterim. Zor bir meslek ama iş tatmini yüksek, çünkü her gün insanlara yardım ediyorsun."
         },
         {
           "prompt": "Would you prefer to be self-employed or work for a company? Why?",
-          "promptTr": "Serbest çalışmayı mı tercih edersin, bir şirkette çalışmayı mı? Neden?",
-          "answer": "I'd prefer to work for a company at first. When you're self-employed, it's harder to earn a living.",
-          "answerTr": "Başta bir şirkette çalışmayı tercih ederim. Serbest çalışınca geçimini sağlamak daha zor."
+          "promptTr": "Kendi işini mi yapmak istersin, bir şirkette mi çalışmak? Neden?",
+          "answer": "I'd rather work for a company first. There's a chance of promotion, and it's hard to earn a living when you're self-employed.",
+          "answerTr": "Önce bir şirkette çalışmayı tercih ederim. Terfi şansı var, kendi işini yaparken geçimini sağlamak da zor."
         },
         {
-          "prompt": "Have you ever done an internship or a part-time job? What did you learn?",
-          "promptTr": "Hiç staj ya da yarı zamanlı bir iş yaptın mı? Ne öğrendin?",
-          "answer": "Yes, I did a summer internship at a small company. I learned how to deal with clients and be on time.",
-          "answerTr": "Evet, küçük bir şirkette yaz stajı yaptım. Müşterilerle nasıl ilgilenileceğini ve dakik olmayı öğrendim."
+          "prompt": "You see a vacancy at a company you love. What would you do to get the job?",
+          "promptTr": "Çok sevdiğin bir şirkette açık pozisyon gördün. İşi almak için ne yapardın?",
+          "answer": "I'd write a short cover letter about my internship and my qualifications. Other candidates may be more experienced, so I'd practice for the interview.",
+          "answerTr": "Stajımı ve niteliklerimi anlatan kısa bir ön yazı yazardım. Diğer adaylar daha deneyimli olabilir, bu yüzden görüşmeye hazırlanırdım."
         }
       ]
     },
@@ -697,21 +697,21 @@
       "sayPrompts": [
         {
           "prompt": "What's the most difficult part of working or studying for you? Why?",
-          "promptTr": "Senin için çalışmanın ya da okumanın en zor kısmı ne? Neden?",
-          "answer": "Meeting deadlines is the hardest part. When my workload is heavy, I can't organize my time well.",
-          "answerTr": "En zor kısım teslim tarihlerine yetişmek. İş yüküm ağır olunca zamanımı iyi düzenleyemiyorum."
+          "promptTr": "Çalışmanın ya da okumanın senin için en zor yanı ne? Neden?",
+          "answer": "My workload is heavy in winter, so I sometimes work overtime to meet a deadline. Good planning helps, but not always.",
+          "answerTr": "Kışın iş yüküm ağır, bu yüzden bir işi yetiştirmek için bazen fazla mesai yaparım. İyi planlama işe yarar ama her zaman değil."
         },
         {
           "prompt": "Would you like to be in charge of a team? Why or why not?",
           "promptTr": "Bir ekibin başında olmak ister misin? Neden?",
-          "answer": "Yes, I would. I'm organized, and I like planning. But dealing with problems every day isn't easy.",
-          "answerTr": "Evet, isterim. Düzenliyim ve planlama yapmayı severim. Ama her gün sorunlarla ilgilenmek kolay değil."
+          "answer": "Yes, I would. I'm organized, and I can handle responsibility. Dealing with angry clients is the only thing I'd hate.",
+          "answerTr": "Evet, isterim. Düzenliyim ve sorumluluğun altından kalkabilirim. Nefret edeceğim tek şey sinirli müşterilerle uğraşmak olur."
         },
         {
-          "prompt": "Do you prefer to get feedback in person or in writing? Why?",
-          "promptTr": "Geri bildirimi yüz yüze mi almayı tercih edersin, yazılı mı? Neden?",
-          "answer": "I prefer feedback in person, because I can ask questions. Written feedback can sound cold.",
-          "answerTr": "Yüz yüze geri bildirimi tercih ederim çünkü soru sorabiliyorum. Yazılı geri bildirim soğuk gelebiliyor."
+          "prompt": "Your supervisor asks what you thought of the last presentation. What do you say?",
+          "promptTr": "Müdürün son sunum hakkında ne düşündüğünü soruyor. Ne dersin?",
+          "answer": "My feedback is mostly positive. The pictures were great, but the presentation was a bit long. Our clients like short meetings.",
+          "answerTr": "Genel olarak olumlu düşünüyorum. Resimler harikaydı ama sunum biraz uzundu. Müşterilerimiz kısa toplantıları sever."
         }
       ]
     },
@@ -774,21 +774,21 @@
       "sayPrompts": [
         {
           "prompt": "Do you think it's better to save money or spend it? Why?",
-          "promptTr": "Sence para biriktirmek mi daha iyi, harcamak mı? Neden?",
-          "answer": "I think saving is better, but not all the time. I save up for important things and spend a little on fun.",
-          "answerTr": "Bence biriktirmek daha iyi ama her zaman değil. Önemli şeyler için para biriktiriyorum, eğlenceye de biraz harcıyorum."
+          "promptTr": "Sence para biriktirmek mi harcamak mı daha iyi? Neden?",
+          "answer": "I like to save up for big things. I have a monthly budget, and I put part of my income in the bank as soon as I get paid.",
+          "answerTr": "Büyük şeyler için para biriktirmeyi severim. Aylık bir bütçem var, maaşımı alır almaz gelirimin bir kısmını bankaya koyarım."
         },
         {
-          "prompt": "Tell me about something you bought that was really worth the money.",
-          "promptTr": "Gerçekten parasına değen bir şey satın aldığın bir anı anlat.",
-          "answer": "Last year I bought good headphones. They were expensive, but I use them every day, so they were worth it.",
-          "answerTr": "Geçen yıl iyi bir kulaklık aldım. Pahalıydı ama her gün kullanıyorum, o yüzden değdi."
+          "prompt": "Tell me about something expensive that was really worth the money.",
+          "promptTr": "Pahalı olup parasına gerçekten değen bir şeyi anlat.",
+          "answer": "I bought good headphones with my bonus last year. I couldn't afford them before, but they were worth it because I use them every day.",
+          "answerTr": "Geçen yıl ikramiyemle iyi bir kulaklık aldım. Öncesinde param yetmiyordu ama değdi, çünkü her gün kullanıyorum."
         },
         {
-          "prompt": "Compare shopping online and in a store. Which is cheaper for you?",
-          "promptTr": "İnternetten ve mağazadan alışverişi karşılaştır. Senin için hangisi daha ucuz?",
-          "answer": "Online is usually cheaper, but stores charge nothing for returns. Online, it's harder to get a refund.",
-          "answerTr": "İnternet genelde daha ucuz ama mağazalar iade için ücret almıyor. İnternette para iadesi almak daha zor."
+          "prompt": "A friend still owes you money after three months. What would you do?",
+          "promptTr": "Bir arkadaşın üç aydır borcunu ödemedi. Ne yapardın?",
+          "answer": "I'd ask him when he can pay me back. If he's only just getting by, I'd wait a little longer.",
+          "answerTr": "Ne zaman geri ödeyebileceğini sorardım. Zar zor geçiniyorsa biraz daha beklerdim."
         }
       ]
     },
@@ -854,20 +854,20 @@
         {
           "prompt": "Do ads on social media make you buy things? Why or why not?",
           "promptTr": "Sosyal medyadaki reklamlar sana bir şeyler aldırır mı? Neden?",
-          "answer": "Sometimes they do. When a brand I like has a good campaign, I click on the ad, but I usually compare prices first.",
-          "answerTr": "Bazen evet. Sevdiğim bir markanın iyi bir kampanyası olunca reklama tıklarım ama genelde önce fiyatları karşılaştırırım."
+          "answer": "Sometimes. When a brand I like has a good campaign, I click on the ad. Good marketing works on me, I'm afraid!",
+          "answerTr": "Bazen. Sevdiğim bir markanın iyi bir kampanyası olunca reklama tıklarım. İyi pazarlama bende işe yarıyor, maalesef!"
         },
         {
-          "prompt": "Do you prefer local shops or global brands? Why?",
-          "promptTr": "Yerel dükkânları mı tercih edersin, küresel markaları mı? Neden?",
-          "answer": "I prefer local shops. Global brands are often cheaper, but local shops are good for the economy of my town.",
-          "answerTr": "Yerel dükkânları tercih ederim. Küresel markalar çoğu zaman daha ucuz ama yerel dükkânlar kasabamın ekonomisi için iyi."
+          "prompt": "Do you prefer small local shops or big global companies? Why?",
+          "promptTr": "Küçük yerel dükkânları mı büyük küresel şirketleri mi tercih edersin? Neden?",
+          "answer": "I prefer local shops because they help the economy of my town. Global companies are often cheaper, but every branch looks the same.",
+          "answerTr": "Yerel dükkânları tercih ederim, çünkü kasabamın ekonomisine katkıları var. Küresel şirketler çoğu zaman daha ucuz ama her şubesi aynı."
         },
         {
-          "prompt": "What's a trend that's popular with young people right now?",
-          "promptTr": "Şu sıralar gençler arasında popüler olan bir akım ne?",
-          "answer": "Second-hand clothes are a big trend now. Young people want to save money and protect the planet.",
-          "answerTr": "İkinci el kıyafetler şu an büyük bir akım. Gençler hem tasarruf etmek hem de gezegeni korumak istiyor."
+          "prompt": "What does your country sell to the world? Tell me about it.",
+          "promptTr": "Ülken dünyaya ne satıyor? Anlat.",
+          "answer": "We export a lot of fruit, cars and clothes. Food production is important here, and a large percentage of it goes to Europe.",
+          "answerTr": "Bol miktarda meyve, araba ve giysi ihraç ediyoruz. Burada gıda üretimi önemli, büyük bir bölümü de Avrupa'ya gidiyor."
         }
       ]
     },
@@ -934,22 +934,22 @@
       ],
       "sayPrompts": [
         {
-          "prompt": "What's the best way to learn new words: memorizing lists or reading? Why?",
-          "promptTr": "Yeni kelime öğrenmenin en iyi yolu ne: liste ezberlemek mi, okumak mı? Neden?",
-          "answer": "I think reading is better. When I memorize lists, I forget the words quickly, but stories help me remember.",
-          "answerTr": "Bence okumak daha iyi. Liste ezberlediğimde kelimeleri çabuk unutuyorum ama hikâyeler hatırlamama yardım ediyor."
+          "prompt": "Your friend has to learn fifty words for tomorrow. What advice would you give?",
+          "promptTr": "Arkadaşının yarına elli kelime öğrenmesi gerekiyor. Ne tavsiye edersin?",
+          "answer": "Don't memorize the whole list at once. Learn ten words, take a break, and then concentrate on the next ten.",
+          "answerTr": "Bütün listeyi bir kerede ezberleme. On kelime öğren, ara ver, sonra diğer ona yoğunlaş."
         },
         {
           "prompt": "Do you think college should be free for everyone? Why or why not?",
-          "promptTr": "Sence üniversite herkes için ücretsiz olmalı mı? Neden?",
-          "answer": "Yes, I do. Tuition fees are too high, and many smart students can't afford them, even with a scholarship.",
-          "answerTr": "Evet. Öğrenim ücretleri çok yüksek ve birçok zeki öğrenci burs alsa bile bunları karşılayamıyor."
+          "promptTr": "Sence üniversite herkese ücretsiz olmalı mı? Neden?",
+          "answer": "Yes, I do. Tuition fees are too high for many families, and there aren't enough scholarships. An educated country is a richer country.",
+          "answerTr": "Evet. Okul ücretleri birçok aile için çok yüksek, yeterince burs da yok. Eğitimli bir ülke daha zengin bir ülkedir."
         },
         {
-          "prompt": "Tell me about a time you fell behind at school. What did you do?",
-          "promptTr": "Okulda geride kaldığın bir zamanı anlat. Ne yaptın?",
-          "answer": "I was sick for two weeks, so I fell behind in math. A friend shared her notes, and I caught up.",
-          "answerTr": "İki hafta hastaydım, o yüzden matematikte geride kaldım. Bir arkadaşım notlarını paylaştı ve açığı kapattım."
+          "prompt": "Tell me about a time you had problems at school. What did you do?",
+          "promptTr": "Okulda sorun yaşadığın bir zamanı anlat. Ne yaptın?",
+          "answer": "I was sick for two weeks in my first semester, so I fell behind in math. A tutor helped me with my assignments, and my grades got better.",
+          "answerTr": "İlk dönemimde iki hafta hastaydım, bu yüzden matematikte geride kaldım. Bir özel öğretmen ödevlerimde yardım etti, notlarım düzeldi."
         }
       ]
     },
@@ -1011,21 +1011,21 @@
       "sayPrompts": [
         {
           "prompt": "Do you prefer spoken or written English? Why?",
-          "promptTr": "Konuşma İngilizcesini mi yazılı İngilizceyi mi tercih edersin? Neden?",
-          "answer": "I prefer spoken English because it's faster. Written English takes me longer, but it's more careful.",
-          "answerTr": "Konuşma İngilizcesini tercih ederim çünkü daha hızlı. Yazılı İngilizce bana daha uzun sürüyor ama daha özenli."
+          "promptTr": "Konuşma İngilizcesini mi yazı dilini mi tercih edersin? Neden?",
+          "answer": "I prefer spoken English, because nobody notices small mistakes. A written page takes me hours!",
+          "answerTr": "Konuşma dilini tercih ederim, çünkü küçük hataları kimse fark etmez. Bir sayfa yazmak saatlerimi alıyor!"
         },
         {
-          "prompt": "What do you do when you can't figure out a new word?",
-          "promptTr": "Yeni bir kelimeyi çözemediğinde ne yaparsın?",
-          "answer": "First I try to guess it. Then I look up the definition, not just the translation.",
-          "answerTr": "Önce tahmin etmeye çalışırım. Sonra yalnızca çevirisine değil, tanımına da bakarım."
+          "prompt": "You see a long, difficult text in an exam. What do you do first?",
+          "promptTr": "Sınavda uzun ve zor bir metin gördün. Önce ne yaparsın?",
+          "answer": "I read the first lines and the conclusion. Then I try to figure out the new words from the context.",
+          "answerTr": "İlk satırları ve sonucu okurum. Sonra yeni kelimeleri bağlamdan çözmeye çalışırım."
         },
         {
-          "prompt": "Compare English and Turkish. What's one big similarity or difference?",
-          "promptTr": "İngilizce ile Türkçeyi karşılaştır. Büyük bir benzerlik ya da fark nedir?",
-          "answer": "One big contrast is word order. In Turkish, the verb usually comes at the end of the sentence.",
-          "answerTr": "Büyük bir fark kelime sırası. Türkçede fiil genellikle cümlenin sonunda gelir."
+          "prompt": "Compare Turkish and another language. What's one big difference?",
+          "promptTr": "Türkçeyi başka bir dille karşılaştır. Büyük bir fark ne?",
+          "answer": "In contrast to English, the verb comes last in Turkish. But there's one similarity: both languages have a lot of words from French.",
+          "answerTr": "İngilizcenin aksine Türkçede fiil sonda gelir. Ama bir benzerlik var: iki dilde de Fransızcadan gelen çok kelime bulunur."
         }
       ]
     },
@@ -1087,21 +1087,21 @@
       "sayPrompts": [
         {
           "prompt": "Do you think AI will change our lives? How?",
-          "promptTr": "Yapay zekânın hayatımızı değiştireceğini düşünüyor musun? Nasıl?",
-          "answer": "Yes, I think so. AI already helps doctors and students, but robots won't replace all workers.",
-          "answerTr": "Evet, öyle düşünüyorum. Yapay zekâ şimdiden doktorlara ve öğrencilere yardım ediyor ama robotlar bütün çalışanların yerini almayacak."
+          "promptTr": "Sence yapay zekâ hayatımızı değiştirecek mi? Nasıl?",
+          "answer": "Yes, AI already helps doctors with the analysis of X-rays. But I don't think a robot can replace a good nurse.",
+          "answerTr": "Evet, yapay zekâ şimdiden röntgenlerin incelenmesinde doktorlara yardım ediyor. Ama bir robotun iyi bir hemşirenin yerini alabileceğini sanmıyorum."
         },
         {
           "prompt": "Tell me about a science experiment you did at school.",
           "promptTr": "Okulda yaptığın bir fen deneyini anlat.",
-          "answer": "We mixed a white powder with a liquid in the laboratory. The mixture got hot and changed color.",
-          "answerTr": "Laboratuvarda beyaz bir tozu bir sıvıyla karıştırdık. Karışım ısındı ve rengi değişti."
+          "answer": "We put salt in water and heated the mixture. The liquid disappeared, and a thin layer of white powder stayed on the glass.",
+          "answerTr": "Suya tuz koyup karışımı ısıttık. Sıvı yok oldu, camda ince bir beyaz toz tabakası kaldı."
         },
         {
           "prompt": "Would you like to study engineering? Why or why not?",
-          "promptTr": "Mühendislik okumak ister miydin? Neden ya da neden değil?",
-          "answer": "Not really. I like science, but technical subjects are hard for me. I prefer languages.",
-          "answerTr": "Pek değil. Bilimi seviyorum ama teknik dersler bana zor geliyor. Dilleri tercih ederim."
+          "promptTr": "Mühendislik okumak ister miydin? Neden?",
+          "answer": "Not really. I love scientific articles, but engineering is too technical for me. I'd rather read about a theory than build a machine.",
+          "answerTr": "Pek değil. Bilimsel yazıları çok severim ama mühendislik benim için fazla teknik. Makine yapmaktansa bir kuram hakkında okumayı tercih ederim."
         }
       ]
     },
@@ -1157,21 +1157,21 @@
       "sayPrompts": [
         {
           "prompt": "Which gadget couldn't you live without? Why?",
-          "promptTr": "Hangi alet olmadan yaşayamazdın? Neden?",
-          "answer": "My phone is the one gadget I can't live without. I use it for maps, music, and messages.",
-          "answerTr": "Telefonum, onsuz yaşayamayacağım tek alet. Harita, müzik ve mesajlar için kullanıyorum."
+          "promptTr": "Hangi cihaz olmadan yaşayamazsın? Neden?",
+          "answer": "My wireless headphones! It's a small gadget, but I hate cables. The sound also switches from my phone to my laptop automatically.",
+          "answerTr": "Kablosuz kulaklığım! Küçük bir cihaz ama kablolardan nefret ediyorum. Ses telefonumdan dizüstüme de otomatik geçiyor."
         },
         {
-          "prompt": "What do you do when your computer crashes or freezes?",
-          "promptTr": "Bilgisayarın çöktüğünde ya da donduğunda ne yaparsın?",
-          "answer": "I usually restart it, and I back up my files every week, so I don't lose anything.",
-          "answerTr": "Genelde yeniden başlatırım, dosyalarımı da her hafta yedeklerim, böylece hiçbir şey kaybetmem."
+          "prompt": "Your computer freezes, and you have important files on it. What do you do?",
+          "promptTr": "Bilgisayarın dondu ve içinde önemli dosyaların var. Ne yaparsın?",
+          "answer": "I restart it and hope for the best. After the last crash I learned my lesson, so now I back up everything on Fridays.",
+          "answerTr": "Yeniden başlatır, iyi olmasını umarım. Son çökmeden sonra dersimi aldım, artık her cuma her şeyi yedekliyorum."
         },
         {
           "prompt": "Do you update your apps right away, or do you wait? Why?",
-          "promptTr": "Uygulamalarını hemen mi güncellersin, yoksa bekler misin? Neden?",
-          "answer": "I wait a few days. The new version sometimes has problems, and I don't want my phone to crash.",
-          "answerTr": "Birkaç gün beklerim. Yeni sürümde bazen sorunlar oluyor ve telefonumun çökmesini istemiyorum."
+          "promptTr": "Uygulamalarını hemen günceller misin, bekler misin? Neden?",
+          "answer": "I wait a few days, because a new version can have problems. I only install an update quickly when an important function doesn't work.",
+          "answerTr": "Birkaç gün beklerim, çünkü yeni sürümde sorun olabilir. Güncellemeyi ancak önemli bir işlev çalışmıyorsa hemen kurarım."
         }
       ]
     },
@@ -1226,21 +1226,21 @@
       "sayPrompts": [
         {
           "prompt": "Do you think your screen time is too high? Why?",
-          "promptTr": "Ekran sürenin fazla olduğunu düşünüyor musun? Neden?",
-          "answer": "Yes, it's too high. I scroll through videos for hours, so now I turn off notifications at night.",
-          "answerTr": "Evet, çok fazla. Saatlerce video kaydırıyorum, o yüzden artık geceleri bildirimleri kapatıyorum."
+          "promptTr": "Sence ekran süren çok mu fazla? Neden?",
+          "answer": "Yes, because I scroll through videos for hours. I turned off my notifications last week, and my screen time went down a little.",
+          "answerTr": "Evet, çünkü saatlerce video kaydırıyorum. Geçen hafta bildirimlerimi kapattım, ekran sürem biraz düştü."
         },
         {
-          "prompt": "How do you know if a story online is fake news?",
-          "promptTr": "İnternetteki bir haberin sahte olup olmadığını nasıl anlarsın?",
-          "answer": "I check the latest news on two or three websites. If only one influencer says it, I don't believe it.",
-          "answerTr": "En son haberleri iki üç sitede kontrol ederim. Bunu yalnızca bir fenomen söylüyorsa inanmam."
+          "prompt": "A shocking story goes viral. How do you know if it's fake news?",
+          "promptTr": "Şok edici bir haber viral oldu. Yalan haber olup olmadığını nasıl anlarsın?",
+          "answer": "I check a few news sites that I trust. If the only source is one influencer, it's probably fake news.",
+          "answerTr": "Güvendiğim birkaç haber sitesine bakarım. Tek kaynak bir influencer ise muhtemelen yalan haberdir."
         },
         {
-          "prompt": "Which is better for you: a streaming subscription or watching normal TV?",
-          "promptTr": "Senin için hangisi daha iyi: bir yayın aboneliği mi, normal televizyon mu?",
-          "answer": "A streaming subscription is better for me. I can watch content when I want, without ads.",
-          "answerTr": "Benim için yayın aboneliği daha iyi. İçerikleri istediğim zaman, reklamsız izleyebiliyorum."
+          "prompt": "Which is better for you: paying for a streaming service or watching normal TV?",
+          "promptTr": "Senin için hangisi daha iyi: bir yayın servisine para vermek mi, normal televizyon izlemek mi?",
+          "answer": "Streaming is better, because I can choose the content. But I have three subscriptions now, and that's too many!",
+          "answerTr": "İnternetten yayın daha iyi, çünkü içeriği seçebiliyorum. Ama şimdi üç aboneliğim var, bu çok fazla!"
         }
       ]
     },
@@ -1294,22 +1294,22 @@
       ],
       "sayPrompts": [
         {
-          "prompt": "How do you follow current events: newspapers, TV, or podcasts?",
-          "promptTr": "Güncel olayları nasıl takip edersin: gazete, televizyon ya da podcast?",
-          "answer": "I mostly listen to podcasts on the bus. I read the headlines online, but I don't buy newspapers.",
-          "answerTr": "Çoğunlukla otobüste podcast dinlerim. Manşetleri internetten okurum ama gazete almam."
+          "prompt": "How do you follow current events?",
+          "promptTr": "Güncel olayları nasıl takip edersin?",
+          "answer": "I read the headlines online, and I listen to a news podcast on the bus. I never look at the front page of a newspaper.",
+          "answerTr": "Manşetleri internetten okur, otobüste bir haber podcast'i dinlerim. Gazetelerin ön sayfasına hiç bakmam."
         },
         {
-          "prompt": "Tell me about a documentary or series that you really liked.",
+          "prompt": "Tell me about a documentary or a series that you really liked.",
           "promptTr": "Gerçekten beğendiğin bir belgeseli ya da diziyi anlat.",
-          "answer": "I watched a documentary about whales last year. The narrative was simple, but it really changed how I see the ocean.",
-          "answerTr": "Geçen yıl balinalar hakkında bir belgesel izledim. Anlatısı sadeydi ama okyanusa bakışımı gerçekten değiştirdi."
+          "answer": "I loved a documentary about whales. In the last episode, they show how they filmed it, and that was the best part.",
+          "answerTr": "Balinalarla ilgili bir belgesele bayıldım. Son bölümde nasıl çektiklerini gösteriyorlar, en güzel yanı da oydu."
         },
         {
           "prompt": "Which is more important in a movie, the plot or the actors' performance?",
-          "promptTr": "Bir filmde hangisi daha önemli: olay örgüsü mü, oyuncuların performansı mı?",
-          "answer": "For me, the plot is more important. A great performance can't save a boring script.",
-          "answerTr": "Bence olay örgüsü daha önemli. Harika bir performans sıkıcı bir senaryoyu kurtaramaz."
+          "promptTr": "Filmde hangisi daha önemli: olay örgüsü mü, oyunculuk mu?",
+          "answer": "For me, the plot is more important. Even a great performance can't save a boring script.",
+          "answerTr": "Bence olay örgüsü daha önemli. Harika bir oyunculuk bile sıkıcı bir senaryoyu kurtaramaz."
         }
       ]
     },
@@ -1370,22 +1370,22 @@
       ],
       "sayPrompts": [
         {
-          "prompt": "Do you prefer going to an exhibition or a concert? Why?",
-          "promptTr": "Sergiye gitmeyi mi konsere gitmeyi mi tercih edersin? Neden?",
-          "answer": "I prefer concerts because the music is live. At an exhibition, I get bored after an hour.",
-          "answerTr": "Konserleri tercih ederim çünkü müzik canlı. Sergide bir saat sonra sıkılıyorum."
+          "prompt": "Your town has a new museum. Would you go? What would you like to see there?",
+          "promptTr": "Kasabanda yeni bir müze açıldı. Gider miydin? Orada ne görmek isterdin?",
+          "answer": "Yes, if there's a photography exhibition. Paintings bore me, but one good portrait can tell a whole life.",
+          "answerTr": "Evet, bir fotoğraf sergisi varsa. Resimler beni sıkar ama iyi bir portre bütün bir hayatı anlatabilir."
         },
         {
-          "prompt": "What kind of stories do you like: mystery, horror, or something else?",
-          "promptTr": "Ne tür hikâyeler seversin: polisiye, korku ya da başka bir şey?",
-          "answer": "I love a good mystery. I like finding the clues before the detective does.",
-          "answerTr": "İyi bir polisiyeye bayılırım. İpuçlarını dedektiften önce bulmayı severim."
+          "prompt": "What kind of stories do you like: mystery, horror, or something else? Why?",
+          "promptTr": "Ne tür hikâyeler seversin: gizem mi, korku mu, başka bir şey mi? Neden?",
+          "answer": "I love a good mystery, because I like finding the clues before the detective. Horror isn't for me. One ghost and I can't sleep!",
+          "answerTr": "İyi bir gizem hikâyesini çok severim, çünkü ipuçlarını dedektiften önce bulmak hoşuma gider. Korku bana göre değil. Tek bir hayalet ve uyuyamam!"
         },
         {
           "prompt": "Tell me about a cultural event in your town.",
-          "promptTr": "Şehrindeki bir kültürel etkinliği anlat.",
-          "answer": "Every spring there's a folk music festival. People wear traditional costumes and dance in the square.",
-          "answerTr": "Her bahar bir halk müziği festivali oluyor. İnsanlar geleneksel kıyafetler giyip meydanda dans ediyor."
+          "promptTr": "Kasabandaki kültürel bir etkinliği anlat.",
+          "answer": "Every spring our town hosts a folk music festival. People wear colorful costumes, and you can hear the drums from my house.",
+          "answerTr": "Kasabamız her bahar bir halk müziği festivaline ev sahipliği yapar. İnsanlar renkli kostümler giyer, davulları evimden duyabilirsin."
         }
       ]
     },
@@ -1448,22 +1448,22 @@
       ],
       "sayPrompts": [
         {
-          "prompt": "Have you ever been injured while playing a sport? What happened?",
-          "promptTr": "Hiç spor yaparken sakatlandın mı? Ne oldu?",
-          "answer": "Yes, I sprained my ankle during a basketball game. It was swollen and painful for two weeks.",
-          "answerTr": "Evet, bir basketbol maçında ayak bileğimi burktum. İki hafta boyunca şiş ve ağrılıydı."
+          "prompt": "Have you ever been injured? What happened?",
+          "promptTr": "Hiç yaralandın mı? Ne oldu?",
+          "answer": "Yes, I was injured in a basketball game. I sprained my ankle, and it was swollen for two weeks.",
+          "answerTr": "Evet, bir basketbol maçında yaralandım. Ayak bileğimi burktum, iki hafta şiş kaldı."
         },
         {
-          "prompt": "Do you take a painkiller quickly, or do you wait? Why?",
-          "promptTr": "Hemen ağrı kesici mi alırsın, yoksa bekler misin? Neden?",
-          "answer": "I usually wait. I don't like taking medicine, and some painkillers have side effects.",
-          "answerTr": "Genelde beklerim. İlaç almayı sevmem ve bazı ağrı kesicilerin yan etkileri var."
+          "prompt": "You have a bad headache. Do you take something quickly, or do you wait? Why?",
+          "promptTr": "Başın çok ağrıyor. Hemen bir şey alır mısın, bekler misin? Neden?",
+          "answer": "I drink water and wait, because painkillers can have side effects. If it's still painful, I take one. If I feel dizzy too, I call a doctor.",
+          "answerTr": "Su içip beklerim, çünkü ağrı kesicilerin yan etkileri olabilir. Ağrı sürerse bir tane alırım. Başım da dönerse doktoru ararım."
         },
         {
           "prompt": "Which is worse for you, a cold or an allergy? Why?",
-          "promptTr": "Senin için hangisi daha kötü: soğuk algınlığı mı, alerji mi? Neden?",
-          "answer": "An allergy is worse for me. A cold ends in a week, but I suffer from my allergy every spring.",
-          "answerTr": "Benim için alerji daha kötü. Soğuk algınlığı bir haftada geçer ama alerjim her bahar beni perişan eder."
+          "promptTr": "Senin için hangisi daha kötü: soğuk algınlığı mı alerji mi? Neden?",
+          "answer": "An allergy, because it comes back every spring. I'm allergic to flowers, and I also suffer from asthma, so my chest feels tight for weeks.",
+          "answerTr": "Alerji, çünkü her bahar geri gelir. Çiçeklere alerjim var, astımım da var, bu yüzden haftalarca göğsüm sıkışır."
         }
       ]
     },
@@ -1524,20 +1524,20 @@
         {
           "prompt": "Do you think everyone should learn first aid? Why?",
           "promptTr": "Sence herkes ilk yardım öğrenmeli mi? Neden?",
-          "answer": "Yes, definitely. If someone has an accident, you can help before the ambulance arrives. It can help people survive.",
-          "answerTr": "Evet, kesinlikle. Biri kaza geçirirse ambulans gelmeden yardım edebilirsin. İnsanların hayatta kalmasına yardım edebilir."
+          "answer": "Yes, definitely. An ambulance can take ten minutes, and first aid can help someone survive until then.",
+          "answerTr": "Evet, kesinlikle. Ambulansın gelmesi on dakikayı bulabilir, ilk yardım birinin o zamana kadar hayatta kalmasını sağlayabilir."
         },
         {
-          "prompt": "What do you do to get over a bad cold?",
-          "promptTr": "Kötü bir soğuk algınlığını atlatmak için ne yaparsın?",
-          "answer": "I rest, drink a lot of tea, and sleep early. There's no real cure, so I just wait.",
-          "answerTr": "Dinlenirim, bolca çay içerim ve erken yatarım. Gerçek bir çaresi yok, o yüzden sadece beklerim."
+          "prompt": "How do you get over a bad cold?",
+          "promptTr": "Kötü bir soğuk algınlığını nasıl atlatırsın?",
+          "answer": "I rest and drink tea, because there's no real cure for a cold. If I don't get over it in ten days, I see a doctor.",
+          "answerTr": "Dinlenir, çay içerim, çünkü soğuk algınlığının gerçek bir çaresi yok. On günde atlatamazsam doktora giderim."
         },
         {
           "prompt": "Is mental health as important as physical health? Why?",
           "promptTr": "Ruh sağlığı beden sağlığı kadar önemli mi? Neden?",
-          "answer": "I think it's just as important. When my mental health is bad, I can't sleep or study.",
-          "answerTr": "Bence en az onun kadar önemli. Ruh sağlığım kötüyken uyuyamıyorum ya da ders çalışamıyorum."
+          "answer": "I think so. We go for a checkup when our back hurts, but we don't talk about mental health. Our well-being depends on both.",
+          "answerTr": "Bence evet. Sırtımız ağrıyınca kontrole gideriz ama ruh sağlığından söz etmeyiz. İyi olmamız için ikisi de gerekli."
         }
       ]
     },
@@ -1590,22 +1590,22 @@
       ],
       "sayPrompts": [
         {
-          "prompt": "What do you do to keep fit?",
-          "promptTr": "Formda kalmak için ne yaparsın?",
-          "answer": "I go jogging twice a week and stretch every morning. I also try to walk instead of taking the bus.",
-          "answerTr": "Haftada iki kez koşuya çıkarım ve her sabah esneme yaparım. Ayrıca otobüse binmek yerine yürümeye çalışırım."
+          "prompt": "How do you keep fit? Why did you choose that?",
+          "promptTr": "Nasıl formda kalıyorsun? Neden onu seçtin?",
+          "answer": "I go jogging twice a week, because it's free. After that I stretch every muscle, or I can't walk the next day!",
+          "answerTr": "Haftada iki kez hafif koşuya çıkarım, çünkü bedava. Ardından her kasımı esnetirim, yoksa ertesi gün yürüyemem!"
         },
         {
           "prompt": "Do you think a vegan diet is healthy? Why or why not?",
-          "promptTr": "Vegan beslenmenin sağlıklı olduğunu düşünüyor musun? Neden ya da neden değil?",
-          "answer": "It can be healthy, but you need to plan it. You have to get enough protein and vitamins from plants.",
-          "answerTr": "Sağlıklı olabilir ama planlaman gerekir. Yeterli protein ve vitamini bitkilerden alman lazım."
+          "promptTr": "Sence vegan beslenme sağlıklı mı? Neden?",
+          "answer": "It can be, but vegan meals need planning. You can get protein from beans and nuts, but you also need to take vitamin B12.",
+          "answerTr": "Olabilir ama vegan öğünler planlama ister. Proteini fasulye ve kuruyemişten alabilirsin ama B12 vitamini de alman gerekir."
         },
         {
-          "prompt": "Is it harder to eat a balanced diet now than in the past?",
-          "promptTr": "Dengeli beslenmek şimdi geçmişe göre daha mı zor?",
-          "answer": "Yes, I think so. Junk food is cheap and everywhere, so it's harder to eat well.",
-          "answerTr": "Evet, bence öyle. Abur cubur ucuz ve her yerde, o yüzden iyi beslenmek daha zor."
+          "prompt": "Is it harder to eat well now than in the past? Why?",
+          "promptTr": "İyi beslenmek eskisinden daha mı zor? Neden?",
+          "answer": "Yes, because junk food is cheap and the portions are huge. A balanced diet costs more, and organic food is a luxury.",
+          "answerTr": "Evet, çünkü abur cubur ucuz ve porsiyonlar kocaman. Dengeli beslenme daha pahalı, organik gıda da lüks."
         }
       ]
     },
@@ -1657,21 +1657,21 @@
       "sayPrompts": [
         {
           "prompt": "Do you prefer indoor or outdoor activities? Why?",
-          "promptTr": "Kapalı alan etkinliklerini mi açık hava etkinliklerini mi tercih edersin? Neden?",
-          "answer": "I prefer outdoor activities. After a week at school, I want fresh air, so I go hiking on weekends.",
-          "answerTr": "Açık hava etkinliklerini tercih ederim. Okulda geçen bir haftadan sonra temiz hava istiyorum, o yüzden hafta sonları yürüyüşe çıkarım."
+          "promptTr": "İç mekân etkinliklerini mi açık havayı mı tercih edersin? Neden?",
+          "answer": "I prefer outdoor activities. After a week indoors, I want fresh air, so I take my tent and go to the mountains.",
+          "answerTr": "Açık hava etkinliklerini tercih ederim. Bir hafta içeride kaldıktan sonra temiz hava isterim, çadırımı alıp dağa giderim."
         },
         {
-          "prompt": "Tell me about a time you went to a stadium or watched a big game.",
-          "promptTr": "Bir stadyuma gittiğin ya da büyük bir maç izlediğin bir zamanı anlat.",
-          "answer": "I went to a basketball final with my uncle. The supporters were singing all the time, and our team won.",
-          "answerTr": "Amcamla bir basketbol finaline gittim. Taraftarlar sürekli şarkı söylüyordu ve takımımız kazandı."
+          "prompt": "Tell me about a big game you watched.",
+          "promptTr": "İzlediğin büyük bir maçı anlat.",
+          "answer": "I went to the stadium with my uncle for the final. The captain scored in the last minute, and the supporters sang all night.",
+          "answerTr": "Final için amcamla stadyuma gittim. Kaptan son dakikada golü attı, taraftarlar bütün gece şarkı söyledi."
         },
         {
-          "prompt": "Is it better to have a trainer or to exercise alone?",
-          "promptTr": "Bir antrenörle mi çalışmak daha iyi, yoksa tek başına spor yapmak mı?",
-          "answer": "A trainer is better at the start. They show you how to warm up and how to avoid injuries.",
-          "answerTr": "Başlangıçta antrenör daha iyi. Nasıl ısınacağını ve sakatlıklardan nasıl kaçınacağını gösterirler."
+          "prompt": "Is it better to have a trainer or to exercise alone? Why?",
+          "promptTr": "Antrenörle mi yalnız mı egzersiz yapmak daha iyi? Neden?",
+          "answer": "A trainer is better at the start, because they show you how to warm up safely. Once you know the basics, you can exercise alone.",
+          "answerTr": "Başta antrenör daha iyi, çünkü sakatlanmadan nasıl ısınacağını gösterir. Temelleri öğrenince yalnız da çalışabilirsin."
         }
       ]
     },
@@ -1729,21 +1729,21 @@
       "sayPrompts": [
         {
           "prompt": "Do you like spicy food? Why or why not?",
-          "promptTr": "Acılı yemekleri sever misin? Neden ya da neden değil?",
-          "answer": "I love spicy food. My family uses a lot of red pepper, so mild food tastes boring to me.",
-          "answerTr": "Acılı yemeklere bayılırım. Ailem çok pul biber kullanır, o yüzden acısız yemekler bana tatsız geliyor."
+          "promptTr": "Acı yemek sever misin? Neden?",
+          "answer": "I love it. My family puts red pepper in every pot of soup, so I can't enjoy a meal that isn't spicy.",
+          "answerTr": "Bayılırım. Ailem her tencere çorbaya kırmızı biber koyar, bu yüzden acı olmayan yemekten keyif alamam."
         },
         {
-          "prompt": "Is frozen food as good as fresh food? Why?",
-          "promptTr": "Dondurulmuş yiyecekler taze yiyecekler kadar iyi mi? Neden?",
-          "answer": "Frozen vegetables are fine, but fresh ones taste better. I use frozen food only when I'm busy.",
-          "answerTr": "Dondurulmuş sebzeler fena değil ama tazeleri daha lezzetli. Dondurulmuş yiyecekleri yalnız yoğunken kullanırım."
+          "prompt": "Which is better: frozen food or fresh food? Why?",
+          "promptTr": "Hangisi daha iyi: dondurulmuş gıda mı taze gıda mı? Neden?",
+          "answer": "Fresh food tastes better, but frozen vegetables are cheaper and there's no waste. I just don't like all that plastic packaging.",
+          "answerTr": "Taze gıda daha lezzetli ama donmuş sebze daha ucuz ve ziyan olmuyor. Yalnız o kadar plastik ambalajı sevmiyorum."
         },
         {
           "prompt": "Tell me about a time you cooked something and it went wrong.",
-          "promptTr": "Bir şey pişirdiğin ve işlerin ters gittiği bir zamanı anlat.",
-          "answer": "Once I made bread, but I forgot the flour measurements. The bread was hard, and the kitchen was a mess.",
-          "answerTr": "Bir keresinde ekmek yaptım ama un ölçülerini unuttum. Ekmek sert oldu ve mutfak darmadağın oldu."
+          "promptTr": "Bir şey pişirip işlerin ters gittiği bir anı anlat.",
+          "answer": "I once made bread and used too much flour. I couldn't cut a slice, even with a sharp knife, and the kitchen was a mess!",
+          "answerTr": "Bir keresinde ekmek yaptım ve fazla un koydum. Keskin bıçakla bile bir dilim kesemedim, mutfak da darmadağındı!"
         }
       ]
     },
@@ -1799,21 +1799,21 @@
       "sayPrompts": [
         {
           "prompt": "Would you rather rent an apartment or buy a property? Why?",
-          "promptTr": "Bir daire kiralamayı mı yoksa ev satın almayı mı tercih edersin? Neden?",
-          "answer": "I'd rather rent for now. Buying property is expensive, and I want to move often.",
-          "answerTr": "Şimdilik kiralamayı tercih ederim. Ev almak pahalı ve sık taşınmak istiyorum."
+          "promptTr": "Ev kiralamayı mı satın almayı mı tercih edersin? Neden?",
+          "answer": "I'd rather buy a property, because my landlord raises the rent every year. I'm tired of moving out and starting again.",
+          "answerTr": "Ev almayı tercih ederim, çünkü ev sahibim kirayı her yıl artırıyor. Taşınıp yeniden başlamaktan bıktım."
         },
         {
-          "prompt": "What's something you've fixed at home yourself?",
-          "promptTr": "Evde kendi başına tamir ettiğin bir şey var mı?",
-          "answer": "Last year a pipe under the sink broke, and I fixed it myself with a video.",
-          "answerTr": "Geçen yıl lavabonun altındaki bir boru kırıldı, ben de bir videoya bakıp kendim tamir ettim."
+          "prompt": "Tell me about something you've fixed at home.",
+          "promptTr": "Evde tamir ettiğin bir şeyi anlat.",
+          "answer": "A pipe in the basement broke last winter. I tied a cloth around it and called my dad. He did the rest!",
+          "answerTr": "Geçen kış bodrumda bir boru patladı. Etrafına bez bağlayıp babamı aradım. Gerisini o halletti!"
         },
         {
-          "prompt": "Is it more useful to have a basement or a garage? Why?",
-          "promptTr": "Bodrum katı mı yoksa garaj mı daha kullanışlı? Neden?",
-          "answer": "A garage is more useful for me. I can keep my bike and my tools there.",
-          "answerTr": "Benim için garaj daha kullanışlı. Bisikletimi ve aletlerimi orada tutabilirim."
+          "prompt": "Your bedroom is empty and boring. How would you make it better?",
+          "promptTr": "Yatak odan boş ve sıkıcı. Nasıl güzelleştirirdin?",
+          "answer": "I'd hang some photos in wooden frames and put a colorful blanket on the bed. A small lamp would help, too.",
+          "answerTr": "Ahşap çerçevelerde fotoğraflar asar, yatağa renkli bir battaniye sererdim. Küçük bir lamba da iyi giderdi."
         }
       ]
     },
@@ -1874,21 +1874,21 @@
       "sayPrompts": [
         {
           "prompt": "Do you prefer comfortable clothes or fashionable clothes? Why?",
-          "promptTr": "Rahat giysileri mi yoksa modaya uygun giysileri mi tercih edersin? Neden?",
-          "answer": "I prefer comfortable clothes, like cotton T-shirts. Fashionable clothes are often tight and expensive.",
-          "answerTr": "Pamuklu tişörtler gibi rahat giysileri tercih ederim. Modaya uygun giysiler genelde dar ve pahalı oluyor."
+          "promptTr": "Rahat kıyafetleri mi modaya uygun olanları mı tercih edersin? Neden?",
+          "answer": "I prefer cotton T-shirts and soft pants, because I hate tight, fancy things. Fashionable clothes look old after one year anyway.",
+          "answerTr": "Pamuklu tişörtleri ve yumuşak pantolonları tercih ederim, çünkü dar, gösterişli şeylerden nefret ederim. Moda kıyafetler zaten bir yılda eskir."
         },
         {
-          "prompt": "Describe a piece of clothing you really like.",
-          "promptTr": "Çok sevdiğin bir giysiyi anlat.",
-          "answer": "I love my old leather jacket. It's a bit rough now, but it's still really warm.",
-          "answerTr": "Eski deri ceketime bayılıyorum. Artık biraz yıprandı ama hâlâ çok sıcak tutuyor."
+          "prompt": "Describe the oldest thing you still wear.",
+          "promptTr": "Hâlâ giydiğin en eski şeyi anlat.",
+          "answer": "It's my brown leather jacket. It's rough and a bit ugly now, and there's a tiny hole in one pocket, but it's warm.",
+          "answerTr": "Kahverengi deri ceketim. Artık sert ve biraz çirkin, bir cebinde minicik bir delik de var ama sıcak tutuyor."
         },
         {
-          "prompt": "Is it better to buy cheap clothes or expensive ones? Why?",
-          "promptTr": "Ucuz giysi almak mı daha iyi, pahalı giysi mi? Neden?",
-          "answer": "Expensive clothes usually last longer. I'd rather buy one good wool sweater than three cheap ones.",
-          "answerTr": "Pahalı giysiler genelde daha uzun dayanır. Üç ucuz kazak yerine iyi bir yün kazak almayı tercih ederim."
+          "prompt": "Your friend is going to a very cold city. What should she take?",
+          "promptTr": "Arkadaşın çok soğuk bir şehre gidiyor. Yanına ne almalı?",
+          "answer": "She should take a wool sweater, a cap and thick gloves. She should also read the label, because some coats aren't really warm.",
+          "answerTr": "Yün kazak, bere ve kalın eldiven almalı. Etiketi de okumalı, çünkü bazı montlar aslında sıcak tutmuyor."
         }
       ]
     },
@@ -1951,21 +1951,21 @@
       "sayPrompts": [
         {
           "prompt": "Do you prefer to travel light or take a big suitcase? Why?",
-          "promptTr": "Az eşyayla mı yolculuk etmeyi tercih edersin, büyük bir valizle mi? Neden?",
-          "answer": "I prefer to travel light. Hand luggage is enough, and I don't have to wait for my bags.",
-          "answerTr": "Az eşyayla yolculuğu tercih ederim. El bagajı yetiyor ve bavul beklemek zorunda kalmıyorum."
+          "promptTr": "Az eşyayla mı büyük valizle mi seyahat etmeyi tercih edersin? Neden?",
+          "answer": "I travel light, because hand luggage is enough for a week. The fare is lower, and I get through the security check faster.",
+          "answerTr": "Az eşyayla giderim, çünkü el bagajı bir haftaya yeter. Bilet daha ucuz olur, güvenlik kontrolünden de daha hızlı geçerim."
         },
         {
-          "prompt": "Have you ever had a long stopover? What did you do?",
-          "promptTr": "Hiç uzun bir aktarma molan oldu mu? Ne yaptın?",
-          "answer": "Yes, I had an eight-hour stopover in Istanbul, so I joined a guided tour of the city.",
-          "answerTr": "Evet, İstanbul'da sekiz saatlik bir aktarma molam vardı, ben de şehirde rehberli bir tura katıldım."
+          "prompt": "Have you ever had a problem on a long flight? What happened?",
+          "promptTr": "Uzun bir uçuşta hiç sorun yaşadın mı? Ne oldu?",
+          "answer": "Yes, the plane was overbooked, so I missed my connecting flight. I slept in the departure lounge and had terrible jet lag.",
+          "answerTr": "Evet, uçakta fazla rezervasyon vardı, bu yüzden aktarmalı uçuşumu kaçırdım. Bekleme salonunda uyudum, jet lag'im de berbattı."
         },
         {
-          "prompt": "Is it better to visit a popular destination in summer or in the off season?",
-          "promptTr": "Gözde bir tatil yerini yazın mı ziyaret etmek daha iyi, sezon dışında mı?",
-          "answer": "I think the off season is better. It's cheaper, and the landmarks aren't so crowded.",
-          "answerTr": "Bence sezon dışı daha iyi. Daha ucuz oluyor ve simge yapılar o kadar kalabalık olmuyor."
+          "prompt": "Is it better to visit a popular place in summer or in the off season? Why?",
+          "promptTr": "Popüler bir yeri yazın mı sezon dışında mı gezmek daha iyi? Neden?",
+          "answer": "The off season is better. Accommodation is cheaper, the landmarks aren't crowded, and you can still find a guided tour.",
+          "answerTr": "Sezon dışı daha iyi. Konaklama daha ucuz, gezilecek yerler kalabalık değil, rehberli tur da hâlâ bulursun."
         }
       ]
     },
@@ -2022,22 +2022,22 @@
       ],
       "sayPrompts": [
         {
-          "prompt": "What's the best way to get around your city? Why?",
-          "promptTr": "Şehrinde dolaşmanın en iyi yolu ne? Neden?",
-          "answer": "The subway is the best way. During rush hour, buses get stuck in traffic.",
-          "answerTr": "En iyi yol metro. Yoğun saatlerde otobüsler trafikte sıkışıp kalıyor."
+          "prompt": "You have to be downtown at five o'clock. What's the best way to get there? Why?",
+          "promptTr": "Saat beşte merkezde olman gerekiyor. Oraya en iyi nasıl gidilir? Neden?",
+          "answer": "The subway, because five o'clock is rush hour. Buses get stuck in traffic, but the exit of the subway station is right in the center.",
+          "answerTr": "Metroyla, çünkü saat beş iş çıkışı saati. Otobüsler trafikte sıkışır ama metro istasyonunun çıkışı tam merkezde."
         },
         {
-          "prompt": "Have you ever had a problem on a road trip? What happened?",
-          "promptTr": "Hiç bir araba yolculuğunda sorun yaşadın mı? Ne oldu?",
-          "answer": "Yes, one of our tires burst on the highway, so we had to pull over and wait.",
-          "answerTr": "Evet, otoyolda lastiklerimizden biri patladı, o yüzden kenara çekip beklemek zorunda kaldık."
+          "prompt": "Tell me about a car trip you'll never forget.",
+          "promptTr": "Hiç unutamayacağın bir araba yolculuğunu anlat.",
+          "answer": "Once we had a flat tire on the highway at night. My dad slowed down and pulled over, and we waited two hours for help.",
+          "answerTr": "Bir keresinde gece otoyolda lastiğimiz patladı. Babam yavaşlayıp kenara çekti, iki saat yardım bekledik."
         },
         {
-          "prompt": "Are bikes or cars better for getting around a city? Why?",
-          "promptTr": "Şehirde dolaşmak için bisiklet mi daha iyi, araba mı? Neden?",
-          "answer": "Bikes are better. They don't need fuel, and you don't get stuck in rush hour.",
-          "answerTr": "Bisiklet daha iyi. Yakıt gerektirmiyor ve yoğun saatte trafikte sıkışıp kalmıyorsun."
+          "prompt": "Do you think fines for speeding should be higher? Why?",
+          "promptTr": "Sence hız cezaları daha yüksek olmalı mı? Neden?",
+          "answer": "Yes, because speeding kills people. Drivers speed up near my school every day, and nobody stops them.",
+          "answerTr": "Evet, çünkü aşırı hız insan öldürüyor. Sürücüler her gün okulumun yakınında hızlanıyor, kimse de onları durdurmuyor."
         }
       ]
     },
@@ -2101,21 +2101,21 @@
       "sayPrompts": [
         {
           "prompt": "Which part of your city do you like most? Why?",
-          "promptTr": "Şehrinin en çok hangi bölümünü seversin? Neden?",
-          "answer": "I like the old district most. It's central, and it has a really friendly atmosphere.",
-          "answerTr": "En çok eski semti severim. Merkezi bir yerde ve çok samimi bir havası var."
+          "promptTr": "Şehrinin en çok hangi bölgesini seversin? Neden?",
+          "answer": "I like the old district most. It's central, and it has a really friendly atmosphere in the evening.",
+          "answerTr": "En çok eski semti severim. Merkezi bir yer ve akşamları gerçekten sıcak bir havası var."
         },
         {
           "prompt": "Would you like to live in a remote place? Why or why not?",
-          "promptTr": "Issız bir yerde yaşamak ister miydin? Neden?",
-          "answer": "Not really. A remote village is peaceful, but I'd miss the shops and my friends.",
-          "answerTr": "Pek değil. Issız bir köy huzurludur ama dükkânları ve arkadaşlarımı özlerdim."
+          "promptTr": "Uzak, ıssız bir yerde yaşamak ister miydin? Neden?",
+          "answer": "Not really. A village on the edge of a forest is a lovely spot for a week, but I like having shops within ten minutes of my home.",
+          "answerTr": "Pek değil. Ormanın kıyısında bir köy bir haftalığına güzel bir yer ama evime on dakika mesafede dükkân olsun isterim."
         },
         {
-          "prompt": "What's a place in your country that tourists should explore?",
-          "promptTr": "Ülkende turistlerin keşfetmesi gereken bir yer neresi?",
-          "answer": "Tourists should explore eastern Turkey. The mountains and old towns there are amazing.",
-          "answerTr": "Turistler Türkiye'nin doğusunu keşfetmeli. Oradaki dağlar ve eski kasabalar harika."
+          "prompt": "What place in your country should tourists explore? Why?",
+          "promptTr": "Turistler ülkende nereyi keşfetmeli? Neden?",
+          "answer": "They should explore eastern Turkey. The mountains near the border are amazing, and the old towns don't attract big crowds yet.",
+          "answerTr": "Türkiye'nin doğusunu keşfetmeliler. Sınıra yakın dağlar inanılmaz, eski kasabalar da henüz büyük kalabalıklar çekmiyor."
         }
       ]
     },
@@ -2173,22 +2173,22 @@
       ],
       "sayPrompts": [
         {
-          "prompt": "What do you do to protect the environment?",
-          "promptTr": "Çevreyi korumak için ne yapıyorsun?",
-          "answer": "I try to reuse bags and bottles, and I buy second-hand clothes when I can.",
-          "answerTr": "Poşetleri ve şişeleri yeniden kullanmaya çalışıyorum, elimden geldiğince de ikinci el giysi alıyorum."
+          "prompt": "What small thing do you do for the planet? Why did you start?",
+          "promptTr": "Gezegen için yaptığın küçük bir şey ne? Neden başladın?",
+          "answer": "I buy second-hand clothes and reuse glass jars. I started after I saw all the litter on our beach.",
+          "answerTr": "İkinci el kıyafet alır, cam kavanozları yeniden kullanırım. Sahilimizdeki bütün o çöpü görünce başladım."
         },
         {
-          "prompt": "Do you think renewable energy can replace fossil fuels? Why?",
-          "promptTr": "Sence yenilenebilir enerji fosil yakıtların yerini alabilir mi? Neden?",
-          "answer": "I think so. Solar power and wind farms are getting cheaper every year.",
-          "answerTr": "Bence alabilir. Güneş enerjisi ve rüzgâr santralleri her yıl ucuzluyor."
+          "prompt": "Do you think solar power can replace coal? Why?",
+          "promptTr": "Sence güneş enerjisi kömürün yerini alabilir mi? Neden?",
+          "answer": "I think so. Renewable energy gets cheaper every year, and there's already a big wind farm near my town.",
+          "answerTr": "Bence evet. Yenilenebilir enerji her yıl ucuzluyor, kasabamın yakınında şimdiden büyük bir rüzgâr santrali var."
         },
         {
-          "prompt": "Which is a bigger problem, plastic waste or global warming? Why?",
-          "promptTr": "Hangisi daha büyük sorun, plastik atık mı küresel ısınma mı? Neden?",
-          "answer": "Global warming is bigger, I think, because it affects the whole planet and causes natural disasters.",
-          "answerTr": "Bence küresel ısınma daha büyük, çünkü bütün gezegeni etkiliyor ve doğal afetlere yol açıyor."
+          "prompt": "Are you worried about global warming? Why or why not?",
+          "promptTr": "Küresel ısınma seni endişelendiriyor mu? Neden?",
+          "answer": "Yes, I am. Summers are hotter every year, the ice is melting and the sea level is rising. It isn't a future problem anymore.",
+          "answerTr": "Evet. Yazlar her yıl daha sıcak, buzlar eriyor, deniz seviyesi yükseliyor. Bu artık geleceğin sorunu değil."
         }
       ]
     },
@@ -2245,22 +2245,22 @@
       ],
       "sayPrompts": [
         {
-          "prompt": "What's the weather like in your area in winter?",
-          "promptTr": "Senin bölgende kışın hava nasıl?",
-          "answer": "It's usually mild near the coast, but it snows a lot in the countryside.",
-          "answerTr": "Sahile yakın yerlerde genelde ılıman ama kırsalda çok kar yağar."
+          "prompt": "Which is better for a vacation, the countryside or the beach? Why?",
+          "promptTr": "Tatil için hangisi daha iyi: kırlar mı sahil mi? Neden?",
+          "answer": "The countryside, because it's peaceful and you wake up with the birds. I just don't like mud on my shoes!",
+          "answerTr": "Kırlar, çünkü huzurlu, sabah kuşlarla uyanırsın. Yalnız ayakkabılarımın çamur olmasını sevmem!"
         },
         {
-          "prompt": "Why is it important to protect wildlife?",
-          "promptTr": "Yaban hayatını korumak neden önemli?",
-          "answer": "Every species is part of nature. If bees disappear, many crops won't grow.",
-          "answerTr": "Her tür doğanın bir parçası. Arılar yok olursa birçok ürün yetişmez."
+          "prompt": "Why should we protect wildlife?",
+          "promptTr": "Yaban hayatını neden korumalıyız?",
+          "answer": "Every species has a job in nature. Without bees, for example, many crops won't grow. When an animal is extinct, it never comes back.",
+          "answerTr": "Doğada her türün bir görevi var. Mesela arılar olmadan birçok ürün yetişmez. Bir hayvanın soyu tükenince bir daha geri gelmez."
         },
         {
           "prompt": "Have you ever been in an earthquake or a flood? What happened?",
           "promptTr": "Hiç deprem ya da sel yaşadın mı? Ne oldu?",
-          "answer": "Yes, there was a small earthquake when I was ten. We were scared, but nobody was hurt.",
-          "answerTr": "Evet, on yaşındayken küçük bir deprem oldu. Korktuk ama kimse yaralanmadı."
+          "answer": "There was a small earthquake when I was ten. The walls shook, and there was dust everywhere, but nobody was hurt.",
+          "answerTr": "On yaşındayken küçük bir deprem oldu. Duvarlar sallandı, her yer toz içindeydi ama kimseye bir şey olmadı."
         }
       ]
     },
@@ -2322,21 +2322,21 @@
       "sayPrompts": [
         {
           "prompt": "Should young people be allowed to vote at sixteen? Why?",
-          "promptTr": "Gençlerin on altı yaşında oy kullanmasına izin verilmeli mi? Neden?",
-          "answer": "Yes, I think so. Politics affects their future, so they should have a voice in elections.",
-          "answerTr": "Evet, bence verilmeli. Siyaset onların geleceğini etkiliyor, bu yüzden seçimlerde söz hakları olmalı."
+          "promptTr": "Gençler on altı yaşında oy verebilmeli mi? Neden?",
+          "answer": "Yes, because politics changes their future, too. If they can work at sixteen, they should have a voice in elections.",
+          "answerTr": "Evet, çünkü siyaset onların geleceğini de değiştiriyor. On altısında çalışabiliyorlarsa seçimlerde de söz hakları olmalı."
         },
         {
-          "prompt": "Have you ever volunteered or donated to a charity? Tell me about it.",
-          "promptTr": "Hiç gönüllü çalıştın ya da bir yardım kuruluşuna bağış yaptın mı? Anlat.",
-          "answer": "Yes, last winter I volunteered at a food bank, and I donated some warm clothes.",
-          "answerTr": "Evet, geçen kış bir gıda bankasında gönüllü çalıştım ve birkaç sıcak giysi bağışladım."
+          "prompt": "Tell me about a time you helped people you didn't know.",
+          "promptTr": "Tanımadığın insanlara yardım ettiğin bir zamanı anlat.",
+          "answer": "Last winter I volunteered in a kitchen for homeless people. I also donated some coats, because poverty is a real problem in my city.",
+          "answerTr": "Geçen kış evsizler için bir mutfakta gönüllü çalıştım. Birkaç mont da bağışladım, çünkü yoksulluk şehrimde gerçek bir sorun."
         },
         {
           "prompt": "Which is more important for a country, freedom or safety? Why?",
-          "promptTr": "Bir ülke için hangisi daha önemli, özgürlük mü güvenlik mi? Neden?",
-          "answer": "For me, freedom is more important, but a good country needs both, and equal rights for everyone too.",
-          "answerTr": "Bana göre özgürlük daha önemli ama iyi bir ülkenin ikisine de ihtiyacı var, herkes için eşit haklara da."
+          "promptTr": "Bir ülke için hangisi daha önemli: özgürlük mü güvenlik mi? Neden?",
+          "answer": "Freedom, I think. People must have the right to protest against a bad policy. But equal rights mean nothing without safety.",
+          "answerTr": "Bence özgürlük. İnsanların kötü bir politikayı protesto etme hakkı olmalı. Ama güvenlik olmadan eşit hakların bir anlamı yok."
         }
       ]
     },
@@ -2401,20 +2401,20 @@
         {
           "prompt": "Do you think prison is the best punishment for every crime? Why?",
           "promptTr": "Sence hapis her suç için en iyi ceza mı? Neden?",
-          "answer": "No, I don't. For small crimes, helping the community is a better punishment than prison.",
-          "answerTr": "Hayır, sanmıyorum. Küçük suçlar için topluma yardım etmek hapisten daha iyi bir ceza."
+          "answer": "No, I don't. For small crimes, community service is a better punishment. Prison should be for violent criminals who hurt innocent people.",
+          "answerTr": "Hayır. Küçük suçlar için toplum hizmeti daha iyi bir ceza. Hapis, masum insanlara zarar veren şiddet suçluları için olmalı."
         },
         {
-          "prompt": "Should violent video games be banned? Why or why not?",
-          "promptTr": "Şiddet içeren video oyunları yasaklanmalı mı? Neden?",
-          "answer": "I don't think so. Most players aren't violent, and parents can choose the right games.",
-          "answerTr": "Sanmıyorum. Oyuncuların çoğu şiddet yanlısı değil, ebeveynler de doğru oyunları seçebilir."
+          "prompt": "Someone breaks into your neighbor's house. What would you do?",
+          "promptTr": "Biri komşunun evine giriyor. Ne yapardın?",
+          "answer": "I'd call the police and stay inside. The thief might have a weapon, so I wouldn't try to stop him.",
+          "answerTr": "Polisi arar, içeride kalırdım. Hırsızın silahı olabilir, bu yüzden onu durdurmaya çalışmazdım."
         },
         {
-          "prompt": "What should you do if you see someone cheat on a test?",
-          "promptTr": "Sınavda birinin kopya çektiğini görürsen ne yapmalısın?",
-          "answer": "I'd tell the teacher quietly. Cheating isn't fair to the students who studied hard.",
-          "answerTr": "Öğretmene sessizce söylerdim. Kopya çekmek çok çalışan öğrencilere haksızlık."
+          "prompt": "A friend wants to cheat on an exam. What do you say?",
+          "promptTr": "Bir arkadaşın sınavda kopya çekmek istiyor. Ne dersin?",
+          "answer": "Don't cheat! It isn't illegal, but the school will punish you, and it's unfair to everyone who studied.",
+          "answerTr": "Kopya çekme! Yasa dışı değil ama okul seni cezalandırır, çalışan herkese de haksızlık olur."
         }
       ]
     },
@@ -2477,20 +2477,20 @@
         {
           "prompt": "What's your favorite celebration of the year? Why?",
           "promptTr": "Yılın en sevdiğin kutlaması hangisi? Neden?",
-          "answer": "I love New Year's Eve. My whole family gets together, and the celebration lasts until morning.",
-          "answerTr": "Yılbaşı gecesine bayılırım. Bütün ailem bir araya gelir ve kutlama sabaha kadar sürer."
+          "answer": "I love New Year's Eve. For most of us it isn't a religious day, just a happy occasion, and the celebration lasts until morning.",
+          "answerTr": "Yılbaşını çok severim. Çoğumuz için dinî bir gün değil, yalnızca mutlu bir gün, kutlama da sabaha kadar sürer."
         },
         {
           "prompt": "Do you think old customs are still important today? Why?",
           "promptTr": "Sence eski gelenekler bugün hâlâ önemli mi? Neden?",
-          "answer": "Yes, I do. Customs connect us to our history, but some of them need to change.",
-          "answerTr": "Evet, önemli. Gelenekler bizi tarihimize bağlıyor ama bazılarının değişmesi gerekiyor."
+          "answer": "Yes, I do. At my sister's wedding, the ceremony was modern, but we kept one old custom: loud drums in the street!",
+          "answerTr": "Evet. Kız kardeşimin düğününde tören moderndi ama eski bir geleneği sürdürdük: sokakta davul zurna!"
         },
         {
           "prompt": "Would you rather visit a historic town or a modern city? Why?",
-          "promptTr": "Tarihî bir kasabayı mı yoksa modern bir şehri mi ziyaret etmeyi tercih edersin? Neden?",
-          "answer": "I'd rather visit a historic town. Old buildings tell you a lot about the past.",
-          "answerTr": "Tarihî bir kasabayı tercih ederim. Eski binalar sana geçmiş hakkında çok şey anlatır."
+          "promptTr": "Tarihî bir kasabayı mı modern bir şehri mi gezmek istersin? Neden?",
+          "answer": "I'd rather see a historic town. I like walking through an old palace and imagining how the royal family lived.",
+          "answerTr": "Tarihî bir kasabayı görmeyi tercih ederim. Eski bir sarayı gezerken hanedanın orada nasıl yaşadığını hayal etmeyi severim."
         }
       ]
     },
@@ -2543,22 +2543,22 @@
       ],
       "sayPrompts": [
         {
-          "prompt": "Tell me about a time a plan didn't turn out well.",
+          "prompt": "Tell me about a plan that didn't turn out well.",
           "promptTr": "İyi sonuçlanmayan bir planını anlat.",
-          "answer": "Last summer we planned a picnic, but it rained, so we called off the whole thing.",
-          "answerTr": "Geçen yaz piknik planlamıştık ama yağmur yağdı, o yüzden her şeyi iptal ettik."
+          "answer": "We planned a picnic, but it rained. We ended up in my kitchen with sandwiches, and it turned out to be a lovely day!",
+          "answerTr": "Piknik planladık ama yağmur yağdı. Kendimizi mutfağımda sandviç yerken bulduk, çok da güzel bir gün oldu!"
         },
         {
-          "prompt": "Is it easy for you to keep up with the news? Why or why not?",
-          "promptTr": "Haberlere yetişmek senin için kolay mı? Neden?",
-          "answer": "Not really. There's so much news online that I can't keep up with it.",
-          "answerTr": "Pek değil. İnternette o kadar çok haber var ki yetişemiyorum."
+          "prompt": "Is it easy for you to keep up with your friends' news? Why or why not?",
+          "promptTr": "Arkadaşlarının haberlerini takip etmek kolay mı? Neden?",
+          "answer": "Not really. I can't keep up with six chat groups. I'd rather go through my messages once a day and catch up at dinner.",
+          "answerTr": "Pek değil. Altı sohbet grubuna yetişemiyorum. Mesajlarıma günde bir kez bakıp yemekte arayı kapatmayı tercih ederim."
         },
         {
-          "prompt": "Who do you sometimes run into in your neighborhood?",
-          "promptTr": "Mahallende bazen kime rastlarsın?",
-          "answer": "I often run into my old classmates at the bakery, and we stop to catch up.",
-          "answerTr": "Fırında sık sık eski sınıf arkadaşlarıma rastlarım, durup biraz laflarız."
+          "prompt": "Friends show up at your door without calling first. How do you feel about that?",
+          "promptTr": "Arkadaşların haber vermeden kapına geliyor. Bunu nasıl karşılarsın?",
+          "answer": "I love it when people drop in! I say, \"Hold on, I'll make some tea,\" and I come up with something to eat.",
+          "answerTr": "İnsanların çat kapı gelmesine bayılırım! \"Durun, çay yapayım\" derim, yiyecek bir şeyler de uydururum."
         }
       ]
     },
@@ -2616,21 +2616,21 @@
       "sayPrompts": [
         {
           "prompt": "Would you rather live in a big city or a small town? Why?",
-          "promptTr": "Büyük bir şehirde mi yoksa küçük bir kasabada mı yaşamayı tercih edersin? Neden?",
-          "answer": "I'd rather live in a small town. I can't stand traffic, and I love quiet streets.",
-          "answerTr": "Küçük bir kasabada yaşamayı tercih ederim. Trafiğe katlanamıyorum ve sakin sokakları çok severim."
+          "promptTr": "Büyük şehirde mi küçük kasabada mı yaşamayı tercih edersin? Neden?",
+          "answer": "I'd rather live in a small town, because I can't stand traffic. When I feel like a concert, I can take the train.",
+          "answerTr": "Küçük kasabada yaşamayı tercih ederim, çünkü trafiğe katlanamıyorum. Canım konser isteyince trene binerim."
         },
         {
-          "prompt": "What's something new that you're still getting used to?",
-          "promptTr": "Hâlâ alışmaya çalıştığın yeni bir şey ne?",
-          "answer": "I'm still getting used to waking up early for my new job. It's hard, but it's getting easier.",
-          "answerTr": "Yeni işim için erken kalkmaya hâlâ alışıyorum. Zor ama gittikçe kolaylaşıyor."
+          "prompt": "Tell me about something new in your life. How do you feel about it?",
+          "promptTr": "Hayatındaki yeni bir şeyi anlat. Bu konuda ne hissediyorsun?",
+          "answer": "I started a new job, and I'm still getting used to it. I'm supposed to be there at seven, so now I go to bed at ten!",
+          "answerTr": "Yeni bir işe başladım, hâlâ alışmaya çalışıyorum. Yedide orada olmam gerekiyor, o yüzden artık onda yatıyorum!"
         },
         {
           "prompt": "What advice would you give a new student at your school?",
-          "promptTr": "Okuluna yeni gelen bir öğrenciye ne tavsiye ederdin?",
-          "answer": "You'd better pay attention in class, and make sure you ask questions when something doesn't make sense.",
-          "answerTr": "Derste dikkatini versen iyi olur ve bir şey mantıklı gelmediğinde soru sormayı unutma."
+          "promptTr": "Okuluna yeni gelen bir öğrenciye ne tavsiye edersin?",
+          "answer": "Make sure you know the bus times. Pay attention in class, and ask when something doesn't make sense.",
+          "answerTr": "Otobüs saatlerini mutlaka öğren. Derste dikkatini ver, anlamadığın bir şey olunca da sor."
         }
       ]
     },
@@ -2681,21 +2681,21 @@
       "sayPrompts": [
         {
           "prompt": "Have you ever pretended to like a gift? What happened?",
-          "promptTr": "Hiç bir hediyeyi beğenmiş gibi yaptın mı? Ne oldu?",
-          "answer": "Yes, I pretended to love a sweater from my aunt. I smiled, but I never wore it.",
-          "answerTr": "Evet, teyzemin aldığı kazağa bayılmış gibi yaptım. Gülümsedim ama onu hiç giymedim."
+          "promptTr": "Bir hediyeyi beğenmiş gibi yaptığın oldu mu? Ne oldu?",
+          "answer": "Yes, I pretended to love a sweater from my aunt. I appreciated the thought, but I never wore it!",
+          "answerTr": "Evet, teyzemin verdiği kazağa bayılmış gibi yaptım. Düşünmesi hoşuma gitti ama hiç giymedim!"
         },
         {
-          "prompt": "When do you usually ask for help, and who do you ask?",
-          "promptTr": "Genellikle ne zaman yardım istersin ve kimden istersin?",
-          "answer": "I ask for help when I'm stuck on homework. I usually ask my sister because she's patient.",
-          "answerTr": "Ödevde takıldığımda yardım isterim. Genellikle ablamdan isterim çünkü sabırlıdır."
+          "prompt": "You're stuck on a project at school or work. What do you do?",
+          "promptTr": "Okulda ya da işte bir projede takıldın. Ne yaparsın?",
+          "answer": "I look through my notes first. Then I ask my sister, because she points out my mistakes in a kind way.",
+          "answerTr": "Önce notlarımı gözden geçiririm. Sonra kız kardeşime sorarım, çünkü hatalarımı kibarca gösterir."
         },
         {
-          "prompt": "Do you think it's OK to ignore messages from friends? Why or why not?",
-          "promptTr": "Arkadaşlarından gelen mesajları görmezden gelmek sence uygun mu? Neden?",
-          "answer": "I don't think so. If you ignore a message, your friend might feel hurt, so it's better to reply.",
-          "answerTr": "Bence değil. Bir mesajı görmezden gelirsen arkadaşın kırılabilir, o yüzden cevap vermek daha iyi."
+          "prompt": "A friend didn't answer your messages for a week. Is that OK? Why or why not?",
+          "promptTr": "Bir arkadaşın bir hafta mesajlarına cevap vermedi. Sence normal mi? Neden?",
+          "answer": "I don't think so. If you ignore someone, they feel rejected. Even \"I'll get back to you\" is better than nothing.",
+          "answerTr": "Bence değil. Birini görmezden gelirsen reddedilmiş hisseder. \"Sana dönerim\" bile hiç yoktan iyidir."
         }
       ]
     },
@@ -2751,21 +2751,21 @@
       "sayPrompts": [
         {
           "prompt": "Do you prefer studying alone or with friends? Why?",
-          "promptTr": "Yalnız mı yoksa arkadaşlarınla mı çalışmayı tercih edersin? Neden?",
-          "answer": "I prefer studying alone. With friends, I talk too much. As a result, I don't get much done.",
-          "answerTr": "Yalnız çalışmayı tercih ederim. Arkadaşlarımla çok konuşuyorum. Sonuç olarak pek iş çıkaramıyorum."
+          "promptTr": "Yalnız mı arkadaşlarınla mı çalışmayı tercih edersin? Neden?",
+          "answer": "Alone, because I talk too much with friends. As a result, I don't finish anything unless I go to the library.",
+          "answerTr": "Yalnız, çünkü arkadaşlarımla çok konuşuyorum. Sonuç olarak kütüphaneye gitmedikçe hiçbir şeyi bitiremiyorum."
         },
         {
-          "prompt": "Is there something you enjoy even though it's difficult?",
-          "promptTr": "Zor olmasına rağmen keyif aldığın bir şey var mı?",
-          "answer": "Yes, running. Even though it's hard at the beginning, I feel great when I finish.",
-          "answerTr": "Evet, koşu. Başta zor olmasına rağmen bitirdiğimde kendimi harika hissediyorum."
+          "prompt": "Tell me about something you enjoy even though it's difficult.",
+          "promptTr": "Zor olduğu hâlde keyif aldığın bir şeyi anlat.",
+          "answer": "Running! Even though it hurts at the beginning, I feel great when I finish. I go despite the rain, as long as it isn't icy.",
+          "answerTr": "Koşmak! Başta canımı yaksa da bitirince harika hissederim. Yerler buz tutmadıkça yağmura rağmen çıkarım."
         },
         {
           "prompt": "How is your hometown different from a big city?",
           "promptTr": "Memleketin büyük bir şehirden nasıl farklı?",
-          "answer": "Unlike a big city, my hometown is very quiet. On the other hand, there isn't much to do at night.",
-          "answerTr": "Büyük bir şehrin aksine memleketim çok sakin. Öte yandan geceleri yapacak pek bir şey yok."
+          "answer": "Unlike a big city, my hometown is very quiet, and people are friendly. My parents moved there so that they could have a garden.",
+          "answerTr": "Büyük şehirden farklı olarak memleketim çok sessiz, insanlar da cana yakın. Annemle babam bir bahçeleri olsun diye oraya taşındı."
         }
       ]
     },
@@ -2832,22 +2832,22 @@
       ],
       "sayPrompts": [
         {
-          "prompt": "What did you do last weekend? Tell me in order.",
-          "promptTr": "Geçen hafta sonu ne yaptın? Sırasıyla anlat.",
-          "answer": "First, I cleaned my room. Afterward, I met my friends, and in the end we watched a movie.",
-          "answerTr": "İlk olarak odamı temizledim. Sonra arkadaşlarımla buluştum ve sonunda bir film izledik."
+          "prompt": "Tell me about your last trip, step by step. What was the best part?",
+          "promptTr": "Son gezini sırayla anlat. En güzel yanı neydi?",
+          "answer": "We drove for six hours, and at last we saw the sea. Afterward we ate fish on the beach. That dinner was the best part.",
+          "answerTr": "Altı saat araba sürdük, en sonunda denizi gördük. Ardından sahilde balık yedik. En güzel yanı o yemekti."
         },
         {
           "prompt": "Are you usually on time, or are you often late? Why?",
-          "promptTr": "Genellikle dakik misin, yoksa sık sık geç mi kalırsın? Neden?",
-          "answer": "I'm usually on time for school because I hate rushing. But I'm sometimes late for parties.",
-          "answerTr": "Okula genellikle zamanında giderim çünkü acele etmekten nefret ederim. Ama partilere bazen geç kalırım."
+          "promptTr": "Genelde vaktinde misin, sık sık geç mi kalırsın? Neden?",
+          "answer": "I'm on time for work, because my boss notices. From time to time I'm late for friends, but I text them as soon as possible.",
+          "answerTr": "İşe vaktinde giderim, çünkü patronum fark eder. Arkadaşlarıma arada bir geç kalırım ama en kısa sürede mesaj atarım."
         },
         {
           "prompt": "How is life different nowadays compared to your grandparents' time?",
-          "promptTr": "Günümüzde hayat, büyükannenle büyükbabanın zamanına göre nasıl farklı?",
-          "answer": "Nowadays, we do almost everything on our phones. Previously, people wrote letters and waited weeks for an answer.",
-          "answerTr": "Günümüzde neredeyse her şeyi telefonla yapıyoruz. Önceden insanlar mektup yazar ve cevap için haftalarca beklerdi."
+          "promptTr": "Günümüzde hayat büyükannenle büyükbabanın zamanından nasıl farklı?",
+          "answer": "Nowadays, you get an answer whenever you want. Previously, people waited weeks for a letter, and then the news was old.",
+          "answerTr": "Günümüzde istediğin zaman cevap alıyorsun. Önceden insanlar bir mektup için haftalarca beklerdi, haber de eskimiş olurdu."
         }
       ]
     },
@@ -2903,21 +2903,21 @@
       "sayPrompts": [
         {
           "prompt": "How often do you exercise, and what do you usually do?",
-          "promptTr": "Ne sıklıkla spor yaparsın ve genellikle ne yaparsın?",
-          "answer": "I exercise regularly, about three times a week. I usually go running, but I occasionally swim.",
-          "answerTr": "Düzenli olarak, haftada üç kez kadar spor yapıyorum. Genellikle koşuya çıkıyorum ama arada sırada yüzüyorum."
+          "promptTr": "Ne sıklıkla egzersiz yaparsın, genelde ne yaparsın?",
+          "answer": "I exercise regularly, about three times a week. I usually run, and I occasionally swim.",
+          "answerTr": "Düzenli olarak, haftada üç kez kadar egzersiz yaparım. Genelde koşar, ara sıra yüzerim."
         },
         {
-          "prompt": "What's something you hardly ever do but want to do more?",
-          "promptTr": "Neredeyse hiç yapmadığın ama daha çok yapmak istediğin bir şey ne?",
-          "answer": "I hardly ever read books these days. I want to read more, but I'm always on my phone.",
-          "answerTr": "Bu aralar neredeyse hiç kitap okumuyorum. Daha çok okumak istiyorum ama hep telefondayım."
+          "prompt": "What's something you hardly ever do but want to do more? Why?",
+          "promptTr": "Neredeyse hiç yapmadığın ama daha çok yapmak istediğin şey ne? Neden?",
+          "answer": "I hardly ever read books, because I can't concentrate properly at night. I'd like to start gradually, with ten pages a day.",
+          "answerTr": "Neredeyse hiç kitap okumuyorum, çünkü geceleri doğru dürüst odaklanamıyorum. Yavaş yavaş, günde on sayfayla başlamak isterim."
         },
         {
-          "prompt": "Do you think people eat better nowadays than in the past? Why?",
-          "promptTr": "Sence insanlar günümüzde geçmişe göre daha iyi mi besleniyor? Neden?",
-          "answer": "In general, I don't think so. People typically know more about food, but they eat fast food more frequently.",
-          "answerTr": "Genel olarak sanmıyorum. İnsanlar çoğunlukla yemek hakkında daha çok şey biliyor ama daha sık hazır yemek yiyorlar."
+          "prompt": "Do you think people eat better today than in the past? Why?",
+          "promptTr": "Sence insanlar bugün eskisinden daha mı iyi besleniyor? Neden?",
+          "answer": "In general, no. People know more about food, but surprisingly, they order pizza more frequently than my parents did.",
+          "answerTr": "Genel olarak hayır. İnsanlar yemek hakkında daha çok şey biliyor ama şaşırtıcı biçimde, annemle babamdan daha sık pizza söylüyorlar."
         }
       ]
     },
@@ -2971,22 +2971,22 @@
       ],
       "sayPrompts": [
         {
-          "prompt": "Do you think expensive clothes are always better? Why or why not?",
-          "promptTr": "Sence pahalı kıyafetler her zaman daha mı iyi? Neden?",
-          "answer": "Not necessarily. Some cheap clothes last for years, and some expensive ones wear out fairly quickly.",
-          "answerTr": "İlla ki değil. Bazı ucuz kıyafetler yıllarca dayanıyor, bazı pahalılar ise oldukça çabuk eskiyor."
+          "prompt": "Are expensive clothes always better? Why or why not?",
+          "promptTr": "Pahalı kıyafetler her zaman daha mı iyi? Neden?",
+          "answer": "Not necessarily. My cheap jacket is fairly old, and it still looks good. With expensive ones, you mainly pay for the brand.",
+          "answerTr": "Şart değil. Ucuz ceketim epey eski ama hâlâ güzel duruyor. Pahalılarda parayı daha çok markaya verirsin."
         },
         {
-          "prompt": "How much time do you spend on your phone each day?",
-          "promptTr": "Her gün telefonunda ne kadar vakit geçiriyorsun?",
-          "answer": "Approximately three hours, but it's mainly for music and messages. I'd like to limit it to two.",
-          "answerTr": "Yaklaşık üç saat, ama çoğunlukla müzik ve mesajlar için. Bunu iki saatle sınırlamak isterim."
+          "prompt": "How much time do you spend on your phone each day? Is that OK for you?",
+          "promptTr": "Her gün telefonunda ne kadar vakit geçirirsin? Sence bu iyi mi?",
+          "answer": "Approximately three hours in total. I'd like to limit it to two, because I mainly use it in bed when I should sleep.",
+          "answerTr": "Toplamda yaklaşık üç saat. İkiye indirmek isterim, çünkü daha çok uyumam gereken saatte, yatakta kullanıyorum."
         },
         {
           "prompt": "Which is better for you, a big city or a small town? Compare them.",
-          "promptTr": "Senin için hangisi daha iyi, büyük bir şehir mi küçük bir kasaba mı? Karşılaştır.",
-          "answer": "A big city has a wider range of jobs, but a small town is far more peaceful and slightly cheaper.",
-          "answerTr": "Büyük şehirde daha çeşitli işler var, ama küçük bir kasaba çok daha huzurlu ve biraz daha ucuz."
+          "promptTr": "Senin için hangisi daha iyi: büyük şehir mi küçük kasaba mı? Karşılaştır.",
+          "answer": "A big city has a wide range of jobs and plenty of concerts. A small town is slightly boring, but it's incredibly cheap.",
+          "answerTr": "Büyük şehirde çok çeşitli iş ve bol bol konser var. Küçük kasaba biraz sıkıcı ama inanılmaz ucuz."
         }
       ]
     },
@@ -3050,21 +3050,21 @@
       "sayPrompts": [
         {
           "prompt": "What's the biggest issue for young people in your country? Why?",
-          "promptTr": "Ülkendeki gençler için en büyük sorun ne? Neden?",
-          "answer": "I think it's pressure. Students feel a lot of pressure about exams and jobs, and it affects their health.",
-          "answerTr": "Bence baskı. Öğrenciler sınavlar ve iş konusunda çok baskı hissediyor ve bu sağlıklarını etkiliyor."
+          "promptTr": "Ülkendeki gençlerin en büyük sorunu ne? Neden?",
+          "answer": "I think it's the pressure of exams. The lack of good jobs is another issue. Many of my friends worry about both.",
+          "answerTr": "Bence sınav baskısı. İyi iş azlığı da başka bir sorun. Arkadaşlarımın çoğu ikisini de dert ediyor."
         },
         {
-          "prompt": "Who has had a big influence on your life?",
-          "promptTr": "Hayatında kimin büyük bir etkisi oldu?",
-          "answer": "My grandmother has had a big influence on me. She taught me the importance of hard work.",
-          "answerTr": "Büyükannemin üzerimde büyük etkisi oldu. Bana çalışkanlığın önemini öğretti."
+          "prompt": "Who has had a big influence on your life? How?",
+          "promptTr": "Hayatında kimin büyük etkisi oldu? Nasıl?",
+          "answer": "My grandmother. She taught me the value of hard work and the importance of a good first impression.",
+          "answerTr": "Büyükannem. Bana çok çalışmanın değerini ve iyi bir ilk izlenimin önemini öğretti."
         },
         {
-          "prompt": "What are the advantages and disadvantages of living alone?",
-          "promptTr": "Yalnız yaşamanın avantajları ve dezavantajları neler?",
-          "answer": "You have more freedom. The main disadvantage is that you sometimes feel lonely, and it costs more.",
-          "answerTr": "Daha çok özgürlüğün olur. Asıl dezavantajı bazen yalnız hissetmen ve daha pahalı olması."
+          "prompt": "Your friend wants to leave a safe job and travel. What do you think?",
+          "promptTr": "Arkadaşın güvenli işini bırakıp gezmek istiyor. Ne düşünürsün?",
+          "answer": "It's a big risk, but life is about balance. The main disadvantage is money, so I'd tell her to think about the consequences first.",
+          "answerTr": "Büyük bir risk ama hayat denge işi. En büyük dezavantajı para, bu yüzden önce sonuçlarını düşünmesini söylerdim."
         }
       ]
     },
@@ -3118,21 +3118,21 @@
       "sayPrompts": [
         {
           "prompt": "Is it a good idea to get a part-time job while you're in school? Why?",
-          "promptTr": "Okurken yarı zamanlı bir işte çalışmak iyi bir fikir mi? Neden?",
-          "answer": "I think it's practical, but it can be hard. You need to be responsible and plan your time well.",
-          "answerTr": "Bence mantıklı ama zor olabilir. Sorumlu olman ve zamanını iyi planlaman gerekir."
+          "promptTr": "Okurken yarı zamanlı çalışmak iyi bir fikir mi? Neden?",
+          "answer": "Yes, because you become more responsible and you learn practical things. But you should be prepared for less sleep!",
+          "answerTr": "Evet, çünkü daha sorumlu olur, işe yarar şeyler öğrenirsin. Ama daha az uykuya hazırlıklı olmalısın!"
         },
         {
-          "prompt": "Do you think homework is necessary or unnecessary? Give reasons.",
-          "promptTr": "Sence ödev gerekli mi, gereksiz mi? Sebeplerini söyle.",
-          "answer": "Some homework is useful, but too much is unnecessary. Short tasks are more effective than long ones.",
-          "answerTr": "Bazı ödevler faydalı ama çok fazlası gereksiz. Kısa görevler uzun olanlardan daha etkili."
+          "prompt": "Do you think homework is useful? Give reasons.",
+          "promptTr": "Sence ödev faydalı mı? Nedenlerini söyle.",
+          "answer": "Short tasks are effective, but three hours a night is unnecessary. It's also unfair to children who are unable to study at home.",
+          "answerTr": "Kısa ödevler etkili ama gecede üç saat gereksiz. Evde çalışamayan çocuklar için de haksızlık."
         },
         {
-          "prompt": "Which is more convenient for you, shopping online or in stores?",
-          "promptTr": "Senin için hangisi daha uygun, internetten mi mağazadan mı alışveriş yapmak?",
-          "answer": "Shopping online is more convenient because I'm busy. But for clothes, I prefer stores, so I can try them on.",
-          "answerTr": "İnternetten alışveriş daha uygun çünkü meşgulüm. Ama kıyafet için mağazayı tercih ederim, deneyebileyim diye."
+          "prompt": "Which is more convenient for you, shopping online or in stores? Why?",
+          "promptTr": "Senin için hangisi daha elverişli: internetten mi mağazadan mı alışveriş? Neden?",
+          "answer": "Online shopping is convenient for books. But for clothes it isn't suitable, because I'm a medium in one store and a large in another.",
+          "answerTr": "İnternet alışverişi kitap için elverişli. Ama kıyafet için uygun değil, çünkü bir mağazada orta beden, diğerinde büyük bedenim."
         }
       ]
     },
@@ -3189,21 +3189,21 @@
       "sayPrompts": [
         {
           "prompt": "What's the most impressive place you've ever visited? Describe it.",
-          "promptTr": "Gittiğin en etkileyici yer neresi? Anlat.",
-          "answer": "Cappadocia. The beauty of the valleys is amazing, and the balloons at sunrise are absolutely fascinating.",
-          "answerTr": "Kapadokya. Vadilerin güzelliği muhteşem ve gün doğumundaki balonlar gerçekten büyüleyici."
+          "promptTr": "Gezdiğin en etkileyici yer neresi? Anlat.",
+          "answer": "Cappadocia. At sunrise everything is completely silent, and hundreds of balloons go up. It's hard to describe the beauty of it.",
+          "answerTr": "Kapadokya. Gün doğarken her yer tamamen sessiz, yüzlerce balon havalanıyor. O güzelliği anlatmak zor."
         },
         {
           "prompt": "Do you prefer basic phones or advanced ones? Why?",
-          "promptTr": "Basit telefonları mı yoksa gelişmiş olanları mı tercih edersin? Neden?",
-          "answer": "I prefer advanced phones because I take a lot of photos. Basic phones are cheaper, but their cameras aren't powerful.",
-          "answerTr": "Gelişmiş telefonları tercih ederim çünkü çok fotoğraf çekiyorum. Basit telefonlar daha ucuz ama kameraları güçlü değil."
+          "promptTr": "Basit telefonları mı gelişmiş olanları mı tercih edersin? Neden?",
+          "answer": "A basic phone is enough for my dad, but I need a powerful camera. The most advanced ones are too complex, though.",
+          "answerTr": "Babama basit bir telefon yeter ama bana güçlü bir kamera lazım. Yine de en gelişmişleri fazla karmaşık."
         },
         {
           "prompt": "Have you ever seen something odd on the street? What was it?",
-          "promptTr": "Hiç sokakta tuhaf bir şey gördün mü? Neydi?",
-          "answer": "Yes, once I saw a man walking his cat on a leash. It was really odd, but funny.",
-          "answerTr": "Evet, bir keresinde kedisini tasmayla gezdiren bir adam gördüm. Çok tuhaftı ama komikti."
+          "promptTr": "Sokakta hiç tuhaf bir şey gördün mü? Neydi?",
+          "answer": "Yes, a man was walking his cat through the park on a leash. It was a rare sight, but the cat looked happy!",
+          "answerTr": "Evet, bir adam parkta kedisini tasmayla gezdiriyordu. Az rastlanan bir manzaraydı ama kedi mutlu görünüyordu!"
         }
       ]
     },
@@ -3253,22 +3253,22 @@
       ],
       "sayPrompts": [
         {
-          "prompt": "Who would you contact first if you had a problem at school? Why?",
-          "promptTr": "Okulda bir sorunun olsa ilk kiminle iletişime geçerdin? Neden?",
-          "answer": "I'd contact my best friend first because I tend to talk to friends before teachers.",
-          "answerTr": "İlk en yakın arkadaşımla iletişime geçerdim çünkü öğretmenlerden önce arkadaşlarımla konuşma eğilimindeyim."
+          "prompt": "You have a problem with a teacher or your boss. Who do you talk to first? Why?",
+          "promptTr": "Bir öğretmenle ya da patronunla sorunun var. Önce kiminle konuşursun? Neden?",
+          "answer": "I talk to a close friend first, because I tend to get angry quickly. After that, I can remain calm and explain the problem.",
+          "answerTr": "Önce yakın bir arkadaşımla konuşurum, çünkü çabuk sinirlenirim. Ondan sonra sakin kalıp sorunu anlatabilirim."
         },
         {
-          "prompt": "What's a good recommendation someone has given you? Did you follow it?",
-          "promptTr": "Birinin sana verdiği iyi bir tavsiye ne? Uydun mu?",
-          "answer": "My cousin recommended a language app. I followed her recommendation, and my English has really improved.",
-          "answerTr": "Kuzenim bir dil uygulaması önerdi. Tavsiyesine uydum ve İngilizcem gerçekten gelişti."
+          "prompt": "Tell me about a good recommendation someone gave you.",
+          "promptTr": "Birinin sana verdiği iyi bir tavsiyeyi anlat.",
+          "answer": "My cousin highlighted the best cafes on my map of Rome. I followed every recommendation, and I still have that map!",
+          "answerTr": "Kuzenim Roma haritamda en iyi kafeleri işaretledi. Her tavsiyesine uydum, o harita hâlâ bende!"
         },
         {
-          "prompt": "Make a prediction: what will your life be like in ten years?",
-          "promptTr": "Bir tahminde bulun: on yıl sonra hayatın nasıl olacak?",
-          "answer": "My prediction is that I'll live in a big city and work with computers. I'll probably have a dog, too.",
-          "answerTr": "Benim tahminim büyük bir şehirde yaşayıp bilgisayarlarla çalışacağım. Muhtemelen bir köpeğim de olacak."
+          "prompt": "What will your life be like in ten years? Make a prediction.",
+          "promptTr": "On yıl sonra hayatın nasıl olacak? Tahmin et.",
+          "answer": "My prediction is that I'll qualify as a nurse and live near the sea. But plans change, so who knows?",
+          "answerTr": "Tahminimce hemşire olmaya hak kazanır, deniz kenarında yaşarım. Ama planlar değişir, kim bilir?"
         }
       ]
     },
@@ -3319,21 +3319,21 @@
       "sayPrompts": [
         {
           "prompt": "What do you usually do when your alarm goes off in the morning?",
-          "promptTr": "Sabah alarmın çaldığında genellikle ne yaparsın?",
-          "answer": "I turn it off and stay in bed for five more minutes. Then I fold my blanket and get up.",
-          "answerTr": "Kapatıp beş dakika daha yatakta kalırım. Sonra battaniyemi katlayıp kalkarım."
+          "promptTr": "Sabah alarmın çalınca genelde ne yaparsın?",
+          "answer": "I turn off the alarm and stay in bed a little longer. I only get up when the sun shines on my face!",
+          "answerTr": "Alarmı kapatır, biraz daha yatarım. Ancak güneş yüzüme vurunca kalkarım!"
         },
         {
           "prompt": "Have you ever played a trick on a friend? What happened?",
-          "promptTr": "Hiç bir arkadaşına şaka yaptın mı? Ne oldu?",
-          "answer": "Yes, I once put salt in my friend's coffee. It was a silly trick, but we both laughed a lot.",
-          "answerTr": "Evet, bir keresinde arkadaşımın kahvesine tuz koydum. Saçma bir şakaydı ama ikimiz de çok güldük."
+          "promptTr": "Bir arkadaşına hiç şaka yaptın mı? Ne oldu?",
+          "answer": "Yes, I once buried my brother's keys in the sand. It was a bad trick, because we looked for them for an hour!",
+          "answerTr": "Evet, bir keresinde kardeşimin anahtarlarını kuma gömdüm. Kötü bir şakaydı, çünkü bir saat onları aradık!"
         },
         {
-          "prompt": "Is it better to have a lot of stuff or just a few things? Why?",
-          "promptTr": "Çok eşyaya sahip olmak mı daha iyi, yoksa sadece birkaç şeye mi? Neden?",
-          "answer": "I think it's better to have less stuff. My room is small, and too many things make me feel stressed.",
-          "answerTr": "Bence daha az eşya daha iyi. Odam küçük ve çok fazla şey beni strese sokuyor."
+          "prompt": "Your kitchen is a mess after a party. What happened, and what do you do first?",
+          "promptTr": "Partiden sonra mutfağın darmadağın. Ne oldu, önce ne yaparsın?",
+          "answer": "Somebody blocked the sink, and water flowed everywhere. First I clean the floor, because everything sticks to my shoes!",
+          "answerTr": "Biri lavaboyu tıkamış, su her yere akmış. Önce yeri temizlerim, çünkü her şey ayakkabılarıma yapışıyor!"
         }
       ]
     },
@@ -3386,22 +3386,22 @@
       ],
       "sayPrompts": [
         {
-          "prompt": "What's a \"resume\" called in British English?",
-          "promptTr": "İngiliz İngilizcesinde \"resume\"ye ne denir?",
-          "answer": "In British English, it's called a CV. You send your CV when you apply for a job.",
-          "answerTr": "İngiliz İngilizcesinde buna CV denir. Bir işe başvururken CV'ni gönderirsin."
+          "prompt": "Your friend in London is looking for a job. What does he need to write?",
+          "promptTr": "Londra'daki arkadaşın iş arıyor. Ne yazması gerekiyor?",
+          "answer": "He needs to write a good CV. In American English, that's a \"resume.\"",
+          "answerTr": "İyi bir \"CV\" yazması gerekiyor. Amerikan İngilizcesinde buna \"resume\" denir."
         },
         {
-          "prompt": "How do people in London say \"Do you want to come over?\"",
-          "promptTr": "Londra'da insanlar \"Do you want to come over?\" cümlesini nasıl söyler?",
-          "answer": "They often say, \"Do you want to come round?\" It means the same thing.",
-          "answerTr": "Genellikle \"Do you want to come round?\" derler. Aynı anlama gelir."
+          "prompt": "How do people in London invite a friend to their home? Is it different from American English?",
+          "promptTr": "Londra'da insanlar arkadaşını evine nasıl çağırır? Amerikan İngilizcesinden farklı mı?",
+          "answer": "They often say, \"Do you want to come round, mate?\" In American English, it's \"come over,\" and people say \"buddy.\"",
+          "answerTr": "Çoğu zaman \"Do you want to come round, mate?\" derler. Amerikan İngilizcesinde \"come over\" denir, \"buddy\" kullanılır."
         },
         {
-          "prompt": "Do you prefer British or American English? Why?",
-          "promptTr": "İngiliz İngilizcesini mi yoksa Amerikan İngilizcesini mi tercih edersin? Neden?",
-          "answer": "I reckon American English is easier for me because I watch American shows, but I love British accents.",
-          "answerTr": "Bence Amerikan İngilizcesi benim için daha kolay çünkü Amerikan dizileri izliyorum, ama İngiliz aksanına bayılıyorum."
+          "prompt": "Tell me about the signs you see on a trip in Britain.",
+          "promptTr": "Britanya'da gezerken göreceğin tabelaları anlat.",
+          "answer": "Near roadworks, you see the word \"diversion.\" At the station there's a lost property office, and you can buy a single ticket.",
+          "answerTr": "Yol çalışmasının yakınında \"diversion\" yazısını görürsün. İstasyonda kayıp eşya bürosu vardır, tek yön bilet de alabilirsin."
         }
       ]
     }

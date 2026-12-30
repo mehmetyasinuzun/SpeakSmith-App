@@ -1,0 +1,1460 @@
+{"version": 1, "items": [
+  {
+    "unit": "a1-01", "kind": "dialog",
+    "titleTr": "Kapıda karşılama", "titleEn": "At the door",
+    "speakers": ["Anna", "Leo"],
+    "lines": [
+      {"s": 0, "en": "Hello, James! Welcome!", "tr": "Merhaba James! Hoş geldin!"},
+      {"s": 1, "en": "Oh, hi! Thank you. But my name is Leo.", "tr": "Aa, selam! Teşekkür ederim. Ama benim adım Leo."},
+      {"s": 0, "en": "Oh no! I'm sorry, Leo!", "tr": "Eyvah! Özür dilerim Leo!"},
+      {"s": 1, "en": "No problem. James is my surname. Leo James.", "tr": "Sorun değil. James soyadım. Leo James."},
+      {"s": 0, "en": "Oh, OK! Nice name. Well, I'm Anna.", "tr": "Ha, tamam! Güzel isimmiş. Ben de Anna."},
+      {"s": 1, "en": "Hi, Anna. Nice to meet you! Is Emma here?", "tr": "Selam Anna. Tanıştığımıza memnun oldum! Emma burada mı?"},
+      {"s": 0, "en": "Yes! Hey, Emma! Leo is here!", "tr": "Evet! Hey, Emma! Leo geldi!"}
+    ],
+    "questions": [
+      {
+        "en": "What is the guest's first name?", "tr": "Misafirin adı ne?",
+        "options": ["James", "Ben", "Leo"],
+        "optionsTr": ["James", "Ben", "Leo"],
+        "answer": 2, "line": 1
+      },
+      {
+        "en": "What is the name of the woman at the door?", "tr": "Kapıdaki kadının adı ne?",
+        "options": ["Emma", "Anna", "Ella"],
+        "optionsTr": ["Emma", "Anna", "Ella"],
+        "answer": 1, "line": 4
+      }
+    ]
+  },
+  {
+    "unit": "a1-02", "kind": "dialog",
+    "titleTr": "Eski bir fotoğraf", "titleEn": "An old photo",
+    "speakers": ["Eda", "Sam"],
+    "lines": [
+      {"s": 0, "en": "Nice photo, Sam! Is she your mom?", "tr": "Güzel fotoğraf Sam! Bu kadın annen mi?"},
+      {"s": 1, "en": "My mom? No! That's me!", "tr": "Annem mi? Hayır! O benim!"},
+      {"s": 0, "en": "You? Oh, sorry! And who is he? Is he your dad?", "tr": "Sen misin? Ay, pardon! Peki bu adam kim? Baban mı?"},
+      {"s": 1, "en": "Yes, he's my dad. And Max is with us.", "tr": "Evet, babam. Max de yanımızda."},
+      {"s": 0, "en": "Is Max a person?", "tr": "Max insan mı?"},
+      {"s": 1, "en": "No, he's not a person.", "tr": "Hayır, insan değil."},
+      {"s": 0, "en": "Is he your dog?", "tr": "Köpeğiniz mi?"},
+      {"s": 1, "en": "No, no. He's our cat!", "tr": "Yok, yok. O bizim kedimiz!"}
+    ],
+    "questions": [
+      {
+        "en": "Who is the woman in the photo?", "tr": "Fotoğraftaki kadın kim?",
+        "options": ["Sam's mom", "Sam's sister", "Sam"],
+        "optionsTr": ["Sam'in annesi", "Sam'in kız kardeşi", "Sam"],
+        "answer": 2, "line": 1
+      },
+      {
+        "en": "What animal is in the photo?", "tr": "Fotoğrafta hangi hayvan var?",
+        "options": ["A dog", "A bird", "A cat"],
+        "optionsTr": ["Bir köpek", "Bir kuş", "Bir kedi"],
+        "answer": 2, "line": 7
+      }
+    ]
+  },
+  {
+    "unit": "a1-03", "kind": "dialog",
+    "titleTr": "Telefonum nerede?", "titleEn": "Where is my phone?",
+    "speakers": ["Sam", "Dad"],
+    "lines": [
+      {"s": 0, "en": "Hi, Dad. Where is my phone?", "tr": "Selam baba. Telefonum nerede?"},
+      {"s": 1, "en": "I don't know. Is it with your sister?", "tr": "Bilmem. Kız kardeşinde mi?"},
+      {"s": 0, "en": "No, it's not with her.", "tr": "Hayır, onda değil."},
+      {"s": 1, "en": "What about your bag?", "tr": "Çantana baktın mı?"},
+      {"s": 0, "en": "There is a key and a book here. But there is no pen, and no phone!", "tr": "Burada bir anahtarla bir kitap var. Ama kalem yok, telefon da yok!"},
+      {"s": 1, "en": "Sam, how are you on the phone with me?", "tr": "Sam, benimle telefonda nasıl konuşuyorsun?"},
+      {"s": 0, "en": "What?", "tr": "Ne?"},
+      {"s": 1, "en": "That thing in your hand. What is it?", "tr": "Elindeki o şey. Ne o?"},
+      {"s": 0, "en": "Oh! It's here! Thanks, Dad.", "tr": "Aa! Buradaymış! Sağ ol baba."}
+    ],
+    "questions": [
+      {
+        "en": "What is in the bag?", "tr": "Çantada ne var?",
+        "options": ["A book and a pen", "A key and a book", "A pen and a key"],
+        "optionsTr": ["Bir kitap ve bir kalem", "Bir anahtar ve bir kitap", "Bir kalem ve bir anahtar"],
+        "answer": 1, "line": 4
+      },
+      {
+        "en": "Who is Sam talking to?", "tr": "Sam kiminle konuşuyor?",
+        "options": ["His mom", "His dad", "His sister"],
+        "optionsTr": ["Annesiyle", "Babasıyla", "Kız kardeşiyle"],
+        "answer": 1, "line": 0
+      }
+    ]
+  },
+  {
+    "unit": "a1-04", "kind": "dialog",
+    "titleTr": "Kapıda Tom", "titleEn": "Tom at the door",
+    "speakers": ["Rosa", "Tom"],
+    "lines": [
+      {"s": 0, "en": "Hi, Tom! Do you want to have dinner with us?", "tr": "Selam Tom! Bizimle akşam yemeği yemek ister misin?"},
+      {"s": 1, "en": "I would love to, but I can't. I have to work.", "tr": "Çok isterdim ama gelemem. Çalışmam lazım."},
+      {"s": 0, "en": "Oh no. Do you have food at home?", "tr": "Tüh. Evde yemeğin var mı?"},
+      {"s": 1, "en": "No, I don't. What do you have? Chicken?", "tr": "Yok. Sizde ne var? Tavuk mu?"},
+      {"s": 0, "en": "No, fish. Do you like fish?", "tr": "Hayır, balık. Balık sever misin?"},
+      {"s": 1, "en": "I love fish! OK. I think I can work later!", "tr": "Bayılırım balığa! Tamam. Galiba işi sonra yapabilirim!"}
+    ],
+    "questions": [
+      {
+        "en": "Why does Tom say no at first?", "tr": "Tom başta neden hayır diyor?",
+        "options": ["He has food at home.", "He has to work.", "He has to go home."],
+        "optionsTr": ["Evde yemeği var.", "Çalışması lazım.", "Eve gitmesi lazım."],
+        "answer": 1, "line": 1
+      },
+      {
+        "en": "What is there for dinner?", "tr": "Akşam yemeğinde ne var?",
+        "options": ["Fish", "Chicken", "Pizza"],
+        "optionsTr": ["Balık", "Tavuk", "Pizza"],
+        "answer": 0, "line": 4
+      }
+    ]
+  },
+  {
+    "unit": "a1-05", "kind": "dialog",
+    "titleTr": "Kapıda pizza", "titleEn": "Pizza at the door",
+    "speakers": ["Driver", "Carl"],
+    "lines": [
+      {"s": 0, "en": "Hello! Pizza for Carl! Is this number fifteen?", "tr": "Merhaba! Carl'a pizza! Burası on beş numara mı?"},
+      {"s": 1, "en": "Yes. I'm Carl.", "tr": "Evet. Carl benim."},
+      {"s": 0, "en": "Here you are. Eleven pizzas!", "tr": "Buyurun. On bir pizza!"},
+      {"s": 1, "en": "Eleven? No, no. We want seven!", "tr": "On bir mi? Yok, yok. Biz yedi tane istiyoruz!"},
+      {"s": 0, "en": "Oh no. I'm sorry.", "tr": "Hay aksi. Özür dilerim."},
+      {"s": 1, "en": "Wait. One, two, three. Oh, twenty people are here!", "tr": "Bir dakika. Bir, iki, üç. Vay, burada yirmi kişi var!"},
+      {"s": 0, "en": "So, eleven?", "tr": "O zaman on bir mi?"},
+      {"s": 1, "en": "Yes, please. Eleven is good!", "tr": "Evet, lütfen. On bir iyi!"}
+    ],
+    "questions": [
+      {
+        "en": "What is the number of the house?", "tr": "Evin numarası kaç?",
+        "options": ["Eleven", "Fifteen", "Twenty"],
+        "optionsTr": ["On bir", "On beş", "Yirmi"],
+        "answer": 1, "line": 0
+      },
+      {
+        "en": "How many pizzas does Carl want at first?", "tr": "Carl başta kaç pizza istiyor?",
+        "options": ["Seven", "Eleven", "Fifteen"],
+        "optionsTr": ["Yedi", "On bir", "On beş"],
+        "answer": 0, "line": 3
+      },
+      {
+        "en": "How many people are in the house?", "tr": "Evde kaç kişi var?",
+        "options": ["Seven", "Fifteen", "Twenty"],
+        "optionsTr": ["Yedi", "On beş", "Yirmi"],
+        "answer": 2, "line": 5
+      }
+    ]
+  },
+  {
+    "unit": "a1-06", "kind": "monolog",
+    "titleTr": "Parkta bir gezi", "titleEn": "A walk in the park",
+    "speakers": ["Guide"],
+    "lines": [
+      {"s": 0, "en": "Welcome to the park! This is our first tree. How old is it?", "tr": "Parka hoş geldiniz! Bu bizim ilk ağacımız. Kaç yaşında?"},
+      {"s": 0, "en": "Fifty? One hundred? No. It is one thousand years old!", "tr": "Elli mi? Yüz mü? Hayır. Tam bin yaşında!"},
+      {"s": 0, "en": "And it is eighty meters tall.", "tr": "Boyu da seksen metreyi buluyor."},
+      {"s": 0, "en": "Now, the second tree here is its baby.", "tr": "Buradaki ikinci ağaç ise onun bebeği."},
+      {"s": 0, "en": "It is a very big baby. It is three hundred years old!", "tr": "Çok büyük bir bebek. Üç yüz yaşında!"}
+    ],
+    "questions": [
+      {
+        "en": "How old is the first tree?", "tr": "İlk ağaç kaç yaşında?",
+        "options": ["One hundred years", "Three hundred years", "One thousand years"],
+        "optionsTr": ["Yüz yaşında", "Üç yüz yaşında", "Bin yaşında"],
+        "answer": 2, "line": 1
+      },
+      {
+        "en": "How tall is it?", "tr": "Boyu ne kadar?",
+        "options": ["Fifty meters", "Eighty meters", "One hundred meters"],
+        "optionsTr": ["Elli metreyi buluyor", "Seksen metreyi buluyor", "Yüz metreyi buluyor"],
+        "answer": 1, "line": 2
+      },
+      {
+        "en": "How old is the second tree?", "tr": "İkinci ağaç kaç yaşında?",
+        "options": ["One hundred years", "Two hundred years", "Three hundred years"],
+        "optionsTr": ["Yüz yaşında", "İki yüz yaşında", "Üç yüz yaşında"],
+        "answer": 2, "line": 4
+      }
+    ]
+  },
+  {
+    "unit": "a1-07", "kind": "dialog",
+    "titleTr": "Kalk baba!", "titleEn": "Get up, Dad!",
+    "speakers": ["Lily", "Dad"],
+    "lines": [
+      {"s": 0, "en": "Dad! Your clock says half past seven, but it's half past eight!", "tr": "Baba! Senin saatin yedi buçuğu gösteriyor ama saat sekiz buçuk!"},
+      {"s": 1, "en": "In the morning or in the evening, Lily?", "tr": "Sabah mı, akşam mı Lily?"},
+      {"s": 0, "en": "In the morning! My school bus is in five minutes!", "tr": "Sabah! Okul servisim beş dakikaya geliyor!"},
+      {"s": 1, "en": "One moment. What day is it today?", "tr": "Bir dakika. Bugün günlerden ne?"},
+      {"s": 0, "en": "It's Monday. Oh! No, it's Saturday!", "tr": "Pazartesi. Aa! Hayır, cumartesi!"},
+      {"s": 1, "en": "Yes, the weekend. So, good night. See you at noon.", "tr": "Evet, hafta sonu. O yüzden iyi geceler. Öğlen görüşürüz."}
+    ],
+    "questions": [
+      {
+        "en": "What time is it now?", "tr": "Şu an saat kaç?",
+        "options": ["Half past six", "Half past seven", "Half past eight"],
+        "optionsTr": ["Altı buçuk", "Yedi buçuk", "Sekiz buçuk"],
+        "answer": 2, "line": 0
+      },
+      {
+        "en": "What day is it today?", "tr": "Bugün günlerden ne?",
+        "options": ["Saturday", "Sunday", "Monday"],
+        "optionsTr": ["Cumartesi", "Pazar", "Pazartesi"],
+        "answer": 0, "line": 4
+      },
+      {
+        "en": "When does Dad want to get up?", "tr": "Babası ne zaman kalkmak istiyor?",
+        "options": ["In five minutes", "At noon", "In the evening"],
+        "optionsTr": ["Beş dakika sonra", "Öğlen", "Akşam"],
+        "answer": 1, "line": 5
+      }
+    ]
+  },
+  {
+    "unit": "a1-08", "kind": "monolog",
+    "titleTr": "İyi ki doğdun Rosa", "titleEn": "Happy birthday, Rosa",
+    "speakers": ["Dan"],
+    "lines": [
+      {"s": 0, "en": "Hi, Rosa, it's Dan. Happy birthday!", "tr": "Selam Rosa, ben Dan. İyi ki doğdun!"},
+      {"s": 0, "en": "I have a present for you. I work on Thursday. Can we meet on Friday?", "tr": "Sana bir hediyem var. Perşembe çalışıyorum. Cuma günü buluşabilir miyiz?"},
+      {"s": 0, "en": "Wait. What's the date today? May third?", "tr": "Dur bir dakika. Bugün ayın kaçı? Üç Mayıs mı?"},
+      {"s": 0, "en": "Oh no! Your birthday is in June!", "tr": "Eyvah! Senin doğum günün haziranda!"},
+      {"s": 0, "en": "OK, see you on Friday. But no present on Friday!", "tr": "Tamam, cuma görüşürüz. Ama cuma günü hediye yok!"}
+    ],
+    "questions": [
+      {
+        "en": "When is Rosa's birthday?", "tr": "Rosa'nın doğum günü ne zaman?",
+        "options": ["In May", "In June", "In July"],
+        "optionsTr": ["Mayısta", "Haziranda", "Temmuzda"],
+        "answer": 1, "line": 3
+      },
+      {
+        "en": "When do they meet?", "tr": "Ne zaman buluşuyorlar?",
+        "options": ["On Thursday", "On Saturday", "On Friday"],
+        "optionsTr": ["Perşembe günü", "Cumartesi günü", "Cuma günü"],
+        "answer": 2, "line": 4
+      }
+    ]
+  },
+  {
+    "unit": "a1-09", "kind": "dialog",
+    "titleTr": "Sinemanın önünde", "titleEn": "At the movies",
+    "speakers": ["Jack", "Nina"],
+    "lines": [
+      {"s": 0, "en": "Nina, where are you?", "tr": "Nina, neredesin?"},
+      {"s": 1, "en": "Sorry, Jack, I'm late again! See you soon!", "tr": "Pardon Jack, yine geç kaldım! Birazdan görüşürüz!"},
+      {"s": 0, "en": "You're always late. You're never early!", "tr": "Hep geç kalıyorsun. Hiç erken gelmiyorsun!"},
+      {"s": 1, "en": "I know. Is it seven already? Is the movie on?", "tr": "Biliyorum. Saat yedi oldu mu? Film başladı mı?"},
+      {"s": 0, "en": "No, not yet. The movie is at eight.", "tr": "Hayır, daha değil. Film sekizde."},
+      {"s": 1, "en": "At eight? But your message says seven!", "tr": "Sekizde mi? Ama mesajında yedi yazıyor!"},
+      {"s": 0, "en": "Yes. For you, it's always one hour earlier!", "tr": "Evet. Senin için hep bir saat erken!"}
+    ],
+    "questions": [
+      {
+        "en": "What time is the movie?", "tr": "Film saat kaçta?",
+        "options": ["At six", "At seven", "At eight"],
+        "optionsTr": ["Altıda", "Yedide", "Sekizde"],
+        "answer": 2, "line": 4
+      },
+      {
+        "en": "Who is late today?", "tr": "Bugün kim geç kalıyor?",
+        "options": ["Jack", "Nina", "Nina and Jack"],
+        "optionsTr": ["Jack", "Nina", "Nina ile Jack"],
+        "answer": 1, "line": 1
+      }
+    ]
+  },
+  {
+    "unit": "a1-10", "kind": "dialog",
+    "titleTr": "Aileye müjde", "titleEn": "Family news",
+    "speakers": ["Adam", "Mom"],
+    "lines": [
+      {"s": 0, "en": "Mom! You're a grandmother!", "tr": "Anne! Babaanne oldun!"},
+      {"s": 1, "en": "Oh, Adam! Is it a boy or a girl?", "tr": "Ah Adam! Kız mı, oğlan mı?"},
+      {"s": 0, "en": "Yes!", "tr": "Evet!"},
+      {"s": 1, "en": "Yes? What do you mean?", "tr": "Evet mi? Ne demek istiyorsun?"},
+      {"s": 0, "en": "A boy and a girl! My wife and the babies are fine!", "tr": "Bir oğlan, bir kız! Eşim de bebekler de iyi!"},
+      {"s": 1, "en": "Two babies! I have to call your father!", "tr": "İki bebek! Babanı aramam lazım!"},
+      {"s": 0, "en": "He knows. My sister is with him now. My brother is here with me.", "tr": "Biliyor. Kız kardeşim şimdi onun yanında. Erkek kardeşim de burada, benimle."}
+    ],
+    "questions": [
+      {
+        "en": "What are the babies?", "tr": "Bebekler ne?",
+        "options": ["Two boys", "Two girls", "A boy and a girl"],
+        "optionsTr": ["İki oğlan", "İki kız", "Bir oğlan, bir kız"],
+        "answer": 2, "line": 4
+      },
+      {
+        "en": "Who is with Adam's father now?", "tr": "Adam'ın babasının yanında şimdi kim var?",
+        "options": ["Adam's brother", "Adam's wife", "Adam's sister"],
+        "optionsTr": ["Adam'ın erkek kardeşi", "Adam'ın karısı", "Adam'ın kız kardeşi"],
+        "answer": 2, "line": 6
+      }
+    ]
+  },
+  {
+    "unit": "a1-11", "kind": "dialog",
+    "titleTr": "Partide iki kişi", "titleEn": "Two people at a party",
+    "speakers": ["Maya", "Hugo"],
+    "lines": [
+      {"s": 0, "en": "Hi! I'm Maya. Do you know anyone here?", "tr": "Selam! Ben Maya. Burada kimseyi tanıyor musunuz?"},
+      {"s": 1, "en": "No, nobody. I'm a new neighbor. And you?", "tr": "Hayır, hiç kimseyi. Ben yeni komşuyum. Ya siz?"},
+      {"s": 0, "en": "I know everyone. That woman is my best friend.", "tr": "Ben herkesi tanıyorum. Şu kadın en yakın arkadaşım."},
+      {"s": 1, "en": "And the young man with her?", "tr": "Ya yanındaki genç adam?"},
+      {"s": 0, "en": "That's her boyfriend.", "tr": "O da erkek arkadaşı."},
+      {"s": 1, "en": "And whose party is it? I want to thank that person.", "tr": "Peki parti kimin? O kişiye teşekkür etmek istiyorum."},
+      {"s": 0, "en": "Well, you're welcome!", "tr": "E, rica ederim!"}
+    ],
+    "questions": [
+      {
+        "en": "Who is the young man?", "tr": "Genç adam kim?",
+        "options": ["A new neighbor", "A friend's brother", "A friend's boyfriend"],
+        "optionsTr": ["Yeni bir komşu", "Bir arkadaşın kardeşi", "Bir arkadaşın sevgilisi"],
+        "answer": 2, "line": 4
+      },
+      {
+        "en": "Whose party is it?", "tr": "Parti kimin?",
+        "options": ["Maya's", "The best friend's", "The young man's"],
+        "optionsTr": ["Maya'nın", "En yakın arkadaşın", "Genç adamın"],
+        "answer": 0, "line": 6
+      }
+    ]
+  },
+  {
+    "unit": "a1-12", "kind": "dialog",
+    "titleTr": "Annemin pastası", "titleEn": "Mom's cake",
+    "speakers": ["Ella", "Mom"],
+    "lines": [
+      {"s": 0, "en": "This cake is so good, Mom! Is it chocolate?", "tr": "Bu pasta çok güzel anne! Çikolatalı mı?"},
+      {"s": 1, "en": "No. There's a vegetable in it.", "tr": "Hayır. İçinde bir sebze var."},
+      {"s": 0, "en": "A vegetable? In a cake? An onion?", "tr": "Sebze mi? Pastada mı? Soğan mı?"},
+      {"s": 1, "en": "No, Ella! It's orange.", "tr": "Hayır Ella! Rengi turuncu."},
+      {"s": 0, "en": "An orange is a fruit, Mom.", "tr": "Portakal meyve anne."},
+      {"s": 1, "en": "Not the fruit, the color! It's a carrot!", "tr": "Meyve değil, renk! Havuç!"},
+      {"s": 0, "en": "A carrot? I hate carrots! Can I have a little more?", "tr": "Havuç mu? Havuçtan nefret ederim! Biraz daha alabilir miyim?"}
+    ],
+    "questions": [
+      {
+        "en": "What is in the cake?", "tr": "Pastanın içinde ne var?",
+        "options": ["Chocolate", "A carrot", "An orange"],
+        "optionsTr": ["Çikolata", "Havuç", "Portakal"],
+        "answer": 1, "line": 5
+      },
+      {
+        "en": "What vegetable does Ella say first?", "tr": "Ella önce hangi sebzeyi söylüyor?",
+        "options": ["A potato", "A carrot", "An onion"],
+        "optionsTr": ["Patates", "Havuç", "Soğan"],
+        "answer": 2, "line": 2
+      }
+    ]
+  },
+  {
+    "unit": "a1-13", "kind": "dialog",
+    "titleTr": "Çorba hazır", "titleEn": "The soup is ready",
+    "speakers": ["Omar", "Lena"],
+    "lines": [
+      {"s": 0, "en": "I'm so hungry! Is the soup ready?", "tr": "Çok açım! Çorba hazır mı?"},
+      {"s": 1, "en": "Yes. Taste it!", "tr": "Evet. Tadına bak!"},
+      {"s": 0, "en": "Well, what's in it? Chicken?", "tr": "Şey, içinde ne var? Tavuk mu?"},
+      {"s": 1, "en": "No, there's no chicken. Water, fish, oil, pepper and three spoons of salt.", "tr": "Hayır, tavuk yok. Su, balık, yağ, karabiber ve üç kaşık tuz."},
+      {"s": 0, "en": "Which box is the salt in?", "tr": "Tuz hangi kutuda?"},
+      {"s": 1, "en": "This one, next to the coffee.", "tr": "Bunda, kahvenin yanındaki."},
+      {"s": 0, "en": "Oh no. That's the sugar!", "tr": "Eyvah. O şeker!"},
+      {"s": 1, "en": "So, do you want an egg sandwich?", "tr": "Peki, yumurtalı sandviç ister misin?"}
+    ],
+    "questions": [
+      {
+        "en": "What is in the soup?", "tr": "Çorbada ne var?",
+        "options": ["Fish", "Chicken", "Meat"],
+        "optionsTr": ["Balık", "Tavuk", "Et"],
+        "answer": 0, "line": 3
+      },
+      {
+        "en": "What is in the box next to the coffee?", "tr": "Kahvenin yanındaki kutuda ne var?",
+        "options": ["Sugar", "Salt", "Pepper"],
+        "optionsTr": ["Şeker", "Tuz", "Karabiber"],
+        "answer": 0, "line": 6
+      },
+      {
+        "en": "What can he eat now?", "tr": "Şimdi ne yiyebilir?",
+        "options": ["A cheese sandwich", "A chicken sandwich", "An egg sandwich"],
+        "optionsTr": ["Peynirli sandviç", "Tavuklu sandviç", "Yumurtalı sandviç"],
+        "answer": 2, "line": 7
+      }
+    ]
+  },
+  {
+    "unit": "a1-14", "kind": "dialog",
+    "titleTr": "Hesap lütfen", "titleEn": "The bill, please",
+    "speakers": ["Customer", "Waiter"],
+    "lines": [
+      {"s": 0, "en": "Excuse me. Is this our bill?", "tr": "Affedersiniz. Bu bizim hesabımız mı?"},
+      {"s": 1, "en": "Yes. Two pizzas and a bottle of wine.", "tr": "Evet. İki pizza ve bir şişe şarap."},
+      {"s": 0, "en": "No, no. My friend and I only had tea.", "tr": "Yok, yok. Arkadaşımla ben sadece çay içtik."},
+      {"s": 1, "en": "Oh, I'm sorry! This is the bill for table six.", "tr": "Ah, çok özür dilerim! Bu altı numaralı masanın hesabı."},
+      {"s": 0, "en": "So where is our bill?", "tr": "Peki bizim hesap nerede?"},
+      {"s": 1, "en": "Table six had it. And they paid it!", "tr": "Altı numaradaydı. Ve onu ödediler!"},
+      {"s": 0, "en": "Really? What a nice restaurant!", "tr": "Gerçekten mi? Ne güzel restoranmış burası!"}
+    ],
+    "questions": [
+      {
+        "en": "What did the customer have?", "tr": "Müşteri ne yedi ya da içti?",
+        "options": ["Pizza", "Tea", "Wine"],
+        "optionsTr": ["Pizza", "Çay", "Şarap"],
+        "answer": 1, "line": 2
+      },
+      {
+        "en": "Who paid for the customer?", "tr": "Müşterinin hesabını kim ödedi?",
+        "options": ["The waiter", "A friend", "Other guests"],
+        "optionsTr": ["Garson", "Bir arkadaşı", "Başka müşteriler"],
+        "answer": 2, "line": 5
+      }
+    ]
+  },
+  {
+    "unit": "a1-15", "kind": "dialog",
+    "titleTr": "Kiralık daire", "titleEn": "The apartment",
+    "speakers": ["Agent", "Nick"],
+    "lines": [
+      {"s": 0, "en": "Welcome, Nick! We're on the third floor. This is the living room.", "tr": "Hoş geldiniz Nick! Üçüncü kattayız. Burası oturma odası."},
+      {"s": 1, "en": "Nice. And where is the bedroom?", "tr": "Güzel. Peki yatak odası nerede?"},
+      {"s": 0, "en": "This is the bedroom, too. The bed is behind the sofa.", "tr": "Yatak odası da burası. Yatak kanepenin arkasında."},
+      {"s": 1, "en": "Oh. And the kitchen?", "tr": "Ya. Peki mutfak?"},
+      {"s": 0, "en": "That door. The shower is there, too.", "tr": "Şu kapı. Duş da orada."},
+      {"s": 1, "en": "A shower in the kitchen? And the toilet?", "tr": "Mutfakta duş mu? Peki tuvalet?"},
+      {"s": 0, "en": "Downstairs, in the garden!", "tr": "Aşağıda, bahçede!"},
+      {"s": 1, "en": "No, thanks. I can live with my brother. His toilet is inside!", "tr": "Yok, teşekkürler. Kardeşimle yaşayabilirim. Onun tuvaleti içeride!"}
+    ],
+    "questions": [
+      {
+        "en": "What is in the kitchen?", "tr": "Mutfakta ne var?",
+        "options": ["The shower", "The bed", "The toilet"],
+        "optionsTr": ["Duş", "Yatak", "Tuvalet"],
+        "answer": 0, "line": 4
+      },
+      {
+        "en": "Where is the toilet?", "tr": "Tuvalet nerede?",
+        "options": ["In the garden", "In the kitchen", "In the bedroom"],
+        "optionsTr": ["Bahçede", "Mutfakta", "Yatak odasında"],
+        "answer": 0, "line": 6
+      },
+      {
+        "en": "Who can Nick live with?", "tr": "Nick kiminle yaşayabilir?",
+        "options": ["His mom", "His friend", "His brother"],
+        "optionsTr": ["Annesiyle", "Arkadaşıyla", "Kardeşiyle"],
+        "answer": 2, "line": 7
+      }
+    ]
+  },
+  {
+    "unit": "a1-16", "kind": "dialog",
+    "titleTr": "Çabuk ol!", "titleEn": "Quick!",
+    "speakers": ["Zoe", "Max"],
+    "lines": [
+      {"s": 0, "en": "Max, quick! Mom is on the phone. My aunt is coming in ten minutes!", "tr": "Max, çabuk! Annem telefonda. Teyzem on dakikaya geliyor!"},
+      {"s": 1, "en": "But I need twenty minutes! This room is so dirty!", "tr": "Ama bana yirmi dakika lazım! Bu oda çok kirli!"},
+      {"s": 0, "en": "Put that box under the bed. The towels, too! And the lamp on the table.", "tr": "Şu kutuyu yatağın altına koy. Havluları da! Lambayı da masanın üstüne."},
+      {"s": 1, "en": "OK. The table is clean. The carpet is clean.", "tr": "Tamam. Masa temiz. Halı temiz."},
+      {"s": 0, "en": "Great! It's so tidy now!", "tr": "Harika! Şimdi çok derli toplu!"},
+      {"s": 1, "en": "Yes. Does your aunt look under beds?", "tr": "Evet. Teyzen yatakların altına bakar mı?"},
+      {"s": 0, "en": "Always. Oh no!", "tr": "Her zaman. Eyvah!"}
+    ],
+    "questions": [
+      {
+        "en": "Who is coming?", "tr": "Kim geliyor?",
+        "options": ["Zoe's mom", "Zoe's aunt", "Zoe's boss"],
+        "optionsTr": ["Zoe'nin annesi", "Zoe'nin teyzesi", "Zoe'nin patronu"],
+        "answer": 1, "line": 0
+      },
+      {
+        "en": "When is she coming?", "tr": "Ne zaman geliyor?",
+        "options": ["In five minutes", "In ten minutes", "In twenty minutes"],
+        "optionsTr": ["Beş dakikaya", "On dakikaya", "Yirmi dakikaya"],
+        "answer": 1, "line": 0
+      },
+      {
+        "en": "What do they put under the bed?", "tr": "Yatağın altına ne koyuyorlar?",
+        "options": ["A box and towels", "A box and a lamp", "Towels and a lamp"],
+        "optionsTr": ["Bir kutu ve havlular", "Bir kutu ve bir lamba", "Havlular ve bir lamba"],
+        "answer": 0, "line": 2
+      }
+    ]
+  },
+  {
+    "unit": "a1-17", "kind": "monolog",
+    "titleTr": "Ben kimim?", "titleEn": "Who am I?",
+    "speakers": ["Man"],
+    "lines": [
+      {"s": 0, "en": "I wake up at two, and my street is dark.", "tr": "Saat ikide uyanırım, sokağım karanlıktır."},
+      {"s": 0, "en": "I get dressed and I go to work.", "tr": "Giyinir, işe giderim."},
+      {"s": 0, "en": "I start at four. My kitchen is very small!", "tr": "Dörtte başlarım. Mutfağım çok küçüktür!"},
+      {"s": 0, "en": "At seven, people come to my door. They are hungry.", "tr": "Yedide insanlar kapıma gelir. Karınları açtır."},
+      {"s": 0, "en": "I finish at noon, and I go to bed. I'm so tired!", "tr": "Öğlen işi bitirip yatarım. Çok yorgun olurum!"},
+      {"s": 0, "en": "Who am I? I make your bread!", "tr": "Ben kimim? Ekmeğini ben yaparım!"}
+    ],
+    "questions": [
+      {
+        "en": "What time does he start work?", "tr": "İşe saat kaçta başlıyor?",
+        "options": ["At two", "At three", "At four"],
+        "optionsTr": ["İkide", "Üçte", "Dörtte"],
+        "answer": 2, "line": 2
+      },
+      {
+        "en": "What does he do at noon?", "tr": "Öğlen ne yapıyor?",
+        "options": ["He goes to work.", "He gets dressed.", "He goes to bed."],
+        "optionsTr": ["İşe gidiyor.", "Giyiniyor.", "Yatıyor."],
+        "answer": 2, "line": 4
+      },
+      {
+        "en": "What is his kitchen like?", "tr": "Mutfağı nasıl?",
+        "options": ["Small", "Dark", "Hot"],
+        "optionsTr": ["Küçük", "Karanlık", "Sıcak"],
+        "answer": 0, "line": 2
+      }
+    ]
+  },
+  {
+    "unit": "a1-18", "kind": "dialog",
+    "titleTr": "Kimin ceketi?", "titleEn": "Whose jacket?",
+    "speakers": ["Sara", "Ivan"],
+    "lines": [
+      {"s": 0, "en": "Excuse me. Is that my jacket?", "tr": "Affedersiniz. O benim ceketim mi?"},
+      {"s": 1, "en": "No, it's mine. It's my size, too.", "tr": "Hayır, benim. Bedenim de bu."},
+      {"s": 0, "en": "I have my phone and my bag. But my glasses are in my jacket. Can you look?", "tr": "Telefonum ve çantam yanımda. Ama gözlüğüm ceketimin içinde. Bakar mısınız?"},
+      {"s": 1, "en": "Glasses? Oh! You're right. I'm so sorry!", "tr": "Gözlük mü? Aa! Haklısınız. Çok özür dilerim!"},
+      {"s": 0, "en": "No problem. But where is your jacket?", "tr": "Sorun değil. Peki sizin ceketiniz nerede?"},
+      {"s": 1, "en": "Good question. Oh, the man with that woman is wearing it!", "tr": "Güzel soru. Aa, şu kadının yanındaki adam giyiyor!"},
+      {"s": 1, "en": "Hey! Take off my jacket, please!", "tr": "Hey! Ceketimi çıkarır mısınız lütfen!"}
+    ],
+    "questions": [
+      {
+        "en": "What is in the jacket?", "tr": "Ceketin içinde ne var?",
+        "options": ["A phone", "Glasses", "A bag"],
+        "optionsTr": ["Bir telefon", "Bir gözlük", "Bir çanta"],
+        "answer": 1, "line": 2
+      },
+      {
+        "en": "Who has the other jacket?", "tr": "Öbür ceket kimde?",
+        "options": ["A man", "A woman", "A child"],
+        "optionsTr": ["Bir adamda", "Bir kadında", "Bir çocukta"],
+        "answer": 0, "line": 5
+      }
+    ]
+  },
+  {
+    "unit": "a1-19", "kind": "monolog",
+    "titleTr": "Bir duyuru", "titleEn": "An announcement",
+    "speakers": ["Store voice"],
+    "lines": [
+      {"s": 0, "en": "Hello, everyone. There is a little boy here with us.", "tr": "Herkese merhaba. Burada, yanımızda küçük bir çocuk var."},
+      {"s": 0, "en": "He has short brown hair and a green T-shirt.", "tr": "Kısa kahverengi saçları ve yeşil bir tişörtü var."},
+      {"s": 0, "en": "He has one red shoe. We can't find the other shoe.", "tr": "Ayağında tek bir kırmızı ayakkabı var. Öbür ayakkabıyı bulamıyoruz."},
+      {"s": 0, "en": "He isn't sad. He has a big banana, and now he wants ice cream.", "tr": "Üzgün değil. Kocaman bir muzu var, şimdi de dondurma istiyor."},
+      {"s": 0, "en": "He says, \"Mom is at home. But Dad is lost!\"", "tr": "\"Annem evde. Ama babam kayboldu!\" diyor."},
+      {"s": 0, "en": "So, Dad, please come to the door.", "tr": "O yüzden baba, lütfen kapıya gel."}
+    ],
+    "questions": [
+      {
+        "en": "What color is the boy's T-shirt?", "tr": "Çocuğun tişörtü ne renk?",
+        "options": ["Red", "Brown", "Green"],
+        "optionsTr": ["Kırmızı", "Kahverengi", "Yeşil"],
+        "answer": 2, "line": 1
+      },
+      {
+        "en": "What does the boy want now?", "tr": "Çocuk şimdi ne istiyor?",
+        "options": ["An apple", "A banana", "An ice cream"],
+        "optionsTr": ["Bir elma", "Bir muz", "Bir dondurma"],
+        "answer": 2, "line": 3
+      },
+      {
+        "en": "Who must come to the door?", "tr": "Kapıya kim gelmeli?",
+        "options": ["The boy's mom", "The boy's dad", "The boy's brother"],
+        "optionsTr": ["Çocuğun annesi", "Çocuğun babası", "Çocuğun ağabeyi"],
+        "answer": 1, "line": 5
+      }
+    ]
+  },
+  {
+    "unit": "a1-20", "kind": "monolog",
+    "titleTr": "Rahatla", "titleEn": "Calm and quiet",
+    "speakers": ["Teacher"],
+    "lines": [
+      {"s": 0, "en": "Sit down, everyone. Close your eyes. You too, Mark.", "tr": "Oturun arkadaşlar. Gözlerinizi kapatın. Sen de Mark."},
+      {"s": 0, "en": "Feel your neck, your arms and your stomach.", "tr": "Boynunuzu, kollarınızı ve karnınızı hissedin."},
+      {"s": 0, "en": "Now put your hands on your legs and listen.", "tr": "Şimdi ellerinizi bacaklarınıza koyun ve dinleyin."},
+      {"s": 0, "en": "What do you hear? The street? The music?", "tr": "Ne duyuyorsunuz? Sokağı mı? Müziği mi?"},
+      {"s": 0, "en": "I hear something else.", "tr": "Ben başka bir şey duyuyorum."},
+      {"s": 0, "en": "Oh, look! It's Paul! His mouth is open. Good night, Paul!", "tr": "Aa, bakın! Paul bu! Ağzı açık. İyi geceler Paul!"}
+    ],
+    "questions": [
+      {
+        "en": "Where do the students put their hands?", "tr": "Öğrenciler ellerini nereye koyuyor?",
+        "options": ["On their arms", "On their legs", "On their stomach"],
+        "optionsTr": ["Kollarına", "Bacaklarına", "Karınlarına"],
+        "answer": 1, "line": 2
+      },
+      {
+        "en": "Who is asleep?", "tr": "Kim uyuyor?",
+        "options": ["Peter", "Mark", "Paul"],
+        "optionsTr": ["Peter", "Mark", "Paul"],
+        "answer": 2, "line": 5
+      }
+    ]
+  },
+  {
+    "unit": "a1-21", "kind": "dialog",
+    "titleTr": "Her yerim ağrıyor", "titleEn": "Pain everywhere",
+    "speakers": ["Mister Hill", "Doctor"],
+    "lines": [
+      {"s": 0, "en": "Doctor, I'm very sick. I have pain everywhere!", "tr": "Doktor, çok hastayım. Her yerim ağrıyor!"},
+      {"s": 1, "en": "Everywhere? Show me, please.", "tr": "Her yeriniz mi? Gösterin lütfen."},
+      {"s": 0, "en": "I put my finger on my leg, and it hurts.", "tr": "Parmağımı bacağıma koyuyorum, acıyor."},
+      {"s": 0, "en": "I put my finger on my head, and it hurts. My stomach, too!", "tr": "Parmağımı başıma koyuyorum, acıyor. Karnım da öyle!"},
+      {"s": 1, "en": "Do you have a temperature?", "tr": "Ateşiniz var mı?"},
+      {"s": 0, "en": "No. Am I going to die?", "tr": "Hayır. Ölecek miyim?"},
+      {"s": 1, "en": "No, Mister Hill. You're very healthy. But your finger is broken!", "tr": "Hayır, Bay Hill. Gayet sağlıklısınız. Ama parmağınız kırık!"}
+    ],
+    "questions": [
+      {
+        "en": "Where does he put his finger first?", "tr": "Parmağını önce nereye koyuyor?",
+        "options": ["On his head", "On his leg", "On his stomach"],
+        "optionsTr": ["Başına", "Bacağına", "Karnına"],
+        "answer": 1, "line": 2
+      },
+      {
+        "en": "What is broken?", "tr": "Neresi kırık?",
+        "options": ["His leg", "His head", "His finger"],
+        "optionsTr": ["Bacağı", "Başı", "Parmağı"],
+        "answer": 2, "line": 6
+      }
+    ]
+  },
+  {
+    "unit": "a1-22", "kind": "dialog",
+    "titleTr": "Meydanda buluşalım", "titleEn": "Meet me in the square",
+    "speakers": ["Eva", "Omar"],
+    "lines": [
+      {"s": 0, "en": "Omar, it's Eva. I'm in the square. Where are you?", "tr": "Omar, ben Eva. Meydandayım. Neredesin?"},
+      {"s": 1, "en": "I'm in the square, too. The museum is here.", "tr": "Ben de meydandayım. Müze burada."},
+      {"s": 0, "en": "There's no museum here. I can see a church and a post office.", "tr": "Burada müze yok. Ben bir kilise, bir de postane görüyorum."},
+      {"s": 1, "en": "Is there a bridge?", "tr": "Köprü var mı?"},
+      {"s": 0, "en": "No. Omar, which square are you in?", "tr": "Hayır. Omar, sen hangi meydandasın?"},
+      {"s": 1, "en": "Park Square, in the city center.", "tr": "Park Meydanı'nda, şehir merkezinde."},
+      {"s": 0, "en": "Oh! I'm in Market Square!", "tr": "Aa! Ben Pazar Meydanı'ndayım!"},
+      {"s": 1, "en": "OK. Stay there. There's no bus, but I have a bike!", "tr": "Tamam. Orada kal. Otobüs yok ama bisikletim var!"}
+    ],
+    "questions": [
+      {
+        "en": "Where is Eva?", "tr": "Eva nerede?",
+        "options": ["In Market Square", "In Park Square", "In Church Square"],
+        "optionsTr": ["Pazar Meydanı'nda", "Park Meydanı'nda", "Kilise Meydanı'nda"],
+        "answer": 0, "line": 6
+      },
+      {
+        "en": "What is near Omar?", "tr": "Omar'ın yakınında ne var?",
+        "options": ["A church", "A post office", "A museum"],
+        "optionsTr": ["Bir kilise", "Bir postane", "Bir müze"],
+        "answer": 2, "line": 1
+      },
+      {
+        "en": "How can Omar go to Eva?", "tr": "Omar, Eva'ya nasıl gidebilir?",
+        "options": ["By bus", "By bike", "By car"],
+        "optionsTr": ["Otobüsle", "Bisikletle", "Arabayla"],
+        "answer": 1, "line": 7
+      }
+    ]
+  },
+  {
+    "unit": "a1-23", "kind": "monolog",
+    "titleTr": "Hediyeni bul", "titleEn": "Find your present",
+    "speakers": ["Dad"],
+    "lines": [
+      {"s": 0, "en": "Happy birthday, Clara! It's not a phone, but your present is near you.", "tr": "İyi ki doğdun Clara! Telefon değil ama hediyen yakınında."},
+      {"s": 0, "en": "Look under your bed. Is it there? No! Don't be sad!", "tr": "Yatağının altına bak. Orada mı? Hayır! Üzülme!"},
+      {"s": 0, "en": "Look behind the door. Nothing? Good.", "tr": "Kapının arkasına bak. Bir şey yok mu? Güzel."},
+      {"s": 0, "en": "Now look out of the window. What is next to the car?", "tr": "Şimdi pencereden dışarı bak. Arabanın yanında ne var?"},
+      {"s": 0, "en": "It's a bike! And your dad is on it!", "tr": "Bir bisiklet! Üstünde de baban!"},
+      {"s": 0, "en": "Please come outside now. I'm very cold!", "tr": "Lütfen artık dışarı çık. Çok üşüdüm!"}
+    ],
+    "questions": [
+      {
+        "en": "Where is Clara's present?", "tr": "Clara'nın hediyesi nerede?",
+        "options": ["Under the bed", "Next to the car", "Behind the door"],
+        "optionsTr": ["Yatağın altında", "Arabanın yanında", "Kapının arkasında"],
+        "answer": 1, "line": 3
+      },
+      {
+        "en": "What is Clara's present?", "tr": "Clara'nın hediyesi ne?",
+        "options": ["A phone", "A camera", "A bike"],
+        "optionsTr": ["Bir telefon", "Bir fotoğraf makinesi", "Bir bisiklet"],
+        "answer": 2, "line": 4
+      },
+      {
+        "en": "How does Dad feel?", "tr": "Babası nasıl?",
+        "options": ["He is cold.", "He is sad.", "He is hungry."],
+        "optionsTr": ["Üşüyor.", "Üzgün.", "Aç."],
+        "answer": 0, "line": 5
+      }
+    ]
+  },
+  {
+    "unit": "a1-24", "kind": "dialog",
+    "titleTr": "Yolda iki kişi", "titleEn": "Two people on the road",
+    "speakers": ["Dan", "Nora"],
+    "lines": [
+      {"s": 0, "en": "Nora, where are we? I can't see the hotel.", "tr": "Nora, neredeyiz? Oteli göremiyorum."},
+      {"s": 1, "en": "Turn left, then go over the bridge.", "tr": "Sola dön, sonra köprüden geç."},
+      {"s": 0, "en": "What bridge? There's only a farm here, and two horses!", "tr": "Ne köprüsü? Burada sadece bir çiftlikle iki at var!"},
+      {"s": 1, "en": "OK, turn right.", "tr": "Tamam, sağa dön."},
+      {"s": 0, "en": "I can't. There are cows in the road. Are we in the south?", "tr": "Dönemem. Yolda inekler var. Güneyde miyiz?"},
+      {"s": 1, "en": "No, we're in the north. Look at the map, Dan.", "tr": "Hayır, kuzeydeyiz. Haritaya bak Dan."},
+      {"s": 0, "en": "Nora! This is a map of another country!", "tr": "Nora! Bu başka bir ülkenin haritası!"}
+    ],
+    "questions": [
+      {
+        "en": "What can Dan see?", "tr": "Dan ne görüyor?",
+        "options": ["A hotel", "A bridge", "A farm"],
+        "optionsTr": ["Bir otel", "Bir köprü", "Bir çiftlik"],
+        "answer": 2, "line": 2
+      },
+      {
+        "en": "What animals are in the road?", "tr": "Yolda hangi hayvanlar var?",
+        "options": ["Cows", "Horses", "Sheep"],
+        "optionsTr": ["İnekler", "Atlar", "Koyunlar"],
+        "answer": 0, "line": 4
+      },
+      {
+        "en": "Where are they on Nora's map?", "tr": "Nora'nın haritasında neredeler?",
+        "options": ["In the south", "In the north", "In the west"],
+        "optionsTr": ["Güneyde", "Kuzeyde", "Batıda"],
+        "answer": 1, "line": 5
+      }
+    ]
+  },
+  {
+    "unit": "a1-25", "kind": "monolog",
+    "titleTr": "Şoförden bir mesaj", "titleEn": "A message from the driver",
+    "speakers": ["Driver"],
+    "lines": [
+      {"s": 0, "en": "Good morning, everyone. This is your driver.", "tr": "Herkese günaydın. Ben şoförünüz."},
+      {"s": 0, "en": "Sorry, but this bus can't go to the airport today. The road is closed.", "tr": "Kusura bakmayın ama bu otobüs bugün havaalanına gidemiyor. Yol kapalı."},
+      {"s": 0, "en": "Do you have a flight? Get off at the museum. There is a train station there.", "tr": "Uçağı olan var mı? Müzede inin. Orada bir tren istasyonu var."},
+      {"s": 0, "en": "The airport train is on platform four. It's only twelve minutes.", "tr": "Havaalanı treni dört numaralı peronda. Sadece on iki dakika sürüyor."},
+      {"s": 0, "en": "And don't buy a new ticket. Your bus ticket is good on the train, too.", "tr": "Yeni bilet de almayın. Otobüs biletiniz trende de geçiyor."}
+    ],
+    "questions": [
+      {
+        "en": "Which ticket is good on the train?", "tr": "Trende hangi bilet geçiyor?",
+        "options": ["The flight ticket", "The bus ticket", "The museum ticket"],
+        "optionsTr": ["Uçak bileti", "Otobüs bileti", "Müze bileti"],
+        "answer": 1, "line": 4
+      },
+      {
+        "en": "Where do people get off the bus?", "tr": "İnsanlar otobüsten nerede iniyor?",
+        "options": ["At the museum", "At the airport", "At the hospital"],
+        "optionsTr": ["Müzede", "Havaalanında", "Hastanede"],
+        "answer": 0, "line": 2
+      },
+      {
+        "en": "What is the platform number?", "tr": "Peron numarası kaç?",
+        "options": ["Two", "Twelve", "Four"],
+        "optionsTr": ["İki", "On iki", "Dört"],
+        "answer": 2, "line": 3
+      }
+    ]
+  },
+  {
+    "unit": "a1-26", "kind": "dialog",
+    "titleTr": "Hoşça kal anne", "titleEn": "Goodbye, Mom",
+    "speakers": ["Lucy", "Mom"],
+    "lines": [
+      {"s": 0, "en": "Goodbye, Mom! Are you sad?", "tr": "Hoşça kal anne! Üzgün müsün?"},
+      {"s": 1, "en": "Me? No, no. I'm happy. I'm so proud of you.", "tr": "Ben mi? Yok, yok. Mutluyum. Seninle gurur duyuyorum."},
+      {"s": 0, "en": "Are you worried?", "tr": "Endişeli misin?"},
+      {"s": 1, "en": "A little. This is your first day at school. Are you afraid?", "tr": "Biraz. Bugün okulun ilk günü. Korkuyor musun?"},
+      {"s": 0, "en": "No! I'm excited! My friend Emma is in my class! Anna isn't, but it's OK.", "tr": "Hayır! Çok heyecanlıyım! Arkadaşım Emma benim sınıfımda! Anna değil ama olsun."},
+      {"s": 1, "en": "Good. I miss you already, Lucy.", "tr": "Güzel. Seni şimdiden özledim Lucy."},
+      {"s": 0, "en": "Mom, it's only four hours!", "tr": "Anne, sadece dört saat!"}
+    ],
+    "questions": [
+      {
+        "en": "Who is in Lucy's class?", "tr": "Lucy'nin sınıfında kim var?",
+        "options": ["Anna", "Sara", "Emma"],
+        "optionsTr": ["Anna", "Sara", "Emma"],
+        "answer": 2, "line": 4
+      },
+      {
+        "en": "How does Lucy feel?", "tr": "Lucy nasıl hissediyor?",
+        "options": ["Afraid", "Sad", "Excited"],
+        "optionsTr": ["Korkuyor", "Üzgün", "Heyecanlı"],
+        "answer": 2, "line": 4
+      }
+    ]
+  },
+  {
+    "unit": "a1-27", "kind": "dialog",
+    "titleTr": "En sevdiğim kafe", "titleEn": "My favorite cafe",
+    "speakers": ["Ruby", "Kate"],
+    "lines": [
+      {"s": 0, "en": "Let's go to the Blue Cafe, Kate! It's my favorite place.", "tr": "Kate, hadi Mavi Kafe'ye gidelim! En sevdiğim yer."},
+      {"s": 1, "en": "Is the coffee good there?", "tr": "Kahvesi iyi mi?"},
+      {"s": 0, "en": "No, it's terrible.", "tr": "Hayır, berbat."},
+      {"s": 1, "en": "OK. But the food is great, right?", "tr": "Peki. Ama yemekleri harika, değil mi?"},
+      {"s": 0, "en": "No, the food is bad, too.", "tr": "Yok, yemekleri de kötü."},
+      {"s": 1, "en": "Then why is it your favorite?", "tr": "O zaman neden en sevdiğin yer?"},
+      {"s": 0, "en": "Well, there's a new waiter. He's smart and funny, and he has beautiful hair!", "tr": "Şey, yeni bir garson var. Zeki, komik, saçları da çok güzel!"},
+      {"s": 1, "en": "Ah, Ruby! I can drink a bad coffee for you.", "tr": "Ah Ruby! Senin için kötü bir kahve içebilirim."}
+    ],
+    "questions": [
+      {
+        "en": "Why does Ruby go to the Blue Cafe?", "tr": "Ruby neden Mavi Kafe'ye gidiyor?",
+        "options": ["The coffee is good.", "The food is great.", "She likes a man there."],
+        "optionsTr": ["Kahvesi iyi.", "Yemekleri harika.", "Orada bir adamı beğeniyor."],
+        "answer": 2, "line": 6
+      },
+      {
+        "en": "What does Kate ask about first?", "tr": "Kate önce neyi soruyor?",
+        "options": ["The coffee", "The food", "The music"],
+        "optionsTr": ["Kahveyi", "Yemekleri", "Müziği"],
+        "answer": 0, "line": 1
+      },
+      {
+        "en": "What can Kate do for Ruby?", "tr": "Kate, Ruby için ne yapabilir?",
+        "options": ["Eat the food", "Drink the coffee", "Go to a new place"],
+        "optionsTr": ["Yemek yiyebilir", "Kahve içebilir", "Yeni bir yere gidebilir"],
+        "answer": 1, "line": 7
+      }
+    ]
+  },
+  {
+    "unit": "a1-28", "kind": "dialog",
+    "titleTr": "Bu çanta ne böyle?", "titleEn": "This bag!",
+    "speakers": ["Victor", "Grace"],
+    "lines": [
+      {"s": 0, "en": "Are you ready, Grace? The taxi is here.", "tr": "Hazır mısın Grace? Taksi geldi."},
+      {"s": 1, "en": "Yes! Can you take my bag, Victor?", "tr": "Evet! Çantamı alır mısın Victor?"},
+      {"s": 0, "en": "Oh! It's too heavy! What's in it?", "tr": "Of! Çok ağır! Ne var bunun içinde?"},
+      {"s": 1, "en": "Books. Twelve new books.", "tr": "Kitap. On iki yeni kitap."},
+      {"s": 0, "en": "Twelve? We're only going to the beach for four days!", "tr": "On iki mi? Plaja sadece dört günlüğüne gidiyoruz!"},
+      {"s": 1, "en": "I know, but I can't read at home in the city. It's too loud there!", "tr": "Biliyorum ama şehirde, evde okuyamıyorum. Orası çok gürültülü!"},
+      {"s": 0, "en": "OK. But this bag is full. Where are your clothes?", "tr": "Peki. Ama bu çanta dolu. Kıyafetlerin nerede?"},
+      {"s": 1, "en": "My clothes? Oh no!", "tr": "Kıyafetlerim mi? Eyvah!"}
+    ],
+    "questions": [
+      {
+        "en": "What is in Grace's bag?", "tr": "Grace'in çantasında ne var?",
+        "options": ["Only clothes", "Only books", "Books and clothes"],
+        "optionsTr": ["Sadece kıyafet", "Sadece kitap", "Kitap ve kıyafet"],
+        "answer": 1, "line": 3
+      },
+      {
+        "en": "How long is the trip?", "tr": "Gezi ne kadar sürüyor?",
+        "options": ["Twelve days", "Three days", "Four days"],
+        "optionsTr": ["On iki gün", "Üç gün", "Dört gün"],
+        "answer": 2, "line": 4
+      },
+      {
+        "en": "Where are they going?", "tr": "Nereye gidiyorlar?",
+        "options": ["To the mountains", "To the beach", "To the city"],
+        "optionsTr": ["Dağlara", "Plaja", "Şehre"],
+        "answer": 1, "line": 4
+      }
+    ]
+  },
+  {
+    "unit": "a1-29", "kind": "monolog",
+    "titleTr": "Sınav kâğıtları nerede?", "titleEn": "Where are the exams?",
+    "speakers": ["Teacher"],
+    "lines": [
+      {"s": 0, "en": "Good morning. Close your notebooks and take out a pencil, please. No pens!", "tr": "Günaydın. Defterlerinizi kapatın ve kurşun kalemlerinizi çıkarın lütfen. Tükenmez kalem yok!"},
+      {"s": 0, "en": "Today is our big history exam. Geography is tomorrow.", "tr": "Bugün büyük tarih sınavımız var. Coğrafya yarın."},
+      {"s": 0, "en": "Oh. Where are the papers? They're not in my bag. Are they in the car?", "tr": "Aa. Kâğıtlar nerede? Çantamda yok. Arabada mı acaba?"},
+      {"s": 0, "en": "Oh no! My dog was in the kitchen with my bag!", "tr": "Eyvah! Köpeğim çantamla birlikte mutfaktaydı!"},
+      {"s": 0, "en": "I'm sorry, class. My dog ate your exam.", "tr": "Kusura bakmayın çocuklar. Köpeğim sınavınızı yedi."},
+      {"s": 0, "en": "No exam today. Please, don't tell the other teachers!", "tr": "Bugün sınav yok. Lütfen öbür öğretmenlere söylemeyin!"}
+    ],
+    "questions": [
+      {
+        "en": "What subject is the exam?", "tr": "Sınav hangi dersten?",
+        "options": ["Science", "Geography", "History"],
+        "optionsTr": ["Fen", "Coğrafya", "Tarih"],
+        "answer": 2, "line": 1
+      },
+      {
+        "en": "Where was the teacher's bag?", "tr": "Öğretmenin çantası neredeydi?",
+        "options": ["In the kitchen", "In the car", "In the classroom"],
+        "optionsTr": ["Mutfakta", "Arabada", "Sınıfta"],
+        "answer": 0, "line": 3
+      },
+      {
+        "en": "What must the students take out?", "tr": "Öğrenciler ne çıkarmalı?",
+        "options": ["A pen", "A pencil", "A notebook"],
+        "optionsTr": ["Tükenmez kalem", "Kurşun kalem", "Defter"],
+        "answer": 1, "line": 0
+      }
+    ]
+  },
+  {
+    "unit": "a1-30", "kind": "dialog",
+    "titleTr": "Derste bir soru", "titleEn": "A question in class",
+    "speakers": ["Ali", "Teacher"],
+    "lines": [
+      {"s": 0, "en": "Teacher, can I say something? I am boring.", "tr": "Öğretmenim, bir şey söyleyebilir miyim? Ben sıkıcıyım."},
+      {"s": 1, "en": "You? No, Ali! You're very interesting!", "tr": "Sen mi? Hayır Ali! Sen çok ilginçsin!"},
+      {"s": 0, "en": "No, no. I don't understand this lesson. I want to sleep!", "tr": "Yok, yok. Bu dersi anlamıyorum. Uyumak istiyorum!"},
+      {"s": 1, "en": "Ah! You're bored. That is the correct word.", "tr": "Haa! Sıkılmışsın. Doğru kelime \"bored\"."},
+      {"s": 0, "en": "And what is the meaning of boring?", "tr": "Peki \"boring\" ne demek?"},
+      {"s": 1, "en": "For example, a long, bad song is boring.", "tr": "Mesela uzun ve kötü bir şarkı sıkıcıdır."},
+      {"s": 0, "en": "OK. So, I am bored, because the lesson is boring!", "tr": "Tamam. Yani ben sıkıldım, çünkü ders sıkıcı!"},
+      {"s": 1, "en": "Well, now your sentence is perfect, Ali.", "tr": "Eh, artık cümlen mükemmel Ali."}
+    ],
+    "questions": [
+      {
+        "en": "What is the correct sentence for Ali?", "tr": "Ali için doğru cümle hangisi?",
+        "options": ["\"I am boring.\"", "\"I am bored.\"", "\"I am interesting.\""],
+        "optionsTr": ["\"Ben sıkıcıyım.\"", "\"Ben sıkıldım.\"", "\"Ben ilginç biriyim.\""],
+        "answer": 1, "line": 3
+      },
+      {
+        "en": "What is the teacher's example?", "tr": "Öğretmenin örneği ne?",
+        "options": ["A long, bad song", "A long, bad lesson", "A long, bad sentence"],
+        "optionsTr": ["Uzun ve kötü bir şarkı", "Uzun ve kötü bir ders", "Uzun ve kötü bir cümle"],
+        "answer": 0, "line": 5
+      }
+    ]
+  },
+  {
+    "unit": "a1-31", "kind": "dialog",
+    "titleTr": "İş görüşmesi", "titleEn": "The interview",
+    "speakers": ["Manager", "Amy"],
+    "lines": [
+      {"s": 0, "en": "Hello, Amy. So, why do you want to work with animals?", "tr": "Merhaba Amy. Peki, neden hayvanlarla çalışmak istiyorsunuz?"},
+      {"s": 1, "en": "Animals? I want to work in an office.", "tr": "Hayvanlarla mı? Ben ofiste çalışmak istiyorum."},
+      {"s": 0, "en": "But this is an animal hospital.", "tr": "Ama burası hayvan hastanesi."},
+      {"s": 1, "en": "Oh no! My interview is at the bank!", "tr": "Eyvah! Benim görüşmem bankada!"},
+      {"s": 0, "en": "The bank is upstairs. This job is with cats and dogs.", "tr": "Banka üst katta. Bu iş kedi ve köpeklerle."},
+      {"s": 1, "en": "I'm so sorry! Can I ask one question?", "tr": "Çok özür dilerim! Bir soru sorabilir miyim?"},
+      {"s": 0, "en": "Of course.", "tr": "Tabii."},
+      {"s": 1, "en": "What is the salary here?", "tr": "Burada maaş ne kadar?"}
+    ],
+    "questions": [
+      {
+        "en": "Where is Amy's interview?", "tr": "Amy'nin görüşmesi nerede?",
+        "options": ["At a school", "At a bank", "At a hospital"],
+        "optionsTr": ["Bir okulda", "Bir bankada", "Bir hastanede"],
+        "answer": 1, "line": 3
+      },
+      {
+        "en": "What does Amy ask about at the end?", "tr": "Amy en sonda neyi soruyor?",
+        "options": ["The salary", "The animals", "The office"],
+        "optionsTr": ["Maaşı", "Hayvanları", "Ofisi"],
+        "answer": 0, "line": 7
+      }
+    ]
+  },
+  {
+    "unit": "a1-32", "kind": "dialog",
+    "titleTr": "Polis!", "titleEn": "Police!",
+    "speakers": ["Woman", "Actor"],
+    "lines": [
+      {"s": 0, "en": "Police! Help! My bag is here, but that man has my coat!", "tr": "Polis! İmdat! Çantam burada ama şu adam paltomu aldı!"},
+      {"s": 1, "en": "I'm sorry. I'm not a police officer.", "tr": "Kusura bakmayın. Ben polis değilim."},
+      {"s": 0, "en": "But your uniform!", "tr": "Ama üniformanız var!"},
+      {"s": 1, "en": "I'm an actor. We're making a TV show here.", "tr": "Ben oyuncuyum. Burada bir dizi çekiyoruz."},
+      {"s": 0, "en": "Oh. And that woman with the police car?", "tr": "Ya. Peki polis arabasının yanındaki şu kadın?"},
+      {"s": 1, "en": "She's a singer. She plays my boss.", "tr": "O şarkıcı. Benim şefimi oynuyor."},
+      {"s": 0, "en": "And the man with my coat?", "tr": "Ya paltomu alan adam?"},
+      {"s": 1, "en": "He's an actor, too. He thinks your coat is for the show!", "tr": "O da oyuncu. Paltonuzu dizi için sanıyor!"}
+    ],
+    "questions": [
+      {
+        "en": "What does the man take from the woman?", "tr": "Adam kadından ne alıyor?",
+        "options": ["Her phone", "Her bag", "Her coat"],
+        "optionsTr": ["Telefonunu", "Çantasını", "Paltosunu"],
+        "answer": 2, "line": 0
+      },
+      {
+        "en": "What is the job of the woman with the car?", "tr": "Arabanın yanındaki kadının işi ne?",
+        "options": ["She is a dancer.", "She is a police officer.", "She is a singer."],
+        "optionsTr": ["Dansçı.", "Polis.", "Şarkıcı."],
+        "answer": 2, "line": 5
+      }
+    ]
+  },
+  {
+    "unit": "a1-33", "kind": "dialog",
+    "titleTr": "Pazardaki lamba", "titleEn": "A lamp at the market",
+    "speakers": ["Customer", "Seller"],
+    "lines": [
+      {"s": 0, "en": "Excuse me. How much is this lamp?", "tr": "Pardon. Bu lamba ne kadar?"},
+      {"s": 1, "en": "It's fifty dollars.", "tr": "Elli dolar."},
+      {"s": 0, "en": "Oh, that's expensive! I only have thirty.", "tr": "Ay, pahalıymış! Bende sadece otuz var."},
+      {"s": 1, "en": "OK, for you, the price is thirty. It's a big discount!", "tr": "Tamam, size otuz olsun. Büyük indirim!"},
+      {"s": 0, "en": "Great, I'll take it! Here's one hundred. Do you have change?", "tr": "Harika, alıyorum! Buyurun, yüz dolar. Para üstü var mı?"},
+      {"s": 1, "en": "One hundred?", "tr": "Yüz mü?"},
+      {"s": 0, "en": "Oh. Well.", "tr": "Ay. Şey."},
+      {"s": 1, "en": "Yes, I have change. And the lamp is fifty dollars again!", "tr": "Evet, para üstü var. Lamba da yeniden elli dolar!"}
+    ],
+    "questions": [
+      {
+        "en": "Why does the seller give a discount?", "tr": "Satıcı neden indirim yapıyor?",
+        "options": ["The lamp is very big.", "The customer has only a little money.", "The customer wants two lamps."],
+        "optionsTr": ["Lamba çok büyük.", "Müşterinin az parası var.", "Müşteri iki lamba istiyor."],
+        "answer": 1, "line": 2
+      },
+      {
+        "en": "What is the price at the end?", "tr": "Sonunda fiyat ne?",
+        "options": ["Thirty dollars", "Fifty dollars", "One hundred dollars"],
+        "optionsTr": ["Otuz dolar", "Elli dolar", "Yüz dolar"],
+        "answer": 1, "line": 7
+      }
+    ]
+  },
+  {
+    "unit": "a1-34", "kind": "dialog",
+    "titleTr": "Bankada bir çocuk", "titleEn": "At the bank",
+    "speakers": ["Clerk", "Eric"],
+    "lines": [
+      {"s": 0, "en": "Good morning. Can I help you?", "tr": "Günaydın. Yardımcı olabilir miyim?"},
+      {"s": 1, "en": "Yes, please. I'm Eric. I want to save my money.", "tr": "Evet lütfen. Ben Eric. Paramı biriktirmek istiyorum."},
+      {"s": 0, "en": "Great! How much do you have?", "tr": "Harika! Ne kadar paran var?"},
+      {"s": 1, "en": "This is all of it. Four dollars and some cents.", "tr": "Hepsi bu. Dört dolar ve biraz bozukluk."},
+      {"s": 0, "en": "What do you want to buy?", "tr": "Ne almak istiyorsun?"},
+      {"s": 1, "en": "A house for my grandma. A small one!", "tr": "Babaanneme bir ev. Küçük bir tane!"},
+      {"s": 0, "en": "That's a lot of money.", "tr": "O çok para."},
+      {"s": 1, "en": "I know. I get one dollar every Friday. See you on Monday!", "tr": "Biliyorum. Her cuma bir dolar alıyorum. Pazartesi görüşürüz!"}
+    ],
+    "questions": [
+      {
+        "en": "How much money does Eric have?", "tr": "Eric'in ne kadar parası var?",
+        "options": ["About one dollar", "About four dollars", "About ten dollars"],
+        "optionsTr": ["Yaklaşık bir dolar", "Yaklaşık dört dolar", "Yaklaşık on dolar"],
+        "answer": 1, "line": 3
+      },
+      {
+        "en": "Who is the money for?", "tr": "Para kimin için?",
+        "options": ["His mom", "His grandma", "His sister"],
+        "optionsTr": ["Annesi", "Babaannesi", "Kız kardeşi"],
+        "answer": 1, "line": 5
+      },
+      {
+        "en": "When is he coming back?", "tr": "Ne zaman yine geliyor?",
+        "options": ["On Monday", "On Wednesday", "On Friday"],
+        "optionsTr": ["Pazartesi günü", "Çarşamba günü", "Cuma günü"],
+        "answer": 0, "line": 7
+      }
+    ]
+  },
+  {
+    "unit": "a1-35", "kind": "monolog",
+    "titleTr": "Dedemden sesli mesaj", "titleEn": "A message from Grandpa",
+    "speakers": ["Grandpa"],
+    "lines": [
+      {"s": 0, "en": "Hi, Ellen, it's Grandpa. We're on the island!", "tr": "Selam Ellen, ben deden. Adadayız!"},
+      {"s": 0, "en": "The hotel is beautiful, and the beach is near.", "tr": "Otel çok güzel, plaj da yakın."},
+      {"s": 0, "en": "But our suitcases aren't here. They're on vacation in another country!", "tr": "Ama bavullarımız burada değil. Onlar başka bir ülkede tatilde!"},
+      {"s": 0, "en": "So I swim in my jeans, and Grandma swims in my T-shirt.", "tr": "Ben de kot pantolonumla yüzüyorum, babaannen de benim tişörtümle."},
+      {"s": 0, "en": "No photos, sorry. My camera is in the suitcase. But my phone is here!", "tr": "Fotoğraf yok, kusura bakma. Fotoğraf makinem bavulda. Ama telefonum burada!"},
+      {"s": 0, "en": "We're coming home on Sunday, and our suitcases on Monday!", "tr": "Biz pazar günü eve dönüyoruz, bavullarımız pazartesi!"}
+    ],
+    "questions": [
+      {
+        "en": "What does Grandpa wear in the sea?", "tr": "Dede denizde ne giyiyor?",
+        "options": ["His T-shirt", "His jeans", "His shoes"],
+        "optionsTr": ["Tişörtünü", "Kot pantolonunu", "Ayakkabısını"],
+        "answer": 1, "line": 3
+      },
+      {
+        "en": "What can't he use there?", "tr": "Orada neyi kullanamıyor?",
+        "options": ["His phone", "His glasses", "His camera"],
+        "optionsTr": ["Telefonunu", "Gözlüğünü", "Fotoğraf makinesini"],
+        "answer": 2, "line": 4
+      },
+      {
+        "en": "When is he coming home?", "tr": "Eve ne zaman dönüyor?",
+        "options": ["On Sunday", "On Monday", "On Saturday"],
+        "optionsTr": ["Pazar günü", "Pazartesi günü", "Cumartesi günü"],
+        "answer": 0, "line": 5
+      }
+    ]
+  },
+  {
+    "unit": "a1-36", "kind": "dialog",
+    "titleTr": "Kapıdaki hediye", "titleEn": "A present at the door",
+    "speakers": ["Woman", "Jack"],
+    "lines": [
+      {"s": 0, "en": "Hi! You're Jack, right? You play the guitar.", "tr": "Selam! Siz Jack'siniz, değil mi? Gitar çalıyorsunuz."},
+      {"s": 1, "en": "Yes! Are you from upstairs?", "tr": "Evet! Siz üst kattan mısınız?"},
+      {"s": 0, "en": "No, I live downstairs. I work every evening, but I hear you every morning!", "tr": "Hayır, alt katta oturuyorum. Her akşam çalışıyorum ama her sabah sizi duyuyorum!"},
+      {"s": 1, "en": "Oh! Do you like my music?", "tr": "Aa! Müziğimi seviyor musunuz?"},
+      {"s": 0, "en": "Well, it's nice. But it's always the same song.", "tr": "Şey, güzel. Ama hep aynı şarkı."},
+      {"s": 1, "en": "Sorry. It's my new hobby. I only know one song.", "tr": "Kusura bakmayın. Yeni hobim. Bir tek o şarkıyı biliyorum."},
+      {"s": 0, "en": "So, here's a present for you. It's a book with fifty songs.", "tr": "O yüzden size bir hediye getirdim. İçinde elli şarkı olan bir kitap."}
+    ],
+    "questions": [
+      {
+        "en": "Where does the visitor live?", "tr": "Gelen kişi nerede oturuyor?",
+        "options": ["Upstairs", "Next door", "Downstairs"],
+        "optionsTr": ["Üst katta", "Yan dairede", "Alt katta"],
+        "answer": 2, "line": 2
+      },
+      {
+        "en": "When does Jack play the guitar?", "tr": "Jack ne zaman gitar çalıyor?",
+        "options": ["Every morning", "Every evening", "Every weekend"],
+        "optionsTr": ["Her sabah", "Her akşam", "Her hafta sonu"],
+        "answer": 0, "line": 2
+      },
+      {
+        "en": "What is the present?", "tr": "Hediye ne?",
+        "options": ["A guitar", "A book", "A song"],
+        "optionsTr": ["Bir gitar", "Bir kitap", "Bir şarkı"],
+        "answer": 1, "line": 6
+      }
+    ]
+  },
+  {
+    "unit": "a1-37", "kind": "monolog",
+    "titleTr": "Koşuda son dakika", "titleEn": "The big run",
+    "speakers": ["Reporter"],
+    "lines": [
+      {"s": 0, "en": "Hello, sports fans! Welcome to the city run!", "tr": "Merhaba sporseverler! Şehir koşusuna hoş geldiniz!"},
+      {"s": 0, "en": "Tom Hill is first. He runs very fast. He's going to win!", "tr": "Tom Hill birinci. Çok hızlı koşuyor. Kazanacak!"},
+      {"s": 0, "en": "But wait. Where is he going? To the river? That isn't the road!", "tr": "Ama durun. Nereye gidiyor? Nehre mi? Orası yol değil!"},
+      {"s": 0, "en": "No, it's the swimming pool! Oh no! Tom is in the water!", "tr": "Hayır, yüzme havuzu! Olamaz! Tom suda!"},
+      {"s": 0, "en": "And here comes Helen Bell. She's eighty years old.", "tr": "İşte Helen Bell geliyor. Seksen yaşında."},
+      {"s": 0, "en": "She doesn't run. She only walks. And she wins!", "tr": "Koşmuyor. Sadece yürüyor. Ve kazanıyor!"}
+    ],
+    "questions": [
+      {
+        "en": "Where does Tom go?", "tr": "Tom nereye gidiyor?",
+        "options": ["Into a park", "Into a river", "Into a pool"],
+        "optionsTr": ["Bir parka", "Bir nehre", "Bir havuza"],
+        "answer": 2, "line": 3
+      },
+      {
+        "en": "What does Helen do?", "tr": "Helen ne yapıyor?",
+        "options": ["She walks.", "She runs fast.", "She stops."],
+        "optionsTr": ["Yürüyor.", "Hızlı koşuyor.", "Duruyor."],
+        "answer": 0, "line": 5
+      }
+    ]
+  },
+  {
+    "unit": "a1-38", "kind": "dialog",
+    "titleTr": "Babaanneyi aramak", "titleEn": "Calling Grandma",
+    "speakers": ["Luke", "Grandma"],
+    "lines": [
+      {"s": 0, "en": "Hello, Grandma! Did you read my message? Can you see me?", "tr": "Merhaba babaanne! Mesajımı okudun mu? Beni görüyor musun?"},
+      {"s": 1, "en": "No, Luke. I can only hear you.", "tr": "Hayır Luke. Seni sadece duyuyorum."},
+      {"s": 0, "en": "Did you turn on the screen?", "tr": "Ekranı açtın mı?"},
+      {"s": 1, "en": "Yes, it's on.", "tr": "Evet, açık."},
+      {"s": 0, "en": "I see something pink. Is it your hat? No, it's your ear!", "tr": "Pembe bir şey görüyorum. Şapkan mı? Yok, bu senin kulağın!"},
+      {"s": 1, "en": "My ear?", "tr": "Kulağım mı?"},
+      {"s": 0, "en": "Grandma, this is a video call! Don't hold the phone to your ear!", "tr": "Babaanne, bu görüntülü arama! Telefonu kulağına tutma!"},
+      {"s": 1, "en": "Oh! There you are! Your room is so dirty!", "tr": "Aa! Şimdi gördüm seni! Odan ne kadar kirli!"}
+    ],
+    "questions": [
+      {
+        "en": "What pink thing does Luke see?", "tr": "Luke pembe olarak ne görüyor?",
+        "options": ["Grandma's hat", "Grandma's ear", "Grandma's phone"],
+        "optionsTr": ["Babaannenin şapkasını", "Babaannenin kulağını", "Babaannenin telefonunu"],
+        "answer": 1, "line": 4
+      },
+      {
+        "en": "What is dirty?", "tr": "Kirli olan ne?",
+        "options": ["Luke's room", "Grandma's phone", "Grandma's screen"],
+        "optionsTr": ["Luke'un odası", "Babaannenin telefonu", "Babaannenin ekranı"],
+        "answer": 0, "line": 7
+      }
+    ]
+  },
+  {
+    "unit": "a1-39", "kind": "monolog",
+    "titleTr": "Radyoda hava durumu", "titleEn": "The weather on the radio",
+    "speakers": ["Radio host"],
+    "lines": [
+      {"s": 0, "en": "Good morning! Here's the weather for today.", "tr": "Günaydın! İşte bugünün hava durumu."},
+      {"s": 0, "en": "It's warm and sunny. There's no wind and no rain.", "tr": "Hava sıcak ve güneşli. Rüzgâr yok, yağmur yok."},
+      {"s": 0, "en": "Spring is over! It's a perfect summer day, so leave your umbrella at home!", "tr": "İlkbahar bitti! Tam bir yaz günü, şemsiyenizi evde bırakın!"},
+      {"s": 0, "en": "Oh, here's my friend Wendy. Wendy, why are you so wet?", "tr": "Aa, arkadaşım Wendy geldi. Wendy, neden bu kadar ıslaksın?"},
+      {"s": 0, "en": "What? Now? Outside?", "tr": "Ne? Şimdi mi? Dışarıda mı?"},
+      {"s": 0, "en": "OK, everyone. Please go back and get your umbrella!", "tr": "Tamam millet. Lütfen geri dönüp şemsiyenizi alın!"}
+    ],
+    "questions": [
+      {
+        "en": "What season is it?", "tr": "Hangi mevsim?",
+        "options": ["Spring", "Summer", "Fall"],
+        "optionsTr": ["İlkbahar", "Yaz", "Sonbahar"],
+        "answer": 1, "line": 2
+      },
+      {
+        "en": "What must people do now?", "tr": "İnsanlar şimdi ne yapmalı?",
+        "options": ["Get their umbrellas", "Leave their umbrellas at home", "Stay at home"],
+        "optionsTr": ["Şemsiyelerini almalı", "Şemsiyelerini evde bırakmalı", "Evde kalmalı"],
+        "answer": 0, "line": 5
+      }
+    ]
+  },
+  {
+    "unit": "a1-40", "kind": "dialog",
+    "titleTr": "Köyde ilk gece", "titleEn": "First night in the country",
+    "speakers": ["Alex", "Grandpa"],
+    "lines": [
+      {"s": 0, "en": "Grandpa, I can't sleep. What's that noise?", "tr": "Dede, uyuyamıyorum. O ses ne?"},
+      {"s": 1, "en": "It's only the river.", "tr": "O sadece nehir."},
+      {"s": 0, "en": "And that?", "tr": "Ya şu?"},
+      {"s": 1, "en": "That's a cow, Alex. She says good night.", "tr": "O bir inek Alex. İyi geceler diyor."},
+      {"s": 0, "en": "I don't like it here. In the city, I only hear cars.", "tr": "Burayı sevmedim. Şehirde sadece araba sesi duyarım."},
+      {"s": 0, "en": "And that big black thing next to the tree?", "tr": "Ya ağacın yanındaki şu kocaman siyah şey?"},
+      {"s": 1, "en": "That's our horse.", "tr": "O bizim atımız."},
+      {"s": 1, "en": "Come to the window. Now look up at the sky.", "tr": "Pencereye gel. Şimdi gökyüzüne bak."},
+      {"s": 0, "en": "Wow! So many stars! Can we sleep outside tomorrow?", "tr": "Vay! Ne çok yıldız! Yarın dışarıda uyuyabilir miyiz?"}
+    ],
+    "questions": [
+      {
+        "en": "What is the first noise?", "tr": "İlk ses ne?",
+        "options": ["The wind", "A cow", "The river"],
+        "optionsTr": ["Rüzgâr", "Bir inek", "Nehir"],
+        "answer": 2, "line": 1
+      },
+      {
+        "en": "What is next to the tree?", "tr": "Ağacın yanında ne var?",
+        "options": ["A horse", "A cow", "A car"],
+        "optionsTr": ["Bir at", "Bir inek", "Bir araba"],
+        "answer": 0, "line": 6
+      },
+      {
+        "en": "What does Alex want to do tomorrow?", "tr": "Alex yarın ne yapmak istiyor?",
+        "options": ["Go to the city", "Sleep outside", "Look at the cow"],
+        "optionsTr": ["Şehre gitmek", "Dışarıda uyumak", "İneğe bakmak"],
+        "answer": 1, "line": 8
+      }
+    ]
+  },
+  {
+    "unit": "a1-41", "kind": "monolog",
+    "titleTr": "Aile fotoğrafı", "titleEn": "The family photo",
+    "speakers": ["Man"],
+    "lines": [
+      {"s": 0, "en": "OK, everybody, look at the camera!", "tr": "Tamam millet, kameraya bakın!"},
+      {"s": 0, "en": "Grandma, please sit here. Boys, stand next to her. Girls, sit in front of her.", "tr": "Babaanne, sen şuraya otur lütfen. Oğlanlar, siz yanında durun. Kızlar, siz önüne oturun."},
+      {"s": 0, "en": "Aunt Anna, give the baby to Uncle Jim. No, not to the dog!", "tr": "Anna teyze, bebeği Jim amcaya ver. Hayır, köpeğe değil!"},
+      {"s": 0, "en": "Good! Now wait. Someone isn't here.", "tr": "Güzel! Şimdi durun. Biri eksik."},
+      {"s": 0, "en": "Where's Dad? We can't find Dad!", "tr": "Baba nerede? Babayı bulamıyoruz!"},
+      {"s": 0, "en": "Oh! I'm Dad! Wait, I'm coming!", "tr": "Aa! Baba benim! Bekleyin, geliyorum!"}
+    ],
+    "questions": [
+      {
+        "en": "Where are the boys?", "tr": "Oğlanlar nerede?",
+        "options": ["Next to Grandma", "Behind Grandma", "In front of Grandma"],
+        "optionsTr": ["Babaannenin yanında", "Babaannenin arkasında", "Babaannenin önünde"],
+        "answer": 0, "line": 1
+      },
+      {
+        "en": "Who takes the baby?", "tr": "Bebeği kim alıyor?",
+        "options": ["Grandpa", "Aunt Anna", "Uncle Jim"],
+        "optionsTr": ["Dede", "Anna teyze", "Jim amca"],
+        "answer": 2, "line": 2
+      }
+    ]
+  },
+  {
+    "unit": "a1-42", "kind": "monolog",
+    "titleTr": "Coco evde", "titleEn": "Coco at home",
+    "speakers": ["Mark"],
+    "lines": [
+      {"s": 0, "en": "Hi, Julia. It's Mark. Can you help me on Thursday? My mother can't.", "tr": "Selam Julia, ben Mark. Perşembe günü bana yardım eder misin? Annem edemiyor."},
+      {"s": 0, "en": "I'm visiting my sister. I'm back on Saturday. Can you look after my bird, Coco?", "tr": "Ablamı ziyarete gidiyorum. Cumartesi dönüyorum. Kuşum Coco'ya bakabilir misin?"},
+      {"s": 0, "en": "Give her some bread and water, please. There's no fruit at home.", "tr": "Ona biraz ekmek ve su ver lütfen. Evde meyve yok."},
+      {"s": 0, "en": "She loves people, so talk to her.", "tr": "İnsanları çok sever, o yüzden onunla konuş."},
+      {"s": 0, "en": "But don't tell her anything important!", "tr": "Ama ona önemli bir şey söyleme!"},
+      {"s": 0, "en": "Coco talks, too, and she tells everybody. Call me!", "tr": "Coco da konuşur ve herkese anlatır. Ara beni!"}
+    ],
+    "questions": [
+      {
+        "en": "Who is Mark visiting?", "tr": "Mark kimi ziyaret ediyor?",
+        "options": ["His mother", "His friend", "His sister"],
+        "optionsTr": ["Annesini", "Arkadaşını", "Ablasını"],
+        "answer": 2, "line": 1
+      },
+      {
+        "en": "What does Coco eat?", "tr": "Coco ne yiyor?",
+        "options": ["Fruit", "Rice", "Bread"],
+        "optionsTr": ["Meyve", "Pirinç", "Ekmek"],
+        "answer": 2, "line": 2
+      },
+      {
+        "en": "What day does Mark need help?", "tr": "Mark'a hangi gün yardım lazım?",
+        "options": ["On Thursday", "On Friday", "On Saturday"],
+        "optionsTr": ["Perşembe günü", "Cuma günü", "Cumartesi günü"],
+        "answer": 0, "line": 0
+      }
+    ]
+  },
+  {
+    "unit": "a1-43", "kind": "dialog",
+    "titleTr": "Gazetede haber var", "titleEn": "In the newspaper",
+    "speakers": ["Emma", "Dad"],
+    "lines": [
+      {"s": 0, "en": "Dad! There's a story about you in the newspaper!", "tr": "Baba! Gazetede seninle ilgili bir haber var!"},
+      {"s": 1, "en": "Really? About me? Read it!", "tr": "Gerçekten mi? Benim hakkımda mı? Oku!"},
+      {"s": 0, "en": "The title is \"Man Helps Horse in River.\"", "tr": "Başlığı \"Adam Nehirdeki Ata Yardım Etti\"."},
+      {"s": 1, "en": "That's me! Is my name there?", "tr": "O benim! Adım yazıyor mu?"},
+      {"s": 0, "en": "No. It only says \"a local man.\"", "tr": "Hayır. Sadece \"bir mahalleli\" diyor."},
+      {"s": 1, "en": "Oh. And is there a picture?", "tr": "Hay Allah. Peki resim var mı?"},
+      {"s": 0, "en": "Yes! It's a big picture, on page one!", "tr": "Evet! Kocaman bir resim, birinci sayfada!"},
+      {"s": 1, "en": "Great! How do I look?", "tr": "Harika! Nasıl çıkmışım?"},
+      {"s": 0, "en": "Well, Dad, it's a picture of the horse.", "tr": "Şey baba, resimdeki at."}
+    ],
+    "questions": [
+      {
+        "en": "What animal did Dad help?", "tr": "Baba hangi hayvana yardım etti?",
+        "options": ["A cat", "A dog", "A horse"],
+        "optionsTr": ["Bir kediye", "Bir köpeğe", "Bir ata"],
+        "answer": 2, "line": 2
+      },
+      {
+        "en": "What does the newspaper call Dad?", "tr": "Gazete babaya ne diyor?",
+        "options": ["\"A big man\"", "\"A young man\"", "\"A local man\""],
+        "optionsTr": ["\"İri bir adam\"", "\"Genç bir adam\"", "\"Bir mahalleli\""],
+        "answer": 2, "line": 4
+      },
+      {
+        "en": "Who is in the picture?", "tr": "Resimde kim var?",
+        "options": ["Only the animal", "Only Dad", "Dad and the animal"],
+        "optionsTr": ["Sadece hayvan", "Sadece baba", "Baba ve hayvan"],
+        "answer": 0, "line": 8
+      }
+    ]
+  },
+  {
+    "unit": "a1-44", "kind": "dialog",
+    "titleTr": "Yine geç kaldın", "titleEn": "Late again",
+    "speakers": ["Boss", "Fred"],
+    "lines": [
+      {"s": 0, "en": "You're late, Fred. What's the reason today?", "tr": "Geç kaldın Fred. Bugünkü sebep ne?"},
+      {"s": 1, "en": "There was a problem with the bus.", "tr": "Otobüste bir sorun vardı."},
+      {"s": 0, "en": "The bus? I don't believe you.", "tr": "Otobüs mü? Sana inanmıyorum."},
+      {"s": 1, "en": "Why? It's possible!", "tr": "Neden? Olabilir!"},
+      {"s": 0, "en": "It isn't possible, Fred. The office is upstairs, and you live downstairs!", "tr": "Olamaz Fred. Ofis üst katta, sen de alt katta oturuyorsun!"},
+      {"s": 1, "en": "Maybe it was a problem with the stairs?", "tr": "Belki de merdivenlerde bir sorun vardı?"},
+      {"s": 0, "en": "I have an idea. Tell me the real reason.", "tr": "Bir fikrim var. Bana gerçek sebebi söyle."},
+      {"s": 1, "en": "OK. My bed is so good, and work is so bad.", "tr": "Peki. Yatağım çok güzel, iş çok kötü."}
+    ],
+    "questions": [
+      {
+        "en": "What is Fred's first reason?", "tr": "Fred'in ilk sebebi ne?",
+        "options": ["His bed", "The stairs", "The bus"],
+        "optionsTr": ["Yatağı", "Merdivenler", "Otobüs"],
+        "answer": 2, "line": 1
+      },
+      {
+        "en": "Where does Fred live?", "tr": "Fred nerede oturuyor?",
+        "options": ["Upstairs", "Downstairs", "Next door"],
+        "optionsTr": ["Üst katta", "Alt katta", "Yan binada"],
+        "answer": 1, "line": 4
+      }
+    ]
+  },
+  {
+    "unit": "a1-45", "kind": "dialog",
+    "titleTr": "Gizli parti planı", "titleEn": "The party plan",
+    "speakers": ["Mia", "Jake"],
+    "lines": [
+      {"s": 0, "en": "I have a plan for Mom's birthday party. Here's my list, Jake.", "tr": "Annemin doğum günü partisi için bir planım var. İşte listem Jake."},
+      {"s": 1, "en": "Great. Let me check it. Cake?", "tr": "Harika. Bir bakayım. Pasta?"},
+      {"s": 0, "en": "Yes. Dad is preparing it.", "tr": "Var. Babam hazırlıyor."},
+      {"s": 1, "en": "Music? Guests?", "tr": "Müzik? Misafirler?"},
+      {"s": 0, "en": "Twenty people. The list is complete!", "tr": "Yirmi kişi. Liste tamam!"},
+      {"s": 1, "en": "And what day is the party?", "tr": "Peki parti hangi gün?"},
+      {"s": 0, "en": "This Saturday.", "tr": "Bu cumartesi."},
+      {"s": 1, "en": "Mia, Mom is at Grandma's house on Saturday!", "tr": "Mia, annem cumartesi günü anneannemde!"},
+      {"s": 0, "en": "Oh no. The plan is perfect, but the most important guest isn't here!", "tr": "Eyvah. Plan mükemmel ama en önemli misafir yok!"}
+    ],
+    "questions": [
+      {
+        "en": "Who is making the cake?", "tr": "Pastayı kim yapıyor?",
+        "options": ["Grandma", "Dad", "Jake"],
+        "optionsTr": ["Anneanne", "Baba", "Jake"],
+        "answer": 1, "line": 2
+      },
+      {
+        "en": "What is Jake's last question about?", "tr": "Jake'in son sorusu ne hakkında?",
+        "options": ["The music", "The guests", "The day"],
+        "optionsTr": ["Müzik", "Misafirler", "Gün"],
+        "answer": 2, "line": 5
+      },
+      {
+        "en": "Where is Mom on Saturday?", "tr": "Annesi cumartesi nerede?",
+        "options": ["At Grandma's house", "At Mia's house", "At her office"],
+        "optionsTr": ["Anneannede", "Mia'nın evinde", "Ofisinde"],
+        "answer": 0, "line": 7
+      }
+    ]
+  },
+  {
+    "unit": "a1-46", "kind": "dialog",
+    "titleTr": "İki fincan kahve", "titleEn": "Two cups of coffee",
+    "speakers": ["Tina", "Pete"],
+    "lines": [
+      {"s": 0, "en": "Here are two cups of coffee. Are they the same kind or different?", "tr": "İşte iki fincan kahve. Aynı tür mü, farklı mı?"},
+      {"s": 1, "en": "The first tastes like sugar. The second tastes like fresh fruit!", "tr": "Birincisinde şeker tadı var. İkincisinde taze meyve tadı var!"},
+      {"s": 0, "en": "So they're different?", "tr": "Yani farklılar mı?"},
+      {"s": 1, "en": "Very different! The second one is an expensive type.", "tr": "Çok farklılar! İkincisi pahalı bir tür."},
+      {"s": 0, "en": "Is that your final answer?", "tr": "Son cevabın bu mu?"},
+      {"s": 1, "en": "Yes. I know coffee!", "tr": "Evet. Ben kahveden anlarım!"},
+      {"s": 0, "en": "Pete, both cups are from the same bag. It was two dollars!", "tr": "Pete, iki fincan da aynı paketten. İki dolardı!"},
+      {"s": 1, "en": "Oh. Then the only difference is the cup.", "tr": "Ya. O zaman tek fark fincan."}
+    ],
+    "questions": [
+      {
+        "en": "What does the second cup taste like?", "tr": "İkinci fincanda ne tadı var?",
+        "options": ["Chocolate", "Sugar", "Fruit"],
+        "optionsTr": ["Çikolata", "Şeker", "Meyve"],
+        "answer": 2, "line": 1
+      },
+      {
+        "en": "What is different?", "tr": "Farklı olan ne?",
+        "options": ["The coffee", "The bag", "The cup"],
+        "optionsTr": ["Kahve", "Paket", "Fincan"],
+        "answer": 2, "line": 7
+      }
+    ]
+  },
+  {
+    "unit": "a1-47", "kind": "monolog",
+    "titleTr": "Bu festival başka", "titleEn": "A special festival",
+    "speakers": ["Singer"],
+    "lines": [
+      {"s": 0, "en": "Hello, everyone! It's the first day! This festival is a big part of my life.", "tr": "Herkese merhaba! Bugün ilk gün! Bu festivalin hayatımda büyük bir yeri var."},
+      {"s": 0, "en": "Twenty years ago, my mother was here, on the last day. The hospital was far away.", "tr": "Yirmi yıl önce annem buradaydı, son gün. Hastane çok uzaktaydı."},
+      {"s": 0, "en": "Then it happened. I was born, right there, behind that tree!", "tr": "Sonra olan oldu. Ben doğdum, tam orada, şu ağacın arkasında!"},
+      {"s": 0, "en": "The music stopped, and the singer gave me his name.", "tr": "Müzik durdu ve şarkıcı bana kendi adını verdi."},
+      {"s": 0, "en": "His name was Danny. I'm Danny, too.", "tr": "Onun adı Danny'ydi. Ben de Danny'yim."},
+      {"s": 0, "en": "And this year, I'm the singer!", "tr": "Ve bu yıl şarkıcı benim!"}
+    ],
+    "questions": [
+      {
+        "en": "Where was the man born?", "tr": "Adam nerede doğdu?",
+        "options": ["In a hospital", "Behind a tree", "In a small car"],
+        "optionsTr": ["Bir hastanede", "Bir ağacın arkasında", "Küçük bir arabada"],
+        "answer": 1, "line": 2
+      },
+      {
+        "en": "When was he born?", "tr": "Ne zaman doğdu?",
+        "options": ["On the last day of the festival", "On the first day of the festival", "On the second day of the festival"],
+        "optionsTr": ["Festivalin son günü", "Festivalin ilk günü", "Festivalin ikinci günü"],
+        "answer": 0, "line": 1
+      },
+      {
+        "en": "Who gave him his name?", "tr": "Adını ona kim verdi?",
+        "options": ["His mother", "A singer", "His father"],
+        "optionsTr": ["Annesi", "Bir şarkıcı", "Babası"],
+        "answer": 1, "line": 3
+      }
+    ]
+  }
+]}

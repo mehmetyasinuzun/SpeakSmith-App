@@ -1,0 +1,1279 @@
+{
+  "level": "Travel",
+  "track": "travel",
+  "version": 1,
+  "units": [
+    {
+      "id": "travel-u01",
+      "titleTr": "Check-in bankosunda",
+      "titleEn": "At the check-in desk",
+      "words": [
+        "check-in",
+        "airline",
+        "passport",
+        "ticket",
+        "suitcase",
+        "weigh",
+        "checked bag",
+        "carry-on",
+        "backpack",
+        "window seat",
+        "aisle seat",
+        "boarding pass"
+      ],
+      "synonyms": {},
+      "phrases": [
+        {
+          "phrase": "I'm flying to",
+          "turkish": "…'e uçuyorum",
+          "example": "Hello. I'm flying to New York today.",
+          "exampleTr": "Merhaba. Bugün New York'a uçuyorum."
+        },
+        {
+          "phrase": "I have one bag to check",
+          "turkish": "uçağa verecek bir bavulum var",
+          "example": "I have one bag to check and one carry-on.",
+          "exampleTr": "Uçağa verecek bir bavulum ve bir el bagajım var."
+        },
+        {
+          "phrase": "here you go",
+          "turkish": "buyurun",
+          "example": "Here you go. This is my passport.",
+          "exampleTr": "Buyurun. Bu benim pasaportum."
+        },
+        {
+          "phrase": "can I have",
+          "turkish": "… alabilir miyim?",
+          "example": "Can I have an aisle seat, please?",
+          "exampleTr": "Koridor koltuğu alabilir miyim lütfen?"
+        },
+        {
+          "phrase": "what time does boarding start?",
+          "turkish": "biniş saat kaçta başlıyor?",
+          "example": "Thank you. What time does boarding start?",
+          "exampleTr": "Teşekkürler. Biniş saat kaçta başlıyor?"
+        }
+      ],
+      "sayPrompts": [
+        {
+          "prompt": "You're at the check-in desk. Say where you're flying and show your passport.",
+          "promptTr": "Check-in bankosundasın. Nereye uçtuğunu söyle ve pasaportunu göster.",
+          "answer": "Hello. I'm flying to London today. Here you go, this is my passport and this is my ticket.",
+          "answerTr": "Merhaba. Bugün Londra'ya uçuyorum. Buyurun, bu pasaportum, bu da biletim."
+        },
+        {
+          "prompt": "Tell the clerk about your bags.",
+          "promptTr": "Görevliye bagajlarını anlat.",
+          "answer": "I have one suitcase to check. This backpack is my carry-on. My laptop is in it.",
+          "answerTr": "Uçağa verecek bir bavulum var. Bu sırt çantası da el bagajım. Dizüstü bilgisayarım içinde."
+        },
+        {
+          "prompt": "Ask for the seat you want. Say why.",
+          "promptTr": "İstediğin koltuğu iste. Nedenini söyle.",
+          "answer": "Can I have a window seat, please? I love the view. If not, an aisle seat is okay too.",
+          "answerTr": "Cam kenarı bir koltuk alabilir miyim? Manzarayı seviyorum. Yoksa koridor koltuğu da olur."
+        }
+      ]
+    },
+    {
+      "id": "travel-u02",
+      "titleTr": "Güvenlik ve kapı",
+      "titleEn": "Security and the gate",
+      "words": [
+        "security",
+        "line",
+        "tray",
+        "belt",
+        "liquid",
+        "laptop",
+        "gate",
+        "terminal",
+        "departure",
+        "screen",
+        "on time",
+        "delay",
+        "boarding",
+        "final call"
+      ],
+      "synonyms": {},
+      "phrases": [
+        {
+          "phrase": "is this the line for",
+          "turkish": "… sırası bu mu?",
+          "example": "Excuse me, is this the line for security?",
+          "exampleTr": "Pardon, güvenlik sırası bu mu?"
+        },
+        {
+          "phrase": "do I need to take off",
+          "turkish": "…'i çıkarmam gerekiyor mu?",
+          "example": "Do I need to take off my shoes?",
+          "exampleTr": "Ayakkabılarımı çıkarmam gerekiyor mu?"
+        },
+        {
+          "phrase": "where is gate",
+          "turkish": "… numaralı kapı nerede?",
+          "example": "Sorry, where is gate twenty-two?",
+          "exampleTr": "Pardon, yirmi iki numaralı kapı nerede?"
+        },
+        {
+          "phrase": "is the flight on time?",
+          "turkish": "uçuş zamanında mı?",
+          "example": "Is the flight on time? The screen is blank.",
+          "exampleTr": "Uçuş zamanında mı? Ekran boş."
+        },
+        {
+          "phrase": "how long is the delay?",
+          "turkish": "gecikme ne kadar?",
+          "example": "How long is the delay? One hour?",
+          "exampleTr": "Gecikme ne kadar? Bir saat mi?"
+        }
+      ],
+      "sayPrompts": [
+        {
+          "prompt": "You're at security. Ask what you need to take off or take out.",
+          "promptTr": "Güvenliktesin. Neyi çıkarman gerektiğini sor.",
+          "answer": "Excuse me, do I need to take off my belt? And does my laptop go in the tray? I don't have any liquids.",
+          "answerTr": "Pardon, kemerimi çıkarmam gerekiyor mu? Dizüstü bilgisayarım da kutuya mı girecek? Sıvı bir şeyim yok."
+        },
+        {
+          "prompt": "You can't find your gate. Ask someone for help.",
+          "promptTr": "Kapını bulamıyorsun. Birinden yardım iste.",
+          "answer": "Sorry, where is gate fifteen? Is it in this terminal? My flight is boarding now.",
+          "answerTr": "Pardon, on beş numaralı kapı nerede? Bu terminalde mi? Uçağım şu an yolcu alıyor."
+        },
+        {
+          "prompt": "The screen shows a delay. Ask the airline worker about it.",
+          "promptTr": "Ekranda gecikme yazıyor. Havayolu görevlisine sor.",
+          "answer": "Hi. The screen says there's a delay. How long is it? Do we still leave from this gate?",
+          "answerTr": "Merhaba. Ekranda gecikme var diyor. Ne kadar? Yine bu kapıdan mı kalkıyoruz?"
+        }
+      ]
+    },
+    {
+      "id": "travel-u03",
+      "titleTr": "Pasaport kontrolü ve gümrük",
+      "titleEn": "Passport control and customs",
+      "words": [
+        "passport control",
+        "officer",
+        "visa",
+        "purpose",
+        "vacation",
+        "business trip",
+        "conference",
+        "relative",
+        "address",
+        "return ticket",
+        "fingerprint",
+        "customs",
+        "declare"
+      ],
+      "synonyms": {},
+      "phrases": [
+        {
+          "phrase": "I'm here on",
+          "turkish": "… için buradayım",
+          "example": "I'm here on vacation for ten days.",
+          "exampleTr": "On günlüğüne tatil için buradayım."
+        },
+        {
+          "phrase": "I'm staying at",
+          "turkish": "…'de kalıyorum",
+          "example": "I'm staying at a hotel near the park.",
+          "exampleTr": "Parkın yakınında bir otelde kalıyorum."
+        },
+        {
+          "phrase": "I'm staying with",
+          "turkish": "…'in yanında kalıyorum",
+          "example": "I'm staying with my cousin in Boston.",
+          "exampleTr": "Boston'da kuzenimin yanında kalıyorum."
+        },
+        {
+          "phrase": "I have nothing to declare",
+          "turkish": "beyan edecek bir şeyim yok",
+          "example": "No, I have nothing to declare.",
+          "exampleTr": "Hayır, beyan edecek bir şeyim yok."
+        },
+        {
+          "phrase": "could you repeat that?",
+          "turkish": "tekrar eder misiniz?",
+          "example": "I'm sorry, could you repeat that?",
+          "exampleTr": "Affedersiniz, tekrar eder misiniz?"
+        },
+        {
+          "phrase": "it's my first time in",
+          "turkish": "…'e ilk gelişim",
+          "example": "Yes, it's my first time in the United States.",
+          "exampleTr": "Evet, Amerika Birleşik Devletleri'ne ilk gelişim."
+        }
+      ],
+      "sayPrompts": [
+        {
+          "prompt": "The officer asks, \"What's the purpose of your visit?\" Answer in two sentences.",
+          "promptTr": "Memur \"Ziyaretinizin amacı ne?\" diye soruyor. İki cümleyle cevap ver.",
+          "answer": "I'm here on vacation for two weeks. I'm visiting a relative in Chicago, and this is my return ticket.",
+          "answerTr": "İki haftalığına tatil için buradayım. Chicago'da bir akrabamı ziyaret ediyorum, bu da dönüş biletim."
+        },
+        {
+          "prompt": "Explain that you came for work. Say how long and where you're staying.",
+          "promptTr": "İş için geldiğini anlat. Ne kadar ve nerede kalacağını söyle.",
+          "answer": "I'm on a business trip. I have a conference until Friday, and I'm staying at a hotel. This is the address.",
+          "answerTr": "İş seyahatindeyim. Cumaya kadar bir konferansım var ve otelde kalıyorum. Adres bu."
+        },
+        {
+          "prompt": "At customs, an officer asks what's in your bag. Answer.",
+          "promptTr": "Gümrükte bir memur çantanda ne olduğunu soruyor. Cevap ver.",
+          "answer": "Just clothes, some gifts, and a box of baklava from Turkey. Do I need to declare that?",
+          "answerTr": "Yalnızca kıyafet, birkaç hediye ve Türkiye'den bir kutu baklava. Onu beyan etmem gerekiyor mu?"
+        }
+      ]
+    },
+    {
+      "id": "travel-u04",
+      "titleTr": "Bavulun gelmedi",
+      "titleEn": "Your bag didn't arrive",
+      "words": [
+        "baggage claim",
+        "carousel",
+        "missing",
+        "claim tag",
+        "describe",
+        "wheel",
+        "damaged",
+        "belongings",
+        "report",
+        "reference number",
+        "deliver",
+        "contact",
+        "lost and found"
+      ],
+      "synonyms": {},
+      "phrases": [
+        {
+          "phrase": "my suitcase didn't arrive",
+          "turkish": "bavulum gelmedi",
+          "example": "Excuse me, my suitcase didn't arrive.",
+          "exampleTr": "Affedersiniz, bavulum gelmedi."
+        },
+        {
+          "phrase": "it has my name on it",
+          "turkish": "üzerinde adım yazıyor",
+          "example": "It's a small black bag. It has my name on it.",
+          "exampleTr": "Küçük siyah bir çanta. Üzerinde adım yazıyor."
+        },
+        {
+          "phrase": "can you deliver it to",
+          "turkish": "…'e gönderebilir misiniz?",
+          "example": "Can you deliver it to my hotel?",
+          "exampleTr": "Otelime gönderebilir misiniz?"
+        },
+        {
+          "phrase": "when will I get it back?",
+          "turkish": "ne zaman geri alırım?",
+          "example": "I need my clothes. When will I get it back?",
+          "exampleTr": "Kıyafetlerime ihtiyacım var. Ne zaman geri alırım?"
+        },
+        {
+          "phrase": "you can contact me at",
+          "turkish": "bana … ulaşabilirsiniz",
+          "example": "You can contact me at this number.",
+          "exampleTr": "Bana bu numaradan ulaşabilirsiniz."
+        }
+      ],
+      "sayPrompts": [
+        {
+          "prompt": "Your suitcase isn't on the carousel. Tell the airline worker.",
+          "promptTr": "Bavulun bantta yok. Havayolu görevlisine anlat.",
+          "answer": "Excuse me, my suitcase didn't arrive. I waited at carousel three for an hour. This is my claim tag.",
+          "answerTr": "Affedersiniz, bavulum gelmedi. Üç numaralı bantta bir saat bekledim. Bu benim bagaj fişim."
+        },
+        {
+          "prompt": "Describe your suitcase: color, size, and one detail.",
+          "promptTr": "Bavulunu tarif et: rengi, boyutu ve bir ayrıntısı.",
+          "answer": "It's a medium-sized blue suitcase with four wheels. One wheel is damaged, and there's a red ribbon on the handle.",
+          "answerTr": "Orta boy, dört tekerlekli mavi bir bavul. Bir tekerleği hasarlı ve sapında kırmızı bir kurdele var."
+        },
+        {
+          "prompt": "Give your contact information and ask what happens next.",
+          "promptTr": "İletişim bilgini ver ve bundan sonra ne olacağını sor.",
+          "answer": "You can contact me at this number. Can you deliver it to my hotel? And can I have a reference number, please?",
+          "answerTr": "Bana bu numaradan ulaşabilirsiniz. Otelime gönderebilir misiniz? Bir de takip numarası alabilir miyim lütfen?"
+        }
+      ]
+    },
+    {
+      "id": "travel-u05",
+      "titleTr": "Otele giriş",
+      "titleEn": "Checking in at a hotel",
+      "words": [
+        "reservation",
+        "front desk",
+        "single room",
+        "double room",
+        "ID",
+        "deposit",
+        "key card",
+        "floor",
+        "elevator",
+        "view",
+        "quiet",
+        "included",
+        "check out",
+        "luggage"
+      ],
+      "synonyms": {},
+      "phrases": [
+        {
+          "phrase": "I have a reservation under",
+          "turkish": "… adına rezervasyonum var",
+          "example": "Hi, I have a reservation under Yılmaz.",
+          "exampleTr": "Merhaba, Yılmaz adına rezervasyonum var."
+        },
+        {
+          "phrase": "is breakfast included?",
+          "turkish": "kahvaltı dahil mi?",
+          "example": "One more question. Is breakfast included?",
+          "exampleTr": "Bir sorum daha var. Kahvaltı dahil mi?"
+        },
+        {
+          "phrase": "could I have a room with",
+          "turkish": "…'li bir oda alabilir miyim?",
+          "example": "Could I have a room with a view of the sea?",
+          "exampleTr": "Deniz manzaralı bir oda alabilir miyim?"
+        },
+        {
+          "phrase": "what time is checkout?",
+          "turkish": "çıkış saati kaç?",
+          "example": "Thank you. What time is checkout?",
+          "exampleTr": "Teşekkürler. Çıkış saati kaç?"
+        },
+        {
+          "phrase": "can I leave my luggage here?",
+          "turkish": "bagajımı burada bırakabilir miyim?",
+          "example": "My flight is at night. Can I leave my luggage here?",
+          "exampleTr": "Uçağım gece. Bagajımı burada bırakabilir miyim?"
+        }
+      ],
+      "sayPrompts": [
+        {
+          "prompt": "You arrive at your hotel. Check in.",
+          "promptTr": "Oteline vardın. Giriş yap.",
+          "answer": "Good evening. I have a reservation under Demir, a double room for three nights. Here's my ID. Is breakfast included?",
+          "answerTr": "İyi akşamlar. Demir adına üç gecelik iki kişilik oda rezervasyonum var. Bu kimliğim. Kahvaltı dahil mi?"
+        },
+        {
+          "prompt": "Ask for the kind of room you like.",
+          "promptTr": "İstediğin gibi bir oda iste.",
+          "answer": "Could I have a quiet room, please? I sleep badly near the elevator. A high floor with a view would be great.",
+          "answerTr": "Sessiz bir oda alabilir miyim lütfen? Asansörün yakınında iyi uyuyamıyorum. Manzaralı, yüksek bir kat çok iyi olur."
+        },
+        {
+          "prompt": "It's your last day, but your flight is late. Talk to the front desk.",
+          "promptTr": "Son günün ama uçağın geç saatte. Resepsiyonla konuş.",
+          "answer": "Hi, I'd like to check out. My flight is at ten tonight. Can I leave my luggage at the front desk?",
+          "answerTr": "Merhaba, çıkış yapmak istiyorum. Uçağım bu gece onda. Bagajımı resepsiyonda bırakabilir miyim?"
+        }
+      ]
+    },
+    {
+      "id": "travel-u06",
+      "titleTr": "Odada bir sorun var",
+      "titleEn": "There's a problem with the room",
+      "words": [
+        "complain",
+        "noisy",
+        "smell",
+        "air conditioner",
+        "heating",
+        "shower",
+        "hot water",
+        "leak",
+        "towel",
+        "pillow",
+        "housekeeping",
+        "maintenance",
+        "fix",
+        "switch rooms"
+      ],
+      "synonyms": {},
+      "phrases": [
+        {
+          "phrase": "there's a problem with",
+          "turkish": "…'de bir sorun var",
+          "example": "Hi, there's a problem with the shower.",
+          "exampleTr": "Merhaba, duşta bir sorun var."
+        },
+        {
+          "phrase": "isn't working",
+          "turkish": "çalışmıyor",
+          "example": "The heating isn't working, and it's really cold.",
+          "exampleTr": "Isıtma çalışmıyor ve çok soğuk."
+        },
+        {
+          "phrase": "could you send someone up?",
+          "turkish": "yukarı birini gönderebilir misiniz?",
+          "example": "The door won't lock. Could you send someone up?",
+          "exampleTr": "Kapı kilitlenmiyor. Yukarı birini gönderebilir misiniz?"
+        },
+        {
+          "phrase": "could I get some more",
+          "turkish": "biraz daha … alabilir miyim?",
+          "example": "Could I get some more towels, please?",
+          "exampleTr": "Birkaç havlu daha alabilir miyim lütfen?"
+        },
+        {
+          "phrase": "I'd like to move to",
+          "turkish": "…'e geçmek istiyorum",
+          "example": "I'd like to move to a different room.",
+          "exampleTr": "Başka bir odaya geçmek istiyorum."
+        }
+      ],
+      "sayPrompts": [
+        {
+          "prompt": "The air conditioner is broken and you can't sleep. Call the front desk.",
+          "promptTr": "Klima bozuk ve uyuyamıyorsun. Resepsiyonu ara.",
+          "answer": "Hi, I'm in room 304. The air conditioner isn't working, and it's very hot. Could you send someone up to fix it?",
+          "answerTr": "Merhaba, 304 numaralı odadayım. Klima çalışmıyor ve oda çok sıcak. Düzeltmesi için birini gönderebilir misiniz?"
+        },
+        {
+          "prompt": "You have two small problems in your room. Explain them politely.",
+          "promptTr": "Odanda iki küçük sorun var. Kibarca anlat.",
+          "answer": "Sorry to bother you. There's no hot water in the shower, and we only have one towel. Could housekeeping help us?",
+          "answerTr": "Rahatsız ettiğim için kusura bakmayın. Duşta sıcak su yok ve yalnızca bir havlumuz var. Kat hizmetleri yardımcı olabilir mi?"
+        },
+        {
+          "prompt": "They tried to fix it, but the problem is still there. Ask for a new room.",
+          "promptTr": "Düzeltmeye çalıştılar ama sorun sürüyor. Yeni bir oda iste.",
+          "answer": "Maintenance came, but the bathroom is still leaking, and there's a bad smell. I don't like to complain, but could we switch rooms?",
+          "answerTr": "Teknik servis geldi ama banyo hâlâ su sızdırıyor ve kötü bir koku var. Şikâyet etmeyi sevmem ama oda değiştirebilir miyiz?"
+        }
+      ]
+    },
+    {
+      "id": "travel-u07",
+      "titleTr": "Yön sormak ve anlamak",
+      "titleEn": "Asking for and following directions",
+      "words": [
+        "directions",
+        "lost",
+        "straight ahead",
+        "corner",
+        "block",
+        "traffic light",
+        "crosswalk",
+        "intersection",
+        "across from",
+        "next to",
+        "landmark",
+        "square",
+        "bridge",
+        "walking distance"
+      ],
+      "synonyms": {},
+      "phrases": [
+        {
+          "phrase": "how do I get to",
+          "turkish": "…'e nasıl giderim?",
+          "example": "Excuse me, how do I get to the old town?",
+          "exampleTr": "Affedersiniz, eski şehre nasıl giderim?"
+        },
+        {
+          "phrase": "could you tell me where",
+          "turkish": "… nerede, söyler misiniz?",
+          "example": "Could you tell me where the bus stop is?",
+          "exampleTr": "Otobüs durağının nerede olduğunu söyler misiniz?"
+        },
+        {
+          "phrase": "go past",
+          "turkish": "…'i geçmek",
+          "example": "Go past the church and turn left.",
+          "exampleTr": "Kiliseyi geçip sola dönün."
+        },
+        {
+          "phrase": "it's on your right",
+          "turkish": "sağınızda kalacak",
+          "example": "Walk two blocks, and it's on your right.",
+          "exampleTr": "İki sokak yürüyün, sağınızda kalacak."
+        },
+        {
+          "phrase": "you can't miss it",
+          "turkish": "görmemeniz imkânsız",
+          "example": "It's a huge red building. You can't miss it.",
+          "exampleTr": "Kocaman kırmızı bir bina. Görmemeniz imkânsız."
+        }
+      ],
+      "sayPrompts": [
+        {
+          "prompt": "You're lost. Stop someone and ask the way to your hotel.",
+          "promptTr": "Kayboldun. Birini durdurup otelinin yolunu sor.",
+          "answer": "Excuse me, I'm lost. How do I get to the Park Hotel? Is it within walking distance, or should I take a bus?",
+          "answerTr": "Affedersiniz, kayboldum. Park Otel'e nasıl giderim? Yürüme mesafesinde mi, yoksa otobüse mi binmeliyim?"
+        },
+        {
+          "prompt": "Someone gave you directions. Repeat them to check.",
+          "promptTr": "Biri sana yolu tarif etti. Doğru anladığını kontrol etmek için tekrarla.",
+          "answer": "Okay, so I go straight ahead for two blocks, turn left at the traffic light, and it's across from the park. Is that right?",
+          "answerTr": "Tamam, yani iki sokak düz gidiyorum, trafik ışığından sola dönüyorum ve parkın karşısında. Doğru mu?"
+        },
+        {
+          "prompt": "A tourist asks you the way in your own city. Give directions with a landmark.",
+          "promptTr": "Kendi şehrinde bir turist sana yol soruyor. Bilinen bir yeri kullanarak tarif et.",
+          "answer": "See that bridge? Cross it and go past the main square. The museum is on the corner, next to a big mosque. You can't miss it.",
+          "answerTr": "Şu köprüyü görüyor musunuz? Oradan geçin, ana meydanı da geçin. Müze köşede, büyük bir caminin yanında. Görmemeniz imkânsız."
+        }
+      ]
+    },
+    {
+      "id": "travel-u08",
+      "titleTr": "Toplu taşıma ve taksi",
+      "titleEn": "Public transportation and taxis",
+      "words": [
+        "one-way ticket",
+        "round trip",
+        "ticket machine",
+        "transit card",
+        "fare",
+        "schedule",
+        "platform",
+        "direct",
+        "transfer",
+        "get off",
+        "rush hour",
+        "meter",
+        "trunk",
+        "drop off"
+      ],
+      "synonyms": {},
+      "phrases": [
+        {
+          "phrase": "which line goes to",
+          "turkish": "…'e hangi hat gidiyor?",
+          "example": "Which line goes to the airport?",
+          "exampleTr": "Havaalanına hangi hat gidiyor?"
+        },
+        {
+          "phrase": "do I need to transfer?",
+          "turkish": "aktarma yapmam gerekiyor mu?",
+          "example": "Is it direct, or do I need to transfer?",
+          "exampleTr": "Doğrudan mı, yoksa aktarma yapmam gerekiyor mu?"
+        },
+        {
+          "phrase": "how long does it take?",
+          "turkish": "ne kadar sürüyor?",
+          "example": "How long does it take to get downtown?",
+          "exampleTr": "Merkeze gitmek ne kadar sürüyor?"
+        },
+        {
+          "phrase": "which stop is this?",
+          "turkish": "bu hangi durak?",
+          "example": "Sorry, which stop is this?",
+          "exampleTr": "Pardon, bu hangi durak?"
+        },
+        {
+          "phrase": "could you drop me off",
+          "turkish": "beni …'de bırakır mısınız?",
+          "example": "Could you drop me off at the main entrance?",
+          "exampleTr": "Beni ana girişte bırakır mısınız?"
+        }
+      ],
+      "sayPrompts": [
+        {
+          "prompt": "Buy a train ticket at the counter. Ask two questions.",
+          "promptTr": "Gişeden tren bileti al. İki soru sor.",
+          "answer": "Hi, a round trip to Washington, please. Is there a direct train this afternoon? And which platform does it leave from?",
+          "answerTr": "Merhaba, Washington'a gidiş-dönüş lütfen. Bu öğleden sonra aktarmasız tren var mı? Bir de hangi perondan kalkıyor?"
+        },
+        {
+          "prompt": "You're on a bus and don't know where to get off. Ask the driver.",
+          "promptTr": "Otobüstesin ve nerede ineceğini bilmiyorsun. Şoföre sor.",
+          "answer": "Excuse me, I'm going to the art museum. Where should I get off? Do I need to transfer to another bus?",
+          "answerTr": "Affedersiniz, sanat müzesine gidiyorum. Nerede inmeliyim? Başka bir otobüse aktarma yapmam gerekiyor mu?"
+        },
+        {
+          "prompt": "You take a taxi in rush hour. Talk to the driver.",
+          "promptTr": "Trafiğin yoğun olduğu saatte taksiye biniyorsun. Şoförle konuş.",
+          "answer": "Hi, to the train station, please. Can I put my bag in the trunk? How long does it take in rush hour?",
+          "answerTr": "Merhaba, tren istasyonuna lütfen. Çantamı bagaja koyabilir miyim? Bu yoğun saatte ne kadar sürer?"
+        }
+      ]
+    },
+    {
+      "id": "travel-u09",
+      "titleTr": "Restoranda sipariş",
+      "titleEn": "Ordering at a restaurant",
+      "words": [
+        "menu",
+        "server",
+        "appetizer",
+        "main course",
+        "side dish",
+        "dessert",
+        "recommend",
+        "ingredient",
+        "contain",
+        "allergic",
+        "vegetarian",
+        "spicy",
+        "well done",
+        "tap water"
+      ],
+      "synonyms": {},
+      "phrases": [
+        {
+          "phrase": "a table for",
+          "turkish": "… kişilik masa",
+          "example": "Hi, a table for two, please.",
+          "exampleTr": "Merhaba, iki kişilik bir masa lütfen."
+        },
+        {
+          "phrase": "what do you recommend?",
+          "turkish": "ne önerirsiniz?",
+          "example": "Everything looks good. What do you recommend?",
+          "exampleTr": "Hepsi güzel görünüyor. Ne önerirsiniz?"
+        },
+        {
+          "phrase": "I'll have the",
+          "turkish": "ben … alayım",
+          "example": "I'll have the grilled chicken with rice.",
+          "exampleTr": "Ben pilavlı ızgara tavuk alayım."
+        },
+        {
+          "phrase": "does this contain",
+          "turkish": "bunun içinde … var mı?",
+          "example": "Does this contain any pork or alcohol?",
+          "exampleTr": "Bunun içinde domuz eti ya da alkol var mı?"
+        },
+        {
+          "phrase": "could we have a few more minutes?",
+          "turkish": "birkaç dakika daha verir misiniz?",
+          "example": "Sorry, could we have a few more minutes?",
+          "exampleTr": "Kusura bakmayın, birkaç dakika daha verir misiniz?"
+        },
+        {
+          "phrase": "can I get it without",
+          "turkish": "…'siz alabilir miyim?",
+          "example": "Can I get it without onions?",
+          "exampleTr": "Soğansız alabilir miyim?"
+        }
+      ],
+      "sayPrompts": [
+        {
+          "prompt": "Order a full meal for yourself.",
+          "promptTr": "Kendine tam bir öğün sipariş et.",
+          "answer": "I'll have the tomato soup as an appetizer, and the salmon for my main course. Can I get rice as a side dish?",
+          "answerTr": "Başlangıç olarak domates çorbası, ana yemek olarak da somon alayım. Garnitür olarak pilav alabilir miyim?"
+        },
+        {
+          "prompt": "You can't eat something. Explain it and ask about a dish.",
+          "promptTr": "Yiyemediğin bir şey var. Bunu anlat ve bir yemeği sor.",
+          "answer": "I'm allergic to nuts. Does this dessert contain any? If it does, can you recommend something without that ingredient?",
+          "answerTr": "Kuruyemişe alerjim var. Bu tatlının içinde var mı? Varsa, o malzemenin olmadığı bir şey önerir misiniz?"
+        },
+        {
+          "prompt": "You aren't ready to order. Ask for time and for advice.",
+          "promptTr": "Sipariş vermeye hazır değilsin. Süre ve tavsiye iste.",
+          "answer": "Could we have a few more minutes with the menu? My friend is vegetarian. What do you recommend for her? Nothing too spicy, please.",
+          "answerTr": "Menüye bakmak için birkaç dakika daha verir misiniz? Arkadaşım vejetaryen. Ona ne önerirsiniz? Çok acı olmasın lütfen."
+        }
+      ]
+    },
+    {
+      "id": "travel-u10",
+      "titleTr": "Hesap ve yanlış sipariş",
+      "titleEn": "The check and a wrong order",
+      "words": [
+        "check",
+        "total",
+        "tax",
+        "tip",
+        "service charge",
+        "split",
+        "charge",
+        "mistake",
+        "overcharge",
+        "undercooked",
+        "send back",
+        "declined",
+        "leftover",
+        "to-go box"
+      ],
+      "synonyms": {},
+      "phrases": [
+        {
+          "phrase": "this isn't what I ordered",
+          "turkish": "ben bunu sipariş etmedim",
+          "example": "Sorry, this isn't what I ordered. I asked for fish.",
+          "exampleTr": "Pardon, ben bunu sipariş etmedim. Balık istemiştim."
+        },
+        {
+          "phrase": "I think there's a mistake",
+          "turkish": "sanırım bir yanlışlık var",
+          "example": "I think there's a mistake on our check.",
+          "exampleTr": "Sanırım hesabımızda bir yanlışlık var."
+        },
+        {
+          "phrase": "can we pay separately?",
+          "turkish": "ayrı ayrı ödeyebilir miyiz?",
+          "example": "There are three of us. Can we pay separately?",
+          "exampleTr": "Üç kişiyiz. Ayrı ayrı ödeyebilir miyiz?"
+        },
+        {
+          "phrase": "do you take cards?",
+          "turkish": "kart geçiyor mu?",
+          "example": "Do you take cards, or is it cash only?",
+          "exampleTr": "Kart geçiyor mu, yoksa yalnızca nakit mi?"
+        },
+        {
+          "phrase": "could you take it off the check?",
+          "turkish": "hesaptan çıkarır mısınız?",
+          "example": "We didn't have dessert. Could you take it off the check?",
+          "exampleTr": "Tatlı yemedik. Hesaptan çıkarır mısınız?"
+        }
+      ],
+      "sayPrompts": [
+        {
+          "prompt": "Your food has a problem. Tell the server politely.",
+          "promptTr": "Yemeğinde bir sorun var. Garsona kibarca anlat.",
+          "answer": "Excuse me, I'm sorry to send this back, but the chicken is undercooked. Could you cook it a little more, please?",
+          "answerTr": "Affedersiniz, geri gönderdiğim için kusura bakmayın ama tavuk iyi pişmemiş. Biraz daha pişirir misiniz lütfen?"
+        },
+        {
+          "prompt": "The check is higher than you expected. Ask about it.",
+          "promptTr": "Hesap beklediğinden yüksek geldi. Sor.",
+          "answer": "I think there's a mistake. The total looks high. Did you charge us for two desserts? We only had one.",
+          "answerTr": "Sanırım bir yanlışlık var. Toplam yüksek görünüyor. Bizden iki tatlı mı aldınız? Yalnızca bir tane yedik."
+        },
+        {
+          "prompt": "You're finishing dinner with a friend. Ask for the check and a box.",
+          "promptTr": "Arkadaşınla yemeği bitiriyorsun. Hesabı ve paket kutusu iste.",
+          "answer": "Could we get the check, please? We'd like to split it. And can I get a to-go box for the leftovers?",
+          "answerTr": "Hesabı alabilir miyiz lütfen? Bölüşmek istiyoruz. Bir de kalanlar için paket kutusu alabilir miyim?"
+        }
+      ]
+    },
+    {
+      "id": "travel-u11",
+      "titleTr": "Alışveriş ve iade",
+      "titleEn": "Shopping and returns",
+      "words": [
+        "size",
+        "fitting room",
+        "try on",
+        "price tag",
+        "discount",
+        "on sale",
+        "sales tax",
+        "cashier",
+        "souvenir",
+        "exchange rate",
+        "exchange",
+        "refund",
+        "store credit",
+        "final sale"
+      ],
+      "synonyms": {},
+      "phrases": [
+        {
+          "phrase": "I'm just looking",
+          "turkish": "yalnızca bakıyorum",
+          "example": "Thanks, I'm just looking.",
+          "exampleTr": "Teşekkürler, yalnızca bakıyorum."
+        },
+        {
+          "phrase": "do you have this in",
+          "turkish": "bunun … olanı var mı?",
+          "example": "Do you have this in a smaller size?",
+          "exampleTr": "Bunun daha küçük bedeni var mı?"
+        },
+        {
+          "phrase": "it doesn't fit",
+          "turkish": "(beden) olmuyor",
+          "example": "I love the color, but it doesn't fit.",
+          "exampleTr": "Rengini çok sevdim ama olmuyor."
+        },
+        {
+          "phrase": "I'd like to return this",
+          "turkish": "bunu iade etmek istiyorum",
+          "example": "Hi, I'd like to return this. I have the receipt.",
+          "exampleTr": "Merhaba, bunu iade etmek istiyorum. Fişim var."
+        },
+        {
+          "phrase": "how much is it with tax?",
+          "turkish": "vergiyle birlikte ne kadar?",
+          "example": "The tag says twenty. How much is it with tax?",
+          "exampleTr": "Etikette yirmi yazıyor. Vergiyle birlikte ne kadar?"
+        }
+      ],
+      "sayPrompts": [
+        {
+          "prompt": "You like a jacket, but it's too small. Talk to the salesperson.",
+          "promptTr": "Bir ceketi beğendin ama küçük geldi. Satış görevlisiyle konuş.",
+          "answer": "I tried on this jacket, but it doesn't fit. Do you have it in a bigger size? And is it still on sale?",
+          "answerTr": "Bu ceketi denedim ama olmuyor. Daha büyük bedeni var mı? Hâlâ indirimde mi?"
+        },
+        {
+          "prompt": "You bought shoes yesterday and found a problem. Return them.",
+          "promptTr": "Dün aldığın ayakkabılarda bir sorun çıktı. İade et.",
+          "answer": "Hi, I bought these yesterday, and one of them is broken. Can I get a refund? I'd rather not get store credit because I'm flying home tomorrow.",
+          "answerTr": "Merhaba, bunları dün aldım ve teki bozuk. Paramı geri alabilir miyim? Mağaza çeki istemem çünkü yarın eve uçuyorum."
+        },
+        {
+          "prompt": "Buy a souvenir at a small shop. Ask about the price.",
+          "promptTr": "Küçük bir dükkândan hatıra eşyası al. Fiyatını sor.",
+          "answer": "This souvenir is lovely, but there's no price tag. How much is it with tax? Is there a discount if I take two?",
+          "answerTr": "Bu hatıra eşyası çok hoş ama fiyat etiketi yok. Vergiyle birlikte ne kadar? İki tane alırsam indirim olur mu?"
+        }
+      ]
+    },
+    {
+      "id": "travel-u12",
+      "titleTr": "Araba kiralamak",
+      "titleEn": "Renting a car",
+      "words": [
+        "rental car",
+        "driver's license",
+        "contract",
+        "insurance",
+        "coverage",
+        "automatic",
+        "mileage",
+        "upgrade",
+        "hidden fee",
+        "scratch",
+        "dent",
+        "gas",
+        "toll",
+        "flat tire"
+      ],
+      "synonyms": {},
+      "phrases": [
+        {
+          "phrase": "I have a car reserved",
+          "turkish": "bir araba ayırttım",
+          "example": "Hi, I have a car reserved under Kaya.",
+          "exampleTr": "Merhaba, Kaya adına bir araba ayırttım."
+        },
+        {
+          "phrase": "does the insurance cover",
+          "turkish": "sigorta …'i karşılıyor mu?",
+          "example": "Does the insurance cover scratches?",
+          "exampleTr": "Sigorta çizikleri karşılıyor mu?"
+        },
+        {
+          "phrase": "with a full tank",
+          "turkish": "dolu depoyla",
+          "example": "Do I return it with a full tank?",
+          "exampleTr": "Dolu depoyla mı geri getireceğim?"
+        },
+        {
+          "phrase": "that was already there",
+          "turkish": "o zaten vardı",
+          "example": "See this scratch? That was already there.",
+          "exampleTr": "Bu çiziği görüyor musunuz? O zaten vardı."
+        },
+        {
+          "phrase": "I didn't agree to",
+          "turkish": "ben …'i kabul etmedim",
+          "example": "I didn't agree to this extra charge.",
+          "exampleTr": "Ben bu ek ücreti kabul etmedim."
+        }
+      ],
+      "sayPrompts": [
+        {
+          "prompt": "Pick up a rental car. Ask about insurance and gas.",
+          "promptTr": "Kiralık arabayı teslim al. Sigortayı ve benzini sor.",
+          "answer": "Hi, I have a car reserved. Here's my driver's license. Does the insurance cover a flat tire? And do I return it with a full tank of gas?",
+          "answerTr": "Merhaba, bir araba ayırttım. Bu ehliyetim. Sigorta patlak lastiği karşılıyor mu? Bir de dolu depoyla mı geri getireceğim?"
+        },
+        {
+          "prompt": "You see damage on the car before you drive away. Speak up.",
+          "promptTr": "Yola çıkmadan arabada hasar görüyorsun. Söyle.",
+          "answer": "Before I sign the contract, look at this. There's a dent here and a scratch on the door. Could you write that down? They were already there.",
+          "answerTr": "Sözleşmeyi imzalamadan şuna bakın. Burada bir göçük, kapıda da bir çizik var. Bunları yazar mısınız? Zaten vardı."
+        },
+        {
+          "prompt": "The agent offers you an expensive upgrade. Say no and check the price.",
+          "promptTr": "Görevli sana pahalı bir üst model öneriyor. Hayır de ve fiyatı kontrol et.",
+          "answer": "No, thanks, I don't need an upgrade. I just want an automatic. Is this the final price, with tolls and insurance, or are there any hidden fees?",
+          "answerTr": "Hayır, teşekkürler, üst modele ihtiyacım yok. Yalnızca otomatik istiyorum. Geçiş ücretleri ve sigorta dahil son fiyat bu mu, yoksa sonradan çıkan ücret var mı?"
+        }
+      ]
+    },
+    {
+      "id": "travel-u13",
+      "titleTr": "Tur satın almak",
+      "titleEn": "Booking a tour",
+      "words": [
+        "sightseeing",
+        "guided tour",
+        "guide",
+        "day trip",
+        "itinerary",
+        "group",
+        "per person",
+        "admission",
+        "skip the line",
+        "meeting point",
+        "duration",
+        "sold out",
+        "cancellation policy",
+        "scenery"
+      ],
+      "synonyms": {},
+      "phrases": [
+        {
+          "phrase": "how long does the tour last?",
+          "turkish": "tur ne kadar sürüyor?",
+          "example": "How long does the tour last, about three hours?",
+          "exampleTr": "Tur ne kadar sürüyor, üç saat kadar mı?"
+        },
+        {
+          "phrase": "is lunch included?",
+          "turkish": "öğle yemeği dahil mi?",
+          "example": "And is lunch included in the price?",
+          "exampleTr": "Peki fiyata öğle yemeği dahil mi?"
+        },
+        {
+          "phrase": "do we need to book in advance?",
+          "turkish": "önceden yer ayırtmamız gerekiyor mu?",
+          "example": "Is it busy? Do we need to book in advance?",
+          "exampleTr": "Yoğun mu? Önceden yer ayırtmamız gerekiyor mu?"
+        },
+        {
+          "phrase": "is there a student discount?",
+          "turkish": "öğrenci indirimi var mı?",
+          "example": "We have student cards. Is there a student discount?",
+          "exampleTr": "Öğrenci kartımız var. Öğrenci indirimi var mı?"
+        },
+        {
+          "phrase": "what happens if it rains?",
+          "turkish": "yağmur yağarsa ne oluyor?",
+          "example": "It's a boat tour, so what happens if it rains?",
+          "exampleTr": "Bu bir tekne turu, yağmur yağarsa ne oluyor?"
+        }
+      ],
+      "sayPrompts": [
+        {
+          "prompt": "Ask about a city tour before you pay.",
+          "promptTr": "Ödemeden önce bir şehir turunu sor.",
+          "answer": "I'm interested in the guided tour. What's the duration, and how big is the group? Is admission to the palace included?",
+          "answerTr": "Rehberli turla ilgileniyorum. Süresi ne kadar, grup kaç kişi? Saray girişi dahil mi?"
+        },
+        {
+          "prompt": "The tour you want is sold out. Ask for another option.",
+          "promptTr": "İstediğin turun biletleri tükenmiş. Başka seçenek sor.",
+          "answer": "Oh, it's sold out? Do you have another day trip tomorrow, maybe one with nice scenery? We'd like to pay under fifty dollars per person.",
+          "answerTr": "Ah, tükendi mi? Yarın başka bir günübirlik gezi var mı, belki manzarası güzel bir yer? Kişi başı elli doların altında ödemek istiyoruz."
+        },
+        {
+          "prompt": "Your plan might change. Ask about cancelling and where to meet.",
+          "promptTr": "Planın değişebilir. İptal koşulunu ve buluşma yerini sor.",
+          "answer": "Before I book, what's your cancellation policy? Can I get my money back? And could you send me the itinerary and the meeting point?",
+          "answerTr": "Yer ayırtmadan önce, iptal koşullarınız ne? Paramı geri alabiliyor muyum? Bir de programı ve buluşma noktasını gönderir misiniz?"
+        }
+      ]
+    },
+    {
+      "id": "travel-u14",
+      "titleTr": "Hırsızlığı polise bildirmek",
+      "titleEn": "Reporting a theft to the police",
+      "words": [
+        "theft",
+        "steal",
+        "pickpocket",
+        "snatch",
+        "wallet",
+        "valuables",
+        "distract",
+        "suspect",
+        "witness",
+        "security camera",
+        "incident",
+        "statement",
+        "approach",
+        "police report"
+      ],
+      "synonyms": {},
+      "phrases": [
+        {
+          "phrase": "I'd like to report a theft",
+          "turkish": "bir hırsızlık bildirmek istiyorum",
+          "example": "Hello, I'd like to report a theft.",
+          "exampleTr": "Merhaba, bir hırsızlık bildirmek istiyorum."
+        },
+        {
+          "phrase": "was stolen",
+          "turkish": "çalındı",
+          "example": "My phone was stolen on the subway.",
+          "exampleTr": "Telefonum metroda çalındı."
+        },
+        {
+          "phrase": "it happened around",
+          "turkish": "… civarında oldu",
+          "example": "It happened around noon, near the ticket machines.",
+          "exampleTr": "Öğlen civarında, bilet makinelerinin yakınında oldu."
+        },
+        {
+          "phrase": "I didn't get a good look at",
+          "turkish": "…'i iyi göremedim",
+          "example": "He ran, so I didn't get a good look at his face.",
+          "exampleTr": "Koştu, o yüzden yüzünü iyi göremedim."
+        },
+        {
+          "phrase": "could I get a copy of",
+          "turkish": "…'in bir kopyasını alabilir miyim?",
+          "example": "Could I get a copy of the report?",
+          "exampleTr": "Tutanağın bir kopyasını alabilir miyim?"
+        }
+      ],
+      "sayPrompts": [
+        {
+          "prompt": "Your bag was stolen in a café. Tell the police what, where, and when.",
+          "promptTr": "Çantan bir kafede çalındı. Polise neyin, nerede, ne zaman çalındığını anlat.",
+          "answer": "I'd like to report a theft. My bag was stolen from a café on Main Street around two o'clock. My wallet and other valuables were in it.",
+          "answerTr": "Bir hırsızlık bildirmek istiyorum. Çantam saat iki civarında Main Street'teki bir kafeden çalındı. Cüzdanım ve başka değerli eşyalarım içindeydi."
+        },
+        {
+          "prompt": "Describe how it happened. Use the past.",
+          "promptTr": "Nasıl olduğunu anlat. Geçmiş zaman kullan.",
+          "answer": "A woman approached me and asked for directions. While she distracted me, somebody else snatched my bag. I think they were working together.",
+          "answerTr": "Bir kadın yanıma yaklaşıp yol sordu. O dikkatimi dağıtırken başka biri çantamı kapıp kaçtı. Bence birlikte çalışıyorlardı."
+        },
+        {
+          "prompt": "The officer asks if anyone saw the incident. Answer and ask for a document.",
+          "promptTr": "Memur olayı gören olup olmadığını soruyor. Cevapla ve bir belge iste.",
+          "answer": "The server was a witness, and there's a security camera above the door. When I finish my statement, could I get a copy of the police report?",
+          "answerTr": "Garson olayı gördü, kapının üstünde de bir güvenlik kamerası var. İfademi bitirince polis tutanağının bir kopyasını alabilir miyim?"
+        }
+      ]
+    },
+    {
+      "id": "travel-u15",
+      "titleTr": "Konsoloslukta kayıp pasaport",
+      "titleEn": "A lost passport at the consulate",
+      "words": [
+        "embassy",
+        "consulate",
+        "citizen",
+        "emergency travel document",
+        "proof of identity",
+        "national ID",
+        "photocopy",
+        "passport photo",
+        "fill out",
+        "application",
+        "fee",
+        "processing time",
+        "urgent",
+        "temporary"
+      ],
+      "synonyms": {},
+      "phrases": [
+        {
+          "phrase": "I've lost my passport",
+          "turkish": "pasaportumu kaybettim",
+          "example": "I've lost my passport, and I fly home tomorrow.",
+          "exampleTr": "Pasaportumu kaybettim ve yarın eve uçuyorum."
+        },
+        {
+          "phrase": "what do I need to bring?",
+          "turkish": "ne getirmem gerekiyor?",
+          "example": "I can come today. What do I need to bring?",
+          "exampleTr": "Bugün gelebilirim. Ne getirmem gerekiyor?"
+        },
+        {
+          "phrase": "is there any way to speed this up?",
+          "turkish": "bunu hızlandırmanın bir yolu var mı?",
+          "example": "My flight is in eighteen hours. Is there any way to speed this up?",
+          "exampleTr": "Uçağım on sekiz saat sonra. Bunu hızlandırmanın bir yolu var mı?"
+        },
+        {
+          "phrase": "just to make sure",
+          "turkish": "emin olmak için",
+          "example": "Just to make sure, I need two photos, right?",
+          "exampleTr": "Emin olmak için soruyorum, iki fotoğraf gerekiyor, değil mi?"
+        },
+        {
+          "phrase": "is it still valid",
+          "turkish": "hâlâ geçerli mi",
+          "example": "I have an old visa. Is it still valid?",
+          "exampleTr": "Eski bir vizem var. Hâlâ geçerli mi?"
+        }
+      ],
+      "sayPrompts": [
+        {
+          "prompt": "Call the consulate. Explain the problem and how urgent it is.",
+          "promptTr": "Konsolosluğu ara. Sorunu ve ne kadar acil olduğunu anlat.",
+          "answer": "Hello, I'm a Turkish citizen, and my passport was stolen. This is quite urgent because my flight is tomorrow night. Can I get an emergency travel document?",
+          "answerTr": "Merhaba, Türk vatandaşıyım ve pasaportum çalındı. Uçağım yarın gece olduğu için bu epey acil. Geçici seyahat belgesi alabilir miyim?"
+        },
+        {
+          "prompt": "They ask for proof of identity. Say what you have and what you don't have.",
+          "promptTr": "Kimliğini kanıtlayan bir belge istiyorlar. Neyin olduğunu, neyin olmadığını söyle.",
+          "answer": "I don't have my passport, but I have a photocopy of it, my national ID, and the police report. Is that enough as proof of identity?",
+          "answerTr": "Pasaportum yok ama fotokopisi, kimlik kartım ve polis tutanağı var. Kimliğimi kanıtlamaya bunlar yeter mi?"
+        },
+        {
+          "prompt": "Check the next steps before you hang up.",
+          "promptTr": "Telefonu kapatmadan sonraki adımları teyit et.",
+          "answer": "Just to make sure: I fill out the application online, bring two passport photos, and pay the fee there. What's the processing time?",
+          "answerTr": "Emin olmak için soruyorum: Başvuruyu internetten dolduruyorum, iki vesikalık getiriyorum ve harcı orada ödüyorum. İşlem ne kadar sürüyor?"
+        }
+      ]
+    },
+    {
+      "id": "travel-u16",
+      "titleTr": "Kaçan aktarma, iptal olan uçuş",
+      "titleEn": "Missed connections and canceled flights",
+      "words": [
+        "cancellation",
+        "connecting flight",
+        "missed connection",
+        "layover",
+        "overbooked",
+        "strike",
+        "crew",
+        "stranded",
+        "rebook",
+        "reroute",
+        "standby",
+        "alternative",
+        "overnight",
+        "accommodation"
+      ],
+      "synonyms": {},
+      "phrases": [
+        {
+          "phrase": "I missed my connection because",
+          "turkish": "… yüzünden aktarmamı kaçırdım",
+          "example": "I missed my connection because your first flight was late.",
+          "exampleTr": "İlk uçuşunuz geciktiği için aktarmamı kaçırdım."
+        },
+        {
+          "phrase": "through no fault of my own",
+          "turkish": "benim hiçbir kusurum olmadan",
+          "example": "I missed it through no fault of my own.",
+          "exampleTr": "Benim hiçbir kusurum olmadan kaçırdım."
+        },
+        {
+          "phrase": "what are my options?",
+          "turkish": "seçeneklerim neler?",
+          "example": "Okay, so what are my options for tonight?",
+          "exampleTr": "Peki, bu akşam için seçeneklerim neler?"
+        },
+        {
+          "phrase": "I have to be in",
+          "turkish": "…'de olmam gerekiyor",
+          "example": "I have to be in Denver by tomorrow morning.",
+          "exampleTr": "Yarın sabaha kadar Denver'da olmam gerekiyor."
+        },
+        {
+          "phrase": "even if it means",
+          "turkish": "… anlamına gelse bile",
+          "example": "I'll take any flight, even if it means two stops.",
+          "exampleTr": "İki aktarma olsa bile her uçuşa razıyım."
+        }
+      ],
+      "sayPrompts": [
+        {
+          "prompt": "You missed your connecting flight because the first one was late. Explain it at the counter.",
+          "promptTr": "İlk uçak geciktiği için aktarmanı kaçırdın. Bankoda anlat.",
+          "answer": "I missed my connecting flight because the first one left two hours late. It was one booking, so could you rebook me on the next available flight?",
+          "answerTr": "İlk uçak iki saat geç kalktığı için aktarmamı kaçırdım. Tek rezervasyondu; beni yer olan ilk uçağa alabilir misiniz?"
+        },
+        {
+          "prompt": "The agent says there's nothing until tomorrow. Suggest alternatives.",
+          "promptTr": "Görevli yarına kadar hiçbir şey olmadığını söylüyor. Seçenekler öner.",
+          "answer": "Could you reroute me through another city, or put me on standby for tonight? I'd even take an overnight train as an alternative if you covered it.",
+          "answerTr": "Beni başka bir şehir üzerinden gönderebilir ya da bu akşam için yedek listesine alabilir misiniz? Karşılarsanız gece trenine bile razıyım."
+        },
+        {
+          "prompt": "Your flight is canceled at midnight because of a strike. Say what you need.",
+          "promptTr": "Uçuşun gece yarısı grev yüzünden iptal ediliyor. Neye ihtiyacın olduğunu söyle.",
+          "answer": "I understand the strike isn't your fault, but we're stranded here after the cancellation. Are you providing accommodation, or should we find a hotel ourselves?",
+          "answerTr": "Grevin sizin suçunuz olmadığını anlıyorum ama iptalden sonra burada mahsur kaldık. Konaklama sağlıyor musunuz, yoksa oteli kendimiz mi bulalım?"
+        }
+      ]
+    },
+    {
+      "id": "travel-u17",
+      "titleTr": "Hakkını aramak",
+      "titleEn": "Standing up for your rights",
+      "words": [
+        "policy",
+        "fine print",
+        "entitled",
+        "eligible",
+        "compensation",
+        "claim",
+        "circumstances",
+        "reimburse",
+        "expense",
+        "out of pocket",
+        "voucher",
+        "supervisor",
+        "escalate",
+        "in writing"
+      ],
+      "synonyms": {},
+      "phrases": [
+        {
+          "phrase": "I know it's not your fault, but",
+          "turkish": "sizin suçunuz olmadığını biliyorum ama",
+          "example": "I know it's not your fault, but I need a solution tonight.",
+          "exampleTr": "Sizin suçunuz olmadığını biliyorum ama bu akşam bir çözüme ihtiyacım var."
+        },
+        {
+          "phrase": "according to your own policy",
+          "turkish": "kendi kurallarınıza göre",
+          "example": "According to your own policy, meals are covered.",
+          "exampleTr": "Kendi kurallarınıza göre yemekler karşılanıyor."
+        },
+        {
+          "phrase": "I'd like to speak to a supervisor",
+          "turkish": "bir amirle görüşmek istiyorum",
+          "example": "If that's not possible, I'd like to speak to a supervisor.",
+          "exampleTr": "Bu mümkün değilse bir amirle görüşmek istiyorum."
+        },
+        {
+          "phrase": "that doesn't solve my problem",
+          "turkish": "bu benim sorunumu çözmüyor",
+          "example": "I appreciate the voucher, but that doesn't solve my problem.",
+          "exampleTr": "Çek için teşekkürler ama bu benim sorunumu çözmüyor."
+        },
+        {
+          "phrase": "what would it take to",
+          "turkish": "… için ne gerekir?",
+          "example": "What would it take to get a seat tonight?",
+          "exampleTr": "Bu akşam bir yer bulmak için ne gerekir?"
+        },
+        {
+          "phrase": "for the record",
+          "turkish": "kayda geçsin diye söylüyorum",
+          "example": "For the record, nobody told us about the change.",
+          "exampleTr": "Kayda geçsin diye söylüyorum, değişikliği bize kimse bildirmedi."
+        }
+      ],
+      "sayPrompts": [
+        {
+          "prompt": "The agent offers a voucher, but you want your expenses back. Negotiate.",
+          "promptTr": "Görevli çek öneriyor ama sen masraflarını geri istiyorsun. Pazarlık et.",
+          "answer": "I appreciate the voucher, but I've already paid for a hotel and meals out of pocket. According to your own policy, you reimburse reasonable expenses. How do I file a claim?",
+          "answerTr": "Çek için teşekkürler ama otel ve yemekleri cebimden ödedim. Kendi kurallarınıza göre makul masrafları geri ödüyorsunuz. Talebimi nasıl iletirim?"
+        },
+        {
+          "prompt": "The answer is \"no compensation because of special circumstances.\" Push back politely.",
+          "promptTr": "Cevap \"Özel koşullar yüzünden tazminat yok.\" Kibarca üstele.",
+          "answer": "Could you tell me exactly what those circumstances were? If I'm not eligible for compensation, I'd like the reason in writing.",
+          "answerTr": "O koşulların tam olarak ne olduğunu söyler misiniz? Tazminata uygun değilsem nedenini yazılı olarak isterim."
+        },
+        {
+          "prompt": "You've talked to three people and nothing has changed. Escalate without shouting.",
+          "promptTr": "Üç kişiyle konuştun ve hiçbir şey değişmedi. Bağırmadan konuyu üst kademeye taşı.",
+          "answer": "I know it's not your fault, but I've explained this three times. I'd like to speak to a supervisor, and if we can't settle it here, I'll escalate it to customer relations.",
+          "answerTr": "Sizin suçunuz olmadığını biliyorum ama bunu üç kez anlattım. Bir amirle görüşmek istiyorum; burada çözemezsek konuyu müşteri ilişkilerine taşıyacağım."
+        }
+      ]
+    }
+  ]
+}

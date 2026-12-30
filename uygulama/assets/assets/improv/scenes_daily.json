@@ -3,18 +3,22 @@
     "id": "daily_parcel_next_door",
     "emoji": "🚪",
     "titleTr": "Komşudaki kargo",
-    "titleEn": "Parcel next door",
+    "titleEn": "Package next door",
     "briefTr": "Kargon gelmiş ama kapıcı kutuyu yan komşuna bırakmış. Kapıyı çal, kendini tanıt ve paketini nazikçe iste.",
-    "sceneEn": "The learner knocks on a neighbor's door to collect a parcel the building caretaker left with them.",
-    "goalEn": "introduce yourself and ask the neighbor to hand over the parcel left with them",
+    "sceneEn": "The learner knocks on a neighbor's door to collect a package the building superintendent left with them.",
+    "goalEn": "introduce yourself and ask the neighbor to hand over the package left with them",
     "partnerRole": "next-door neighbor",
     "userRole": "new resident in the building",
     "level": "A2",
-    "tags": ["daily", "neighbours", "requests"],
+    "tags": [
+      "daily",
+      "neighbours",
+      "requests"
+    ],
     "turns": 3,
     "usefulPhrases": [
       "Sorry to bother you.",
-      "I think my parcel is here.",
+      "I think my package is here.",
       "Could I take it now?"
     ]
   },
@@ -29,7 +33,11 @@
     "partnerRole": "busy supermarket cashier",
     "userRole": "shopper at the checkout",
     "level": "A2",
-    "tags": ["daily", "shopping", "problem-solving"],
+    "tags": [
+      "daily",
+      "shopping",
+      "problem-solving"
+    ],
     "turns": 3,
     "usefulPhrases": [
       "Excuse me, I think there's a mistake.",
@@ -48,10 +56,14 @@
     "partnerRole": "pharmacist behind the counter",
     "userRole": "customer who has been coughing for two days",
     "level": "A2",
-    "tags": ["daily", "health", "requests"],
+    "tags": [
+      "daily",
+      "health",
+      "requests"
+    ],
     "turns": 3,
     "usefulPhrases": [
-      "I've got a bad cough.",
+      "I have a bad cough.",
       "Do you have anything for it?",
       "How often should I take it?"
     ]
@@ -67,10 +79,14 @@
     "partnerRole": "gym receptionist",
     "userRole": "gym member who lost a locker key",
     "level": "A2",
-    "tags": ["daily", "fitness", "requests"],
+    "tags": [
+      "daily",
+      "fitness",
+      "requests"
+    ],
     "turns": 3,
     "usefulPhrases": [
-      "I've lost my locker key.",
+      "I lost my locker key.",
       "It's locker number 42.",
       "My phone is inside.",
       "Could you open it for me?"
@@ -87,7 +103,11 @@
     "partnerRole": "bank teller at the branch counter",
     "userRole": "customer whose card was kept by the ATM",
     "level": "A2",
-    "tags": ["daily", "banking", "problem-solving"],
+    "tags": [
+      "daily",
+      "banking",
+      "problem-solving"
+    ],
     "turns": 3,
     "usefulPhrases": [
       "The machine kept my card.",
@@ -107,7 +127,11 @@
     "partnerRole": "hardware store assistant",
     "userRole": "customer fixing a dripping faucet",
     "level": "A2",
-    "tags": ["daily", "shopping", "describing"],
+    "tags": [
+      "daily",
+      "shopping",
+      "describing"
+    ],
     "turns": 3,
     "usefulPhrases": [
       "I don't know what it's called.",
@@ -128,7 +152,11 @@
     "partnerRole": "bakery assistant taking orders",
     "userRole": "customer ordering a birthday cake",
     "level": "A2",
-    "tags": ["daily", "shopping", "ordering"],
+    "tags": [
+      "daily",
+      "shopping",
+      "ordering"
+    ],
     "turns": 3,
     "usefulPhrases": [
       "I'd like to order a birthday cake.",
@@ -144,12 +172,16 @@
     "titleTr": "Kapıda kaldın",
     "titleEn": "Locked out",
     "briefTr": "Akşam eve döndün ve anahtarını içeride unuttuğunu fark ettin; kapı kilitli. Bir çilingiri ara, adresini ver, ne kadar sürede gelebileceğini ve ücretin ne olacağını sor.",
-    "sceneEn": "The learner is locked out of their home in the evening and phones a locksmith.",
+    "sceneEn": "The learner is locked out of their home in the evening and calls a locksmith.",
     "goalEn": "explain the situation, give the address and find out how soon the locksmith can come and what it will cost",
     "partnerRole": "locksmith answering the phone",
     "userRole": "resident locked out of their home",
     "level": "A2",
-    "tags": ["daily", "phone", "emergencies"],
+    "tags": [
+      "daily",
+      "phone",
+      "emergencies"
+    ],
     "turns": 3,
     "usefulPhrases": [
       "I'm locked out of my place.",
@@ -162,18 +194,22 @@
     "id": "daily_lost_parcel",
     "emoji": "📦",
     "titleTr": "Yanlış adrese kargo",
-    "titleEn": "Misdelivered parcel",
+    "titleEn": "Misdelivered package",
     "briefTr": "Takip ekranında kargon teslim edilmiş görünüyor ama eline hiç geçmedi; kurye başka bir sokağa bırakmış. Kuryeyi arayıp durumu anlat ve paketin bugün sana getirilmesini iste.",
-    "sceneEn": "The learner phones a delivery driver whose app says the parcel was delivered, but it was left at the wrong address.",
-    "goalEn": "explain the problem clearly and ask for the parcel to be redelivered today",
+    "sceneEn": "The learner calls a delivery driver whose app says the package was delivered, but it was left at the wrong address.",
+    "goalEn": "explain the problem clearly and ask for the package to be redelivered today",
     "partnerRole": "delivery driver on the phone",
-    "userRole": "customer whose parcel never arrived",
+    "userRole": "customer whose package never arrived",
     "level": "B1",
-    "tags": ["daily", "delivery", "complaints"],
+    "tags": [
+      "daily",
+      "delivery",
+      "complaints"
+    ],
     "turns": 4,
     "usefulPhrases": [
       "It says delivered, but I never got it.",
-      "Could you bring it round today?",
+      "Could you bring it by today?",
       "Let me give you the address again."
     ]
   },
@@ -181,38 +217,46 @@
     "id": "daily_doctor_appointment",
     "emoji": "🩺",
     "titleTr": "Doktordan randevu",
-    "titleEn": "Booking an appointment",
+    "titleEn": "Making an appointment",
     "briefTr": "Sırt ağrın bir haftadır geçmiyor ve bu hafta içinde doktora görünmen gerekiyor. Muayenehaneyi ara, durumunu anlat; sana iki hafta sonrası önerilirse daha erken bir saat için kibarca üstele.",
-    "sceneEn": "The learner calls a doctor's surgery to book an appointment, and the receptionist first offers a slot two weeks away.",
+    "sceneEn": "The learner calls a doctor's office to make an appointment, and the receptionist first offers a slot two weeks away.",
     "goalEn": "explain the symptom and negotiate a much earlier appointment",
-    "partnerRole": "receptionist at a doctor's surgery",
+    "partnerRole": "receptionist at a doctor's office",
     "userRole": "patient with a week of back pain",
     "level": "B1",
-    "tags": ["daily", "health", "phone"],
+    "tags": [
+      "daily",
+      "health",
+      "phone"
+    ],
     "turns": 4,
     "usefulPhrases": [
-      "I'd like to book an appointment.",
+      "I'd like to make an appointment.",
       "Is there anything sooner?",
-      "I can come in at short notice."
+      "I can come in on short notice."
     ]
   },
   {
     "id": "daily_lost_bag_bus",
     "emoji": "🎒",
     "titleTr": "Otobüste unutulan çanta",
-    "titleEn": "Lost property office",
+    "titleEn": "Lost and found",
     "briefTr": "Sabah otobüsten inerken sırt çantanı koltuğun altında unuttun; içinde pasaportun var. Kayıp eşya bürosuna git, çantayı ve bindiğin hattı tarif et, teslim edilip edilmediğini öğren.",
-    "sceneEn": "The learner reports a backpack left on a morning bus at a city lost property office.",
+    "sceneEn": "The learner reports a backpack left on a morning bus at a city lost and found office.",
     "goalEn": "describe the bag and the journey, then find out whether it has been handed in",
-    "partnerRole": "lost property office clerk",
+    "partnerRole": "lost and found clerk",
     "userRole": "passenger who left a backpack on the bus",
     "level": "B1",
-    "tags": ["daily", "transport", "problem-solving"],
+    "tags": [
+      "daily",
+      "transport",
+      "problem-solving"
+    ],
     "turns": 4,
     "usefulPhrases": [
       "I left it on the bus this morning.",
-      "It's a black backpack with a red zip.",
-      "Has anyone handed one in?"
+      "It's a black backpack with a red zipper.",
+      "Has anyone turned one in?"
     ]
   },
   {
@@ -226,7 +270,11 @@
     "partnerRole": "vet recommending surgery",
     "userRole": "worried dog owner",
     "level": "B1",
-    "tags": ["daily", "pets", "decisions"],
+    "tags": [
+      "daily",
+      "pets",
+      "decisions"
+    ],
     "turns": 4,
     "usefulPhrases": [
       "Is surgery really the only option?",
@@ -246,7 +294,11 @@
     "partnerRole": "busy car mechanic",
     "userRole": "driver with a long trip tomorrow",
     "level": "B1",
-    "tags": ["daily", "car", "describing"],
+    "tags": [
+      "daily",
+      "car",
+      "describing"
+    ],
     "turns": 4,
     "usefulPhrases": [
       "It squeaks every time I brake.",
@@ -266,7 +318,11 @@
     "partnerRole": "power company call-center agent",
     "userRole": "customer questioning a bill",
     "level": "B1",
-    "tags": ["daily", "bills", "phone"],
+    "tags": [
+      "daily",
+      "bills",
+      "phone"
+    ],
     "turns": 4,
     "usefulPhrases": [
       "My bill is three times higher than usual.",
@@ -286,7 +342,11 @@
     "partnerRole": "building manager who is slow to act",
     "userRole": "resident with a leaking bathroom ceiling",
     "level": "B1",
-    "tags": ["daily", "housing", "urgent"],
+    "tags": [
+      "daily",
+      "housing",
+      "urgent"
+    ],
     "turns": 4,
     "usefulPhrases": [
       "Water is coming through my ceiling.",
@@ -306,7 +366,11 @@
     "partnerRole": "store clerk who insists on a receipt",
     "userRole": "customer with faulty sneakers and no receipt",
     "level": "B1",
-    "tags": ["daily", "shopping", "returns"],
+    "tags": [
+      "daily",
+      "shopping",
+      "returns"
+    ],
     "turns": 4,
     "usefulPhrases": [
       "The sole came off after a week.",
@@ -319,14 +383,18 @@
     "id": "daily_found_wallet",
     "emoji": "👛",
     "titleTr": "Bulunan cüzdan",
-    "titleEn": "Handing in a wallet",
+    "titleEn": "Turning in a wallet",
     "briefTr": "Parkta içinde kimlik ve para olan bir cüzdan buldun ve karakola götürdün. Görevli polise nerede, ne zaman bulduğunu anlat, iletişim bilgilerini bırak ve bundan sonra ne olacağını sor.",
-    "sceneEn": "The learner hands in a wallet containing ID and cash, found in a park, at a police station front desk.",
+    "sceneEn": "The learner turns in a wallet containing ID and cash, found in a park, at a police station front desk.",
     "goalEn": "explain where and when the wallet was found, leave contact details and find out what happens next",
     "partnerRole": "police officer at the front desk",
     "userRole": "person who found a wallet",
     "level": "B1",
-    "tags": ["daily", "reporting", "public-services"],
+    "tags": [
+      "daily",
+      "reporting",
+      "public-services"
+    ],
     "turns": 4,
     "usefulPhrases": [
       "I found this wallet in the park.",
@@ -346,7 +414,11 @@
     "partnerRole": "defensive upstairs neighbor",
     "userRole": "downstairs neighbor who cannot sleep",
     "level": "B2",
-    "tags": ["daily", "neighbours", "conflict"],
+    "tags": [
+      "daily",
+      "neighbours",
+      "conflict"
+    ],
     "turns": 5,
     "usefulPhrases": [
       "I don't want to make a fuss, but…",
@@ -363,9 +435,13 @@
     "sceneEn": "The learner challenges a repair technician whose final bill is double the agreed quote and includes unapproved extra parts.",
     "goalEn": "question the extra charges, ask for an itemized bill and hold the technician to the agreed price",
     "partnerRole": "repair technician defending his bill",
-    "userRole": "customer who agreed a fixed quote",
+    "userRole": "customer who agreed to a fixed quote",
     "level": "B2",
-    "tags": ["daily", "services", "complaints"],
+    "tags": [
+      "daily",
+      "services",
+      "complaints"
+    ],
     "turns": 5,
     "usefulPhrases": [
       "That's not what we agreed on.",
@@ -384,7 +460,11 @@
     "partnerRole": "persistent gym sales adviser",
     "userRole": "member moving to another city",
     "level": "B2",
-    "tags": ["daily", "fitness", "saying-no"],
+    "tags": [
+      "daily",
+      "fitness",
+      "saying-no"
+    ],
     "turns": 5,
     "usefulPhrases": [
       "I appreciate the offer, but my mind's made up.",
@@ -404,7 +484,11 @@
     "partnerRole": "bank fraud-team agent following a script",
     "userRole": "customer with fraudulent card payments",
     "level": "B2",
-    "tags": ["daily", "banking", "urgent"],
+    "tags": [
+      "daily",
+      "banking",
+      "urgent"
+    ],
     "turns": 5,
     "usefulPhrases": [
       "I didn't make these payments.",
@@ -425,7 +509,11 @@
     "partnerRole": "driver who thinks it's no big deal",
     "userRole": "resident who pays for the parking space",
     "level": "B2",
-    "tags": ["daily", "car", "conflict"],
+    "tags": [
+      "daily",
+      "car",
+      "conflict"
+    ],
     "turns": 4,
     "usefulPhrases": [
       "I'm afraid that's my space.",
@@ -445,7 +533,11 @@
     "partnerRole": "furniture store customer service agent",
     "userRole": "customer who received a torn sofa",
     "level": "B2",
-    "tags": ["daily", "shopping", "complaints"],
+    "tags": [
+      "daily",
+      "shopping",
+      "complaints"
+    ],
     "turns": 5,
     "usefulPhrases": [
       "It arrived like this.",
@@ -465,7 +557,11 @@
     "partnerRole": "phone carrier agent who defends the contract",
     "userRole": "new customer with an unexpected bill",
     "level": "B2",
-    "tags": ["daily", "bills", "complaints"],
+    "tags": [
+      "daily",
+      "bills",
+      "complaints"
+    ],
     "turns": 4,
     "usefulPhrases": [
       "I was told it was a fixed price.",
@@ -485,7 +581,11 @@
     "partnerRole": "landlord who says prices have gone up everywhere",
     "userRole": "reliable tenant of two years",
     "level": "B2",
-    "tags": ["daily", "housing", "negotiation"],
+    "tags": [
+      "daily",
+      "housing",
+      "negotiation"
+    ],
     "turns": 5,
     "usefulPhrases": [
       "I've always paid on time.",
@@ -505,11 +605,15 @@
     "partnerRole": "landlord withholding the deposit",
     "userRole": "tenant moving out after two years",
     "level": "C1",
-    "tags": ["daily", "housing", "negotiation"],
+    "tags": [
+      "daily",
+      "housing",
+      "negotiation"
+    ],
     "turns": 6,
     "usefulPhrases": [
       "That damage was there when I moved in.",
-      "I've got photos from day one.",
+      "I have photos from day one.",
       "Let's find a figure we can both live with."
     ]
   },
@@ -524,7 +628,11 @@
     "partnerRole": "proud hairdresser who thinks it looks great",
     "userRole": "client with a wedding tomorrow",
     "level": "C1",
-    "tags": ["daily", "services", "feedback"],
+    "tags": [
+      "daily",
+      "services",
+      "feedback"
+    ],
     "turns": 6,
     "usefulPhrases": [
       "It's not quite what I had in mind.",
@@ -543,13 +651,17 @@
     "partnerRole": "angry driver blaming the learner",
     "userRole": "driver backing out of a parking space",
     "level": "C1",
-    "tags": ["daily", "car", "conflict"],
+    "tags": [
+      "daily",
+      "car",
+      "conflict"
+    ],
     "turns": 5,
     "usefulPhrases": [
       "Let's both calm down for a second.",
       "You were going far too fast for a parking lot.",
       "I'm not admitting fault here.",
-      "Let's swap insurance details and write it all down."
+      "Let's exchange insurance information and write it all down."
     ]
   },
   {
@@ -563,7 +675,11 @@
     "partnerRole": "building manager chairing the meeting, siding with the upper floors",
     "userRole": "ground-floor resident",
     "level": "C1",
-    "tags": ["daily", "housing", "persuasion"],
+    "tags": [
+      "daily",
+      "housing",
+      "persuasion"
+    ],
     "turns": 6,
     "usefulPhrases": [
       "I'd like to raise a concern before we vote.",
@@ -583,13 +699,205 @@
     "partnerRole": "insurance claims handler standing by the decision",
     "userRole": "homeowner with a rejected water-damage claim",
     "level": "C1",
-    "tags": ["daily", "insurance", "negotiation"],
+    "tags": [
+      "daily",
+      "insurance",
+      "negotiation"
+    ],
     "turns": 6,
     "usefulPhrases": [
       "I'd like to understand the reasoning behind this.",
       "The pipes were replaced last year; I have the invoice.",
       "My policy covers sudden water damage.",
       "I'd like this escalated for a formal review."
+    ]
+  },
+  {
+    "id": "daily_buy_water",
+    "emoji": "💧",
+    "titleTr": "Büfeden su alma",
+    "titleEn": "Buying water",
+    "briefTr": "Çok susadın ve bir büfenin önündesin. İki şişe su iste ve ne kadar tuttuğunu sor.",
+    "sceneEn": "The learner is thirsty and buys two bottles of water at a small shop.",
+    "goalEn": "ask for two bottles of water and ask the price",
+    "partnerRole": "shopkeeper at a small corner shop",
+    "userRole": "thirsty customer",
+    "level": "A1",
+    "tags": [
+      "daily",
+      "shopping",
+      "requests"
+    ],
+    "turns": 3,
+    "usefulPhrases": [
+      "Two waters, please.",
+      "How much is it?",
+      "Here you are."
+    ]
+  },
+  {
+    "id": "daily_open_window",
+    "emoji": "🪟",
+    "titleTr": "Pencereyi açtırma",
+    "titleEn": "Opening the window",
+    "briefTr": "Otobüs çok sıcak ve pencere yanında başka biri oturuyor. Sıcakladığını söyle ve pencereyi açmasını iste.",
+    "sceneEn": "The bus is very hot and the learner asks the person next to the window to open it.",
+    "goalEn": "say that you are hot and ask the passenger to open the window",
+    "partnerRole": "passenger sitting next to the window",
+    "userRole": "passenger who is too hot",
+    "level": "A1",
+    "tags": [
+      "daily",
+      "transport",
+      "requests"
+    ],
+    "turns": 3,
+    "usefulPhrases": [
+      "Excuse me.",
+      "It's very hot.",
+      "Can you open the window?"
+    ]
+  },
+  {
+    "id": "daily_haircut_short",
+    "emoji": "💇",
+    "titleTr": "Kuaförde kısa saç",
+    "titleEn": "A short haircut",
+    "briefTr": "Kuaför koltuğundasın. Saçını kısa istediğini söyle ve ne kadar süreceğini sor, çünkü bir saat sonra işin var.",
+    "sceneEn": "The learner is at the hairdresser, wants short hair and has only one hour.",
+    "goalEn": "say that you want short hair and ask how long it takes",
+    "partnerRole": "friendly hairdresser",
+    "userRole": "customer who has one hour",
+    "level": "A1",
+    "tags": [
+      "daily",
+      "appointments",
+      "describing"
+    ],
+    "turns": 3,
+    "usefulPhrases": [
+      "Short, please.",
+      "Not too short.",
+      "How long does it take?"
+    ]
+  },
+  {
+    "id": "daily_cafe_wifi",
+    "emoji": "📶",
+    "titleTr": "İnternet şifresi",
+    "titleEn": "The Wi-Fi password",
+    "briefTr": "Bir kafede oturuyorsun ama internete giremiyorsun. Garsondan şifreyi iste ve anlamadıysan tekrar söylemesini rica et.",
+    "sceneEn": "The learner sits in a café and asks the waiter for the Wi-Fi password.",
+    "goalEn": "ask for the Wi-Fi password and make sure you have it right",
+    "partnerRole": "waiter who says the password fast",
+    "userRole": "customer who needs the internet",
+    "level": "A1",
+    "tags": [
+      "daily",
+      "cafe",
+      "requests"
+    ],
+    "turns": 3,
+    "usefulPhrases": [
+      "What's the Wi-Fi password?",
+      "Can you say it again?",
+      "How do you spell it?"
+    ]
+  },
+  {
+    "id": "daily_builder_unfinished",
+    "emoji": "🧱",
+    "titleTr": "Yarım kalan banyo",
+    "titleEn": "The unfinished bathroom",
+    "briefTr": "Usta paranın çoğunu aldı, banyoyu yarım bıraktı ve üç haftadır başka bir işte çalışıyor. Onu telefonda yakaladın: köprüleri atmadan belli bir bitiş günü al ve kalan parayı işin bitmesine bağla.",
+    "sceneEn": "The learner finally reaches a builder who took most of the money, left the bathroom half done and moved on to another job.",
+    "goalEn": "get a firm finish date and tie the last payment to finished work without driving the builder away",
+    "partnerRole": "charming builder who is full of excuses",
+    "userRole": "homeowner with half a bathroom",
+    "level": "C1",
+    "tags": [
+      "daily",
+      "housing",
+      "negotiation"
+    ],
+    "turns": 6,
+    "usefulPhrases": [
+      "I'm glad I caught you.",
+      "That's not what we agreed.",
+      "I'll pay the rest once it's done.",
+      "Can I hold you to that?"
+    ]
+  },
+  {
+    "id": "daily_school_complaint",
+    "emoji": "🏫",
+    "titleTr": "Okulda haksız ceza",
+    "titleEn": "An unfair punishment",
+    "briefTr": "Oğlun, başkasının çıkardığı bir kavga yüzünden iki gün okuldan uzaklaştırıldı. Müdürle görüş: kararın aceleye geldiğini göster, okulu suçlamadan olayın yeniden incelenmesini sağla.",
+    "sceneEn": "The learner meets a school principal after their son was suspended for a fight he did not start.",
+    "goalEn": "show that the decision was rushed and get the case looked at again without attacking the school",
+    "partnerRole": "principal who stands by the decision",
+    "userRole": "parent of a suspended student",
+    "level": "C1",
+    "tags": [
+      "daily",
+      "education",
+      "difficult-conversation"
+    ],
+    "turns": 6,
+    "usefulPhrases": [
+      "I understand you had to act quickly.",
+      "Has anyone asked the other students?",
+      "What I'm asking for is...",
+      "I'd like that in writing."
+    ]
+  },
+  {
+    "id": "daily_neighborhood_petition",
+    "emoji": "🌳",
+    "titleTr": "Parkı otoparka çevirmesinler",
+    "titleEn": "Saving the park",
+    "briefTr": "Mahallenin tek parkı otopark olacak ve sen imza topluyorsun. Kapısını çaldığın komşu, arabasını koyacak yer bulamadığı için bu işe seviniyor. Onu dinle, kaygısını ciddiye al ve imzaya ikna etmeye çalış.",
+    "sceneEn": "The learner collects signatures to save a small park and knocks on the door of a neighbor who would love more parking.",
+    "goalEn": "take the neighbor's worry seriously and persuade them to sign, or at least to come to the meeting",
+    "partnerRole": "neighbor who can never find a parking spot",
+    "userRole": "resident collecting signatures",
+    "level": "C1",
+    "tags": [
+      "daily",
+      "community",
+      "persuasion"
+    ],
+    "turns": 6,
+    "usefulPhrases": [
+      "I get why that sounds good.",
+      "Have you thought about...?",
+      "What if we asked for both?",
+      "Would you at least come on Thursday?"
+    ]
+  },
+  {
+    "id": "daily_doctor_wants_tests",
+    "emoji": "🧬",
+    "titleTr": "Geçiştirilen şikâyet",
+    "titleEn": "Not being taken seriously",
+    "briefTr": "Aylardır yorgunsun ama doktor her seferinde stres deyip geçiyor. Bu kez belirtilerini düzenli anlat, geçiştirilmeyi kabul etme ve kan tahlili ya da uzmana sevk iste.",
+    "sceneEn": "The learner has been exhausted for months and the doctor keeps blaming stress.",
+    "goalEn": "describe the pattern of symptoms precisely and get a blood test or a referral",
+    "partnerRole": "rushed doctor who thinks that it is only stress",
+    "userRole": "patient who has been tired for months",
+    "level": "C1",
+    "tags": [
+      "daily",
+      "health",
+      "assertiveness"
+    ],
+    "turns": 6,
+    "usefulPhrases": [
+      "With respect, this feels different.",
+      "It started in the spring and it's getting worse.",
+      "What would you need to see to rule that out?",
+      "I'd feel better if we checked."
     ]
   }
 ]

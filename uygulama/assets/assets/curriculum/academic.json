@@ -74,7 +74,7 @@
         },
         {
           "prompt": "A classmate arrived late to the first session and asks what she missed. Summarize the introduction for her.",
-          "promptTr": "Bir sınıf arkadaşın ilk derse geç geldi ve neyi kaçırdığını soruyor. Girişi ona özetle.",
+          "promptTr": "Bir sınıf arkadaşın ilk derse geç geldi ve neyi kaçırdığını soruyor. Dersin girişini ona özetle.",
           "answer": "Basically, the professor introduced the course and explained how the sessions work: a short reading every week, then small-group discussion. We also did a quick round of introductions. Oh, and the first assignment is due next Friday.",
           "answerTr": "Kısacası hoca dersi tanıttı ve oturumların nasıl işlediğini anlattı: her hafta kısa bir okuma, ardından küçük gruplarda tartışma. Bir de kısa bir tanışma turu yaptık. Ha, ilk ödevin son günü önümüzdeki cuma."
         }
@@ -310,13 +310,13 @@
           "prompt": "Someone in your seminar asks why so many students feel stressed in their first year. Give a possible explanation without sounding too sure.",
           "promptTr": "Seminerde biri neden bu kadar çok öğrencinin ilk yılında stresli olduğunu soruyor. Fazla emin görünmeden olası bir açıklama yap.",
           "answer": "It's hard to give one simple answer, but I suspect one of the main reasons is that everything changes at once. Money worries might be another key factor, because they can have a real impact on sleep.",
-          "answerTr": "Tek ve basit bir cevap vermek zor ama başlıca nedenlerden birinin her şeyin aynı anda değişmesi olduğundan şüpheleniyorum. Para kaygısı da önemli bir etken olabilir, çünkü uyku üzerinde gerçek bir etkisi olabiliyor."
+          "answerTr": "Tek ve basit bir cevap vermek zor ama bence başlıca nedenlerden biri her şeyin aynı anda değişmesi. Para kaygısı da önemli bir etken olabilir, çünkü uyku üzerinde gerçek bir etkisi olabiliyor."
         },
         {
           "prompt": "A classmate says, \"Phones are the only reason students can't concentrate.\" Disagree politely and suggest other causes.",
           "promptTr": "Bir sınıf arkadaşın \"Öğrencilerin odaklanamamasının tek nedeni telefonlar\" diyor. Kibarca karşı çık ve başka nedenler öner.",
-          "answer": "That's an understandable view, but lack of sleep can affect concentration too, and so can long lectures with no break. As a consequence, students without phones struggle too. So phones are one factor, not the whole story.",
-          "answerTr": "Anlaşılır bir görüş ama uykusuzluk da odaklanmayı etkileyebilir, arasız uzun dersler de. Bunun sonucunda telefonu olmayan öğrenciler de zorlanıyor. Yani telefonlar etkenlerden yalnızca biri, hikâyenin tamamı değil."
+          "answer": "That's an understandable view, but lack of sleep can affect concentration too, and so can long lectures with no break. That's why students without phones struggle too. So phones are one factor, not the whole story.",
+          "answerTr": "Anlaşılır bir görüş ama uykusuzluk da odaklanmayı etkileyebilir, arasız uzun dersler de. Zaten bu yüzden telefonu olmayan öğrenciler de zorlanıyor. Yani telefonlar etkenlerden yalnızca biri, hikâyenin tamamı değil."
         }
       ]
     },
@@ -631,7 +631,7 @@
         {
           "prompt": "Your chart shows how many students used the campus bike service over five years. Describe the main trend for your group.",
           "promptTr": "Çizelgen beş yıl boyunca kampüsteki bisiklet hizmetini kaç öğrencinin kullandığını gösteriyor. Grubuna ana eğilimi anlat.",
-          "answer": "Looking at this chart, users grew rapidly in the first two years, from about two hundred to almost eight hundred. After that, the rate of growth slowed down, and last year the number fell slightly.",
+          "answer": "Looking at this chart, the number of users grew rapidly in the first two years, from about two hundred to almost eight hundred. After that, the rate of growth slowed down, and last year it fell slightly.",
           "answerTr": "Bu çizelgeye bakınca kullanıcı sayısı ilk iki yılda hızla arttı: yaklaşık iki yüzden neredeyse sekiz yüze. Ondan sonra büyüme hızı yavaşladı, geçen yıl da sayı biraz düştü."
         },
         {
@@ -962,8 +962,8 @@
         {
           "prompt": "Your experiment measured reaction times with and without background noise. Describe the results to your lab group.",
           "promptTr": "Deneyin arka plan gürültüsüyle ve gürültüsüz tepki sürelerini ölçtü. Sonuçları laboratuvar grubuna anlat.",
-          "answer": "Without background noise, the average reaction time was about half a second, and with noise it went up to nearly seven tenths. We kept everything else the same, so the effect seems to come from the noise itself.",
-          "answerTr": "Arka plan gürültüsü yokken ortalama tepki süresi yarım saniye kadardı, gürültüyle saniyenin neredeyse onda yedisine çıktı. Diğer her şeyi sabit tuttuk, yani etki gürültünün kendisinden geliyor gibi görünüyor."
+          "answer": "We measured the average reaction time in both conditions. Without background noise it was about half a second, but with noise it was nearly seven tenths. The method was the same, so the effect seems to come from the noise.",
+          "answerTr": "İki durumda da ortalama tepki süresini ölçtük. Arka plan gürültüsü yokken yarım saniye kadardı, gürültüyle neredeyse saniyenin onda yedisiydi. Yöntem aynıydı, yani etki gürültüden geliyor gibi görünüyor."
         },
         {
           "prompt": "Your lab group is planning a new test. Tell them what a published study you read said about its method.",
@@ -1047,8 +1047,8 @@
         {
           "prompt": "A classmate missed the lecture on how a new medicine is tested. Summarize the main stages for him in order.",
           "promptTr": "Bir sınıf arkadaşın yeni bir ilacın nasıl test edildiğini anlatan dersi kaçırdı. Ona ana aşamaları sırasıyla özetle.",
-          "answer": "In short, the medicine goes through four stages in a fixed sequence. At the beginning of the process, it's tested in the lab, then on healthy volunteers. In the following stage, a larger group of patients tries it before approval.",
-          "answerTr": "Kısacası ilaç belirli bir sırayla dört aşamadan geçiyor. Sürecin başında laboratuvarda, sonra sağlıklı gönüllülerde test ediliyor. İzleyen aşamada, onaydan önce daha büyük bir hasta grubu ilacı deniyor."
+          "answer": "A medicine goes through four stages in a fixed sequence. It's first tested in the lab, then on a few healthy volunteers, then on a small group of patients. In the final stage, thousands of patients take it before approval.",
+          "answerTr": "İlaç belirli bir sırayla dört aşamadan geçiyor. Önce laboratuvarda, sonra birkaç sağlıklı gönüllüde, ardından küçük bir hasta grubunda test ediliyor. Son aşamada, onaydan önce binlerce hasta ilacı kullanıyor."
         },
         {
           "prompt": "Your timeline shows how long each phase of a building project took. Describe what the timeline shows.",
@@ -1208,9 +1208,9 @@
       "sayPrompts": [
         {
           "prompt": "A classmate is confused by the term \"opportunity cost\" from today's lecture. Explain it to her in your own words.",
-          "promptTr": "Bir sınıf arkadaşın bugünkü dersteki \"fırsat maliyeti\" teriminden kafası karışmış. Ona kendi sözlerinle açıkla.",
-          "answer": "In simple terms, opportunity cost is what you give up when you choose one thing over another. If you spend Saturday working, it's whatever else you could have done. The basic idea is that every choice has a hidden price.",
-          "answerTr": "Basitçe söylemek gerekirse fırsat maliyeti, bir şeyi diğerine tercih ettiğinde vazgeçtiğin şey. Cumartesiyi çalışarak geçirirsen o sürede yapabileceğin başka ne varsa odur. Temel fikir, her seçimin gizli bir bedeli olduğu."
+          "promptTr": "Bir sınıf arkadaşın bugünkü derste geçen \"fırsat maliyeti\" terimini anlamamış. Ona kendi sözlerinle açıkla.",
+          "answer": "In simple terms, opportunity cost is what you give up when you choose something else. If you spend Saturday working, it's the best thing you could've done instead. The basic idea is that every choice has a hidden price.",
+          "answerTr": "Basitçe söylemek gerekirse fırsat maliyeti, başka bir şeyi seçtiğinde vazgeçtiğin şey. Cumartesiyi çalışarak geçirirsen fırsat maliyeti, o gün yapabileceğin en iyi diğer şeydir. Temel fikir, her seçimin gizli bir bedeli olduğu."
         },
         {
           "prompt": "Two writers you read define the same concept in different ways. Report how each of them defines it.",
@@ -1298,9 +1298,9 @@
         },
         {
           "prompt": "At the end of your talk, summarize what your three charts showed in a few sentences.",
-          "promptTr": "Konuşmanın sonunda üç çizelgenin ne gösterdiğini birkaç cümleyle özetle.",
-          "answer": "To pull the three charts together: sales went up every year, most of that growth came from online orders, and young customers spent the most online. Overall, the story is a move from shops to screens.",
-          "answerTr": "Üç çizelgeyi bir araya getirirsek: Satışlar her yıl arttı, bu büyümenin çoğu çevrim içi siparişlerden geldi ve internette en çok harcamayı genç müşteriler yaptı. Genel olarak hikâye, mağazalardan ekranlara bir geçiş."
+          "promptTr": "Konuşmanın sonunda üç grafiğin ne gösterdiğini birkaç cümleyle özetle.",
+          "answer": "To pull the three charts together: sales reached their maximum last year, and the same upward trend appears in online orders. Young customers spent the most online. Overall, the pattern is a move from stores to screens.",
+          "answerTr": "Üç grafiği toparlarsak: satışlar geçen yıl en yüksek düzeyine ulaştı, aynı yükseliş eğilimi internet siparişlerinde de görünüyor. İnternette en çok genç müşteriler harcadı. Genel örüntü, mağazadan ekrana geçiş."
         }
       ]
     },
@@ -1443,8 +1443,8 @@
         {
           "prompt": "A teammate suggests working all weekend to finish the project. You think this is a bad idea. Disagree and offer a better solution.",
           "promptTr": "Bir ekip arkadaşın projeyi bitirmek için bütün hafta sonu çalışmayı öneriyor. Bunun kötü bir fikir olduğunu düşünüyorsun. Karşı çık ve daha iyi bir çözüm öner.",
-          "answer": "I don't think that's the best idea. We tried something similar, and it didn't work, because everyone was too tired to concentrate. One way around this is to agree today on who does what, and check in every evening.",
-          "answerTr": "Bunun en iyi fikir olduğunu sanmıyorum. Benzer bir şey denedik ve işe yaramadı, çünkü herkes odaklanamayacak kadar yorgundu. Bunu aşmanın bir yolu, bugün kimin neyi yapacağında anlaşmak ve her akşam kısa bir durum değerlendirmesi yapmak."
+          "answer": "I don't think that's the best idea. We made the same attempt last term, and it failed because everyone was too tired. A more effective strategy is to agree today on who does each task and check in every evening.",
+          "answerTr": "Bence bu en iyi fikir değil. Geçen dönem aynı şeyi denedik ve olmadı, çünkü herkes çok yorgundu. Daha etkili bir strateji, hangi işi kimin yapacağına bugün karar verip her akşam durumu konuşmak."
         },
         {
           "prompt": "At the end of a project meeting, summarize the problems the team discussed and the solutions you agreed on.",
@@ -1455,8 +1455,8 @@
         {
           "prompt": "Your group is struggling with a problem. Tell them what an expert in a video you watched said about solving it.",
           "promptTr": "Grubun bir sorunla boğuşuyor. İzlediğin bir videoda bir uzmanın bu tür bir sorunu çözmek hakkında ne dediğini onlara anlat.",
-          "answer": "Yesterday I watched a video by an expert. According to her, most teams fail because they try to fix everything at once, so she suggests solving the one problem that blocks everything else first. Short meetings are more effective.",
-          "answerTr": "Dün bir uzmanın videosunu izledim. Ona göre çoğu ekip her şeyi aynı anda düzeltmeye çalıştığı için başarısız oluyor, o yüzden önce diğer her şeyi tıkayan tek sorunu çözmeyi öneriyor. Kısa toplantılar daha etkili oluyor."
+          "answer": "I watched a video by an expert. According to her, most teams fail because they try to fix everything at once, so she suggests solving the one problem that blocks everything else first. She also finds short meetings more effective.",
+          "answerTr": "Bir uzmanın videosunu izledim. Ona göre çoğu ekip her şeyi aynı anda düzeltmeye çalıştığı için başarısız oluyor, o yüzden önce diğer her şeyi tıkayan tek sorunu çözmeyi öneriyor. Kısa toplantıları da daha etkili buluyor."
         }
       ]
     },
@@ -1596,13 +1596,13 @@
           "prompt": "After your talk, someone asks a long, confusing question. Check that you've understood it before you answer.",
           "promptTr": "Konuşmandan sonra biri uzun ve karışık bir soru soruyor. Cevaplamadan önce doğru anladığını kontrol et.",
           "answer": "Thanks for that. If I understand you correctly, you're asking whether the results would be the same in a bigger city, and what kind of people we talked to. Is that right, before I respond?",
-          "answerTr": "Teşekkürler. Sizi doğru anladıysam sonuçların daha büyük bir şehirde de aynı olup olmayacağını ve ne tür insanlarla görüştüğümüzü soruyorsunuz. Cevap vermeden önce soruyorum: Doğru mu?"
+          "answerTr": "Teşekkürler. Sizi doğru anladıysam sonuçların daha büyük bir şehirde de aynı olup olmayacağını ve ne tür insanlarla görüştüğümüzü soruyorsunuz. Cevap vermeden önce sorayım: Doğru mu anladım?"
         },
         {
           "prompt": "A listener says your sample was too small, so your results mean nothing. Respond politely but defend your work.",
           "promptTr": "Bir dinleyici örnekleminin çok küçük olduğunu, dolayısıyla sonuçlarının hiçbir anlam taşımadığını söylüyor. Kibarca cevap ver ama çalışmanı savun.",
-          "answer": "It's natural to react that way, and I mentioned it as a limitation in my talk. With forty people, we can't make big claims, but we can notice a pattern worth studying further, so it's a useful first step.",
-          "answerTr": "Böyle tepki vermeniz doğal; konuşmamda bunu bir sınırlılık olarak belirttim. Kırk kişiyle büyük iddialarda bulunamayız ama daha fazla incelemeye değer bir örüntüyü fark edebiliriz, yani bu yararlı bir ilk adım."
+          "answer": "I understand why you'd react that way, and I mentioned it as a limitation in my talk. With forty people, we can't make big claims, but we can notice a pattern worth studying further, so it's a useful first step.",
+          "answerTr": "Neden böyle tepki verdiğinizi anlıyorum; konuşmamda bunu bir sınırlılık olarak belirttim. Kırk kişiyle büyük iddialarda bulunamayız ama daha fazla incelemeye değer bir örüntüyü fark edebiliriz, yani bu yararlı bir ilk adım."
         },
         {
           "prompt": "You've answered one question from the audience, and there's not much time left. Move on and invite the last question.",
@@ -1755,7 +1755,7 @@
       "sayPrompts": [
         {
           "prompt": "In a seminar, the professor asks whether social media brings communities together or pulls them apart. Give a careful answer.",
-          "promptTr": "Bir seminerde hoca sosyal medyanın toplulukları bir araya mı getirdiğini yoksa ayırdığını mı soruyor. Temkinli bir cevap ver.",
+          "promptTr": "Bir seminerde hoca sosyal medyanın toplulukları bir araya mı getirdiğini, yoksa birbirinden mi uzaklaştırdığını soruyor. Temkinli bir cevap ver.",
           "answer": "Maybe it does both. Social media can help people from the same community stay in touch, especially after moving to another country. On the other hand, it can make individuals compare themselves with others all the time.",
           "answerTr": "Belki ikisini de yapıyor. Sosyal medya, özellikle başka bir ülkeye taşındıktan sonra aynı topluluktan insanların iletişimde kalmasına yardım edebilir. Öte yandan bireylerin kendilerini sürekli başkalarıyla karşılaştırmasına da yol açabilir."
         },
@@ -1848,8 +1848,8 @@
         {
           "prompt": "Someone in your group says, \"One person can't make any difference to the environment.\" Disagree politely.",
           "promptTr": "Grubundan biri \"Tek bir kişi çevre konusunda hiçbir fark yaratamaz\" diyor. Kibarca karşı çık.",
-          "answer": "I'd disagree a little. On a global scale, one person's choices are tiny, but people affect each other, and small actions add up. So individual choices do matter for environmental problems, just not on their own.",
-          "answerTr": "Biraz karşı çıkarım. Küresel ölçekte bir kişinin seçimleri çok küçük ama insanlar birbirini etkiliyor ve küçük davranışlar birikiyor. Yani bireysel seçimler çevre sorunlarında önemli, yalnız tek başlarına değil."
+          "answer": "I don't completely agree. On a global scale, one person's choices are tiny, but people affect each other, and small actions add up. So individual choices do matter for environmental problems, just not on their own.",
+          "answerTr": "Buna tam olarak katılmıyorum. Küresel ölçekte bir kişinin seçimleri çok küçük ama insanlar birbirini etkiliyor ve küçük davranışlar birikiyor. Yani bireysel seçimler çevre sorunlarında önemli, yalnız tek başlarına değil."
         },
         {
           "prompt": "Your biology class watched a short film about how animals survive in the desert. Summarize its main points for a classmate.",
@@ -2132,7 +2132,7 @@
           "phrase": "something like that",
           "turkish": "onun gibi bir şey, aşağı yukarı öyle",
           "example": "It took us almost three weeks, or something like that, to finish.",
-          "exampleTr": "Bitirmemiz neredeyse üç hafta, aşağı yukarı öyle bir şey sürdü."
+          "exampleTr": "Bitirmemiz neredeyse üç hafta sürdü, aşağı yukarı öyle bir şey."
         },
         {
           "phrase": "a huge amount of",
@@ -2175,8 +2175,8 @@
         {
           "prompt": "In your presentation, you've given exact numbers. Now move on to a part where the information is less certain, and warn the audience.",
           "promptTr": "Sunumunda kesin rakamlar verdin. Şimdi bilginin daha az kesin olduğu bir bölüme geç ve dinleyicileri uyar.",
-          "answer": "Those figures were exact, because they come from official records. For the next part, though, I'll give you rough estimates, since nobody has measured this precisely. So when I say a third, it could be a little more or less.",
-          "answerTr": "O rakamlar kesindi, çünkü resmî kayıtlardan geliyor. Ama bir sonraki bölümde size kaba tahminler vereceğim, çünkü bunu kimse kesin olarak ölçmedi. Yani üçte bir dediğimde biraz fazlası ya da azı olabilir."
+          "answer": "Those figures were exact, because they come from official records. The next part is relatively uncertain, though, since nobody has measured it completely. So when I say roughly a third, it could be a little more or less.",
+          "answerTr": "Bu rakamlar kesindi, çünkü resmî kayıtlardan geliyor. Sıradaki bölüm ise görece belirsiz, çünkü kimse bunu eksiksiz ölçmedi. Yani \"kabaca üçte bir\" dediğimde biraz fazla ya da az olabilir."
         }
       ]
     },
@@ -2322,7 +2322,7 @@
           "prompt": "You're presenting a project proposal. You've explained the background. Now move on to the aims of the project.",
           "promptTr": "Bir proje önerisi sunuyorsun. Arka planı anlattın. Şimdi projenin amaçlarına geç.",
           "answer": "So that's the background; let's turn now to what we want to achieve. The aim of this project is simple: to reduce food waste in the cafeteria by a quarter. Next, I'll explain our three targets for getting there.",
-          "answerTr": "Arka plan bu; şimdi ulaşmak istediğimiz şeye geçelim. Bu projenin amacı basit: kafeteryadaki gıda israfını dörtte bir azaltmak. Sırada oraya ulaşmak için üç hedefimizi açıklayacağım."
+          "answerTr": "Arka plan bu; şimdi ulaşmak istediğimiz şeye geçelim. Bu projenin amacı basit: kafeteryadaki gıda israfını dörtte bir azaltmak. Sırada bu amaca ulaşmak için koyduğumuz üç hedef var."
         },
         {
           "prompt": "A panel asks whether your project will really change students' habits. Answer honestly and carefully.",
@@ -2406,8 +2406,8 @@
         {
           "prompt": "Tell your seminar group what a study you read found about the relationship between music and memory.",
           "promptTr": "Seminer grubuna okuduğun bir çalışmanın müzik ile bellek arasındaki ilişki hakkında ne bulduğunu anlat.",
-          "answer": "According to one study, the type of music determines its effect on memory. Songs with words were associated with lower scores, but calm music had little effect. The researchers suggest an interaction between the words and the language we remember.",
-          "answerTr": "Bir çalışmaya göre müziğin bellek üzerindeki etkisini türü belirliyor. Sözlü şarkılar daha düşük puanlarla ilişkiliydi, sakin müziğin ise pek etkisi yoktu. Araştırmacılar sözlerle hatırladığımız dil arasında bir etkileşim olduğunu öne sürüyor."
+          "answer": "In one study, the type of music determined its effect on memory. Songs with words were associated with lower scores, but calm music had little effect. The authors blame an interaction between the lyrics and the words people memorized.",
+          "answerTr": "Bir çalışmada müziğin bellek üzerindeki etkisini türü belirlemiş. Sözlü şarkılar daha düşük puanlarla ilişkili çıkmış, sakin müziğin ise pek etkisi olmamış. Yazarlar bunu, şarkı sözleriyle ezberlenen kelimeler arasındaki etkileşime bağlıyor."
         },
         {
           "prompt": "Your professor says two things are \"correlated but not causally related.\" Check that you understand by putting it in your own words.",
@@ -2466,7 +2466,7 @@
           "phrase": "behave differently",
           "turkish": "farklı davranmak",
           "example": "Do male and female students behave differently in group discussions?",
-          "exampleTr": "Erkek ve kız öğrenciler grup tartışmalarında farklı mı davranıyor?"
+          "exampleTr": "Kadın ve erkek öğrenciler grup tartışmalarında farklı mı davranıyor?"
         },
         {
           "phrase": "pay attention to",
@@ -2791,8 +2791,8 @@
         {
           "prompt": "Your group has been discussing a long article for an hour. Summarize its argument in three or four sentences so everyone can move on.",
           "promptTr": "Grubun bir saattir uzun bir makaleyi tartışıyor. Herkes devam edebilsin diye makalenin savını üç dört cümleyle özetle.",
-          "answer": "Here's a quick summary. The short version is that the author wants cities planned around people, with walking and buses as the main means of transport. Her first reason is health, and secondly, she says it makes communities stronger.",
-          "answerTr": "Kısa bir özet yapayım. Kısacası yazar şehirlerin insanlara göre planlanmasını, başlıca ulaşım aracının da yürümek ve otobüs olmasını istiyor. İlk gerekçesi sağlık, ikinci olarak da bunun toplulukları güçlendirdiğini söylüyor."
+          "answer": "Here's a quick summary. The author wants cities planned around people, with walking and buses as the main means of transport. Her first reason is health, and secondly, she says it makes communities stronger.",
+          "answerTr": "Kısa bir özet yapayım. Yazar şehirlerin insanlara göre planlanmasını, başlıca ulaşım aracının da yürümek ve otobüs olmasını istiyor. İlk gerekçesi sağlık, ikinci olarak da bunun toplulukları güçlendirdiğini söylüyor."
         },
         {
           "prompt": "Your classmates look confused after you explain an idea. Restate it in a simpler way and check that they follow.",
@@ -3031,8 +3031,8 @@
         {
           "prompt": "During a debate, the other team uses a statistic you don't understand. Ask them to explain where it comes from and what it means.",
           "promptTr": "Bir münazara sırasında karşı takım anlamadığın bir istatistik kullanıyor. Nereden geldiğini ve ne anlama geldiğini açıklamalarını iste.",
-          "answer": "Hold on a second, could you explain that figure? You said complaints about the system went up by forty percent, but how was that number calculated? Is it forty percent of all cases, or just in one city?",
-          "answerTr": "Bir saniye, o rakamı açıklayabilir misiniz? Sisteme yönelik şikâyetlerin yüzde kırk arttığını söylediniz ama bu sayı nasıl hesaplandı? Bütün vakaların yüzde kırkı mı, yoksa yalnızca tek bir şehirde mi?"
+          "answer": "Hold on a second, could you explain that figure? You said complaints about the welfare system went up by forty percent, but what's the basis for that? Is it the whole country in a normal year, or just one city?",
+          "answerTr": "Bir saniye, o rakamı açıklar mısınız? Sosyal yardım sistemiyle ilgili şikâyetlerin yüzde kırk arttığını söylediniz ama bunun dayanağı ne? Normal bir yılda bütün ülke için mi geçerli, yoksa yalnız bir şehir için mi?"
         }
       ]
     },
@@ -3104,7 +3104,7 @@
           "prompt": "Tell your seminar group what a science article you read said about a surprising discovery. Use general terms, not real names.",
           "promptTr": "Seminer grubuna okuduğun bir bilim makalesinin şaşırtıcı bir keşif hakkında ne dediğini anlat. Gerçek isimler yerine genel ifadeler kullan.",
           "answer": "The article was about scientists who were exploring a dark, cold cave system. According to the article, they discovered a type of small fish that had never been described before, and it came as a real surprise.",
-          "answerTr": "Makale karanlık ve soğuk bir mağara sistemini keşfeden bilim insanlarıyla ilgiliydi. Makaleye göre daha önce hiç tanımlanmamış küçük bir balık türü keşfetmişler ve bu gerçek bir sürpriz olmuş."
+          "answerTr": "Makale karanlık ve soğuk bir mağara sistemini araştıran bilim insanlarıyla ilgiliydi. Makaleye göre daha önce hiç tanımlanmamış küçük bir balık türü keşfetmişler ve bu gerçek bir sürpriz olmuş."
         },
         {
           "prompt": "At the end of your lab presentation, summarize what your experiment found and what it might mean.",
@@ -3378,9 +3378,9 @@
       "phrases": [
         {
           "phrase": "we conducted a survey of",
-          "turkish": "… üzerinde bir anket yaptık",
+          "turkish": "… ile bir anket yaptık",
           "example": "We conducted a survey of two hundred students in the fall semester.",
-          "exampleTr": "Güz döneminde iki yüz öğrenci üzerinde bir anket yaptık."
+          "exampleTr": "Güz döneminde iki yüz öğrenciyle bir anket yaptık."
         },
         {
           "phrase": "participants were asked to",
@@ -3476,7 +3476,7 @@
           "phrase": "corresponds to",
           "turkish": "…e karşılık geliyor",
           "example": "Each color corresponds to a different age group in the survey.",
-          "exampleTr": "Her renk, ankette farklı bir yaş grubuna karşılık geliyor."
+          "exampleTr": "Her renk, anketteki farklı bir yaş grubuna karşılık geliyor."
         },
         {
           "phrase": "one possible interpretation is that",
@@ -3501,8 +3501,8 @@
         {
           "prompt": "Your group found a small difference between two teaching methods. Your lab partner wants to call it a major discovery. Give a careful interpretation.",
           "promptTr": "Grubun iki öğretim yöntemi arasında küçük bir fark buldu. Laboratuvar arkadaşın buna büyük bir keşif demek istiyor. Temkinli bir yorum yap.",
-          "answer": "I'd be careful with that interpretation. The difference is real, but it didn't reach statistical significance, so it could just be chance.",
-          "answerTr": "Bu yorum konusunda dikkatli olurdum. Fark gerçek ama istatistiksel anlamlılığa ulaşmadı; yani sadece tesadüf olabilir."
+          "answer": "I'd be careful with that interpretation. There's a small difference, but it didn't reach statistical significance, so it could just be chance. Let's call it a pattern we need to test again.",
+          "answerTr": "Bu yorum konusunda dikkatli olurdum. Küçük bir fark var ama istatistiksel anlamlılığa ulaşmadı, yani sadece tesadüf olabilir. Buna yeniden sınamamız gereken bir örüntü diyelim."
         },
         {
           "prompt": "You read a news article about a report on student debt. Tell your group what the statistics revealed.",
@@ -3579,8 +3579,8 @@
         {
           "prompt": "During peer review, a reviewer from another group writes that your survey results prove what all college students think. Politely correct them.",
           "promptTr": "Akran değerlendirmesinde başka bir gruptan bir değerlendirici, anket sonuçlarınızın bütün üniversite öğrencilerinin ne düşündüğünü kanıtladığını yazıyor. Kibarca düzelt.",
-          "answer": "That's a nice thought, but I don't think our data are sufficient for that. We only asked students at one school, and there was a restriction on age, so we really can't generalize.",
-          "answerTr": "Güzel bir düşünce ama verilerimizin buna yeteceğini sanmıyorum. Yalnızca tek bir okuldaki öğrencilere sorduk ve yaş sınırlaması vardı, yani gerçekten genelleme yapamayız."
+          "answer": "Thanks for the kind words, but I don't think our data are sufficient for that. We only asked students at one school, and there was a restriction on age, so we can't generalize to everyone.",
+          "answerTr": "Güzel sözlerin için teşekkürler ama verilerimizin buna yeteceğini sanmıyorum. Yalnızca tek bir okuldaki öğrencilere sorduk ve yaş sınırlaması vardı, yani bunu herkese genelleyemeyiz."
         },
         {
           "prompt": "Summarize the limitations section of a paper you read for your methods course.",
@@ -3662,8 +3662,8 @@
         {
           "prompt": "Summarize how your textbook classifies different types of learners.",
           "promptTr": "Ders kitabının farklı öğrenen türlerini nasıl sınıflandırdığını özetle.",
-          "answer": "The textbook uses a simple classification with three types of learners. It characterizes the first group as visual, the second as verbal, and the third as hands-on. But it admits that most people mix all three.",
-          "answerTr": "Ders kitabı üç öğrenen türünden oluşan basit bir sınıflandırma kullanıyor. İlk grubu görsel, ikinciyi sözel, üçüncüyü de yaparak öğrenen olarak nitelendiriyor. Ama çoğu insanın üçünü de karıştırdığını kabul ediyor."
+          "answer": "The textbook uses a simple classification with three types of learners. It characterizes the first group as visual, the second as verbal, and the third as hands-on. But it admits the evidence for these types is weak.",
+          "answerTr": "Ders kitabı üç öğrenen türünden oluşan basit bir sınıflandırma kullanıyor. İlk grubu görsel, ikinciyi sözel, üçüncüyü de yaparak öğrenen olarak nitelendiriyor. Ama bu türlere ilişkin kanıtların zayıf olduğunu da kabul ediyor."
         },
         {
           "prompt": "A classmate keeps using the word \"community\" in their presentation. Ask them to specify what they mean.",
@@ -3742,12 +3742,12 @@
           "prompt": "In a biology seminar, explain how the heart works by comparing it to something familiar.",
           "promptTr": "Bir biyoloji seminerinde kalbin nasıl çalıştığını tanıdık bir şeye benzeterek açıkla.",
           "answer": "The heart works a lot like a pump in a building. It pushes blood through the body's pipes. Likewise, when one pipe is blocked, the whole system has problems.",
-          "answerTr": "Kalp, bir binadaki pompaya çok benzer şekilde çalışır. Kanı vücudun borularından iter. Aynı şekilde, bir boru tıkandığında bütün sistem sorun yaşar."
+          "answerTr": "Kalp, bir binadaki pompaya çok benzer şekilde çalışır. Kanı vücuttaki borulara pompalar. Aynı şekilde, bir boru tıkandığında bütün sistem sorun yaşar."
         },
         {
           "prompt": "In a debate on education, someone claims that online classes are just as good as in-person classes in every way. Disagree and suggest an alternative view.",
           "promptTr": "Eğitim üzerine bir tartışmada biri, uzaktan derslerin her açıdan yüz yüze dersler kadar iyi olduğunu öne sürüyor. Katılmadığını söyle ve başka bir bakış açısı öner.",
-          "answer": "I see the similarity in content, but the comparison misses something. In person, you can ask questions right away. An alternative might be mixing both, so students get flexibility and contact.",
+          "answer": "I see the similarity in content, but the comparison misses something. In person, you can ask questions right away. An alternative might be mixing both, so students get both flexibility and personal contact.",
           "answerTr": "İçerikteki benzerliği görüyorum ama bu karşılaştırma bir şeyi gözden kaçırıyor. Yüz yüze derste soruları hemen sorabiliyorsun. Bir alternatif ikisini birleştirmek olabilir; böylece öğrenciler hem esneklik hem de birebir iletişim kazanır."
         }
       ]
@@ -3826,8 +3826,8 @@
         {
           "prompt": "In a presentation, move from describing the past to talking about future predictions for a growing city.",
           "promptTr": "Bir sunumda, büyüyen bir şehrin geçmişini anlatmaktan gelecek tahminlerine geç.",
-          "answer": "So that's how the city expanded over the last decade. Now let's look ahead: most models predict that the expansion will continue but at a slower rate. In other words, growth will slow down, not speed up.",
-          "answerTr": "Şehrin son on yılda nasıl genişlediği böyle. Şimdi ileriye bakalım: çoğu model genişlemenin süreceğini ama daha yavaş bir hızla olacağını öngörüyor. Başka bir deyişle büyüme hızlanmayacak, yavaşlayacak."
+          "answer": "So that's how the city expanded over the last decade. Now let's look ahead: most models predict that the expansion will continue but at a slower rate. That raises a question: where will all these people live?",
+          "answerTr": "Şehir son on yılda işte böyle genişledi. Şimdi ileriye bakalım: çoğu model genişlemenin süreceğini ama daha yavaş bir hızla olacağını öngörüyor. Burada da şu soru çıkıyor: bütün bu insanlar nerede yaşayacak?"
         }
       ]
     },
@@ -3969,7 +3969,7 @@
           "prompt": "At a conference poster session, a visitor asks what your early results show. Answer carefully.",
           "promptTr": "Bir konferansın poster oturumunda bir ziyaretçi erken sonuçlarının ne gösterdiğini soruyor. Temkinli cevap ver.",
           "answer": "My conclusions are still tentative. The results point in one direction, but with twelve participants, it's more an inference than a firm finding, so I'd like to run the study again.",
-          "answerTr": "Vardığım sonuçlar henüz kesinleşmiş değil. Sonuçlar bir yönü gösteriyor ama on iki katılımcıyla bu, sağlam bir bulgudan çok bir çıkarım; o yüzden çalışmayı yeniden yapmak istiyorum."
+          "answerTr": "Vardığım sonuçlar henüz kesinleşmiş değil. Sonuçlar tek bir yöne işaret ediyor ama on iki katılımcıyla bu, sağlam bir bulgudan çok bir çıkarım; o yüzden çalışmayı yeniden yapmak istiyorum."
         },
         {
           "prompt": "In a literature seminar, explain how the detective in a short story figured out who the thief was.",
@@ -4027,7 +4027,7 @@
           "phrase": "builds on prior work",
           "turkish": "önceki çalışmaların üzerine kuruluyor",
           "example": "This project builds on prior work by our lab on language learning in children.",
-          "exampleTr": "Bu proje, laboratuvarımızın çocuklarda dil öğrenimi üzerine önceki çalışmalarının üzerine kuruluyor."
+          "exampleTr": "Bu proje, laboratuvarımızın çocuklarda dil öğrenimiyle ilgili önceki çalışmalarının üzerine kuruluyor."
         },
         {
           "phrase": "we want to extend this to",
@@ -4058,8 +4058,8 @@
         {
           "prompt": "Your advisor says your research question is too broad. Ask how you could narrow it.",
           "promptTr": "Danışmanın araştırma sorunun fazla geniş olduğunu söylüyor. Nasıl daraltabileceğini sor.",
-          "answer": "That makes sense. Should I focus on one part of the problem, like housing, and leave the rest for a later study? Or would you suggest studying a smaller group of students instead?",
-          "answerTr": "Mantıklı. Sorunun tek bir kısmına, örneğin barınmaya odaklanıp geri kalanını sonraki bir çalışmaya mı bırakmalıyım? Yoksa bunun yerine daha küçük bir öğrenci grubunu incelememi mi önerirsiniz?"
+          "answer": "That makes sense. Should I address only one part of the problem, like housing, and leave the rest for a later study? Or would you suggest that I investigate a smaller group of students instead?",
+          "answerTr": "Mantıklı. Sorunun yalnız bir bölümünü, mesela barınmayı ele alıp kalanını sonraki bir çalışmaya mı bırakayım? Yoksa daha küçük bir öğrenci grubunu araştırmamı mı önerirsiniz?"
         },
         {
           "prompt": "Tell your study group about a state investigation into rising tuition that you read about.",
@@ -4267,7 +4267,7 @@
           "phrase": "has its merits",
           "turkish": "kendine göre artıları var",
           "example": "The online format has its merits, especially for students who work.",
-          "exampleTr": "Uzaktan biçimin kendine göre artıları var, özellikle çalışan öğrenciler için."
+          "exampleTr": "Dersi uzaktan almanın kendine göre artıları var, özellikle çalışan öğrenciler için."
         },
         {
           "phrase": "how robust are these results",
@@ -4535,7 +4535,7 @@
         },
         {
           "prompt": "Describe what happened to energy use after your dorm installed new heating controls.",
-          "promptTr": "Yurdun yeni ısıtma kontrolleri kurduktan sonra enerji kullanımına ne olduğunu anlat.",
+          "promptTr": "Yurduna yeni ısıtma kontrolleri takıldıktan sonra enerji kullanımının nasıl değiştiğini anlat.",
           "answer": "After the new controls went in, energy use fell by about twenty percent. That's a big gain in efficiency, and the system is fully functional, although a few rooms still run cold.",
           "answerTr": "Yeni kontroller takıldıktan sonra enerji kullanımı yaklaşık yüzde yirmi düştü. Bu, verimlilikte büyük bir artış ve sistem tam olarak çalışıyor, gerçi birkaç oda hâlâ soğuk kalıyor."
         }
@@ -4603,11 +4603,11 @@
           "prompt": "In a seminar, someone asks for your view on banning phones in high schools. Give your position carefully.",
           "promptTr": "Bir seminerde biri liselerde telefon yasağı hakkındaki görüşünü soruyor. Tutumunu temkinli biçimde bildir.",
           "answer": "My stance is somewhere in the middle. I wouldn't oppose limits during class, but a full ban seems hard to enforce, and some students need phones for emergencies.",
-          "answerTr": "Tutumum ortada bir yerde. Ders sırasında sınırlamalara karşı çıkmazdım ama tamamen yasaklamak uygulanması zor görünüyor ve bazı öğrencilerin acil durumlar için telefona ihtiyacı var."
+          "answerTr": "Ben ikisinin ortasında bir yerdeyim. Ders sırasında sınırlamalara karşı çıkmazdım ama tam bir yasağı uygulamak zor görünüyor ve bazı öğrencilerin acil durumlar için telefona ihtiyacı var."
         },
         {
           "prompt": "Report both sides of a debate about four-day school weeks that you read about.",
-          "promptTr": "Okuduğun, dört günlük okul haftası hakkındaki bir tartışmanın iki tarafını aktar.",
+          "promptTr": "Dört günlük okul haftasıyla ilgili okuduğun bir tartışmanın iki tarafını da aktar.",
           "answer": "Advocates say a four-day week saves money and improves attendance. Others contend that working parents struggle with childcare on the fifth day, so the controversy is far from settled.",
           "answerTr": "Savunucular dört günlük haftanın para tasarrufu sağladığını ve devamsızlığı azalttığını söylüyor. Diğerleri ise çalışan ebeveynlerin beşinci gün çocuk bakımında zorlandığını ileri sürüyor; yani tartışma henüz sonuçlanmış değil."
         },
@@ -4691,8 +4691,8 @@
         {
           "prompt": "Report what a news article says about a city's new rules on short-term rentals.",
           "promptTr": "Bir haberin, bir şehrin kısa süreli kiralamalarla ilgili yeni kuralları hakkında ne dediğini aktar.",
-          "answer": "According to the news, the city council passed new rules to limit short-term rentals. Owners now need a license, and the city will check that people follow them.",
-          "answerTr": "Habere göre belediye meclisi kısa süreli kiralamaları sınırlayan yeni bir düzenleme getirmiş. Ev sahiplerinin artık ruhsat alması gerekiyor ve belediye kurallara uyulup uyulmadığını denetleyecek."
+          "answer": "According to the news, the city council introduced a new regulation on short-term rentals. Owners now need a license, and the housing authority will enforce the rules with regular checks.",
+          "answerTr": "Habere göre belediye meclisi kısa süreli kiralamalar için yeni bir düzenleme getirdi. Ev sahiplerinin artık ruhsat alması gerekiyor, konut idaresi de kuralları düzenli denetimlerle uygulayacak."
         }
       ]
     },
@@ -4758,7 +4758,7 @@
           "prompt": "In a budget presentation for a student club, move from last year's spending to this year's plan.",
           "promptTr": "Bir öğrenci kulübünün bütçe sunumunda geçen yılın harcamalarından bu yılın planına geç.",
           "answer": "That covers how we spent last year's funding. Moving on to this year, we plan to allocate more money to events and less to printing, because that's where members want us to invest.",
-          "answerTr": "Geçen yılın bütçesini nasıl harcadığımız bu kadar. Bu yıla geçersek, etkinliklere daha fazla, basıma daha az para ayırmayı planlıyoruz, çünkü üyeler paranın oraya yatırılmasını istiyor."
+          "answerTr": "Geçen yılın bütçesini böyle harcadık. Bu yıla geçersek, etkinliklere daha fazla, basıma daha az para ayırmayı planlıyoruz, çünkü üyeler paranın oraya yatırılmasını istiyor."
         },
         {
           "prompt": "Describe a pie chart showing how a university's research budget is divided.",
@@ -4918,7 +4918,7 @@
           "prompt": "Describe the results of a survey about where students live: most live off campus, some on campus, a few at home.",
           "promptTr": "Öğrencilerin nerede yaşadığına dair bir anketin sonuçlarını anlat: çoğu kampüs dışında, bir kısmı kampüste, birkaçı ailesiyle yaşıyor.",
           "answer": "Our sample was predominantly off-campus renters, about seventy percent. A substantial group lived in the dorms, and only a few students lived with their families.",
-          "answerTr": "Örneklemimiz ağırlıklı olarak kampüs dışında kirada oturanlardan oluşuyordu, yaklaşık yüzde yetmiş. Hatırı sayılır bir grup yurtlarda kalıyordu; ailesiyle yaşayanlar ise yalnızca birkaç öğrenciydi."
+          "answerTr": "Örneklemimizin büyük kısmı, yaklaşık yüzde yetmişi, kampüs dışında kirada oturuyordu. Hatırı sayılır bir grup yurtlarda kalıyordu; ailesiyle yaşayanlar ise yalnızca birkaç öğrenciydi."
         },
         {
           "prompt": "Your group's new study method improved scores a little. Your study partner wants to call it a huge success. Give a balanced view.",
@@ -5158,7 +5158,7 @@
           "prompt": "Someone on your project suggests using students' social media posts without asking them. Explain why that's a problem.",
           "promptTr": "Projendeki biri öğrencilerin sosyal medya paylaşımlarını onlara sormadan kullanmayı öneriyor. Bunun neden sorun olduğunu açıkla.",
           "answer": "Even if the posts are public, using them without consent raises ethical questions. It could violate people's privacy, and the review board probably wouldn't approve it anyway.",
-          "answerTr": "Paylaşımlar herkese açık olsa bile onları bilgilendirilmiş onam almadan kullanmak etik sorular doğurur. İnsanların mahremiyetini ihlal edebilir ve etik kurul büyük olasılıkla buna zaten onay vermez."
+          "answerTr": "Paylaşımlar herkese açık olsa bile onları izin almadan kullanmak etik sorunlar doğurur. İnsanların mahremiyetini ihlal edebilir ve etik kurul büyük olasılıkla buna zaten onay vermez."
         },
         {
           "prompt": "In a research methods class, describe what happened in a well-known case where a researcher faked data.",
@@ -5229,8 +5229,8 @@
         {
           "prompt": "Describe the demographic profile of the people in your survey.",
           "promptTr": "Anketindeki kişilerin demografik özelliklerini anlat.",
-          "answer": "In terms of demographics, most of our respondents were women between nineteen and twenty-two. About a third came from rural towns, and there was real ethnic diversity.",
-          "answerTr": "Demografik açıdan bakarsak, cevap verenlerin çoğu on dokuz ile yirmi iki yaş arasındaki kadınlardı. Yaklaşık üçte biri kırsal kasabalardan geliyordu ve gerçek bir etnik çeşitlilik vardı."
+          "answer": "In terms of demographics, most of our respondents were women between nineteen and twenty-two. About a third came from rural towns, and there was a lot of ethnic diversity.",
+          "answerTr": "Demografik açıdan bakarsak, cevap verenlerin çoğu on dokuz ile yirmi iki yaş arasındaki kadınlardı. Yaklaşık üçte biri kırsal kasabalardan geliyordu ve etnik çeşitlilik oldukça yüksekti."
         },
         {
           "prompt": "Tell your seminar group what a reading says about income and college choice.",
@@ -5311,15 +5311,15 @@
         },
         {
           "prompt": "A reviewer of your grant application says your project can't work because the budget is small. Agree it's a concern but defend your plan.",
-          "promptTr": "Hibe başvurunu değerlendiren biri, bütçe küçük olduğu için projenin işe yaramayacağını söylüyor. Bunun bir endişe olduğunu kabul et ama planını savun.",
+          "promptTr": "Hibe başvurunu değerlendiren biri, bütçe küçük olduğu için projenin işe yaramayacağını söylüyor. Kaygısını haklı bulduğunu söyle ama planını savun.",
           "answer": "That's a fair concern. Nonetheless, we've kept the design cheap. If money runs short, we could drop the second round of interviews or, alternatively, do them by phone.",
-          "answerTr": "Haklı bir endişe. Yine de tasarımı düşük maliyetli tuttuk. Para yetmezse ikinci görüşme turundan vazgeçebilir ya da alternatif olarak görüşmeleri telefonla yapabiliriz."
+          "answerTr": "Haklı bir kaygı. Yine de tasarımı düşük maliyetli tuttuk. Para yetmezse ikinci görüşme turundan vazgeçebilir ya da alternatif olarak görüşmeleri telefonla yapabiliriz."
         },
         {
           "prompt": "Sum up the two main findings of your project in one or two sentences.",
           "promptTr": "Projenin iki ana bulgusunu bir iki cümleyle özetle.",
           "answer": "We found two things, namely that cost matters most and that distance matters less than expected. Both results held, albeit with a fairly small sample.",
-          "answerTr": "İki şey bulduk; şöyle ki maliyet en önemli etken, mesafe ise beklenenden daha az önemli. İki sonuç da, oldukça küçük bir örneklemle de olsa, geçerliliğini korudu."
+          "answerTr": "İki şey bulduk: maliyet en önemli etken, mesafe ise beklenenden daha az önemli. İki sonuç da, oldukça küçük bir örneklemle de olsa, geçerliliğini korudu."
         }
       ]
     },
@@ -5397,7 +5397,7 @@
           "prompt": "Someone in your economics class calls the housing market \"totally chaotic.\" Offer a more careful description.",
           "promptTr": "Ekonomi dersinden biri konut piyasasına \"tamamen kaotik\" diyor. Daha temkinli bir tanım öner.",
           "answer": "I'd call it dynamic rather than chaotic. Prices move a lot, but they respond to clear forces like interest rates, and over time the market tends to find a new equilibrium.",
-          "answerTr": "Ben buna kaotik değil, devingen derdim. Fiyatlar çok oynuyor ama faiz oranları gibi belirgin etkenlere tepki veriyor ve zamanla piyasa yeni bir dengeye ulaşma eğiliminde."
+          "answerTr": "Ben buna kaotik değil, dinamik derdim. Fiyatlar çok oynuyor ama faiz oranları gibi belirgin etkenlere tepki veriyor ve zamanla piyasa yeni bir dengeye ulaşma eğiliminde."
         }
       ]
     },
@@ -5541,13 +5541,13 @@
           "prompt": "At the end of the semester, sum up what your research group has contributed this year.",
           "promptTr": "Dönemin sonunda araştırma grubunun bu yıl neye katkı sağladığını özetle.",
           "answer": "This year we made real advances. Our survey tool is now used by two other labs, and our findings offer a unique look at how part-time students study.",
-          "answerTr": "Bu yıl gerçek ilerlemeler kaydettik. Anket aracımız artık iki laboratuvar daha tarafından kullanılıyor ve bulgularımız yarı zamanlı öğrencilerin nasıl çalıştığına dair eşsiz bir bakış sunuyor."
+          "answerTr": "Bu yıl gerçekten yol aldık. Anket aracımızı artık iki laboratuvar daha kullanıyor ve bulgularımız yarı zamanlı öğrencilerin nasıl çalıştığına dair eşsiz bir bakış sunuyor."
         },
         {
           "prompt": "Introduce your classmates to a scientist who pioneered a new method.",
           "promptTr": "Sınıf arkadaşlarına yeni bir yöntemin öncüsü olan bir bilim insanını tanıt.",
-          "answer": "She pioneered the use of tiny cameras to study birds in the wild. Her work was so innovative that most field researchers now use the same method.",
-          "answerTr": "Kuşları doğal ortamlarında incelemek için minik kameralar kullanmanın öncüsü oldu. Çalışması o kadar yenilikçiydi ki saha araştırmacılarının çoğu artık aynı yöntemi kullanıyor."
+          "answer": "I'd like you to meet a biologist who pioneered the use of tiny cameras to study birds in the wild. Her work was so innovative that most field researchers now use the same method.",
+          "answerTr": "Size kuşları doğal ortamlarında incelemek için minik kamera kullanmanın öncüsü olan bir biyoloğu tanıtmak istiyorum. Çalışması o kadar yenilikçiydi ki saha araştırmacılarının çoğu artık aynı yöntemi kullanıyor."
         },
         {
           "prompt": "During a class debate, a student claims that every new technology is an innovation that improves education. Give a careful view.",

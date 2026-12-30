@@ -1,0 +1,1276 @@
+{
+  "level": "Cybersecurity",
+  "track": "cybersec",
+  "version": 1,
+  "units": [
+    {
+      "id": "cybersec-u01",
+      "titleTr": "Güvenliğin temel kavramları",
+      "titleEn": "Core security concepts",
+      "words": [
+        "cybersecurity",
+        "asset",
+        "threat",
+        "vulnerability",
+        "risk",
+        "weakness",
+        "attacker",
+        "exploit",
+        "attack surface",
+        "compromise",
+        "breach",
+        "incident",
+        "control"
+      ],
+      "synonyms": {},
+      "phrases": [
+        {
+          "phrase": "at risk",
+          "turkish": "risk altında",
+          "example": "Right now, only two old servers are at risk.",
+          "exampleTr": "Şu an yalnız iki eski sunucu risk altında."
+        },
+        {
+          "phrase": "get into",
+          "turkish": "(sisteme, hesaba) girmek",
+          "example": "An attacker could get into your email with one password.",
+          "exampleTr": "Bir saldırgan tek şifreyle e-postana girebilir."
+        },
+        {
+          "phrase": "protect against",
+          "turkish": "…e karşı korumak",
+          "example": "These settings protect against most common attacks.",
+          "exampleTr": "Bu ayarlar en yaygın saldırılara karşı koruyor."
+        },
+        {
+          "phrase": "the weakest link",
+          "turkish": "en zayıf halka",
+          "example": "An old password is often the weakest link.",
+          "exampleTr": "Eski bir şifre çoğu zaman en zayıf halkadır."
+        },
+        {
+          "phrase": "in the wrong hands",
+          "turkish": "yanlış ellerde",
+          "example": "This list is dangerous in the wrong hands.",
+          "exampleTr": "Bu liste yanlış ellerde tehlikeli olur."
+        }
+      ],
+      "sayPrompts": [
+        {
+          "prompt": "A friend asks what your security team does all day. Explain it simply.",
+          "promptTr": "Bir arkadaşın güvenlik ekibinizin bütün gün ne yaptığını soruyor. Basitçe anlat.",
+          "answer": "We look for weaknesses before attackers find them. We also watch our systems, and when there's an incident, we stop it quickly. Most days are quiet, and that's a good sign.",
+          "answerTr": "Zayıf noktaları saldırganlardan önce arıyoruz. Sistemlerimizi de izliyoruz, bir olay olunca hızla durduruyoruz. Çoğu gün sakin geçer, bu da iyiye işaret."
+        },
+        {
+          "prompt": "What's the difference between a threat, a vulnerability, and a risk? Use a house as an example.",
+          "promptTr": "Threat, vulnerability ve risk arasındaki fark ne? Bir evi örnek al.",
+          "answer": "A thief is the threat. An open window is the vulnerability. The risk is what could happen: someone gets in and takes your laptop. We can't stop every thief, but we can close the window.",
+          "answerTr": "Hırsız tehdittir. Açık pencere zafiyettir. Risk ise olabilecek şeydir: Birinin girip dizüstünü alması. Her hırsızı durduramayız ama pencereyi kapatabiliriz."
+        },
+        {
+          "prompt": "An old server isn't used anymore, but it's still online. Explain why that's a problem.",
+          "promptTr": "Eski bir sunucu artık kullanılmıyor ama hâlâ internete açık. Bunun neden sorun olduğunu açıkla.",
+          "answer": "Nobody updates that server, so it probably has a vulnerability. An attacker could get into our network through it. If we turn it off, we have a smaller attack surface and less work.",
+          "answerTr": "O sunucuyu kimse güncellemiyor, o yüzden büyük olasılıkla açığı vardır. Bir saldırgan ağımıza oradan girebilir. Kapatırsak hem saldırı yüzeyimiz küçülür hem işimiz azalır."
+        }
+      ]
+    },
+    {
+      "id": "cybersec-u02",
+      "titleTr": "Her gün alınan önlemler",
+      "titleEn": "Everyday protection",
+      "words": [
+        "patch",
+        "password manager",
+        "multi-factor authentication",
+        "backup",
+        "encryption",
+        "access",
+        "policy",
+        "antivirus",
+        "least privilege",
+        "up to date",
+        "reuse",
+        "awareness",
+        "personal device"
+      ],
+      "synonyms": {},
+      "phrases": [
+        {
+          "phrase": "keep it to yourself",
+          "turkish": "kimseyle paylaşma, kendine sakla",
+          "example": "Never share your code; keep it to yourself.",
+          "exampleTr": "Kodunu asla paylaşma, kendine sakla."
+        },
+        {
+          "phrase": "it only takes",
+          "turkish": "yalnız … yeter",
+          "example": "It only takes one weak password.",
+          "exampleTr": "Tek bir zayıf şifre yeter."
+        },
+        {
+          "phrase": "just in case",
+          "turkish": "her ihtimale karşı",
+          "example": "Lock your screen at lunch, just in case.",
+          "exampleTr": "Öğle arasında her ihtimale karşı ekranını kilitle."
+        },
+        {
+          "phrase": "set it up",
+          "turkish": "kurmak, ayarlamak",
+          "example": "It's free, and I can set it up for you now.",
+          "exampleTr": "Ücretsiz, senin için şimdi kurabilirim."
+        },
+        {
+          "phrase": "you're not in trouble",
+          "turkish": "başın dertte değil",
+          "example": "You're not in trouble; I just want to help.",
+          "exampleTr": "Başın dertte değil, yalnızca yardım etmek istiyorum."
+        }
+      ],
+      "sayPrompts": [
+        {
+          "prompt": "A coworker says MFA is annoying. Convince her to use it.",
+          "promptTr": "Bir iş arkadaşın çok adımlı doğrulamanın can sıkıcı olduğunu söylüyor. Onu ikna et.",
+          "answer": "I know, it's one more step. But with multi-factor authentication, a stolen password isn't enough: the thief needs your phone too. It takes five seconds, and I can set it up for you now.",
+          "answerTr": "Biliyorum, fazladan bir adım. Ama çok adımlı doğrulamada çalınan şifre yetmez, hırsıza telefonun da lazım. Beş saniye sürüyor, istersen şimdi kurayım."
+        },
+        {
+          "prompt": "A new employee wants admin access to everything \"just in case.\" What do you say?",
+          "promptTr": "Yeni bir çalışan \"ne olur ne olmaz\" diye her şeye yönetici erişimi istiyor. Ne dersin?",
+          "answer": "We follow least privilege here, so everyone gets only the access they need. If you need more for a project, just ask, and you'll have it the same day. It protects you too.",
+          "answerTr": "Burada en az yetki ilkesini izliyoruz, herkes yalnız ihtiyacı olan erişimi alıyor. Bir proje için fazlası gerekirse sor, aynı gün verilir. Bu seni de koruyor."
+        },
+        {
+          "prompt": "What are three things anyone can do to stay safer online?",
+          "promptTr": "Herkesin internette daha güvende olmak için yapabileceği üç şey ne?",
+          "answer": "First, use a password manager and never reuse a password. Second, keep your phone and laptop up to date. Third, make a backup of your photos and files every month.",
+          "answerTr": "Birincisi, şifre yöneticisi kullan ve aynı şifreyi iki yerde kullanma. İkincisi, telefonunu ve dizüstünü güncel tut. Üçüncüsü, fotoğraf ve dosyalarını her ay yedekle."
+        }
+      ]
+    },
+    {
+      "id": "cybersec-u03",
+      "titleTr": "Tehdit türleri",
+      "titleEn": "Types of threats",
+      "words": [
+        "malware",
+        "virus",
+        "worm",
+        "trojan",
+        "spyware",
+        "ransomware",
+        "botnet",
+        "DDoS attack",
+        "insider threat",
+        "zero-day",
+        "data leak",
+        "infect",
+        "spread",
+        "encrypt"
+      ],
+      "synonyms": {},
+      "phrases": [
+        {
+          "phrase": "ask for money",
+          "turkish": "para istemek",
+          "example": "They locked the files, and now they ask for money.",
+          "exampleTr": "Dosyaları kilitlediler, şimdi para istiyorlar."
+        },
+        {
+          "phrase": "without you noticing",
+          "turkish": "sen fark etmeden",
+          "example": "Spyware can record everything without you noticing.",
+          "exampleTr": "Casus yazılım sen fark etmeden her şeyi kaydedebilir."
+        },
+        {
+          "phrase": "pretend to be",
+          "turkish": "…miş gibi davranmak",
+          "example": "Some programs pretend to be free games.",
+          "exampleTr": "Bazı programlar ücretsiz oyunmuş gibi görünür."
+        },
+        {
+          "phrase": "take a site down",
+          "turkish": "siteyi çökertmek",
+          "example": "Too many requests can take a site down.",
+          "exampleTr": "Çok fazla istek bir siteyi çökertebilir."
+        },
+        {
+          "phrase": "behind the attack",
+          "turkish": "saldırının arkasında",
+          "example": "We don't know who is behind the attack.",
+          "exampleTr": "Saldırının arkasında kimin olduğunu bilmiyoruz."
+        }
+      ],
+      "sayPrompts": [
+        {
+          "prompt": "Explain ransomware to a relative who has never heard of it.",
+          "promptTr": "Fidye yazılımını hiç duymamış bir akrabana anlat.",
+          "answer": "It's a program that encrypts your photos and files, so you can't open them. Then the criminals ask for money. If you have a backup on a separate drive, you don't need to pay anyone.",
+          "answerTr": "Fotoğraflarını ve dosyalarını şifreleyen bir program, bu yüzden onları açamıyorsun. Sonra suçlular para istiyor. Ayrı bir diskte yedeğin varsa kimseye para vermen gerekmez."
+        },
+        {
+          "prompt": "Your company's website is down. Tell the sales team it's a DDoS attack.",
+          "promptTr": "Şirketin sitesi kapandı. Satış ekibine bunun bir DDoS saldırısı olduğunu anlat.",
+          "answer": "The website is down because of a DDoS attack. A botnet is sending far too many requests at once. No data was stolen. We're blocking the traffic, and the site should be back in an hour.",
+          "answerTr": "Site bir DDoS saldırısı yüzünden kapalı. Bir botnet aynı anda aşırı sayıda istek gönderiyor. Veri çalınmadı. Trafiği engelliyoruz, site bir saate dönmüş olur."
+        },
+        {
+          "prompt": "Can an honest employee be an insider threat? Give an example.",
+          "promptTr": "Dürüst bir çalışan içeriden gelen tehdit olabilir mi? Örnek ver.",
+          "answer": "Yes, an insider threat can be an accident. Someone may send a customer list to the wrong address or leave a folder open to everyone. It's still a data leak, even if nobody wanted to hurt the company.",
+          "answerTr": "Evet, içeriden gelen tehdit bir kaza da olabilir. Biri müşteri listesini yanlış adrese gönderebilir ya da bir klasörü herkese açık bırakabilir. Kimse şirkete zarar vermek istemese de bu yine veri sızıntısıdır."
+        }
+      ]
+    },
+    {
+      "id": "cybersec-u04",
+      "titleTr": "Oltalama ve sosyal mühendislik",
+      "titleEn": "Phishing and social engineering",
+      "words": [
+        "phishing",
+        "spear phishing",
+        "social engineering",
+        "vishing",
+        "scam",
+        "impersonate",
+        "fake",
+        "urgent",
+        "suspicious",
+        "sender",
+        "attachment",
+        "link",
+        "credentials",
+        "verify"
+      ],
+      "synonyms": {},
+      "phrases": [
+        {
+          "phrase": "does this look real",
+          "turkish": "bu gerçek görünüyor mu",
+          "example": "Does this look real to you?",
+          "exampleTr": "Bu sana gerçek görünüyor mu?"
+        },
+        {
+          "phrase": "don't click on",
+          "turkish": "…e tıklama",
+          "example": "Don't click on anything until I check it.",
+          "exampleTr": "Ben bakana kadar hiçbir şeye tıklama."
+        },
+        {
+          "phrase": "call them back",
+          "turkish": "onları geri aramak",
+          "example": "Hang up and call them back at the official number.",
+          "exampleTr": "Telefonu kapat ve onları resmî numaradan geri ara."
+        },
+        {
+          "phrase": "put pressure on",
+          "turkish": "…e baskı yapmak",
+          "example": "Scammers put pressure on you so you don't think.",
+          "exampleTr": "Dolandırıcılar düşünmeyesin diye sana baskı yapar."
+        },
+        {
+          "phrase": "thanks for reporting",
+          "turkish": "bildirdiğin için teşekkürler",
+          "example": "Thanks for reporting this so quickly.",
+          "exampleTr": "Bunu bu kadar çabuk bildirdiğin için teşekkürler."
+        },
+        {
+          "phrase": "right away",
+          "turkish": "hemen, derhâl",
+          "example": "If you typed your password, tell us right away.",
+          "exampleTr": "Şifreni yazdıysan bize hemen haber ver."
+        }
+      ],
+      "sayPrompts": [
+        {
+          "prompt": "Your mother gets a call: \"This is your bank. Read me the code on your phone.\" Warn her.",
+          "promptTr": "Annene telefon geliyor: \"Bankanızdan arıyoruz, telefonunuza gelen kodu okuyun.\" Onu uyar.",
+          "answer": "Mom, please don't read that code to anyone. It's a scam, and a real bank never asks for it. Hang up now and call them back at the number on your card.",
+          "answerTr": "Anne, o kodu kimseye okuma lütfen. Bu bir dolandırıcılık, gerçek banka o kodu hiç istemez. Şimdi kapat ve onları kartının üzerindeki numaradan geri ara."
+        },
+        {
+          "prompt": "Explain to new employees how to spot a suspicious email.",
+          "promptTr": "Yeni çalışanlara şüpheli bir e-postayı nasıl fark edeceklerini anlat.",
+          "answer": "Look at the sender's address first, not just the name. Be careful if the message is urgent or asks for your credentials. If you aren't sure, don't click on the link. Call us.",
+          "answerTr": "Önce yalnız ada değil, gönderenin adresine bakın. Mesaj acilse ya da giriş bilgilerinizi istiyorsa dikkatli olun. Emin değilseniz bağlantıya tıklamayın, bizi arayın."
+        },
+        {
+          "prompt": "Your boss emails you: \"Buy gift cards now. I'm in a meeting.\" What do you do?",
+          "promptTr": "Patronundan e-posta geldi: \"Hemen hediye kartı al. Toplantıdayım.\" Ne yaparsın?",
+          "answer": "I wouldn't buy anything yet. Someone may be impersonating my boss, and the message puts pressure on me. I'd call her to verify it, and then I'd report the email.",
+          "answerTr": "Hemen bir şey almazdım. Biri patronumun kimliğine bürünmüş olabilir, mesaj da bana baskı yapıyor. Doğrulamak için onu arar, sonra e-postayı bildirirdim."
+        }
+      ]
+    },
+    {
+      "id": "cybersec-u05",
+      "titleTr": "OSINT: açık kaynaklar",
+      "titleEn": "OSINT: open sources",
+      "words": [
+        "OSINT",
+        "open-source",
+        "reconnaissance",
+        "footprinting",
+        "digital footprint",
+        "dorking",
+        "breach data",
+        "pivot",
+        "metadata",
+        "domain",
+        "archive",
+        "geolocate",
+        "public record",
+        "exposed"
+      ],
+      "synonyms": {},
+      "phrases": [
+        {
+          "phrase": "anyone can find",
+          "turkish": "herkes bulabilir",
+          "example": "Anyone can find this list with a simple search.",
+          "exampleTr": "Bu listeyi herkes basit bir aramayla bulabilir."
+        },
+        {
+          "phrase": "it's out there",
+          "turkish": "bir kere internete düştü, ortada",
+          "example": "Once a password leaks, it's out there forever.",
+          "exampleTr": "Şifre bir kez sızdı mı sonsuza dek ortadadır."
+        },
+        {
+          "phrase": "nothing illegal",
+          "turkish": "yasa dışı hiçbir şey",
+          "example": "We used public pages only and did nothing illegal.",
+          "exampleTr": "Yalnız herkese açık sayfaları kullandık, yasa dışı hiçbir şey yapmadık."
+        },
+        {
+          "phrase": "connect the dots",
+          "turkish": "parçaları birleştirmek",
+          "example": "Each detail is harmless until you connect the dots.",
+          "exampleTr": "Parçaları birleştirene kadar her ayrıntı zararsızdır."
+        },
+        {
+          "phrase": "take it down",
+          "turkish": "(sayfayı, dosyayı) yayından kaldırmak",
+          "example": "Please ask the web team to take it down.",
+          "exampleTr": "Web ekibinden onu yayından kaldırmasını iste lütfen."
+        }
+      ],
+      "sayPrompts": [
+        {
+          "prompt": "A company posts photos of its office with screens visible. Explain the risk.",
+          "promptTr": "Bir şirket, ekranların göründüğü ofis fotoğrafları paylaşıyor. Riskini açıkla.",
+          "answer": "Each photo looks harmless, but someone can connect the dots. A customer's name is exposed on that screen, and the metadata may show where and when you took the photo. I'd take it down and post one without screens.",
+          "answerTr": "Fotoğraflar tek tek zararsız görünür ama biri parçaları birleştirebilir. O ekranda bir müşterinin adı açıkta, üst veri de fotoğrafın nerede ve ne zaman çekildiğini gösterebilir. Ben olsam kaldırır, ekransız bir tane paylaşırım."
+        },
+        {
+          "prompt": "A journalist asks what OSINT is. Explain it, and say what it isn't.",
+          "promptTr": "Bir gazeteci OSINT'in ne olduğunu soruyor. Ne olduğunu ve ne olmadığını anlat.",
+          "answer": "OSINT means learning things from sources that are open to everyone, like news, maps, and public records. It isn't hacking. If you need someone's password to see it, it isn't open-source anymore.",
+          "answerTr": "OSINT, haber, harita ve herkese açık kayıt gibi herkesin ulaşabildiği kaynaklardan bilgi edinmektir. Hacklemek değildir. Bir şeyi görmek için birinin şifresi gerekiyorsa o artık açık kaynak değildir."
+        },
+        {
+          "prompt": "What could a stranger learn about you from your digital footprint?",
+          "promptTr": "Bir yabancı dijital ayak izinden senin hakkında ne öğrenebilir?",
+          "answer": "Probably more than I'd like, because my digital footprint is big. Anyone can find my school and my hometown. If they connect the dots, they could guess my security questions, so I've started deleting old posts.",
+          "answerTr": "Büyük olasılıkla istediğimden fazlasını, çünkü dijital ayak izim büyük. Okulumu ve memleketimi herkes bulabilir. Parçaları birleştirirlerse güvenlik sorularımı tahmin edebilirler, o yüzden eski paylaşımlarımı silmeye başladım."
+        }
+      ]
+    },
+    {
+      "id": "cybersec-u06",
+      "titleTr": "Kaynağı doğrulamak, sınırı bilmek",
+      "titleEn": "Checking sources, knowing limits",
+      "words": [
+        "source",
+        "credible",
+        "corroborate",
+        "cross-check",
+        "timestamp",
+        "outdated",
+        "misinformation",
+        "screenshot",
+        "privacy",
+        "ethical",
+        "personal data",
+        "redact"
+      ],
+      "synonyms": {},
+      "phrases": [
+        {
+          "phrase": "according to",
+          "turkish": "…e göre (kaynak belirtirken)",
+          "example": "According to their own website, they have forty employees.",
+          "exampleTr": "Kendi sitelerine göre kırk çalışanları var."
+        },
+        {
+          "phrase": "I couldn't confirm",
+          "turkish": "…i doğrulayamadım",
+          "example": "I couldn't confirm the date with a second source.",
+          "exampleTr": "Tarihi ikinci bir kaynaktan doğrulayamadım."
+        },
+        {
+          "phrase": "outside my role",
+          "turkish": "benim görev alanımın dışında",
+          "example": "Checking private accounts is outside my role.",
+          "exampleTr": "Özel hesaplara bakmak benim görev alanımın dışında."
+        },
+        {
+          "phrase": "draw the line",
+          "turkish": "sınır çekmek",
+          "example": "We draw the line at private information.",
+          "exampleTr": "Özel bilgide sınırı çekiyoruz."
+        },
+        {
+          "phrase": "take it with a grain of salt",
+          "turkish": "temkinli yaklaşmak, hemen inanmamak",
+          "example": "It's one anonymous post, so take it with a grain of salt.",
+          "exampleTr": "Tek bir anonim paylaşım, o yüzden temkinli yaklaş."
+        }
+      ],
+      "sayPrompts": [
+        {
+          "prompt": "A colleague shares a shocking screenshot from social media. How do you react?",
+          "promptTr": "Bir iş arkadaşın sosyal medyadan şaşırtıcı bir ekran görüntüsü paylaşıyor. Nasıl karşılık verirsin?",
+          "answer": "I'd take it with a grain of salt. A screenshot is easy to fake, and there's no timestamp. Let me look for the original post and cross-check it before we tell anyone.",
+          "answerTr": "Ben temkinli yaklaşırdım. Ekran görüntüsünü uydurmak kolay, üstelik zaman damgası yok. Kimseye söylemeden önce asıl paylaşımı bulup doğrulayayım."
+        },
+        {
+          "prompt": "Someone asks you to find a private person's home address. Refuse politely.",
+          "promptTr": "Biri senden özel bir kişinin ev adresini bulmanı istiyor. Kibarca reddet.",
+          "answer": "I'm sorry, but that's where I draw the line. It's personal data, and looking for it wouldn't be ethical. If you feel unsafe, I can help you talk to the police.",
+          "answerTr": "Üzgünüm ama sınırı burada çekiyorum. Bu kişisel veri ve onu aramak etik olmaz. Kendini güvende hissetmiyorsan polisle konuşmana yardım edebilirim."
+        },
+        {
+          "prompt": "You found something important, but only in one source. How do you report it?",
+          "promptTr": "Önemli bir şey buldun ama yalnız tek kaynakta. Bunu nasıl raporlarsın?",
+          "answer": "According to one news site, the company was hacked in May. The source is usually credible, but I couldn't confirm it anywhere else. I'd call it possible, not proven.",
+          "answerTr": "Bir haber sitesine göre şirket mayısta hacklenmiş. Kaynak genelde güvenilir ama başka yerde doğrulayamadım. Buna kanıtlanmış değil, olası derdim."
+        }
+      ]
+    },
+    {
+      "id": "cybersec-u07",
+      "titleTr": "Tehdit istihbaratı (CTI)",
+      "titleEn": "Threat intelligence (CTI)",
+      "words": [
+        "threat intelligence",
+        "threat actor",
+        "APT",
+        "state-sponsored",
+        "campaign",
+        "sector",
+        "IOC",
+        "indicator",
+        "TTP",
+        "MITRE ATT&CK",
+        "kill chain",
+        "attribution",
+        "TLP",
+        "actionable"
+      ],
+      "synonyms": {},
+      "phrases": [
+        {
+          "phrase": "we've been tracking",
+          "turkish": "…i takip ediyoruz (bir süredir)",
+          "example": "We've been tracking this group since last winter.",
+          "exampleTr": "Bu grubu geçen kıştan beri takip ediyoruz."
+        },
+        {
+          "phrase": "linked to",
+          "turkish": "…ile bağlantılı",
+          "example": "The two domains are linked to the same group.",
+          "exampleTr": "İki alan adı da aynı grupla bağlantılı."
+        },
+        {
+          "phrase": "go after",
+          "turkish": "…in peşine düşmek, hedef almak",
+          "example": "They go after companies with old mail servers.",
+          "exampleTr": "Eski posta sunucusu olan şirketleri hedef alıyorlar."
+        },
+        {
+          "phrase": "what this means for us",
+          "turkish": "bunun bizim için anlamı",
+          "example": "Let me explain what this means for us.",
+          "exampleTr": "Bunun bizim için ne anlama geldiğini anlatayım."
+        },
+        {
+          "phrase": "be on the lookout for",
+          "turkish": "…e karşı gözünü açık tutmak",
+          "example": "Please be on the lookout for emails about invoices.",
+          "exampleTr": "Fatura konulu e-postalara karşı gözünüzü açık tutun."
+        }
+      ],
+      "sayPrompts": [
+        {
+          "prompt": "Your team gets a long threat report. Tell your manager what this means for your company.",
+          "promptTr": "Ekibine uzun bir tehdit raporu geldi. Yöneticine bunun şirketiniz için anlamını anlat.",
+          "answer": "Here's what this means for us: a group is going after companies in our sector with fake invoices. We've already blocked the known indicators. I'd also warn the finance team today.",
+          "answerTr": "Bunun bizim için anlamı şu: Bir grup sahte faturalarla sektörümüzdeki şirketleri hedef alıyor. Bilinen göstergeleri engelledik. Finans ekibini de bugün uyarırdım."
+        },
+        {
+          "prompt": "Why are TTPs more useful than a list of IP addresses? Explain.",
+          "promptTr": "TTP'ler neden bir IP adresi listesinden daha yararlı? Açıkla.",
+          "answer": "A threat actor can change an IP address in a minute, so a list of indicators gets old fast. Changing the way you work is much harder. If we know their TTPs, we can catch them next year too.",
+          "answerTr": "Tehdit aktörü IP adresini bir dakikada değiştirir, gösterge listesi çabuk eskir. Çalışma biçimini değiştirmek çok daha zordur. TTP'lerini bilirsek onları seneye de yakalayabiliriz."
+        },
+        {
+          "prompt": "You want to share a TLP:AMBER report with a friend at another company. What should you do?",
+          "promptTr": "Bir TLP:AMBER raporunu başka bir şirketteki arkadaşınla paylaşmak istiyorsun. Ne yapmalısın?",
+          "answer": "I shouldn't send it. TLP:AMBER means it stays inside my organization and with clients who need it. It may be actionable for my friend too, but I'd ask the author first; maybe there's a version I can share more widely.",
+          "answerTr": "Göndermemeliyim. TLP:AMBER, raporun kurumumda ve buna ihtiyacı olan müşterilerde kalması demektir. Arkadaşımın da işine yarayabilir ama önce yazarına sorardım; belki daha geniş paylaşabileceğim bir sürümü vardır."
+        }
+      ]
+    },
+    {
+      "id": "cybersec-u08",
+      "titleTr": "Ne kadar eminiz?",
+      "titleEn": "How sure are we?",
+      "words": [
+        "assess",
+        "confidence",
+        "moderate",
+        "likely",
+        "plausible",
+        "consistent with",
+        "overlap",
+        "assumption",
+        "speculate",
+        "inconclusive",
+        "rule out",
+        "caveat",
+        "gap"
+      ],
+      "synonyms": {},
+      "phrases": [
+        {
+          "phrase": "we don't know yet",
+          "turkish": "henüz bilmiyoruz",
+          "example": "We don't know yet, and I'd rather say so.",
+          "exampleTr": "Henüz bilmiyoruz, bunu açıkça söylemeyi tercih ederim."
+        },
+        {
+          "phrase": "there's a good chance",
+          "turkish": "büyük ihtimalle",
+          "example": "There's a good chance it's the same group.",
+          "exampleTr": "Büyük ihtimalle aynı grup."
+        },
+        {
+          "phrase": "based on what we have",
+          "turkish": "elimizdekine bakarak",
+          "example": "Based on what we have, the risk is low.",
+          "exampleTr": "Elimizdekine bakılırsa risk düşük."
+        },
+        {
+          "phrase": "it doesn't prove",
+          "turkish": "…i kanıtlamaz",
+          "example": "They used the same tool, but it doesn't prove anything.",
+          "exampleTr": "Aynı aracı kullanmışlar ama bu bir şey kanıtlamaz."
+        },
+        {
+          "phrase": "jump to conclusions",
+          "turkish": "hemen hüküm vermek",
+          "example": "Let's not jump to conclusions; it's only day one.",
+          "exampleTr": "Hemen hüküm vermeyelim, daha ilk gün."
+        },
+        {
+          "phrase": "change our minds",
+          "turkish": "fikrimizi değiştirmek",
+          "example": "One new log could change our minds.",
+          "exampleTr": "Tek bir yeni log fikrimizi değiştirebilir."
+        }
+      ],
+      "sayPrompts": [
+        {
+          "prompt": "A reporter wants to know who attacked you. You have an idea, but no proof. Answer.",
+          "promptTr": "Bir gazeteci size kimin saldırdığını öğrenmek istiyor. Bir fikrin var ama kanıtın yok. Cevap ver.",
+          "answer": "We don't know yet, and I don't want to speculate. We're still collecting evidence. When we can say something with confidence, we'll share it.",
+          "answerTr": "Henüz bilmiyoruz, tahmin yürütmek de istemem. Hâlâ kanıt topluyoruz. Güvenle söyleyebileceğimiz bir şey olunca paylaşacağız."
+        },
+        {
+          "prompt": "Two attacks used the same tool. A teammate says it must be the same group. Respond.",
+          "promptTr": "İki saldırıda aynı araç kullanılmış. Bir ekip arkadaşın \"Kesin aynı grup.\" diyor. Karşılık ver.",
+          "answer": "It's plausible, but let's not jump to conclusions. Many groups use that tool, so the overlap doesn't prove much. If we also see the same servers, I'd say it's likely.",
+          "answerTr": "Akla yatkın ama hemen hüküm vermeyelim. O aracı birçok grup kullanıyor, örtüşme pek bir şey kanıtlamaz. Aynı sunucuları da görürsek muhtemel derim."
+        },
+        {
+          "prompt": "Explain the difference between \"likely\" and \"confirmed\" to a manager.",
+          "promptTr": "Bir yöneticiye \"likely\" ile \"confirmed\" arasındaki farkı anlat.",
+          "answer": "\"Confirmed\" means we've seen the evidence ourselves and ruled out other explanations. \"Likely\" means there's a good chance, based on what we have, but one new fact could change our minds.",
+          "answerTr": "\"Confirmed\" kanıtı kendimiz gördük ve öbür açıklamaları eledik demektir. \"Likely\" ise elimizdekine göre büyük ihtimal demektir ama tek bir yeni bilgi fikrimizi değiştirebilir."
+        }
+      ]
+    },
+    {
+      "id": "cybersec-u09",
+      "titleTr": "Sinyal istihbaratı (SIGINT)",
+      "titleEn": "Signals intelligence (SIGINT)",
+      "words": [
+        "SIGINT",
+        "COMINT",
+        "ELINT",
+        "FISINT",
+        "intercept",
+        "signal",
+        "transmission",
+        "transmitter",
+        "frequency",
+        "radar",
+        "packet capture",
+        "traffic analysis",
+        "decrypt",
+        "correlate"
+      ],
+      "synonyms": {},
+      "phrases": [
+        {
+          "phrase": "even without the content",
+          "turkish": "içerik olmadan bile",
+          "example": "Even without the content, the timing tells a story.",
+          "exampleTr": "İçerik olmadan bile zamanlama çok şey anlatıyor."
+        },
+        {
+          "phrase": "a regular pattern",
+          "turkish": "düzenli bir örüntü",
+          "example": "There's a regular pattern: every night at two.",
+          "exampleTr": "Düzenli bir örüntü var: her gece ikide."
+        },
+        {
+          "phrase": "pick up a signal",
+          "turkish": "sinyal yakalamak",
+          "example": "We pick up a signal from that area twice a day.",
+          "exampleTr": "O bölgeden günde iki kez sinyal yakalıyoruz."
+        },
+        {
+          "phrase": "around the same time",
+          "turkish": "aşağı yukarı aynı saatlerde",
+          "example": "Both servers went quiet around the same time.",
+          "exampleTr": "İki sunucu da aşağı yukarı aynı saatlerde sustu."
+        },
+        {
+          "phrase": "with proper authorization",
+          "turkish": "gerekli yetkiyle",
+          "example": "This work is only done with proper authorization.",
+          "exampleTr": "Bu iş yalnız gerekli yetkiyle yapılır."
+        }
+      ],
+      "sayPrompts": [
+        {
+          "prompt": "A student asks what traffic analysis is. Explain it with letters and envelopes.",
+          "promptTr": "Bir öğrenci trafik analizinin ne olduğunu soruyor. Mektup ve zarf örneğiyle anlat.",
+          "answer": "Imagine you see envelopes but can't open them. You still know who writes to whom and how often. Traffic analysis works like that: even without the content, a regular pattern can tell you a lot.",
+          "answerTr": "Zarfları gördüğünü ama açamadığını düşün. Yine de kimin kime, ne sıklıkta yazdığını bilirsin. Trafik analizi böyle çalışır: İçerik olmadan bile düzenli bir örüntü çok şey söyler."
+        },
+        {
+          "prompt": "What's the difference between COMINT and ELINT?",
+          "promptTr": "COMINT ile ELINT arasındaki fark ne?",
+          "answer": "COMINT is about communications, so people talking or sending messages. ELINT is about other electronic signals, like radar. Both are part of SIGINT.",
+          "answerTr": "COMINT iletişimle ilgilidir, yani insanların konuşması ya da mesajlaşması. ELINT radar gibi öteki elektronik sinyallerle ilgilidir. İkisi de SIGINT'in parçasıdır."
+        },
+        {
+          "prompt": "You see a small connection to an unknown server every night at two. Report it.",
+          "promptTr": "Her gece ikide bilinmeyen bir sunucuya küçük bir bağlantı görüyorsun. Bunu bildir.",
+          "answer": "I found a regular pattern in the packet capture. One laptop contacts an unknown server every night at two and sends a few kilobytes. We can't decrypt it, but nobody works at that hour, so I'd check the laptop.",
+          "answerTr": "Paket kaydında düzenli bir örüntü buldum. Bir dizüstü her gece ikide bilinmeyen bir sunucuya bağlanıp birkaç kilobayt gönderiyor. Şifresini çözemiyoruz ama o saatte kimse çalışmıyor, ben olsam o dizüstüne bakardım."
+        }
+      ]
+    },
+    {
+      "id": "cybersec-u10",
+      "titleTr": "Zararlı yazılım ne yapıyor?",
+      "titleEn": "What the malware does",
+      "words": [
+        "payload",
+        "dropper",
+        "backdoor",
+        "foothold",
+        "C2",
+        "beacon",
+        "persistence",
+        "privilege escalation",
+        "lateral movement",
+        "exfiltration",
+        "evade",
+        "dormant",
+        "variant"
+      ],
+      "synonyms": {},
+      "phrases": [
+        {
+          "phrase": "reach out to",
+          "turkish": "…ile bağlantı kurmak",
+          "example": "Every hour, it tries to reach out to an unknown address.",
+          "exampleTr": "Her saat bilinmeyen bir adresle bağlantı kurmaya çalışıyor."
+        },
+        {
+          "phrase": "stay under the radar",
+          "turkish": "dikkat çekmemek",
+          "example": "It uses little memory to stay under the radar.",
+          "exampleTr": "Dikkat çekmemek için az bellek kullanıyor."
+        },
+        {
+          "phrase": "it's designed to",
+          "turkish": "…mek için yapılmış",
+          "example": "It's designed to steal saved passwords.",
+          "exampleTr": "Kayıtlı şifreleri çalmak için yapılmış."
+        },
+        {
+          "phrase": "there's no sign of",
+          "turkish": "…e dair bir iz yok",
+          "example": "There's no sign of it on the other computers.",
+          "exampleTr": "Öteki bilgisayarlarda ona dair bir iz yok."
+        },
+        {
+          "phrase": "get rid of",
+          "turkish": "…den kurtulmak, temizlemek",
+          "example": "How do we get rid of it safely?",
+          "exampleTr": "Ondan güvenli biçimde nasıl kurtuluruz?"
+        }
+      ],
+      "sayPrompts": [
+        {
+          "prompt": "Explain what a backdoor is to someone from HR.",
+          "promptTr": "İnsan kaynaklarından birine arka kapının ne olduğunu anlat.",
+          "answer": "Imagine a thief who comes in through a window and secretly makes a copy of your key. Even if you fix the window, he can come back. In a computer, that key is called a backdoor, and it can stay dormant for months.",
+          "answerTr": "Pencereden girip gizlice anahtarının kopyasını çıkaran bir hırsız düşün. Pencereyi onarsan bile geri gelebilir. Bilgisayarda o anahtara arka kapı denir, aylarca uykuda bekleyebilir."
+        },
+        {
+          "prompt": "A manager says, \"We restarted the laptop, so it's clean now.\" Correct him politely.",
+          "promptTr": "Bir yönetici \"Dizüstünü yeniden başlattık, artık temiz.\" diyor. Kibarca düzelt.",
+          "answer": "I wish it were that easy. This variant has persistence, so it starts again after a restart. Please keep the laptop off the network until we've checked it.",
+          "answerTr": "Keşke o kadar kolay olsa. Bu çeşidin kalıcılığı var, yeniden başlatınca tekrar çalışıyor. Biz kontrol edene kadar dizüstünü ağdan uzak tutun lütfen."
+        },
+        {
+          "prompt": "Describe how one infected laptop can become a problem for the whole company.",
+          "promptTr": "Tek bir bulaşmış dizüstünün bütün şirket için nasıl soruna dönüştüğünü anlat.",
+          "answer": "The laptop is only the foothold. From there, attackers look for other computers, and we call that lateral movement. If they reach a server with customer files, the next step is usually exfiltration.",
+          "answerTr": "Dizüstü yalnızca ilk tutunma noktasıdır. Saldırganlar oradan başka bilgisayar arar, buna yanal hareket denir. Müşteri dosyalarının olduğu bir sunucuya ulaşırlarsa sonraki adım genelde veri sızdırmadır."
+        }
+      ]
+    },
+    {
+      "id": "cybersec-u11",
+      "titleTr": "Güvenli ortamda inceleme",
+      "titleEn": "Analyzing it safely",
+      "words": [
+        "sandbox",
+        "sandboxing",
+        "sample",
+        "hash",
+        "signature",
+        "static analysis",
+        "dynamic analysis",
+        "reverse engineering",
+        "obfuscation",
+        "packer",
+        "anti-debug",
+        "detonate",
+        "YARA rule",
+        "isolated"
+      ],
+      "synonyms": {},
+      "phrases": [
+        {
+          "phrase": "safe to open",
+          "turkish": "açması güvenli",
+          "example": "Is this attachment safe to open?",
+          "exampleTr": "Bu eki açmak güvenli mi?"
+        },
+        {
+          "phrase": "at first glance",
+          "turkish": "ilk bakışta",
+          "example": "At first glance, it looks like a normal PDF.",
+          "exampleTr": "İlk bakışta normal bir PDF'e benziyor."
+        },
+        {
+          "phrase": "what we've found so far",
+          "turkish": "şu ana kadar bulduklarımız",
+          "example": "Here's what we've found so far.",
+          "exampleTr": "Şu ana kadar bulduklarımız şunlar."
+        },
+        {
+          "phrase": "it tries to",
+          "turkish": "…meye çalışıyor",
+          "example": "It tries to turn off the antivirus first.",
+          "exampleTr": "Önce antivirüsü kapatmaya çalışıyor."
+        },
+        {
+          "phrase": "it'll take a while",
+          "turkish": "biraz sürecek",
+          "example": "It'll take a while because the code is hidden.",
+          "exampleTr": "Kod gizlendiği için biraz sürecek."
+        }
+      ],
+      "sayPrompts": [
+        {
+          "prompt": "Someone asks, \"Why don't you just open the file and see?\" Explain how you work.",
+          "promptTr": "Biri \"Dosyayı açıp baksana, ne olacak?\" diye soruyor. Nasıl çalıştığını anlat.",
+          "answer": "We never open it on a normal computer. First, we look at the file without running it. Then we detonate it in a sandbox, on an isolated machine, and watch what it tries to do.",
+          "answerTr": "Onu asla normal bir bilgisayarda açmayız. Önce dosyayı çalıştırmadan inceleriz. Sonra yalıtılmış bir makinede, sandbox içinde çalıştırıp ne yapmaya çalıştığını izleriz."
+        },
+        {
+          "prompt": "What's the difference between static and dynamic analysis?",
+          "promptTr": "Statik analiz ile dinamik analiz arasındaki fark ne?",
+          "answer": "Static analysis is like reading a recipe: we study the code without running it. Dynamic analysis is like cooking it in a safe kitchen: we run the sample and watch the result. We usually need both.",
+          "answerTr": "Statik analiz tarifi okumak gibidir: Kodu çalıştırmadan inceleriz. Dinamik analiz onu güvenli bir mutfakta pişirmek gibidir: Örneği çalıştırıp sonucu izleriz. Genelde ikisi de gerekir."
+        },
+        {
+          "prompt": "Your manager wants the full analysis in one hour. Set realistic expectations.",
+          "promptTr": "Yöneticin tam analizi bir saat içinde istiyor. Gerçekçi bir beklenti oluştur.",
+          "answer": "I can give you a first answer in an hour: I'll run the sample in a sandbox and tell you what to block. The full analysis will take a while because of the obfuscation. I'd expect that by Thursday.",
+          "answerTr": "Bir saatte ilk cevabı verebilirim: Örneği sandbox'ta çalıştırıp neyi engelleyeceğimizi söylerim. Kod gizlendiği için tam analiz daha uzun sürer. Onu perşembeye beklerim."
+        }
+      ]
+    },
+    {
+      "id": "cybersec-u12",
+      "titleTr": "Olaya müdahale",
+      "titleEn": "Responding to an incident",
+      "words": [
+        "incident response",
+        "alert",
+        "triage",
+        "severity",
+        "false positive",
+        "analyst",
+        "playbook",
+        "escalate",
+        "isolate",
+        "containment",
+        "eradication",
+        "revoke",
+        "restore",
+        "recovery"
+      ],
+      "synonyms": {},
+      "phrases": [
+        {
+          "phrase": "under control",
+          "turkish": "kontrol altında",
+          "example": "The situation is under control, but we're not finished.",
+          "exampleTr": "Durum kontrol altında ama işimiz bitmedi."
+        },
+        {
+          "phrase": "as a precaution",
+          "turkish": "önlem olarak",
+          "example": "We turned off remote access as a precaution.",
+          "exampleTr": "Önlem olarak uzaktan erişimi kapattık."
+        },
+        {
+          "phrase": "take it offline",
+          "turkish": "(sistemi) ağdan çekmek, kapatmak",
+          "example": "If it's infected, take it offline first.",
+          "exampleTr": "Bulaşmışsa önce ağdan çek."
+        },
+        {
+          "phrase": "our top priority",
+          "turkish": "en önemli önceliğimiz",
+          "example": "Our top priority is to stop it from spreading.",
+          "exampleTr": "En önemli önceliğimiz yayılmasını durdurmak."
+        },
+        {
+          "phrase": "the next update",
+          "turkish": "sıradaki bilgilendirme",
+          "example": "You'll get the next update at noon.",
+          "exampleTr": "Sıradaki bilgiyi öğlen alacaksınız."
+        }
+      ],
+      "sayPrompts": [
+        {
+          "prompt": "You're handing over an open incident to the night shift. Give a short summary.",
+          "promptTr": "Açık bir olayı gece vardiyasına devrediyorsun. Kısa bir özet ver.",
+          "answer": "One laptop in sales is infected, and we've isolated it. Severity is medium for now. Containment is done, but eradication isn't. Please watch the alerts from that team and escalate if you see a second machine.",
+          "answerTr": "Satıştaki bir dizüstüne bulaşmış, ağdan ayırdık. Önem derecesi şimdilik orta. Yayılmayı durdurduk ama temizlik bitmedi. O ekipten gelen uyarıları izleyin, ikinci bir makine görürseniz üst seviyeye taşıyın."
+        },
+        {
+          "prompt": "A manager wants the infected server back online immediately. Explain why you need to wait.",
+          "promptTr": "Bir yönetici, zararlı bulaşmış sunucunun hemen açılmasını istiyor. Neden beklemeniz gerektiğini anlat.",
+          "answer": "I know the team needs it. But if we skip eradication, the attackers may still have a way in, and we'd do this again next week. Recovery starts tomorrow morning from a clean backup.",
+          "answerTr": "Ekibin ona ihtiyacı olduğunu biliyorum. Ama temizliği atlarsak saldırganların hâlâ bir giriş yolu olabilir ve haftaya aynı şeyi yaşarız. Kurtarma yarın sabah temiz bir yedekten başlıyor."
+        },
+        {
+          "prompt": "Twenty alerts arrive at once. How do you decide where to start?",
+          "promptTr": "Aynı anda yirmi uyarı geliyor. Nereden başlayacağına nasıl karar verirsin?",
+          "answer": "I triage them by impact. Anything on a server or an admin account goes first. Then I look for alerts that belong together, because twenty alerts are often one incident. False positives get closed with a short note.",
+          "answerTr": "Etkisine göre önceliklendiririm. Sunucu ya da yönetici hesabıyla ilgili olan öne geçer. Sonra birbirine ait uyarıları ararım, çünkü yirmi uyarı çoğu zaman tek bir olaydır. Yanlış alarmları kısa bir notla kapatırım."
+        }
+      ]
+    },
+    {
+      "id": "cybersec-u13",
+      "titleTr": "Delil ve zaman çizelgesi",
+      "titleEn": "Evidence and timeline",
+      "words": [
+        "evidence",
+        "forensic",
+        "chain of custody",
+        "disk image",
+        "log",
+        "preserve",
+        "intact",
+        "overwrite",
+        "tamper",
+        "timeline",
+        "entry point",
+        "reconstruct",
+        "root cause"
+      ],
+      "synonyms": {},
+      "phrases": [
+        {
+          "phrase": "don't touch",
+          "turkish": "…e dokunma",
+          "example": "Please don't touch the laptop; leave it on.",
+          "exampleTr": "Dizüstüne dokunma lütfen, açık kalsın."
+        },
+        {
+          "phrase": "go back to",
+          "turkish": "(tarih olarak) …e kadar uzanmak",
+          "example": "The first signs go back to early March.",
+          "exampleTr": "İlk izler mart başına kadar uzanıyor."
+        },
+        {
+          "phrase": "in the meantime",
+          "turkish": "bu arada",
+          "example": "In the meantime, please use a spare laptop.",
+          "exampleTr": "Bu arada yedek bir dizüstü kullan lütfen."
+        },
+        {
+          "phrase": "how they got in",
+          "turkish": "nasıl girdikleri",
+          "example": "We still don't know how they got in.",
+          "exampleTr": "Nasıl girdiklerini hâlâ bilmiyoruz."
+        },
+        {
+          "phrase": "piece it together",
+          "turkish": "parçaları birleştirip çözmek",
+          "example": "It'll take days to piece it together from the logs.",
+          "exampleTr": "Logları birleştirip çözmek günler alacak."
+        }
+      ],
+      "sayPrompts": [
+        {
+          "prompt": "An employee wants to clean her infected laptop herself. Stop her and explain why.",
+          "promptTr": "Bir çalışan zararlı bulaşmış dizüstünü kendi temizlemek istiyor. Onu durdur ve nedenini anlat.",
+          "answer": "Please don't touch it yet. If you delete files or reinstall the system, you'll overwrite the evidence. We need a disk image first. In the meantime, I'll get you a spare laptop.",
+          "answerTr": "Şimdilik dokunma lütfen. Dosya silersen ya da sistemi yeniden kurarsan delilin üzerine yazarsın. Önce disk imajı almamız gerekiyor. Bu arada sana yedek bir dizüstü getireyim."
+        },
+        {
+          "prompt": "Tell the timeline of an attack in four steps. Use dates or times.",
+          "promptTr": "Bir saldırının zaman çizelgesini dört adımda anlat. Tarih ya da saat kullan.",
+          "answer": "The first signs go back to March 3, when someone logged in with a contractor's account. On March 5, they reached the file server. We got the first alert on March 9 and isolated the server an hour later.",
+          "answerTr": "İlk izler, birinin taşeron hesabıyla giriş yaptığı 3 Mart'a uzanıyor. 5 Mart'ta dosya sunucusuna ulaştılar. İlk uyarı 9 Mart'ta geldi, bir saat sonra sunucuyu ağdan ayırdık."
+        },
+        {
+          "prompt": "Why does the chain of custody matter? Explain it to a new analyst.",
+          "promptTr": "Delil zinciri neden önemli? Yeni bir analiste anlat.",
+          "answer": "If this case goes to court, we have to show that nobody tampered with the evidence. So we write down who had the disk, when, and why. One missing line can make good evidence useless.",
+          "answerTr": "Bu iş mahkemeye giderse delili kimsenin kurcalamadığını göstermemiz gerekir. O yüzden disk kimdeydi, ne zaman, niçin, hepsini yazarız. Tek bir eksik satır sağlam bir delili işe yaramaz hâle getirebilir."
+        }
+      ]
+    },
+    {
+      "id": "cybersec-u14",
+      "titleTr": "Yöneticiye bilgi vermek",
+      "titleEn": "Briefing management",
+      "words": [
+        "impact",
+        "downtime",
+        "stakeholder",
+        "regulator",
+        "notify",
+        "disclose",
+        "customer data",
+        "legal team",
+        "holding statement",
+        "reassure",
+        "transparent",
+        "reputation",
+        "obligation",
+        "worst-case scenario"
+      ],
+      "synonyms": {},
+      "phrases": [
+        {
+          "phrase": "the short version is",
+          "turkish": "kısacası",
+          "example": "The short version is that we caught it early.",
+          "exampleTr": "Kısacası, erken yakaladık."
+        },
+        {
+          "phrase": "what we know and what we don't",
+          "turkish": "neyi bilip neyi bilmediğimiz",
+          "example": "Let me tell you what we know and what we don't.",
+          "exampleTr": "Neyi bilip neyi bilmediğimizi anlatayım."
+        },
+        {
+          "phrase": "I can't confirm that yet",
+          "turkish": "bunu henüz doğrulayamam",
+          "example": "I can't confirm that yet, but I should know by six.",
+          "exampleTr": "Bunu henüz doğrulayamam ama altıya kadar öğrenmiş olurum."
+        },
+        {
+          "phrase": "we need a decision on",
+          "turkish": "… konusunda karara ihtiyacımız var",
+          "example": "We need a decision on the website by noon.",
+          "exampleTr": "Web sitesi konusunda öğlene kadar bir karara ihtiyacımız var."
+        },
+        {
+          "phrase": "in terms of cost",
+          "turkish": "maliyet açısından",
+          "example": "In terms of cost, one day offline is the biggest item.",
+          "exampleTr": "Maliyet açısından en büyük kalem bir gün kapalı kalmak."
+        },
+        {
+          "phrase": "keep you posted",
+          "turkish": "seni haberdar etmek",
+          "example": "I'll keep you posted every two hours.",
+          "exampleTr": "İki saatte bir seni haberdar edeceğim."
+        }
+      ],
+      "sayPrompts": [
+        {
+          "prompt": "Brief your CEO in thirty seconds about a stolen laptop with an encrypted disk.",
+          "promptTr": "Genel müdürüne, diski şifreli bir dizüstünün çalındığını otuz saniyede anlat.",
+          "answer": "The short version is that a laptop was stolen last night, but the disk is encrypted, so nobody can read it. We've already blocked its access. We don't think customer data is at risk. I'll keep you posted.",
+          "answerTr": "Kısacası dün gece bir dizüstü çalındı ama diski şifreli, yani kimse okuyamaz. Erişimini engelledik. Müşteri verisinin risk altında olduğunu düşünmüyoruz. Sizi haberdar edeceğim."
+        },
+        {
+          "prompt": "A customer calls: \"Was my data stolen?\" You don't know yet. Answer honestly.",
+          "promptTr": "Bir müşteri arıyor: \"Verilerim çalındı mı?\" Henüz bilmiyorsun. Dürüstçe cevap ver.",
+          "answer": "I understand why you're worried, and I want to be transparent with you. We're still investigating, so I can't confirm that yet. If your data was affected, we'll notify you directly and tell you what to do.",
+          "answerTr": "Endişenizi anlıyorum, size karşı açık olmak istiyorum. Hâlâ araştırıyoruz, o yüzden bunu henüz doğrulayamam. Verileriniz etkilendiyse size doğrudan haber verip ne yapmanız gerektiğini söyleyeceğiz."
+        },
+        {
+          "prompt": "The marketing manager wants to say nothing publicly. Make the case for a short statement.",
+          "promptTr": "Pazarlama müdürü kamuoyuna hiçbir şey söylememek istiyor. Kısa bir açıklama yapılması gerektiğini savun.",
+          "answer": "I'd suggest a short holding statement. People already see that the site is down, and silence hurts our reputation more than an honest sentence. We say what we know, and we promise an update by five.",
+          "answerTr": "Kısa bir ilk açıklama öneririm. İnsanlar sitenin kapalı olduğunu zaten görüyor, sessiz kalmak itibarımıza dürüst bir cümleden daha çok zarar verir. Bildiğimizi söyler, beşe kadar yeni bilgi sözü veririz."
+        }
+      ]
+    },
+    {
+      "id": "cybersec-u15",
+      "titleTr": "Kapsam ve izin",
+      "titleEn": "Scope and permission",
+      "words": [
+        "red team",
+        "blue team",
+        "purple team",
+        "penetration test",
+        "engagement",
+        "scope",
+        "out of scope",
+        "authorization",
+        "rules of engagement",
+        "sign-off",
+        "simulate",
+        "point of contact",
+        "third party",
+        "halt"
+      ],
+      "synonyms": {},
+      "phrases": [
+        {
+          "phrase": "in writing",
+          "turkish": "yazılı olarak",
+          "example": "Could you confirm that in writing?",
+          "exampleTr": "Bunu yazılı olarak teyit eder misiniz?"
+        },
+        {
+          "phrase": "before we begin",
+          "turkish": "başlamadan önce",
+          "example": "Before we begin, let's agree on the limits.",
+          "exampleTr": "Başlamadan önce sınırlar konusunda anlaşalım."
+        },
+        {
+          "phrase": "off limits",
+          "turkish": "yasak, dokunulmaz",
+          "example": "The hospital's patient system is off limits.",
+          "exampleTr": "Hastanenin hasta sistemine dokunmak yasak."
+        },
+        {
+          "phrase": "if anything goes wrong",
+          "turkish": "bir aksilik olursa",
+          "example": "If anything goes wrong, we stop and call you.",
+          "exampleTr": "Bir aksilik olursa durup sizi arıyoruz."
+        },
+        {
+          "phrase": "we agreed on",
+          "turkish": "…de anlaşmıştık",
+          "example": "We agreed on three systems, not four.",
+          "exampleTr": "Dört değil, üç sistemde anlaşmıştık."
+        }
+      ],
+      "sayPrompts": [
+        {
+          "prompt": "Before a penetration test, ask the client the three most important questions.",
+          "promptTr": "Sızma testinden önce müşteriye en önemli üç soruyu sor.",
+          "answer": "Before we begin, which systems are in scope, and which are off limits? Who can sign the authorization? And who's our point of contact if anything goes wrong at night?",
+          "answerTr": "Başlamadan önce, hangi sistemler kapsamda, hangilerine dokunmak yasak? İzni kim imzalayabilir? Bir de gece bir aksilik olursa irtibat kişimiz kim?"
+        },
+        {
+          "prompt": "During a test, you notice a server that isn't in the agreement. What do you do?",
+          "promptTr": "Test sırasında anlaşmada olmayan bir sunucu fark ediyorsun. Ne yaparsın?",
+          "answer": "I don't touch it. It's out of scope, and it may belong to a third party. I write down what I saw, tell our point of contact, and wait for a decision in writing.",
+          "answerTr": "Ona dokunmam. Kapsam dışı, üstelik başka bir şirkete ait olabilir. Gördüğümü not eder, irtibat kişimize söyler, yazılı bir karar beklerim."
+        },
+        {
+          "prompt": "A client asks why the red team doesn't warn the security staff. Explain.",
+          "promptTr": "Müşteri, kırmızı takımın güvenlik çalışanlarına neden haber vermediğini soruyor. Açıkla.",
+          "answer": "We simulate a real attack, and a real attacker doesn't call first. A few managers know, so nobody is in danger. After the engagement, we sit down with the blue team and go through every step.",
+          "answerTr": "Gerçek bir saldırıyı canlandırıyoruz, gerçek saldırgan da önceden aramaz. Birkaç yönetici biliyor, yani kimse tehlikede değil. Çalışmadan sonra mavi takımla oturup her adımı konuşuyoruz."
+        }
+      ]
+    },
+    {
+      "id": "cybersec-u16",
+      "titleTr": "Savunma ve tespit",
+      "titleEn": "Defense and detection",
+      "words": [
+        "detection",
+        "SIEM",
+        "EDR",
+        "threat hunting",
+        "baseline",
+        "anomaly",
+        "honeypot",
+        "deception",
+        "alert fatigue",
+        "blind spot",
+        "tune",
+        "coverage",
+        "segmentation",
+        "visibility"
+      ],
+      "synonyms": {},
+      "phrases": [
+        {
+          "phrase": "slip through",
+          "turkish": "gözden kaçmak, aradan sızmak",
+          "example": "One email will always slip through.",
+          "exampleTr": "Aradan mutlaka bir e-posta sızar."
+        },
+        {
+          "phrase": "out of the ordinary",
+          "turkish": "olağan dışı",
+          "example": "We didn't see anything out of the ordinary that week.",
+          "exampleTr": "O hafta olağan dışı bir şey görmedik."
+        },
+        {
+          "phrase": "buy us time",
+          "turkish": "bize zaman kazandırmak",
+          "example": "Segmentation won't stop them, but it'll buy us time.",
+          "exampleTr": "Bölümleme onları durdurmaz ama bize zaman kazandırır."
+        },
+        {
+          "phrase": "it took us",
+          "turkish": "… sürdü (bize)",
+          "example": "It took us six hours to notice the first login.",
+          "exampleTr": "İlk girişi fark etmemiz altı saat sürdü."
+        },
+        {
+          "phrase": "layer of defense",
+          "turkish": "savunma katmanı",
+          "example": "MFA is one layer of defense, not the whole wall.",
+          "exampleTr": "MFA bir savunma katmanıdır, duvarın tamamı değil."
+        }
+      ],
+      "sayPrompts": [
+        {
+          "prompt": "Your SIEM sends five hundred alerts a day. Propose a fix to your manager.",
+          "promptTr": "SIEM'iniz günde beş yüz uyarı gönderiyor. Yöneticine bir çözüm öner.",
+          "answer": "We're suffering from alert fatigue, and real attacks could slip through. I'd like two weeks to tune the ten noisiest rules. If it works, we'll get fewer alerts, and people will read them again.",
+          "answerTr": "Uyarı yorgunluğu yaşıyoruz, gerçek saldırılar aradan sızabilir. En çok gürültü yapan on kuralı ayarlamak için iki hafta istiyorum. İşe yararsa daha az uyarı alırız, insanlar da onları yeniden okur."
+        },
+        {
+          "prompt": "Explain why a login at 3 a.m. can be normal for one person and an anomaly for another.",
+          "promptTr": "Gece üçteki bir girişin neden biri için normal, başkası için anormal olabileceğini açıkla.",
+          "answer": "It depends on the baseline. A nurse on the night shift logs in at three every week, so that's normal. If an accountant does it for the first time, it's out of the ordinary, and I'd call him.",
+          "answerTr": "Normalin ne olduğuna bağlı. Gece vardiyasındaki bir hemşire her hafta üçte giriş yapar, bu normaldir. Bunu ilk kez bir muhasebeci yaparsa olağan dışıdır, onu arardım."
+        },
+        {
+          "prompt": "Where is your organization's biggest blind spot, and what would you do about it?",
+          "promptTr": "Kurumunun en büyük kör noktası nerede, bu konuda ne yapardın?",
+          "answer": "Our biggest blind spot is the old servers, because EDR doesn't run on them. We have almost no visibility there. I'd put them in a separate part of the network, and segmentation would buy us time.",
+          "answerTr": "En büyük kör noktamız eski sunucular, çünkü EDR onlarda çalışmıyor. Orada neredeyse hiçbir şey göremiyoruz. Onları ağın ayrı bir bölümüne koyardım, bölümleme bize zaman kazandırırdı."
+        }
+      ]
+    },
+    {
+      "id": "cybersec-u17",
+      "titleTr": "Bulguyu raporlamak",
+      "titleEn": "Reporting findings",
+      "words": [
+        "finding",
+        "methodology",
+        "proof of concept",
+        "misconfiguration",
+        "prioritize",
+        "recommendation",
+        "remediation",
+        "mitigation",
+        "residual risk",
+        "retest",
+        "executive summary",
+        "concise",
+        "overstate",
+        "post-mortem"
+      ],
+      "synonyms": {},
+      "phrases": [
+        {
+          "phrase": "in business terms",
+          "turkish": "iş diliyle, işe etkisi açısından",
+          "example": "In business terms, a day offline costs more than the fix.",
+          "exampleTr": "İş diliyle söylersek bir gün kapalı kalmak düzeltmeden pahalı."
+        },
+        {
+          "phrase": "easy to fix",
+          "turkish": "düzeltmesi kolay",
+          "example": "Most of these findings are easy to fix.",
+          "exampleTr": "Bu bulguların çoğunu düzeltmek kolay."
+        },
+        {
+          "phrase": "I'd start with",
+          "turkish": "ben …den başlardım",
+          "example": "I'd start with the two critical ones.",
+          "exampleTr": "Ben iki kritik bulgudan başlardım."
+        },
+        {
+          "phrase": "it could lead to",
+          "turkish": "…e yol açabilir",
+          "example": "Left alone, it could lead to a data breach.",
+          "exampleTr": "Olduğu gibi bırakılırsa veri ihlaline yol açabilir."
+        },
+        {
+          "phrase": "to be fair",
+          "turkish": "hakkını vermek gerekirse",
+          "example": "To be fair, your team fixed two of them overnight.",
+          "exampleTr": "Hakkını vermek gerekirse ekibiniz ikisini bir gecede düzeltti."
+        }
+      ],
+      "sayPrompts": [
+        {
+          "prompt": "Present one finding to a non-technical manager: the problem, the risk, and the fix.",
+          "promptTr": "Teknik olmayan bir yöneticiye bir bulguyu sun: sorun, risk, düzeltme.",
+          "answer": "We found a misconfiguration on your file server: everyone in the company can open the salary folder. In business terms, it could lead to a privacy complaint. It's easy to fix, and it takes about an hour.",
+          "answerTr": "Dosya sunucunuzda bir ayar hatası bulduk: Şirketteki herkes maaş klasörünü açabiliyor. İş diliyle söylersek bu bir gizlilik şikâyetine yol açabilir. Düzeltmesi kolay, yaklaşık bir saat sürer."
+        },
+        {
+          "prompt": "A client says all your findings are \"just theory.\" Respond calmly.",
+          "promptTr": "Müşteri bulguların hepsinin \"yalnızca teori\" olduğunu söylüyor. Sakince cevap ver.",
+          "answer": "I don't want to overstate it, so let me be exact. Two of the findings are theoretical, and the report says so. For the third one, we have a proof of concept, and your team watched it work.",
+          "answerTr": "Abartmak istemem, o yüzden net konuşayım. Bulgulardan ikisi kuramsal, raporda da böyle yazıyor. Üçüncüsü için elimizde kanıt var, ekibiniz de çalıştığını gördü."
+        },
+        {
+          "prompt": "The client can't fix an old system this year. Suggest a mitigation, and name the remaining risk.",
+          "promptTr": "Müşteri eski bir sistemi bu yıl düzeltemiyor. Riski azaltacak bir önlem öner ve kalan riski söyle.",
+          "answer": "If you can't replace it, move it to a separate network and let only two people use it. That's a good mitigation, but there's still some residual risk. I'd put a review date in the calendar for spring.",
+          "answerTr": "Değiştiremiyorsanız onu ayrı bir ağa alın ve yalnız iki kişi kullansın. İyi bir önlem ama yine de bir miktar risk kalıyor. Takvime bahar için bir gözden geçirme tarihi koyardım."
+        }
+      ]
+    }
+  ]
+}

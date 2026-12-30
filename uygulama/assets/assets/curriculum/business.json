@@ -1,0 +1,1762 @@
+{
+  "level": "Business",
+  "track": "business",
+  "version": 1,
+  "units": [
+    {
+      "id": "business-u01",
+      "titleTr": "İşini ve görevini anlatmak",
+      "titleEn": "Describing your job and role",
+      "words": [
+        "role",
+        "department",
+        "responsible",
+        "handle",
+        "specialize",
+        "report to",
+        "team lead",
+        "coworker",
+        "full-time",
+        "hire",
+        "headquarters",
+        "branch",
+        "industry"
+      ],
+      "synonyms": {},
+      "phrases": [
+        {
+          "phrase": "I'm in charge of",
+          "turkish": "… benim sorumluluğumda",
+          "example": "I'm in charge of online sales for the whole region.",
+          "exampleTr": "Bütün bölgenin internet satışları benim sorumluluğumda."
+        },
+        {
+          "phrase": "I've been with the company for",
+          "turkish": "şirkette … süredir çalışıyorum",
+          "example": "I've been with the company for about three years.",
+          "exampleTr": "Yaklaşık üç yıldır bu şirkette çalışıyorum."
+        },
+        {
+          "phrase": "I work closely with",
+          "turkish": "… ile sıkı çalışıyorum",
+          "example": "I work closely with the design team on new packaging.",
+          "exampleTr": "Yeni ambalajlarda tasarım ekibiyle sıkı çalışıyorum."
+        },
+        {
+          "phrase": "what I do is",
+          "turkish": "yaptığım iş şu",
+          "example": "Basically, what I do is help new clients get started.",
+          "exampleTr": "Kısacası yaptığım iş, yeni müşterilerin başlamasına yardım etmek."
+        },
+        {
+          "phrase": "on a typical day",
+          "turkish": "sıradan bir günde",
+          "example": "On a typical day, I answer questions from our branches.",
+          "exampleTr": "Sıradan bir günde şubelerimizden gelen soruları yanıtlıyorum."
+        }
+      ],
+      "sayPrompts": [
+        {
+          "prompt": "A visitor from another company asks, \"So, what do you do here?\" Tell her your role and one thing you handle.",
+          "promptTr": "Başka şirketten gelen bir ziyaretçi \"Siz burada ne yapıyorsunuz?\" diye soruyor. Görevini ve yürüttüğün bir işi söyle.",
+          "answer": "I'm in the finance department. My role is pretty simple: I handle payments to suppliers. If something is late, I'm the person they call.",
+          "answerTr": "Finans bölümündeyim. Görevim oldukça basit: Tedarikçilere yapılan ödemeleri yürütüyorum. Bir şey gecikirse beni ararlar."
+        },
+        {
+          "prompt": "Your new manager asks who you work with every day. Tell him about your team.",
+          "promptTr": "Yeni yöneticin her gün kimlerle çalıştığını soruyor. Ekibini anlat.",
+          "answer": "There are five of us. I report to Selin, our team lead, and I work closely with two coworkers at the Izmir branch. We hired one more person last month.",
+          "answerTr": "Beş kişiyiz. Takım liderimiz Selin'e bağlıyım ve İzmir şubesinden iki arkadaşla sıkı çalışıyorum. Geçen ay bir kişi daha işe aldık."
+        },
+        {
+          "prompt": "Someone asks what your company does. Explain it in two or three sentences.",
+          "promptTr": "Biri şirketinin ne yaptığını soruyor. İki üç cümleyle anlat.",
+          "answer": "We're in the food industry. We specialize in frozen vegetables, and our headquarters is in Bursa. Most of our customers are restaurants, not stores.",
+          "answerTr": "Gıda sektöründeyiz. Dondurulmuş sebzede uzmanız, genel merkezimiz Bursa'da. Müşterilerimizin çoğu mağaza değil, restoran."
+        }
+      ]
+    },
+    {
+      "id": "business-u02",
+      "titleTr": "Etkinlikte tanışmak ve sohbet açmak",
+      "titleEn": "Meeting people at a work event",
+      "words": [
+        "conference",
+        "attend",
+        "networking",
+        "booth",
+        "business card",
+        "small talk",
+        "connection",
+        "partner",
+        "startup",
+        "freelancer",
+        "competitor",
+        "impressed",
+        "collaborate"
+      ],
+      "synonyms": {},
+      "phrases": [
+        {
+          "phrase": "what brings you here",
+          "turkish": "sizi buraya ne getirdi",
+          "example": "So, what brings you here today, work or curiosity?",
+          "exampleTr": "Peki sizi bugün buraya ne getirdi, iş mi merak mı?"
+        },
+        {
+          "phrase": "I don't think we've met",
+          "turkish": "sanırım tanışmadık",
+          "example": "Hi, I don't think we've met. I'm Deniz from Marketing.",
+          "exampleTr": "Merhaba, sanırım tanışmadık. Ben pazarlamadan Deniz."
+        },
+        {
+          "phrase": "let's keep in touch",
+          "turkish": "iletişimde kalalım",
+          "example": "Here's my card. Let's keep in touch after the conference.",
+          "exampleTr": "Kartım burada. Konferanstan sonra iletişimde kalalım."
+        },
+        {
+          "phrase": "it was great talking to you",
+          "turkish": "sizinle konuşmak güzeldi",
+          "example": "I have to run, but it was great talking to you.",
+          "exampleTr": "Gitmem lazım ama sizinle konuşmak güzeldi."
+        },
+        {
+          "phrase": "I've heard good things about",
+          "turkish": "… hakkında iyi şeyler duydum",
+          "example": "I've heard good things about your training program.",
+          "exampleTr": "Eğitim programınız hakkında iyi şeyler duydum."
+        }
+      ],
+      "sayPrompts": [
+        {
+          "prompt": "You're standing next to a stranger at the coffee table during a conference. Start a conversation.",
+          "promptTr": "Konferansta kahve masasında tanımadığın birinin yanındasın. Sohbeti aç.",
+          "answer": "Hi, I don't think we've met. I'm Emre. Is this your first time attending this conference? I came for the talks, but the coffee is good too.",
+          "answerTr": "Merhaba, sanırım tanışmadık. Ben Emre. Bu konferansa ilk katılışınız mı? Ben konuşmalar için geldim ama kahve de iyiymiş."
+        },
+        {
+          "prompt": "Someone at a booth asks if your companies could work together. Say you're interested and suggest a next step.",
+          "promptTr": "Stanttaki biri şirketlerinizin birlikte çalışıp çalışamayacağını soruyor. İlgilendiğini söyle ve bir sonraki adımı öner.",
+          "answer": "I'd like that. We're always looking for a local partner. Here's my business card. Could we collaborate on something small first and see how it goes?",
+          "answerTr": "İsterim. Biz de hep yerel bir iş ortağı arıyoruz. Kartvizitim burada. Önce küçük bir işte birlikte çalışıp nasıl gittiğine baksak?"
+        },
+        {
+          "prompt": "You need to leave a conversation politely because another talk is starting. End it.",
+          "promptTr": "Başka bir konuşma başladığı için sohbetten kibarca ayrılman gerekiyor. Konuşmayı bitir.",
+          "answer": "Sorry, the next talk is about to start. I was really impressed by your startup, so let's keep in touch. It was great talking to you.",
+          "answerTr": "Kusura bakmayın, sıradaki konuşma başlamak üzere. Girişiminizden gerçekten etkilendim, iletişimde kalalım. Sizinle konuşmak güzeldi."
+        }
+      ]
+    },
+    {
+      "id": "business-u03",
+      "titleTr": "E-posta yazmak ve cevaplamak",
+      "titleEn": "Writing and answering emails",
+      "words": [
+        "subject line",
+        "recipient",
+        "cc",
+        "regarding",
+        "attach",
+        "attachment",
+        "forward",
+        "reply",
+        "request",
+        "confirm",
+        "inform",
+        "urgent",
+        "inbox"
+      ],
+      "synonyms": {},
+      "phrases": [
+        {
+          "phrase": "I hope this email finds you well",
+          "turkish": "umarım iyisinizdir (resmî açılış)",
+          "example": "Dear Ms. Clark, I hope this email finds you well.",
+          "exampleTr": "Sayın Clark, umarım iyisinizdir."
+        },
+        {
+          "phrase": "please find attached",
+          "turkish": "ekte bulabilirsiniz",
+          "example": "Please find attached the price list you asked for.",
+          "exampleTr": "İstediğiniz fiyat listesini ekte bulabilirsiniz."
+        },
+        {
+          "phrase": "I'm writing to",
+          "turkish": "… için yazıyorum",
+          "example": "I'm writing to confirm our meeting on Tuesday at ten.",
+          "exampleTr": "Salı günü saat ondaki toplantımızı teyit etmek için yazıyorum."
+        },
+        {
+          "phrase": "looking forward to",
+          "turkish": "… bekliyorum (kapanış)",
+          "example": "I'm looking forward to hearing from you.",
+          "exampleTr": "Sizden haber bekliyorum."
+        },
+        {
+          "phrase": "as we discussed",
+          "turkish": "konuştuğumuz gibi",
+          "example": "As we discussed on the phone, the order is for forty chairs.",
+          "exampleTr": "Telefonda konuştuğumuz gibi sipariş kırk sandalye için."
+        },
+        {
+          "phrase": "for your reference",
+          "turkish": "bilginiz olsun diye",
+          "example": "For your reference, last year's report is also attached.",
+          "exampleTr": "Bilginiz olsun diye geçen yılın raporu da ekte."
+        }
+      ],
+      "sayPrompts": [
+        {
+          "prompt": "Your boss asks if you've sent the report to the client. You sent it, but forgot the file. Explain.",
+          "promptTr": "Yöneticin raporu müşteriye gönderip göndermediğini soruyor. Gönderdin ama dosyayı unuttun. Açıkla.",
+          "answer": "I did send the email this morning, but I forgot the attachment. I'll send it again right now, put the client's name in the subject line, and cc you.",
+          "answerTr": "E-postayı bu sabah gönderdim ama eki unutmuşum. Hemen yeniden gönderiyorum, konu satırına müşterinin adını yazıp sizi de bilgiye ekleyeceğim."
+        },
+        {
+          "prompt": "A coworker says your email to a customer sounds too direct. Tell her how you'll change it.",
+          "promptTr": "Bir iş arkadaşın müşteriye yazdığın e-postanın fazla sert olduğunu söylüyor. Nasıl değiştireceğini anlat.",
+          "answer": "You're right. I'll start with a friendly line, then make the request more politely. Something like, \"Could you please confirm the address?\" That sounds better than \"Send the address.\"",
+          "answerTr": "Haklısın. Sıcak bir cümleyle başlayıp ricamı daha kibar yazarım. Mesela \"Could you please confirm the address?\" gibi. \"Send the address\" demekten iyi duruyor."
+        },
+        {
+          "prompt": "Someone calls and says they never got your email. Help them find it.",
+          "promptTr": "Biri arayıp e-postanın hiç gelmediğini söylüyor. Bulmasına yardım et.",
+          "answer": "That's strange. It should be in your inbox from yesterday, and the subject line is \"Office keys.\" Could you check the spam folder too? If it's not there, I'll forward it again.",
+          "answerTr": "İlginç. Dünden gelen kutunuzda olmalı, konu satırı \"Office keys\". Gereksiz klasörüne de bakar mısınız? Orada da yoksa yeniden iletirim."
+        }
+      ]
+    },
+    {
+      "id": "business-u04",
+      "titleTr": "Kısa mesaj, hatırlatma ve takip",
+      "titleEn": "Quick messages, reminders and follow-ups",
+      "words": [
+        "update",
+        "respond",
+        "reminder",
+        "follow up",
+        "get back to",
+        "heads-up",
+        "reach out",
+        "touch base",
+        "loop in",
+        "ping",
+        "thread",
+        "notification",
+        "ignore",
+        "typo"
+      ],
+      "synonyms": {},
+      "phrases": [
+        {
+          "phrase": "when you get a chance",
+          "turkish": "fırsatın olduğunda",
+          "example": "Could you look at this file when you get a chance?",
+          "exampleTr": "Fırsatın olduğunda şu dosyaya bakar mısın?"
+        },
+        {
+          "phrase": "just following up on",
+          "turkish": "… ne oldu diye soruyorum",
+          "example": "Hi Mark, just following up on the contract I sent Monday.",
+          "exampleTr": "Selam Mark, pazartesi gönderdiğim sözleşme ne oldu diye soruyorum."
+        },
+        {
+          "phrase": "sorry for the late reply",
+          "turkish": "geç cevap için kusura bakma",
+          "example": "Sorry for the late reply. I was in meetings all morning.",
+          "exampleTr": "Geç cevap için kusura bakma. Bütün sabah toplantıdaydım."
+        },
+        {
+          "phrase": "just a quick reminder",
+          "turkish": "kısa bir hatırlatma",
+          "example": "Just a quick reminder that the office closes early today.",
+          "exampleTr": "Kısa bir hatırlatma: Ofis bugün erken kapanıyor."
+        },
+        {
+          "phrase": "keep me posted",
+          "turkish": "beni haberdar et",
+          "example": "I'm out tomorrow, but please keep me posted.",
+          "exampleTr": "Yarın yokum ama lütfen beni haberdar et."
+        }
+      ],
+      "sayPrompts": [
+        {
+          "prompt": "A client hasn't answered you for a week. Call and ask politely.",
+          "promptTr": "Bir müşteri bir haftadır sana cevap vermedi. Ara ve kibarca sor.",
+          "answer": "Hi, it's Elif. I'm just following up on the message I sent last week. I know you're busy, so there's no rush. Could you get back to me by Thursday?",
+          "answerTr": "Merhaba, ben Elif. Geçen hafta gönderdiğim mesaj için arıyorum. Yoğun olduğunuzu biliyorum, acelesi yok. Perşembeye kadar bana dönebilir misiniz?"
+        },
+        {
+          "prompt": "The system will be down tonight. Tell your team before it happens.",
+          "promptTr": "Sistem bu gece kapalı olacak. Ekibine önceden haber ver.",
+          "answer": "Hey everyone, just a heads-up: the system will be down tonight after eight. Please save your work. I'll send an update when it's back.",
+          "answerTr": "Selam arkadaşlar, önden haber vereyim: Sistem bu akşam sekizden sonra kapalı olacak. Lütfen işlerinizi kaydedin. Açılınca haber veririm."
+        },
+        {
+          "prompt": "Your manager wants to know why the design team wasn't in the conversation. Say what you'll do.",
+          "promptTr": "Yöneticin tasarım ekibinin neden yazışmada olmadığını soruyor. Ne yapacağını söyle.",
+          "answer": "Sorry, I should have added them. I'll loop in the design team now and put a short summary at the top of the thread, so they don't have to read everything.",
+          "answerTr": "Kusura bakmayın, onları eklemeliydim. Tasarım ekibini şimdi dahil ediyorum, yazışmanın başına da kısa bir özet koyarım; her şeyi okumaları gerekmez."
+        }
+      ]
+    },
+    {
+      "id": "business-u05",
+      "titleTr": "Takvim ayarlamak ve değiştirmek",
+      "titleEn": "Setting and changing appointments",
+      "words": [
+        "calendar",
+        "schedule",
+        "available",
+        "appointment",
+        "invite",
+        "slot",
+        "tentative",
+        "time zone",
+        "conflict",
+        "reschedule",
+        "postpone",
+        "push back",
+        "move up"
+      ],
+      "synonyms": {
+        "push back": "postpone"
+      },
+      "phrases": [
+        {
+          "phrase": "does Thursday work for you",
+          "turkish": "perşembe size uyar mı",
+          "example": "Does Thursday work for you, or is Friday better?",
+          "exampleTr": "Perşembe size uyar mı, yoksa cuma mı daha iyi?"
+        },
+        {
+          "phrase": "I'm tied up until",
+          "turkish": "…'e kadar meşgulüm",
+          "example": "I'm tied up until three, but I'm free after that.",
+          "exampleTr": "Üçe kadar meşgulüm ama sonrasında boşum."
+        },
+        {
+          "phrase": "something came up",
+          "turkish": "bir işim çıktı",
+          "example": "Sorry, something came up. Can we move our call?",
+          "exampleTr": "Kusura bakma, bir işim çıktı. Görüşmemizi kaydırabilir miyiz?"
+        },
+        {
+          "phrase": "set up a call",
+          "turkish": "görüşme ayarlamak",
+          "example": "Let's set up a call for early next week.",
+          "exampleTr": "Gelecek hafta başına bir görüşme ayarlayalım."
+        },
+        {
+          "phrase": "first thing in the morning",
+          "turkish": "sabah ilk iş",
+          "example": "I'll send you the invite first thing in the morning.",
+          "exampleTr": "Daveti sabah ilk iş gönderirim."
+        }
+      ],
+      "sayPrompts": [
+        {
+          "prompt": "A client wants to meet on Wednesday, but you already have something then. Offer another time.",
+          "promptTr": "Müşteri çarşamba buluşmak istiyor ama o saatte başka işin var. Başka bir zaman öner.",
+          "answer": "I have a conflict on Wednesday afternoon, I'm afraid. I have an open slot on Thursday at eleven. Does Thursday work for you?",
+          "answerTr": "Maalesef çarşamba öğleden sonra bir çakışma var. Perşembe on birde boş bir saatim var. Perşembe size uyar mı?"
+        },
+        {
+          "prompt": "Your coworker in New York set a call for 9 a.m., but that's not a good time for you. Explain.",
+          "promptTr": "New York'taki iş arkadaşın sabah 9'a görüşme koymuş ama bu saat sana uymuyor. Açıkla.",
+          "answer": "Is that nine in your time zone? That's late afternoon for me, and I have to pick up my son. Could we move it up an hour?",
+          "answerTr": "Senin saatinle mi dokuz? Bende akşamüstü oluyor, oğlumu almam gerekiyor. Bir saat öne alabilir miyiz?"
+        },
+        {
+          "prompt": "You can't make today's appointment. Call and change it.",
+          "promptTr": "Bugünkü randevuya gidemiyorsun. Ara ve değiştir.",
+          "answer": "Hi, I'm really sorry, but something came up at work. Can we reschedule today's appointment? I'm available any morning next week.",
+          "answerTr": "Merhaba, çok özür dilerim ama işte bir şey çıktı. Bugünkü randevuyu başka güne alabilir miyiz? Gelecek hafta her sabah müsaitim."
+        }
+      ]
+    },
+    {
+      "id": "business-u06",
+      "titleTr": "Teslim tarihi ve iş durumu",
+      "titleEn": "Deadlines and work status",
+      "words": [
+        "task",
+        "assign",
+        "due",
+        "deadline",
+        "priority",
+        "status",
+        "progress",
+        "complete",
+        "milestone",
+        "deliverable",
+        "on track",
+        "behind schedule",
+        "overdue",
+        "backlog"
+      ],
+      "synonyms": {},
+      "phrases": [
+        {
+          "phrase": "where are we with",
+          "turkish": "… ne durumda",
+          "example": "Where are we with the new price list?",
+          "exampleTr": "Yeni fiyat listesi ne durumda?"
+        },
+        {
+          "phrase": "I'm waiting on",
+          "turkish": "… bekliyorum",
+          "example": "I'm waiting on two photos from the supplier.",
+          "exampleTr": "Tedarikçiden iki fotoğraf bekliyorum."
+        },
+        {
+          "phrase": "it should be done by",
+          "turkish": "…'e kadar bitmiş olur",
+          "example": "It should be done by Wednesday if nothing changes.",
+          "exampleTr": "Bir şey değişmezse çarşambaya kadar bitmiş olur."
+        },
+        {
+          "phrase": "I'm almost done with",
+          "turkish": "… bitmek üzere",
+          "example": "I'm almost done with the translation. One page left.",
+          "exampleTr": "Çeviri bitmek üzere. Bir sayfa kaldı."
+        },
+        {
+          "phrase": "meet the deadline",
+          "turkish": "son tarihe yetiştirmek",
+          "example": "We can meet the deadline if we start testing today.",
+          "exampleTr": "Teste bugün başlarsak son tarihe yetiştiririz."
+        },
+        {
+          "phrase": "what's holding it up",
+          "turkish": "işi ne bekletiyor",
+          "example": "The page isn't live yet. What's holding it up?",
+          "exampleTr": "Sayfa hâlâ yayında değil. İşi ne bekletiyor?"
+        }
+      ],
+      "sayPrompts": [
+        {
+          "prompt": "In the morning meeting your team lead asks what you're working on. Give a short update.",
+          "promptTr": "Sabah toplantısında takım liderin ne üzerinde çalıştığını soruyor. Kısaca durumu anlat.",
+          "answer": "Yesterday I completed the user list. Today I'm working on the invitations, and they're due tomorrow. Everything is on track so far.",
+          "answerTr": "Dün kullanıcı listesini tamamladım. Bugün davetiyelerle uğraşıyorum, yarına yetişmesi gerekiyor. Şimdilik her şey yolunda."
+        },
+        {
+          "prompt": "Your manager asks why a task is late. Tell the truth and give a new date.",
+          "promptTr": "Yöneticin bir işin neden geciktiğini soruyor. Doğruyu söyle ve yeni bir tarih ver.",
+          "answer": "I'm a little behind schedule. I'm still waiting on the numbers from Finance, and without them I can't finish. It should be done by Monday.",
+          "answerTr": "Biraz geride kaldım. Hâlâ finanstan rakam bekliyorum, onlar olmadan bitiremem. Pazartesiye kadar bitmiş olur."
+        },
+        {
+          "prompt": "You have four tasks and one day. Ask your manager which one comes first.",
+          "promptTr": "Dört işin ve bir günün var. Yöneticine hangisinin önce geleceğini sor.",
+          "answer": "I have four tasks due this week, and I can't finish them all today. Which one is the top priority? I think the client report, but I'd like to check.",
+          "answerTr": "Bu haftaya yetişecek dört işim var, hepsi bugün bitmez. Hangisi öncelikli? Bence müşteri raporu ama sormak istedim."
+        }
+      ]
+    },
+    {
+      "id": "business-u07",
+      "titleTr": "Toplantıda söz almak",
+      "titleEn": "Speaking up in a meeting",
+      "words": [
+        "opinion",
+        "point",
+        "suggestion",
+        "propose",
+        "input",
+        "perspective",
+        "concern",
+        "valid",
+        "bring up",
+        "jump in",
+        "interrupt",
+        "clarify",
+        "disagree",
+        "brainstorm"
+      ],
+      "synonyms": {},
+      "phrases": [
+        {
+          "phrase": "can I jump in here",
+          "turkish": "burada araya girebilir miyim",
+          "example": "Can I jump in here? I spoke to that client yesterday.",
+          "exampleTr": "Burada araya girebilir miyim? O müşteriyle dün konuştum."
+        },
+        {
+          "phrase": "I see your point, but",
+          "turkish": "ne demek istediğini anlıyorum ama",
+          "example": "I see your point, but we don't have the staff for that.",
+          "exampleTr": "Ne demek istediğini anlıyorum ama bunun için elemanımız yok."
+        },
+        {
+          "phrase": "just to clarify",
+          "turkish": "netleştirmek için soruyorum",
+          "example": "Just to clarify, are we talking about one store or all of them?",
+          "exampleTr": "Netleştirmek için soruyorum: Bir mağazadan mı söz ediyoruz, hepsinden mi?"
+        },
+        {
+          "phrase": "I'd like to bring up",
+          "turkish": "… konusunu açmak istiyorum",
+          "example": "Before we finish, I'd like to bring up the parking problem.",
+          "exampleTr": "Bitirmeden önce otopark sorununu açmak istiyorum."
+        },
+        {
+          "phrase": "what if we",
+          "turkish": "peki ya … yapsak",
+          "example": "What if we tried it in one city first?",
+          "exampleTr": "Peki ya önce tek bir şehirde denesek?"
+        },
+        {
+          "phrase": "I'm with you on that",
+          "turkish": "o konuda seninle aynı fikirdeyim",
+          "example": "I'm with you on that. The old plan was too expensive.",
+          "exampleTr": "O konuda seninle aynı fikirdeyim. Eski plan fazla pahalıydı."
+        }
+      ],
+      "sayPrompts": [
+        {
+          "prompt": "In a meeting, everyone likes an idea that you think is risky. Say so politely.",
+          "promptTr": "Toplantıda herkes sana göre riskli bir fikri beğeniyor. Kibarca söyle.",
+          "answer": "I see your point, but I have one concern. If we close the old store in June, where do our regular customers go? What if we waited until September?",
+          "answerTr": "Ne demek istediğinizi anlıyorum ama bir kaygım var. Eski mağazayı haziranda kapatırsak devamlı müşterilerimiz nereye gidecek? Eylüle kadar beklesek?"
+        },
+        {
+          "prompt": "Two people have been talking for ten minutes and you want to speak. Get into the conversation.",
+          "promptTr": "İki kişi on dakikadır konuşuyor, sen de konuşmak istiyorsun. Söze gir.",
+          "answer": "Sorry to interrupt, but can I jump in here? I talked to the store managers last week, and their perspective is a bit different.",
+          "answerTr": "Böldüğüm için kusura bakmayın, araya girebilir miyim? Geçen hafta mağaza müdürleriyle konuştum, onların bakışı biraz farklı."
+        },
+        {
+          "prompt": "The manager asks the room for ideas on getting more young customers. Give one suggestion.",
+          "promptTr": "Yönetici herkese daha çok genç müşteri çekmek için fikir soruyor. Bir öneri ver.",
+          "answer": "I have a suggestion. What if we opened later on weekends? Most students don't shop at nine in the morning. We could ask them for input first, with a short survey.",
+          "answerTr": "Bir önerim var. Hafta sonları daha geç açsak? Öğrencilerin çoğu sabah dokuzda alışveriş yapmıyor. Önce kısa bir anketle onların fikrini alabiliriz."
+        }
+      ]
+    },
+    {
+      "id": "business-u08",
+      "titleTr": "Toplantıyı yönetmek",
+      "titleEn": "Running a meeting",
+      "words": [
+        "agenda",
+        "item",
+        "attendee",
+        "chair",
+        "minutes",
+        "move on",
+        "table",
+        "circle back",
+        "decision",
+        "vote",
+        "consensus",
+        "recap",
+        "wrap up",
+        "action item"
+      ],
+      "synonyms": {},
+      "phrases": [
+        {
+          "phrase": "shall we begin",
+          "turkish": "başlayalım mı",
+          "example": "It's two o'clock and everyone's here. Shall we begin?",
+          "exampleTr": "Saat iki, herkes burada. Başlayalım mı?"
+        },
+        {
+          "phrase": "the next item on the agenda",
+          "turkish": "gündemin sıradaki maddesi",
+          "example": "The next item on the agenda is the summer schedule.",
+          "exampleTr": "Gündemin sıradaki maddesi yaz programı."
+        },
+        {
+          "phrase": "let's move on to",
+          "turkish": "… konusuna geçelim",
+          "example": "We agree on that, so let's move on to the budget.",
+          "exampleTr": "Bunda anlaştık, o hâlde bütçeye geçelim."
+        },
+        {
+          "phrase": "let's table this for now",
+          "turkish": "bunu şimdilik erteleyelim",
+          "example": "We need more numbers, so let's table this for now.",
+          "exampleTr": "Daha fazla rakam lazım, o yüzden bunu şimdilik erteleyelim."
+        },
+        {
+          "phrase": "we're running out of time",
+          "turkish": "vaktimiz azalıyor",
+          "example": "We're running out of time, so let's vote quickly.",
+          "exampleTr": "Vaktimiz azalıyor, hemen oylayalım."
+        },
+        {
+          "phrase": "who's going to take care of",
+          "turkish": "… işini kim üstlenecek",
+          "example": "Who's going to take care of the hotel booking?",
+          "exampleTr": "Otel rezervasyonunu kim üstlenecek?"
+        }
+      ],
+      "sayPrompts": [
+        {
+          "prompt": "You're running today's meeting. Open it and say what you'll talk about.",
+          "promptTr": "Bugünkü toplantıyı sen yönetiyorsun. Aç ve ne konuşacağınızı söyle.",
+          "answer": "Thanks for coming, everyone. Shall we begin? We have three items on the agenda: the new office, summer vacations, and the client visit. Ece, could you take minutes?",
+          "answerTr": "Geldiğiniz için teşekkürler. Başlayalım mı? Gündemde üç madde var: yeni ofis, yaz izinleri ve müşteri ziyareti. Ece, tutanağı tutar mısın?"
+        },
+        {
+          "prompt": "The discussion about colors has taken twenty minutes. Move the group forward.",
+          "promptTr": "Renk tartışması yirmi dakikadır sürüyor. Grubu ilerlet.",
+          "answer": "I think we need more time for this one. Let's table it for now and circle back next week. Can we move on to the next item?",
+          "answerTr": "Bence buna daha çok zaman gerek. Şimdilik erteleyip gelecek hafta dönelim. Sıradaki maddeye geçebilir miyiz?"
+        },
+        {
+          "prompt": "The meeting is over. Close it so that everyone knows what to do.",
+          "promptTr": "Toplantı bitti. Herkes ne yapacağını bilsin diye kapat.",
+          "answer": "Let's wrap up with a quick recap. We made one decision: we're moving in August. There are two action items: Can calls the landlord, and I'll book the movers.",
+          "answerTr": "Kısa bir özetle bitirelim. Bir karar aldık: Ağustosta taşınıyoruz. İki iş var: Can mal sahibini arıyor, ben de nakliyecileri ayarlıyorum."
+        }
+      ]
+    },
+    {
+      "id": "business-u09",
+      "titleTr": "Uzaktan çalışma ve çevrimiçi toplantı",
+      "titleEn": "Remote work and online meetings",
+      "words": [
+        "remote",
+        "hybrid",
+        "video call",
+        "log in",
+        "webcam",
+        "headset",
+        "mute",
+        "unmute",
+        "lag",
+        "freeze",
+        "cut out",
+        "breakout room",
+        "asynchronous"
+      ],
+      "synonyms": {},
+      "phrases": [
+        {
+          "phrase": "you're on mute",
+          "turkish": "mikrofonun kapalı",
+          "example": "Sorry, Jack, we can't hear you. You're on mute.",
+          "exampleTr": "Kusura bakma Jack, seni duyamıyoruz. Mikrofonun kapalı."
+        },
+        {
+          "phrase": "can everyone see my screen",
+          "turkish": "herkes ekranımı görüyor mu",
+          "example": "I'm sharing the file now. Can everyone see my screen?",
+          "exampleTr": "Dosyayı şimdi paylaşıyorum. Herkes ekranımı görüyor mu?"
+        },
+        {
+          "phrase": "you're breaking up",
+          "turkish": "sesin kesik kesik geliyor",
+          "example": "You're breaking up a little. Could you say that again?",
+          "exampleTr": "Sesin biraz kesik geliyor. Tekrar söyler misin?"
+        },
+        {
+          "phrase": "my internet is acting up",
+          "turkish": "internetim sorun çıkarıyor",
+          "example": "My internet is acting up, so I'll turn off my camera.",
+          "exampleTr": "İnternetim sorun çıkarıyor, kameramı kapatacağım."
+        },
+        {
+          "phrase": "work from home",
+          "turkish": "evden çalışmak",
+          "example": "I work from home on Mondays and Fridays.",
+          "exampleTr": "Pazartesi ve cuma günleri evden çalışıyorum."
+        }
+      ],
+      "sayPrompts": [
+        {
+          "prompt": "You're on a video call and the other person's voice keeps disappearing. Tell him and suggest something.",
+          "promptTr": "Görüntülü görüşmedesin, karşındakinin sesi sürekli gidiyor. Söyle ve bir şey öner.",
+          "answer": "Sorry, your voice keeps cutting out. Maybe it's the headset? Could you log in again, or turn off your webcam?",
+          "answerTr": "Kusura bakma, sesin sürekli kesiliyor. Belki kulaklıktandır? Yeniden giriş yapar mısın ya da kameranı kapatır mısın?"
+        },
+        {
+          "prompt": "A friend asks how your team works now that you aren't in the office every day. Describe it.",
+          "promptTr": "Bir arkadaşın her gün ofiste olmadığınız için ekibin nasıl çalıştığını soruyor. Anlat.",
+          "answer": "We're hybrid. I work from home three days a week, and we have one short video call every morning. Everything else is asynchronous, so nobody waits for an answer.",
+          "answerTr": "Karma çalışıyoruz. Haftada üç gün evden çalışıyorum, her sabah kısa bir görüntülü görüşme yapıyoruz. Gerisi eşzamansız, kimse cevap beklemiyor."
+        },
+        {
+          "prompt": "You're leading an online training with twenty people. Explain how the next ten minutes will work.",
+          "promptTr": "Yirmi kişilik çevrimiçi bir eğitimi yönetiyorsun. Gelecek on dakikanın nasıl geçeceğini anlat.",
+          "answer": "I'm going to put you in breakout rooms, four people in each one. Please unmute and introduce yourselves first. After ten minutes, you'll come back here automatically.",
+          "answerTr": "Sizi dörder kişilik küçük odalara ayıracağım. Önce mikrofonlarınızı açıp kendinizi tanıtın. On dakika sonra kendiliğinden buraya döneceksiniz."
+        }
+      ]
+    },
+    {
+      "id": "business-u10",
+      "titleTr": "Müşterinin ihtiyacını anlamak",
+      "titleEn": "Finding out what the client needs",
+      "words": [
+        "client",
+        "current",
+        "supplier",
+        "challenge",
+        "requirement",
+        "expectation",
+        "feature",
+        "customize",
+        "switch",
+        "trial",
+        "demo",
+        "implement",
+        "satisfied"
+      ],
+      "synonyms": {},
+      "phrases": [
+        {
+          "phrase": "what are you looking for in",
+          "turkish": "… konusunda ne arıyorsunuz",
+          "example": "What are you looking for in a new supplier?",
+          "exampleTr": "Yeni bir tedarikçide ne arıyorsunuz?"
+        },
+        {
+          "phrase": "walk me through",
+          "turkish": "bana adım adım anlatın",
+          "example": "Could you walk me through your current process?",
+          "exampleTr": "Şu anki sürecinizi bana adım adım anlatır mısınız?"
+        },
+        {
+          "phrase": "if I understand correctly",
+          "turkish": "doğru anladıysam",
+          "example": "If I understand correctly, you need something your drivers can use.",
+          "exampleTr": "Doğru anladıysam şoförlerinizin kullanabileceği bir şey lazım."
+        },
+        {
+          "phrase": "how does that sound",
+          "turkish": "size nasıl geliyor",
+          "example": "We could start with one store. How does that sound?",
+          "exampleTr": "Tek bir mağazayla başlayabiliriz. Size nasıl geliyor?"
+        },
+        {
+          "phrase": "our clients usually",
+          "turkish": "müşterilerimiz genelde",
+          "example": "Our clients usually see a difference in the first month.",
+          "exampleTr": "Müşterilerimiz genelde farkı ilk ayda görüyor."
+        }
+      ],
+      "sayPrompts": [
+        {
+          "prompt": "You're meeting a new client who runs three cafés. Ask questions to find out what she needs.",
+          "promptTr": "Üç kafe işleten yeni bir müşteriyle görüşüyorsun. Neye ihtiyacı olduğunu öğrenmek için soru sor.",
+          "answer": "Could you walk me through a normal week? I'd like to know who your current supplier is and what your biggest challenge is, the price or the delivery times.",
+          "answerTr": "Bana normal bir haftayı anlatır mısınız? Şu anki tedarikçinizin kim olduğunu ve en büyük zorluğunuzun fiyat mı teslim saatleri mi olduğunu öğrenmek isterim."
+        },
+        {
+          "prompt": "The client says she's afraid of changing systems. Make it feel easier.",
+          "promptTr": "Müşteri sistem değiştirmekten korktuğunu söylüyor. İşi gözünde kolaylaştır.",
+          "answer": "I understand. Most people worry about that. You don't have to switch everything at once. We could start with a two-week trial in one store. How does that sound?",
+          "answerTr": "Anlıyorum, çoğu kişi bundan çekiniyor. Her şeyi bir anda değiştirmeniz gerekmiyor. Tek mağazada iki haftalık bir denemeyle başlayabiliriz. Size nasıl geliyor?"
+        },
+        {
+          "prompt": "At the end of the call, repeat what the client asked for to make sure you got it right.",
+          "promptTr": "Görüşmenin sonunda, doğru anladığından emin olmak için müşterinin istediğini tekrar et.",
+          "answer": "So, if I understand correctly, you have two requirements: it has to work on a phone, and your staff should learn it in a day. The other features are nice, but not urgent. Is that right?",
+          "answerTr": "Yani doğru anladıysam iki şartınız var: Telefonda çalışacak ve personeliniz bir günde öğrenecek. Diğer özellikler güzel ama acil değil. Doğru mu?"
+        }
+      ]
+    },
+    {
+      "id": "business-u11",
+      "titleTr": "Fiyat teklifi, sipariş ve fatura",
+      "titleEn": "Quotes, orders and invoices",
+      "words": [
+        "quote",
+        "estimate",
+        "include",
+        "fee",
+        "tax",
+        "discount",
+        "bulk",
+        "delivery",
+        "contract",
+        "purchase order",
+        "deposit",
+        "upfront",
+        "invoice",
+        "payment"
+      ],
+      "synonyms": {
+        "estimate": "quote"
+      },
+      "phrases": [
+        {
+          "phrase": "I'll send you a quote",
+          "turkish": "size fiyat teklifi gönderirim",
+          "example": "Tell me the quantity, and I'll send you a quote today.",
+          "exampleTr": "Adedi söyleyin, size bugün fiyat teklifi göndereyim."
+        },
+        {
+          "phrase": "the price includes",
+          "turkish": "fiyata … dahil",
+          "example": "The price includes delivery, but not installation.",
+          "exampleTr": "Fiyata teslimat dahil, montaj değil."
+        },
+        {
+          "phrase": "payment is due within",
+          "turkish": "ödeme … içinde yapılır",
+          "example": "Payment is due within thirty days of the invoice date.",
+          "exampleTr": "Ödeme, fatura tarihinden sonra otuz gün içinde yapılır."
+        },
+        {
+          "phrase": "let me check with",
+          "turkish": "… bir sorayım",
+          "example": "Let me check with our warehouse and call you back.",
+          "exampleTr": "Depomuza bir sorayım, sizi geri arayayım."
+        },
+        {
+          "phrase": "a breakdown of the costs",
+          "turkish": "maliyetlerin dökümü",
+          "example": "Could you send me a breakdown of the costs?",
+          "exampleTr": "Bana maliyetlerin dökümünü gönderir misiniz?"
+        }
+      ],
+      "sayPrompts": [
+        {
+          "prompt": "A customer asks how much two hundred bags would cost. Answer, and say what's in the price.",
+          "promptTr": "Müşteri iki yüz çantanın ne kadar tutacağını soruyor. Cevap ver ve fiyata nelerin dahil olduğunu söyle.",
+          "answer": "For two hundred bags, my estimate is about nine hundred dollars. That includes your logo, but not the delivery fee. I'll send you a quote with the exact numbers today.",
+          "answerTr": "İki yüz çanta için tahminim yaklaşık dokuz yüz dolar. Logonuz dahil, teslimat ücreti dahil değil. Kesin rakamlarla fiyat teklifini bugün gönderirim."
+        },
+        {
+          "prompt": "The customer wants a lower price. Offer something, but not for free.",
+          "promptTr": "Müşteri daha düşük fiyat istiyor. Bir şey öner ama karşılıksız olmasın.",
+          "answer": "We can offer a bulk discount if you order more than three hundred. Or, if you pay the full amount upfront, I could take off the delivery fee.",
+          "answerTr": "Üç yüzden fazla sipariş ederseniz toplu alım indirimi yapabiliriz. Ya da tamamını peşin öderseniz teslimat ücretini düşebilirim."
+        },
+        {
+          "prompt": "A customer says your invoice is wrong. Find out what happened.",
+          "promptTr": "Müşteri faturanızın yanlış olduğunu söylüyor. Ne olduğunu öğren.",
+          "answer": "I'm sorry about that. Could you read me the number on the purchase order? I think we charged tax twice. If so, I'll send a new invoice this afternoon.",
+          "answerTr": "Kusura bakmayın. Bana satın alma siparişindeki numarayı okur musunuz? Sanırım vergiyi iki kez yazmışız. Öyleyse bu öğleden sonra yeni fatura gönderirim."
+        }
+      ]
+    },
+    {
+      "id": "business-u12",
+      "titleTr": "Gecikmeyi ve hatayı üstlenmek",
+      "titleEn": "Owning up to delays and mistakes",
+      "words": [
+        "delay",
+        "setback",
+        "shipment",
+        "warehouse",
+        "underestimate",
+        "oversight",
+        "apologize",
+        "inconvenience",
+        "ownership",
+        "root cause",
+        "resolve",
+        "refund",
+        "compensate",
+        "assure"
+      ],
+      "synonyms": {},
+      "phrases": [
+        {
+          "phrase": "I take full responsibility for",
+          "turkish": "… sorumluluğu tamamen bana ait",
+          "example": "I take full responsibility for the wrong address.",
+          "exampleTr": "Yanlış adresin sorumluluğu tamamen bana ait."
+        },
+        {
+          "phrase": "here's what happened",
+          "turkish": "olan şu",
+          "example": "Here's what happened: two orders had the same number.",
+          "exampleTr": "Olan şu: İki siparişin numarası aynıydı."
+        },
+        {
+          "phrase": "to make up for",
+          "turkish": "… telafi etmek için",
+          "example": "To make up for the delay, we'll cover the delivery fee.",
+          "exampleTr": "Gecikmeyi telafi etmek için teslimat ücretini biz karşılayacağız."
+        },
+        {
+          "phrase": "make sure it doesn't happen again",
+          "turkish": "bir daha olmamasını sağlamak",
+          "example": "We added a second check to make sure it doesn't happen again.",
+          "exampleTr": "Bir daha olmasın diye ikinci bir kontrol ekledik."
+        },
+        {
+          "phrase": "sorry for the inconvenience",
+          "turkish": "verdiğimiz rahatsızlık için özür dileriz",
+          "example": "The store is closed today. Sorry for the inconvenience.",
+          "exampleTr": "Mağaza bugün kapalı. Verdiğimiz rahatsızlık için özür dileriz."
+        },
+        {
+          "phrase": "you have every right to be upset",
+          "turkish": "kızmakta çok haklısınız",
+          "example": "You have every right to be upset. We promised Monday.",
+          "exampleTr": "Kızmakta çok haklısınız. Pazartesi demiştik."
+        }
+      ],
+      "sayPrompts": [
+        {
+          "prompt": "A customer's order is five days late, and she's angry. Answer the phone.",
+          "promptTr": "Müşterinin siparişi beş gün gecikti ve kızgın. Telefonu sen aç.",
+          "answer": "You have every right to be upset, and I apologize. Here's what happened: the shipment is still at the warehouse because one box was damaged. It leaves today, and I assure you I'll track it myself.",
+          "answerTr": "Kızmakta çok haklısınız, özür dilerim. Olan şu: Bir kutu hasar gördüğü için gönderi hâlâ depoda. Bugün çıkıyor ve sizi temin ederim, bizzat takip edeceğim."
+        },
+        {
+          "prompt": "You sent the wrong price list to twenty clients. Tell your manager.",
+          "promptTr": "Yirmi müşteriye yanlış fiyat listesi gönderdin. Yöneticine söyle.",
+          "answer": "I need to tell you something. I sent last year's price list to twenty clients. It was an oversight, and I take ownership of it. I've already written a short correction. Can you look at it before I send it?",
+          "answerTr": "Size bir şey söylemem lazım. Yirmi müşteriye geçen yılın fiyat listesini gönderdim. Gözden kaçırdım ve hatayı üstleniyorum. Kısa bir düzeltme yazdım bile. Göndermeden önce bakar mısınız?"
+        },
+        {
+          "prompt": "The project will take three more weeks. Explain why to the client without blaming anyone.",
+          "promptTr": "Proje üç hafta daha sürecek. Kimseyi suçlamadan müşteriye nedenini açıkla.",
+          "answer": "We've had a setback. Honestly, we underestimated how long the testing would take. We need three more weeks. We found the root cause, so I don't expect another delay.",
+          "answerTr": "Bir aksilik yaşadık. Açıkçası testlerin ne kadar süreceğini hafife aldık. Üç haftaya daha ihtiyacımız var. Kök nedeni bulduk, o yüzden başka gecikme beklemiyorum."
+        }
+      ]
+    },
+    {
+      "id": "business-u13",
+      "titleTr": "Geri bildirim vermek ve almak",
+      "titleEn": "Giving and receiving feedback",
+      "words": [
+        "feedback",
+        "one-on-one",
+        "performance",
+        "goal",
+        "strength",
+        "improvement",
+        "specific",
+        "impact",
+        "constructive",
+        "criticism",
+        "defensive",
+        "appreciate",
+        "encourage"
+      ],
+      "synonyms": {},
+      "phrases": [
+        {
+          "phrase": "what worked well was",
+          "turkish": "iyi giden şey şuydu",
+          "example": "What worked well was the short summary at the start.",
+          "exampleTr": "İyi giden şey baştaki kısa özetti."
+        },
+        {
+          "phrase": "one thing you could work on",
+          "turkish": "üzerinde çalışabileceğin bir şey",
+          "example": "One thing you could work on is speaking more slowly.",
+          "exampleTr": "Üzerinde çalışabileceğin bir şey daha yavaş konuşmak."
+        },
+        {
+          "phrase": "I noticed that",
+          "turkish": "fark ettim ki",
+          "example": "I noticed that the last two reports came in late.",
+          "exampleTr": "Son iki raporun geç geldiğini fark ettim."
+        },
+        {
+          "phrase": "could you give me an example",
+          "turkish": "örnek verebilir misin",
+          "example": "Could you give me an example of what you mean?",
+          "exampleTr": "Ne demek istediğine bir örnek verebilir misin?"
+        },
+        {
+          "phrase": "I'll keep that in mind",
+          "turkish": "bunu aklımda tutacağım",
+          "example": "Thanks, I'll keep that in mind for the next client call.",
+          "exampleTr": "Sağ ol, bir sonraki müşteri görüşmesinde bunu aklımda tutacağım."
+        },
+        {
+          "phrase": "I see where you're coming from",
+          "turkish": "neden böyle düşündüğünü anlıyorum",
+          "example": "I see where you're coming from, but I had only one day.",
+          "exampleTr": "Neden böyle düşündüğünü anlıyorum ama yalnız bir günüm vardı."
+        }
+      ],
+      "sayPrompts": [
+        {
+          "prompt": "A new coworker gave his first presentation. It was good but too long. Give him feedback.",
+          "promptTr": "Yeni iş arkadaşın ilk sunumunu yaptı. İyiydi ama fazla uzundu. Geri bildirim ver.",
+          "answer": "I really liked your examples. What worked well was the story about the bakery. One thing you could work on is the length. If you cut it to ten minutes, the impact would be stronger.",
+          "answerTr": "Örneklerini çok beğendim. En çok fırın hikâyesi işe yaradı. Üzerinde çalışabileceğin tek şey süresi. On dakikaya indirirsen etkisi artar."
+        },
+        {
+          "prompt": "Your manager says you \"need to communicate better.\" You don't know what she means. Ask.",
+          "promptTr": "Yöneticin \"daha iyi iletişim kurman gerek\" diyor. Ne demek istediğini anlamadın. Sor.",
+          "answer": "Thanks for telling me. I'd like to work on that, but could you give me a specific example? Is it about my emails, or the way I talk in meetings?",
+          "answerTr": "Söylediğin için teşekkürler. Bunun üzerinde çalışmak isterim ama somut bir örnek verebilir misiniz? E-postalarımla mı ilgili, yoksa toplantılarda konuşma şeklimle mi?"
+        },
+        {
+          "prompt": "In your one-on-one, you're asked about your goals for next year. Answer.",
+          "promptTr": "Bire bir görüşmende gelecek yılki hedeflerin soruluyor. Cevap ver.",
+          "answer": "I have two goals. The first is to lead a small project by myself. The second is an improvement I need: I want to feel comfortable on calls in English. Regular feedback would help me a lot.",
+          "answerTr": "İki hedefim var. Birincisi küçük bir projeyi tek başıma yönetmek. İkincisi geliştirmem gereken bir şey: İngilizce görüşmelerde rahat olmak istiyorum. Düzenli geri bildirim çok işime yarar."
+        }
+      ]
+    },
+    {
+      "id": "business-u14",
+      "titleTr": "İş yükünü anlatmak ve hayır demek",
+      "titleEn": "Talking about workload and saying no",
+      "words": [
+        "workload",
+        "overtime",
+        "bandwidth",
+        "overwhelmed",
+        "burnout",
+        "unfortunately",
+        "decline",
+        "boundary",
+        "commit",
+        "unrealistic",
+        "reasonable",
+        "extension",
+        "prioritize",
+        "delegate"
+      ],
+      "synonyms": {},
+      "phrases": [
+        {
+          "phrase": "I'd love to help, but",
+          "turkish": "yardım etmek isterdim ama",
+          "example": "I'd love to help, but I'm on another project this week.",
+          "exampleTr": "Yardım etmek isterdim ama bu hafta başka bir projedeyim."
+        },
+        {
+          "phrase": "I have a lot on my plate",
+          "turkish": "elimde çok iş var",
+          "example": "I have a lot on my plate until the fair is over.",
+          "exampleTr": "Fuar bitene kadar elimde çok iş var."
+        },
+        {
+          "phrase": "can it wait until",
+          "turkish": "… kadar bekleyebilir mi",
+          "example": "Can it wait until Monday, or do you need it today?",
+          "exampleTr": "Pazartesiye kadar bekleyebilir mi, yoksa bugün mü lazım?"
+        },
+        {
+          "phrase": "I can't commit to",
+          "turkish": "… sözü veremem",
+          "example": "I can't commit to Friday, but Tuesday is realistic.",
+          "exampleTr": "Cuma sözü veremem ama salı gerçekçi."
+        },
+        {
+          "phrase": "what I can do is",
+          "turkish": "yapabileceğim şu",
+          "example": "What I can do is send you the first half tomorrow.",
+          "exampleTr": "Yapabileceğim şu: İlk yarısını yarın göndereyim."
+        }
+      ],
+      "sayPrompts": [
+        {
+          "prompt": "It's 5 p.m. and a coworker asks you to finish her slides tonight. Say no politely and offer something.",
+          "promptTr": "Saat beş, bir iş arkadaşın sunumunu bu akşam bitirmeni istiyor. Kibarca hayır de ve bir şey öner.",
+          "answer": "Unfortunately, I can't tonight, because I have a lot on my plate. What I can do is look at them first thing in the morning. Could you ask your client for a short extension?",
+          "answerTr": "Maalesef bu akşam yapamam, çünkü elimde çok iş var. Ama sabah ilk iş onlara bakabilirim. Müşterinden kısa bir ek süre isteyebilir misin?"
+        },
+        {
+          "prompt": "Your manager gives you a third project. Your workload is already heavy. Talk to him.",
+          "promptTr": "Yöneticin sana üçüncü bir proje veriyor. İş yükün zaten ağır. Onunla konuş.",
+          "answer": "I'm interested, but I don't have the bandwidth right now. I've worked overtime every day this month. If this one is more important, could we prioritize together and delegate the client reports?",
+          "answerTr": "İlgimi çekiyor ama şu an buna vaktim yok. Bu ay her gün fazla mesai yaptım. Bu daha önemliyse öncelikleri birlikte belirleyip müşteri raporlarını birine devredebilir miyiz?"
+        },
+        {
+          "prompt": "A client calls you on Sunday for the third time. Set a limit without losing the client.",
+          "promptTr": "Müşteri seni üçüncü kez pazar günü arıyor. Müşteriyi kaybetmeden sınır koy.",
+          "answer": "I understand it's important to you, and I'm committed to this project. I do keep one boundary, though: I don't take calls on weekends. I check messages at nine every Monday, and if something is really urgent, our support line is open.",
+          "answerTr": "Sizin için önemli olduğunu anlıyorum ve bu projeye bağlıyım. Ama bir sınırım var: hafta sonları telefona bakmıyorum. Her pazartesi dokuzda mesajları kontrol ederim, gerçekten acil bir şey olursa destek hattımız açık."
+        }
+      ]
+    },
+    {
+      "id": "business-u15",
+      "titleTr": "İş görüşmesinde deneyimini anlatmak",
+      "titleEn": "Talking about your experience in an interview",
+      "words": [
+        "resume",
+        "cover letter",
+        "candidate",
+        "degree",
+        "qualified",
+        "internship",
+        "previous",
+        "lead",
+        "supervise",
+        "achievement",
+        "promotion",
+        "track record",
+        "hands-on",
+        "reference"
+      ],
+      "synonyms": {},
+      "phrases": [
+        {
+          "phrase": "as you can see on my resume",
+          "turkish": "özgeçmişimde gördüğünüz gibi",
+          "example": "As you can see on my resume, I studied logistics.",
+          "exampleTr": "Özgeçmişimde gördüğünüz gibi lojistik okudum."
+        },
+        {
+          "phrase": "in my previous job",
+          "turkish": "önceki işimde",
+          "example": "In my previous job, I trained new sales staff.",
+          "exampleTr": "Önceki işimde yeni satış elemanlarını eğitiyordum."
+        },
+        {
+          "phrase": "I led a team of",
+          "turkish": "… kişilik bir ekibi yönettim",
+          "example": "I led a team of four during the store opening.",
+          "exampleTr": "Mağaza açılışında dört kişilik bir ekibi yönettim."
+        },
+        {
+          "phrase": "I'm most proud of",
+          "turkish": "en çok gurur duyduğum şey",
+          "example": "I'm most proud of the training guide I wrote.",
+          "exampleTr": "En çok gurur duyduğum şey yazdığım eğitim kılavuzu."
+        },
+        {
+          "phrase": "what attracted me to this job",
+          "turkish": "bu işte beni çeken şey",
+          "example": "What attracted me to this job is the international team.",
+          "exampleTr": "Bu işte beni çeken şey uluslararası ekip."
+        }
+      ],
+      "sayPrompts": [
+        {
+          "prompt": "The interviewer says, \"Tell me about yourself.\" Answer in four or five sentences.",
+          "promptTr": "Görüşmeci \"Kendinizden söz edin\" diyor. Dört beş cümleyle cevap ver.",
+          "answer": "I have a degree in economics, and I've worked in retail for four years. In my previous job, I supervised two assistants and handled orders. Last year I got a promotion. Now I'm looking for a bigger team where I can learn more.",
+          "answerTr": "Ekonomi mezunuyum ve dört yıldır perakendede çalışıyorum. Önceki işimde iki asistandan sorumluydum ve siparişleri yürütüyordum. Geçen yıl terfi aldım. Şimdi daha çok şey öğrenebileceğim daha büyük bir ekip arıyorum."
+        },
+        {
+          "prompt": "You're asked about an achievement at work. Tell the story with a result.",
+          "promptTr": "İşteki bir başarın soruluyor. Sonucuyla birlikte anlat.",
+          "answer": "In my internship, customers waited too long on the phone. I made a list of the ten most common questions and put it on the website. After two months, we had a third fewer calls.",
+          "answerTr": "Stajımda müşteriler telefonda çok bekliyordu. En sık sorulan on sorunun listesini çıkarıp internet sitesine koydum. İki ay sonra aramalar üçte bir azaldı."
+        },
+        {
+          "prompt": "You don't have one of the skills in the job ad. The interviewer notices. Answer honestly.",
+          "promptTr": "İlandaki becerilerden birine sahip değilsin. Görüşmeci fark ediyor. Dürüstçe cevap ver.",
+          "answer": "You're right, I haven't used that program. I have hands-on experience with a similar one, though, and I learned it in about two weeks. My manager can tell you more; she's one of my references.",
+          "answerTr": "Haklısınız, o programı kullanmadım. Ama benzer bir programda uygulamalı deneyimim var ve onu iki hafta kadar kısa sürede öğrendim. Yöneticim daha fazlasını anlatabilir, referanslarımdan biri."
+        }
+      ]
+    },
+    {
+      "id": "business-u16",
+      "titleTr": "Güçlü yan, maaş ve son sorular",
+      "titleEn": "Strengths, salary and final questions",
+      "words": [
+        "weakness",
+        "pressure",
+        "adapt",
+        "motivate",
+        "teamwork",
+        "opportunity",
+        "salary",
+        "raise",
+        "benefits",
+        "bonus",
+        "negotiable",
+        "relocate",
+        "notice period",
+        "onboarding"
+      ],
+      "synonyms": {},
+      "phrases": [
+        {
+          "phrase": "I work well under pressure",
+          "turkish": "baskı altında iyi çalışırım",
+          "example": "I work well under pressure, especially in the holiday season.",
+          "exampleTr": "Baskı altında iyi çalışırım, özellikle bayram döneminde."
+        },
+        {
+          "phrase": "I'm looking for something in the range of",
+          "turkish": "… aralığında bir şey bekliyorum",
+          "example": "I'm looking for something in the range of sixty thousand.",
+          "exampleTr": "Altmış bin civarında bir şey bekliyorum."
+        },
+        {
+          "phrase": "what does a typical day look like",
+          "turkish": "sıradan bir gün nasıl geçiyor",
+          "example": "What does a typical day look like for this role?",
+          "exampleTr": "Bu görevde sıradan bir gün nasıl geçiyor?"
+        },
+        {
+          "phrase": "what are the next steps",
+          "turkish": "bundan sonraki adımlar neler",
+          "example": "Thank you for your time. What are the next steps?",
+          "exampleTr": "Zamanınız için teşekkürler. Bundan sonraki adımlar neler?"
+        },
+        {
+          "phrase": "I'm open to",
+          "turkish": "…'e açığım",
+          "example": "I'm open to moving, but not before the summer.",
+          "exampleTr": "Taşınmaya açığım ama yazdan önce değil."
+        }
+      ],
+      "sayPrompts": [
+        {
+          "prompt": "The interviewer asks about your biggest weakness. Give a real one and say what you do about it.",
+          "promptTr": "Görüşmeci en zayıf yanını soruyor. Gerçek bir şey söyle ve bunun için ne yaptığını anlat.",
+          "answer": "My biggest weakness is that I say yes to too many things, especially under pressure. So now I keep a list and check it before I promise anything. It's getting better, and my team tells me when I forget.",
+          "answerTr": "En büyük zayıf yönüm, özellikle baskı altında fazla şeye evet demem. Bu yüzden artık bir liste tutuyor, söz vermeden önce ona bakıyorum. Giderek düzeliyor, unuttuğumda da ekibim söylüyor."
+        },
+        {
+          "prompt": "You're asked about salary, and you don't want to say one exact number. Answer.",
+          "promptTr": "Maaş beklentin soruluyor, tek bir rakam vermek istemiyorsun. Cevap ver.",
+          "answer": "I'm looking for something in the range of fifty to fifty-five thousand, but it's negotiable. It also depends on the benefits. Could you tell me what's included?",
+          "answerTr": "Elli ile elli beş bin arasında bir şey bekliyorum ama pazarlığa açık. Yan haklara da bağlı. Nelerin dahil olduğunu söyler misiniz?"
+        },
+        {
+          "prompt": "At the end, the interviewer says, \"Do you have any questions for us?\" Ask two good ones.",
+          "promptTr": "Sonunda görüşmeci \"Bize sorunuz var mı?\" diyor. İki iyi soru sor.",
+          "answer": "Yes, two. What does onboarding look like in the first month? And what motivates people to stay here for a long time?",
+          "answerTr": "Evet, iki tane. İlk ayda işe alıştırma süreci nasıl oluyor? Bir de insanları burada uzun süre kalmaya ne motive ediyor?"
+        }
+      ]
+    },
+    {
+      "id": "business-u17",
+      "titleTr": "Sunumu yürütmek",
+      "titleEn": "Leading your audience through a presentation",
+      "words": [
+        "slide",
+        "audience",
+        "overview",
+        "outline",
+        "present",
+        "showcase",
+        "demonstrate",
+        "illustrate",
+        "highlight",
+        "engage",
+        "pause",
+        "summarize",
+        "takeaway",
+        "conclude"
+      ],
+      "synonyms": {},
+      "phrases": [
+        {
+          "phrase": "today I'll talk about",
+          "turkish": "bugün … hakkında konuşacağım",
+          "example": "Today I'll talk about three ways to save energy.",
+          "exampleTr": "Bugün enerji tasarrufunun üç yolu hakkında konuşacağım."
+        },
+        {
+          "phrase": "let me move on to",
+          "turkish": "şimdi … geçeyim",
+          "example": "Let me move on to the results from our second store.",
+          "exampleTr": "Şimdi ikinci mağazamızın sonuçlarına geçeyim."
+        },
+        {
+          "phrase": "I'd like to highlight",
+          "turkish": "… vurgulamak istiyorum",
+          "example": "I'd like to highlight one number on this slide.",
+          "exampleTr": "Bu slaytta tek bir rakamı vurgulamak istiyorum."
+        },
+        {
+          "phrase": "to sum up",
+          "turkish": "özetle",
+          "example": "To sum up, the test worked and customers liked it.",
+          "exampleTr": "Özetle deneme işe yaradı ve müşteriler beğendi."
+        },
+        {
+          "phrase": "are there any questions",
+          "turkish": "soru var mı",
+          "example": "That's all from me. Are there any questions?",
+          "exampleTr": "Benden bu kadar. Soru var mı?"
+        },
+        {
+          "phrase": "I'll come back to that",
+          "turkish": "ona sonra döneceğim",
+          "example": "Good question. I'll come back to that at the end.",
+          "exampleTr": "Güzel soru. Ona sonunda döneceğim."
+        }
+      ],
+      "sayPrompts": [
+        {
+          "prompt": "You're about to start a ten-minute talk for the sales team. Open it with a short plan.",
+          "promptTr": "Satış ekibine on dakikalık bir konuşmaya başlamak üzeresin. Kısa bir planla aç.",
+          "answer": "Good morning, everyone. Today I'll present our plan for the new store in Ankara. First, a quick overview of the numbers, then I'll highlight what we learned, and finally I'll make one request. Please save your questions for the end.",
+          "answerTr": "Herkese günaydın. Bugün Ankara'daki yeni mağaza için planımızı sunacağım. Önce rakamlara kısa bir genel bakış, sonra öğrendiklerimizi vurgulayacağım, en sonda da bir ricam olacak. Sorularınızı lütfen sona saklayın."
+        },
+        {
+          "prompt": "Someone asks a difficult question in the middle of your talk. Handle it and continue.",
+          "promptTr": "Konuşmanın ortasında biri zor bir soru soruyor. Karşıla ve devam et.",
+          "answer": "That's a fair question, and I don't have the exact figure with me. I'll come back to it when I summarize. For now, let me move on to the next slide, which illustrates the main problem.",
+          "answerTr": "Haklı bir soru, kesin rakam da yanımda yok. Özetlerken buna döneceğim. Şimdilik asıl sorunu gösteren bir sonraki slayta geçeyim."
+        },
+        {
+          "prompt": "You have one minute left. Finish your talk so people remember one thing.",
+          "promptTr": "Bir dakikan kaldı. İnsanların aklında tek bir şey kalacak şekilde konuşmanı bitir.",
+          "answer": "To conclude, we don't need more ads. We need faster delivery. If you remember one takeaway from today, that's it. Thank you. Are there any questions?",
+          "answerTr": "Bitirirken: daha çok reklama ihtiyacımız yok. Daha hızlı teslimata ihtiyacımız var. Bugünden aklınızda tek bir şey kalacaksa o da bu olsun. Teşekkür ederim. Sorusu olan var mı?"
+        }
+      ]
+    },
+    {
+      "id": "business-u18",
+      "titleTr": "Gelir, gider ve hedefler",
+      "titleEn": "Revenue, costs and targets",
+      "words": [
+        "sales",
+        "revenue",
+        "expense",
+        "profit",
+        "loss",
+        "margin",
+        "budget",
+        "forecast",
+        "target",
+        "exceed",
+        "quarter",
+        "fiscal year",
+        "KPI",
+        "break even"
+      ],
+      "synonyms": {
+        "sales": "revenue"
+      },
+      "phrases": [
+        {
+          "phrase": "compared to last quarter",
+          "turkish": "geçen çeyreğe göre",
+          "example": "Compared to last quarter, we spent less on travel.",
+          "exampleTr": "Geçen çeyreğe göre seyahate daha az harcadık."
+        },
+        {
+          "phrase": "year over year",
+          "turkish": "geçen yılın aynı dönemine göre",
+          "example": "Our sales grew by eight percent year over year.",
+          "exampleTr": "Satışlarımız geçen yılın aynı dönemine göre yüzde sekiz arttı."
+        },
+        {
+          "phrase": "we're over budget",
+          "turkish": "bütçeyi aştık",
+          "example": "We're over budget because of the new trucks.",
+          "exampleTr": "Yeni kamyonlar yüzünden bütçeyi aştık."
+        },
+        {
+          "phrase": "on target to",
+          "turkish": "… hedefini tutturacak gibi",
+          "example": "We're on target to sell five thousand units this year.",
+          "exampleTr": "Bu yıl beş bin adet satma hedefini tutturacak gibiyiz."
+        },
+        {
+          "phrase": "what's behind these numbers",
+          "turkish": "bu rakamların arkasında ne var",
+          "example": "Let me explain what's behind these numbers.",
+          "exampleTr": "Bu rakamların arkasında ne olduğunu anlatayım."
+        }
+      ],
+      "sayPrompts": [
+        {
+          "prompt": "Your manager asks how the quarter went. Give the good news and the bad news.",
+          "promptTr": "Yöneticin çeyreğin nasıl geçtiğini soruyor. İyi haberi de kötü haberi de ver.",
+          "answer": "Sales were strong this quarter, about six percent above target. But our expenses went up too, mostly shipping, so profit is almost the same as last quarter.",
+          "answerTr": "Bu çeyrekte satışlar güçlüydü, hedefin yüzde altı kadar üstünde. Ama başta nakliye olmak üzere giderlerimiz de arttı, o yüzden kâr geçen çeyrekle neredeyse aynı."
+        },
+        {
+          "prompt": "A partner asks when the new store will start making money. Answer carefully.",
+          "promptTr": "Ortağın yeni mağazanın ne zaman para kazanmaya başlayacağını soruyor. Temkinli cevap ver.",
+          "answer": "Our forecast says we'll break even in about ten months. That's if rent stays the same. The margin on food is small, so everything depends on how many people come in.",
+          "answerTr": "Öngörümüze göre on ay kadar sonra başa baş noktasına geliriz. Tabii kira aynı kalırsa. Gıdada marj küçük, o yüzden her şey kaç kişinin geldiğine bağlı."
+        },
+        {
+          "prompt": "Someone in the meeting asks which number you watch every week, and why.",
+          "promptTr": "Toplantıda biri her hafta hangi rakamı izlediğini ve nedenini soruyor.",
+          "answer": "My main KPI is repeat orders. Revenue looks good after a big discount, but that doesn't mean people are happy. If they order again, we're doing something right.",
+          "answerTr": "Ana göstergem tekrar siparişler. Büyük bir indirimden sonra gelir iyi görünür ama bu insanların memnun olduğu anlamına gelmez. Yeniden sipariş veriyorlarsa bir şeyi doğru yapıyoruz demektir."
+        }
+      ]
+    },
+    {
+      "id": "business-u19",
+      "titleTr": "Grafik ve eğilim anlatmak",
+      "titleEn": "Explaining charts and trends",
+      "words": [
+        "chart",
+        "axis",
+        "trend",
+        "average",
+        "percentage",
+        "roughly",
+        "increase",
+        "decrease",
+        "drop",
+        "double",
+        "gradually",
+        "sharply",
+        "steady",
+        "peak"
+      ],
+      "synonyms": {},
+      "phrases": [
+        {
+          "phrase": "as the chart shows",
+          "turkish": "grafikte görüldüğü gibi",
+          "example": "As the chart shows, most orders come in after six.",
+          "exampleTr": "Grafikte görüldüğü gibi siparişlerin çoğu altıdan sonra geliyor."
+        },
+        {
+          "phrase": "went up by",
+          "turkish": "… arttı",
+          "example": "Rent went up by ten percent in January.",
+          "exampleTr": "Kira ocakta yüzde on arttı."
+        },
+        {
+          "phrase": "went down from",
+          "turkish": "…'den düştü",
+          "example": "Complaints went down from forty to twelve a month.",
+          "exampleTr": "Şikâyetler ayda kırktan on ikiye düştü."
+        },
+        {
+          "phrase": "the main reason for this is",
+          "turkish": "bunun asıl nedeni",
+          "example": "The main reason for this is the new parking lot.",
+          "exampleTr": "Bunun asıl nedeni yeni otopark."
+        },
+        {
+          "phrase": "if this trend continues",
+          "turkish": "bu eğilim sürerse",
+          "example": "If this trend continues, we'll need a second warehouse.",
+          "exampleTr": "Bu eğilim sürerse ikinci bir depoya ihtiyacımız olacak."
+        }
+      ],
+      "sayPrompts": [
+        {
+          "prompt": "Show your team a chart of website visitors: slow in spring, a big jump in June. Describe it.",
+          "promptTr": "Ekibine internet sitesi ziyaretçi grafiğini gösteriyorsun: baharda yavaş, haziranda büyük sıçrama. Anlat.",
+          "answer": "As the chart shows, the number of visitors was steady in spring, roughly two thousand a week. Then in June it doubled. The main reason for this is the video we posted.",
+          "answerTr": "Grafikte görüldüğü gibi baharda ziyaretçi sayısı sabitti, haftada iki bin kadar. Sonra haziranda iki katına çıktı. Bunun asıl nedeni yayımladığımız video."
+        },
+        {
+          "prompt": "Your boss points at a big drop in August and asks what happened. Explain.",
+          "promptTr": "Patronun ağustostaki büyük düşüşü gösterip ne olduğunu soruyor. Açıkla.",
+          "answer": "That drop looks scary, but it happens every August. Half of our customers are on vacation. Orders come back gradually in September, and they usually peak in November.",
+          "answerTr": "O düşüş ürkütücü duruyor ama her ağustos oluyor. Müşterilerimizin yarısı tatilde. Siparişler eylülde yavaş yavaş geri geliyor, genelde kasımda zirve yapıyor."
+        },
+        {
+          "prompt": "A coworker says a chart is confusing. Explain what each axis shows and the one thing to look at.",
+          "promptTr": "Bir iş arkadaşın grafiğin karışık olduğunu söylüyor. Eksenleri ve bakılacak tek şeyi anlat.",
+          "answer": "The bottom axis shows the months, and the other one shows the percentage of late deliveries. Just look at the blue line. It went down from nine percent to four.",
+          "answerTr": "Alttaki eksen ayları, diğeri geç teslimatların yüzdesini gösteriyor. Yalnız mavi çizgiye bak. Yüzde dokuzdan dörde düştü."
+        }
+      ]
+    },
+    {
+      "id": "business-u20",
+      "titleTr": "Pazarlık ve karşı teklif",
+      "titleEn": "Bargaining and counteroffers",
+      "words": [
+        "negotiate",
+        "demand",
+        "deal",
+        "volume",
+        "counteroffer",
+        "concession",
+        "compromise",
+        "leverage",
+        "firm",
+        "flexibility",
+        "reluctant",
+        "bottom line",
+        "meet halfway",
+        "walk away"
+      ],
+      "synonyms": {},
+      "phrases": [
+        {
+          "phrase": "would you consider",
+          "turkish": "… düşünür müsünüz",
+          "example": "Would you consider a longer contract for a better price?",
+          "exampleTr": "Daha iyi bir fiyat için daha uzun bir sözleşme düşünür müsünüz?"
+        },
+        {
+          "phrase": "we could do that if",
+          "turkish": "… olursa bunu yapabiliriz",
+          "example": "We could do that if you order before the end of June.",
+          "exampleTr": "Haziran sonundan önce sipariş verirseniz bunu yapabiliriz."
+        },
+        {
+          "phrase": "that's a bit higher than",
+          "turkish": "bu … biraz üstünde",
+          "example": "That's a bit higher than we expected, to be honest.",
+          "exampleTr": "Açıkçası bu, beklediğimizin biraz üstünde."
+        },
+        {
+          "phrase": "the best we can do is",
+          "turkish": "yapabileceğimizin en iyisi",
+          "example": "The best we can do is five percent off.",
+          "exampleTr": "Yapabileceğimizin en iyisi yüzde beş indirim."
+        },
+        {
+          "phrase": "let me run it by",
+          "turkish": "bunu bir … sorayım",
+          "example": "Let me run it by my director before I say yes.",
+          "exampleTr": "Evet demeden önce bunu bir direktörüme sorayım."
+        },
+        {
+          "phrase": "in return",
+          "turkish": "karşılığında",
+          "example": "We'd pay faster, and in return, you'd hold the price.",
+          "exampleTr": "Biz daha hızlı öderiz, karşılığında siz fiyatı sabit tutarsınız."
+        }
+      ],
+      "sayPrompts": [
+        {
+          "prompt": "A supplier's price is too high. Say so, and make a counteroffer.",
+          "promptTr": "Tedarikçinin fiyatı çok yüksek. Bunu söyle ve karşı teklif ver.",
+          "answer": "I like the quality, but that's a bit higher than our budget. Would you consider eleven dollars per unit? In return, we could double the volume.",
+          "answerTr": "Kaliteyi beğendim ama bu, bütçemizin biraz üstünde. Birim başına on bir doları düşünür müsünüz? Karşılığında hacmi iki katına çıkarabiliriz."
+        },
+        {
+          "prompt": "The other side wants everything: a lower price, faster delivery, and free support. Respond.",
+          "promptTr": "Karşı taraf her şeyi istiyor: düşük fiyat, hızlı teslimat, ücretsiz destek. Cevap ver.",
+          "answer": "I hear you, but I can't make three concessions at once. We could do faster delivery if you're firm on the date. The price has to stay where it is. Which one matters most to you?",
+          "answerTr": "Sizi anlıyorum ama aynı anda üç taviz veremem. Tarih konusunda kesinseniz daha hızlı teslimatı yapabiliriz. Fiyat olduğu yerde kalmalı. Sizin için en önemlisi hangisi?"
+        },
+        {
+          "prompt": "You're close to a deal, but you need your boss's approval. Buy some time.",
+          "promptTr": "Anlaşmaya yakınsın ama yöneticinin onayı gerekiyor. Zaman kazan.",
+          "answer": "I think we're close, and I don't want to walk away from this. Let me run it by my boss tonight. If she agrees to meet halfway, I'll call you tomorrow morning.",
+          "answerTr": "Bence yakınız, bu işi bırakmak istemiyorum. Bu akşam yöneticime sorayım. Orta yolda buluşmayı kabul ederse yarın sabah sizi ararım."
+        }
+      ]
+    },
+    {
+      "id": "business-u21",
+      "titleTr": "Sözleşme şartlarında anlaşmak",
+      "titleEn": "Agreeing on contract terms",
+      "words": [
+        "terms",
+        "clause",
+        "party",
+        "draft",
+        "amendment",
+        "exclusive",
+        "confidential",
+        "penalty",
+        "renew",
+        "expire",
+        "terminate",
+        "binding",
+        "finalize",
+        "sign off"
+      ],
+      "synonyms": {},
+      "phrases": [
+        {
+          "phrase": "under the terms of",
+          "turkish": "… şartlarına göre",
+          "example": "Under the terms of the contract, repairs are free.",
+          "exampleTr": "Sözleşme şartlarına göre onarımlar ücretsiz."
+        },
+        {
+          "phrase": "get that in writing",
+          "turkish": "bunu yazılı almak",
+          "example": "That sounds fine, but can we get that in writing?",
+          "exampleTr": "Kulağa iyi geliyor ama bunu yazılı alabilir miyiz?"
+        },
+        {
+          "phrase": "have our lawyers look at",
+          "turkish": "avukatlarımıza baktırmak",
+          "example": "We'd like to have our lawyers look at the draft.",
+          "exampleTr": "Taslağa avukatlarımızın bakmasını isteriz."
+        },
+        {
+          "phrase": "on one condition",
+          "turkish": "tek bir şartla",
+          "example": "We'll sign for two years on one condition.",
+          "exampleTr": "Tek bir şartla iki yıllığına imzalarız."
+        },
+        {
+          "phrase": "either party can",
+          "turkish": "taraflardan her biri … -ebilir",
+          "example": "Either party can end the contract with sixty days' notice.",
+          "exampleTr": "Taraflardan her biri altmış gün önce haber verip sözleşmeyi bitirebilir."
+        }
+      ],
+      "sayPrompts": [
+        {
+          "prompt": "You read the draft and one clause worries you: a penalty for every late day. Raise it.",
+          "promptTr": "Taslağı okudun, bir madde seni kaygılandırıyor: her geç gün için ceza. Konuyu aç.",
+          "answer": "The draft looks good overall, but clause seven worries me. A penalty for every late day is risky for us, because we don't control the port. Could we add five days before it starts?",
+          "answerTr": "Taslak genel olarak iyi ama yedinci madde beni kaygılandırıyor. Her geç gün için ceza bizim için riskli, çünkü limanı biz kontrol etmiyoruz. Başlamadan önce beş gün ekleyebilir miyiz?"
+        },
+        {
+          "prompt": "The other side promises something on the phone that isn't in the contract. Respond.",
+          "promptTr": "Karşı taraf telefonda sözleşmede olmayan bir söz veriyor. Cevap ver.",
+          "answer": "I appreciate that, and I believe you. But our finance team only looks at the paper. Could we get that in writing, maybe as a short amendment?",
+          "answerTr": "Teşekkür ederim, size inanıyorum. Ama finans ekibimiz yalnız kâğıda bakar. Bunu yazılı alabilir miyiz, belki kısa bir ek madde olarak?"
+        },
+        {
+          "prompt": "Your boss asks what happens when the contract ends in December. Explain.",
+          "promptTr": "Yöneticin sözleşme aralıkta bitince ne olacağını soruyor. Açıkla.",
+          "answer": "It expires on December 31, but it doesn't renew by itself. We have to tell them by October. If we do nothing, we lose the exclusive price.",
+          "answerTr": "31 Aralık'ta süresi doluyor ama kendiliğinden yenilenmiyor. Ekime kadar haber vermemiz lazım. Bir şey yapmazsak bize özel fiyatı kaybederiz."
+        }
+      ]
+    },
+    {
+      "id": "business-u22",
+      "titleTr": "Fikrini yatırımcıya anlatmak",
+      "titleEn": "Pitching an idea to an investor",
+      "words": [
+        "pitch",
+        "pain point",
+        "market",
+        "niche",
+        "prototype",
+        "launch",
+        "traction",
+        "customer base",
+        "market share",
+        "subscription",
+        "scalable",
+        "investor",
+        "funding",
+        "equity"
+      ],
+      "synonyms": {},
+      "phrases": [
+        {
+          "phrase": "the problem we solve is",
+          "turkish": "çözdüğümüz sorun şu",
+          "example": "The problem we solve is simple: small shops waste food.",
+          "exampleTr": "Çözdüğümüz sorun basit: Küçük dükkânlar yiyecek israf ediyor."
+        },
+        {
+          "phrase": "what makes us different is",
+          "turkish": "bizi farklı kılan şu",
+          "example": "What makes us different is that we work without internet.",
+          "exampleTr": "Bizi farklı kılan, internet olmadan çalışmamız."
+        },
+        {
+          "phrase": "we're already working with",
+          "turkish": "şimdiden … ile çalışıyoruz",
+          "example": "We're already working with thirty bakeries in two cities.",
+          "exampleTr": "Şimdiden iki şehirde otuz fırınla çalışıyoruz."
+        },
+        {
+          "phrase": "we're looking to raise",
+          "turkish": "… yatırım arıyoruz",
+          "example": "We're looking to raise two hundred thousand dollars.",
+          "exampleTr": "İki yüz bin dolar yatırım arıyoruz."
+        },
+        {
+          "phrase": "we make money by",
+          "turkish": "parayı … kazanıyoruz",
+          "example": "We make money by charging each store a monthly fee.",
+          "exampleTr": "Parayı her mağazadan aylık ücret alarak kazanıyoruz."
+        },
+        {
+          "phrase": "imagine you're",
+          "turkish": "diyelim ki siz …",
+          "example": "Imagine you're a nurse, and your shift changes every day.",
+          "exampleTr": "Diyelim ki hemşiresiniz ve vardiyanız her gün değişiyor."
+        }
+      ],
+      "sayPrompts": [
+        {
+          "prompt": "You're in an elevator with an investor for thirty seconds. Explain your idea.",
+          "promptTr": "Bir yatırımcıyla otuz saniye asansördesin. Fikrini anlat.",
+          "answer": "Imagine you're a small hotel owner. You lose money every time a guest cancels late. Our app fills that room in an hour. We launched in May, and we're already working with forty hotels.",
+          "answerTr": "Diyelim ki küçük bir otel sahibisiniz. Bir misafir geç iptal ettiğinde para kaybediyorsunuz. Uygulamamız o odayı bir saatte dolduruyor. Mayısta piyasaya çıktık, şimdiden kırk otelle çalışıyoruz."
+        },
+        {
+          "prompt": "The investor says big companies already do this. Answer.",
+          "promptTr": "Yatırımcı büyük şirketlerin bunu zaten yaptığını söylüyor. Cevap ver.",
+          "answer": "They do, but they build for large chains. Our niche is hotels with fewer than thirty rooms. Their pain point is different: they have one person at the desk, not a whole team.",
+          "answerTr": "Yapıyorlar ama büyük zincirler için. Bizim alanımız otuz odadan az olan oteller. Onların derdi farklı: Masada koca bir ekip değil, tek kişi var."
+        },
+        {
+          "prompt": "The investor asks what you'll do with the money. Be clear.",
+          "promptTr": "Yatırımcı parayla ne yapacağını soruyor. Açık ol.",
+          "answer": "Half of the funding goes to sales, because our customer base is still in one region. The rest is for two engineers. In a year, we want to be in five cities.",
+          "answerTr": "Yatırımın yarısı satışa gidecek, çünkü müşteri kitlemiz hâlâ tek bölgede. Gerisi iki mühendis için. Bir yıl içinde beş şehirde olmak istiyoruz."
+        }
+      ]
+    },
+    {
+      "id": "business-u23",
+      "titleTr": "Yönetim diliyle strateji anlatmak",
+      "titleEn": "Talking strategy with executives",
+      "words": [
+        "objective",
+        "initiative",
+        "roadmap",
+        "stakeholder",
+        "board",
+        "align",
+        "buy-in",
+        "execution",
+        "streamline",
+        "pipeline",
+        "end-to-end",
+        "value-add",
+        "synergy",
+        "return on investment"
+      ],
+      "synonyms": {},
+      "phrases": [
+        {
+          "phrase": "get everyone on the same page",
+          "turkish": "herkesi aynı noktaya getirmek",
+          "example": "Let's meet for ten minutes to get everyone on the same page.",
+          "exampleTr": "Herkes aynı noktada olsun diye on dakika toplanalım."
+        },
+        {
+          "phrase": "the big picture",
+          "turkish": "büyük resim",
+          "example": "The details matter, but let's look at the big picture first.",
+          "exampleTr": "Ayrıntılar önemli ama önce büyük resme bakalım."
+        },
+        {
+          "phrase": "in the long run",
+          "turkish": "uzun vadede",
+          "example": "It costs more now, but it saves money in the long run.",
+          "exampleTr": "Şimdi daha pahalı ama uzun vadede para kazandırıyor."
+        },
+        {
+          "phrase": "at the end of the day",
+          "turkish": "sonuçta, işin özünde",
+          "example": "At the end of the day, customers care about the price.",
+          "exampleTr": "Sonuçta müşterinin baktığı şey fiyat."
+        },
+        {
+          "phrase": "start with the low-hanging fruit",
+          "turkish": "kolay kazanımlardan başlamak",
+          "example": "Let's start with the low-hanging fruit, like the slow checkout page.",
+          "exampleTr": "Kolay kazanımlardan başlayalım, mesela yavaş ödeme sayfasından."
+        }
+      ],
+      "sayPrompts": [
+        {
+          "prompt": "A director asks why the company should spend money on your project. Answer in his language.",
+          "promptTr": "Bir direktör şirketin senin projene neden para harcaması gerektiğini soruyor. Onun diliyle cevap ver.",
+          "answer": "The main objective is to cut delivery costs. We'd spend forty thousand now and save about sixty thousand a year. So we'd see a return on investment in the first year, and nobody has to change jobs.",
+          "answerTr": "Ana hedef teslimat maliyetini düşürmek. Şimdi kırk bin harcar, yılda altmış bin kadar kazanırız. Yani yatırımın karşılığını ilk yılda alırız ve kimse iş değiştirmek zorunda kalmıyor."
+        },
+        {
+          "prompt": "Sales and support don't agree on your plan. Explain to your boss how you'll get their support.",
+          "promptTr": "Satış ve destek ekipleri planında anlaşamıyor. Yöneticine onları nasıl kazanacağını anlat.",
+          "answer": "I don't have buy-in from support yet. I'd like to sit down with each stakeholder first, then align on one goal together. If we skip that, the execution will be slow.",
+          "answerTr": "Destek ekibinin onayını henüz almadım. Önce her paydaşla ayrı konuşmak, sonra tek bir hedefte birleşmek istiyorum. Bunu atlarsak uygulama yavaş gider."
+        },
+        {
+          "prompt": "Your manager's email is full of words like \"synergy\" and \"value-add.\" Explain it to a new coworker in plain English.",
+          "promptTr": "Yöneticinin e-postası \"synergy\", \"value-add\" gibi kelimelerle dolu. Yeni iş arkadaşına sade İngilizceyle anlat.",
+          "answer": "Basically, she wants the two teams to share their customer lists. That's the synergy part. And value-add just means something extra for the customer. At the end of the day, it's one short meeting a week.",
+          "answerTr": "Kısacası iki ekibin müşteri listelerini paylaşmasını istiyor. Sinerji dediği bu. \"Value-add\" de müşteri için ekstra bir şey demek. Sonuçta haftada bir kısa toplantı."
+        }
+      ]
+    }
+  ]
+}

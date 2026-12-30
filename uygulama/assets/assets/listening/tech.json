@@ -1,0 +1,701 @@
+{"version": 1, "items": [
+  {
+    "unit": "tech-u01", "kind": "dialog",
+    "titleTr": "Teknik desteğe telefon", "titleEn": "A call to IT support",
+    "speakers": ["Sam", "Nora"],
+    "lines": [
+      {"s": 0, "en": "IT support, this is Sam.", "tr": "Teknik destek, ben Sam."},
+      {"s": 1, "en": "Hi, this is Nora in room nine. My computer gets really slow, and then it shuts down.", "tr": "Merhaba, ben dokuz numaralı odadan Nora. Bilgisayarım çok yavaşlıyor, sonra da kapanıyor."},
+      {"s": 0, "en": "When does it happen?", "tr": "Ne zaman oluyor?"},
+      {"s": 1, "en": "Every morning. In the afternoon, it's fine. I restarted it twice today.", "tr": "Her sabah. Öğleden sonra düzeliyor. Bugün iki kere yeniden başlattım."},
+      {"s": 0, "en": "Is it hot?", "tr": "Sıcak mı?"},
+      {"s": 1, "en": "Very hot. I love it.", "tr": "Çok sıcak. Bayılıyorum."},
+      {"s": 0, "en": "You love it?", "tr": "Bayılıyor musun?"},
+      {"s": 1, "en": "My office is fine. But room six is really cold, and we meet there at lunch. So I put my sweater on my computer. At lunch, my sweater is nice and warm.", "tr": "Ofisim iyi. Ama altı numaralı oda çok soğuk, öğlen orada toplanıyoruz. Ben de kazağımı bilgisayarımın üstüne koyuyorum. Öğlene kazağım sıcacık oluyor."},
+      {"s": 0, "en": "Please take the sweater off. Your computer is overheating.", "tr": "Lütfen kazağı oradan al. Bilgisayarın aşırı ısınıyor."},
+      {"s": 1, "en": "But I'll be cold! And there's a heater in room two.", "tr": "Ama üşürüm! Hem iki numaralı odada ısıtıcı var."},
+      {"s": 0, "en": "That one's broken, and I don't fix that kind of device. But there's a small one here, in room four.", "tr": "O bozuk, ben de öyle cihazları tamir etmem. Ama burada, dört numaralı odada küçük bir tane var."}
+    ],
+    "questions": [
+      {"en": "When does the computer shut down?",
+        "options": ["In the morning", "In the afternoon", "At night"],
+        "answer": 0, "line": 3},
+      {"en": "What is too cold?",
+        "options": ["Nora's office", "Nora's computer", "Room six"],
+        "answer": 2, "line": 7},
+      {"en": "Where can Nora get a heater?",
+        "options": ["In room two", "In room four", "In room nine"],
+        "answer": 1, "line": 10}
+    ]
+  },
+  {
+    "unit": "tech-u02", "kind": "monolog",
+    "titleTr": "Babamdan sesli mesaj", "titleEn": "A voice message from Dad",
+    "speakers": ["Dad"],
+    "lines": [
+      {"s": 0, "en": "Hi, Emma, it's Dad. I can't log in to our family photos. It says my username is wrong.", "tr": "Selam Emma, ben baban. Aile fotoğraflarımıza giremiyorum. Kullanıcı adım yanlış diyor."},
+      {"s": 0, "en": "I tried Frankie, then Dad, then Daddy.", "tr": "Önce Frankie'yi, sonra Dad'i, sonra da Daddy'yi denedim."},
+      {"s": 0, "en": "I have your school pictures and the birthday ones. I also wanted to save the beach pictures in a new folder, but the computer froze.", "tr": "Okul fotoğrafların ve doğum günü fotoğrafların bende var. Plajdakileri de yeni bir klasöre kaydetmek istedim ama bilgisayar dondu."},
+      {"s": 0, "en": "Then I saw an error message, \"File not found.\" Last week, I wrote my username on a piece of paper. But Mom used the same paper for her shopping list.", "tr": "Sonra bir hata mesajı gördüm: \"Dosya bulunamadı.\" Geçen hafta kullanıcı adımı bir kâğıda yazmıştım. Ama annen aynı kâğıda alışveriş listesini yazmış."},
+      {"s": 0, "en": "Now it just says, \"Frank, eggs, butter.\" That doesn't help me.", "tr": "Şimdi üstünde yalnız \"Frank, yumurta, tereyağı\" yazıyor. Benim işime yaramıyor."},
+      {"s": 0, "en": "Please call me after dinner. Before dinner I'm at the store, and in the morning Mom needs the phone.", "tr": "Lütfen akşam yemeğinden sonra beni ara. Yemekten önce marketteyim, sabah da telefon annene lazım."}
+    ],
+    "questions": [
+      {"en": "What did Dad write on the piece of paper?",
+        "options": ["A shopping list", "His username", "An error message"],
+        "answer": 1, "line": 3},
+      {"en": "Which pictures did Dad want to save?",
+        "options": ["The birthday pictures", "The school pictures", "The beach pictures"],
+        "answer": 2, "line": 2},
+      {"en": "When should Emma call?",
+        "options": ["After dinner", "Before dinner", "In the morning"],
+        "answer": 0, "line": 5}
+    ]
+  },
+  {
+    "unit": "tech-u03", "kind": "monolog",
+    "titleTr": "Doğum günü programı", "titleEn": "The birthday program",
+    "speakers": ["Teacher"],
+    "lines": [
+      {"s": 0, "en": "Welcome back. Last week, we talked about functions. A viewer, Omar, sent me a birthday program for his niece. He wrote the code, and his son drew the balloons.", "tr": "Tekrar hoş geldin. Geçen hafta fonksiyonları konuşmuştuk. İzleyicilerimden Omar, yeğeni için yazdığı bir doğum günü programı yolladı. Kodu o yazmış, balonları oğlu çizmiş."},
+      {"s": 0, "en": "It stores her age in a variable, adds one, and shows a message. She was seven. The message said, \"Happy birthday! You're seventy-one.\"", "tr": "Yaşını bir değişkende tutuyor, bir ekliyor ve mesaj gösteriyor. Kız yedi yaşındaymış. Mesajda \"Doğum günün kutlu olsun! Yetmiş bir yaşındasın\" yazmış."},
+      {"s": 0, "en": "Why? Look at the data type. Omar had declared the age as a string, so for the computer, seven was just a character. It put the one next to it.", "tr": "Neden? Veri tipine bak. Omar yaşı metin olarak tanımlamış, yani bilgisayar için yedi yalnızca bir karaktermiş. Biri de yanına koymuş."},
+      {"s": 0, "en": "The fix is small. Convert the value to an integer first.", "tr": "Çözümü basit. Önce değeri tam sayıya çevir."},
+      {"s": 0, "en": "Next time, we'll talk about arrays. Loops come after that. And Omar, your family wrote to me, too. Your son wants a lesson about games. Your niece would like a new message, with a horse.", "tr": "Gelecek sefer dizileri konuşacağız. Döngüler ondan sonra. Bu arada Omar, ailen de bana yazdı. Oğlun oyunlarla ilgili bir ders istiyor. Yeğenin de atlı, yeni bir mesaj istiyormuş."}
+    ],
+    "questions": [
+      {"en": "Who drew the pictures for the program?",
+        "options": ["Omar himself", "Omar's son", "Omar's niece"],
+        "answer": 1, "line": 0},
+      {"en": "What is the next lesson about?",
+        "options": ["Arrays", "Functions", "Loops"],
+        "answer": 0, "line": 4},
+      {"en": "What did Omar's niece ask for?",
+        "options": ["The first version of the program", "A lesson about games", "A different birthday message"],
+        "answer": 2, "line": 4}
+    ]
+  },
+  {
+    "unit": "tech-u04", "kind": "dialog",
+    "titleTr": "Öğle yemeği borcu", "titleEn": "The lunch money script",
+    "speakers": ["Lena", "Theo"],
+    "lines": [
+      {"s": 0, "en": "Theo, did you run my script?", "tr": "Theo, benim betiği çalıştırdın mı?"},
+      {"s": 1, "en": "Just once. It goes through the list and reminds people to pay for lunch, right?", "tr": "Yalnız bir kere. Listenin üzerinden geçip herkese yemek parasını hatırlatıyor, değil mi?"},
+      {"s": 0, "en": "Yes, but there's a loop. Look at the condition on line twelve. It sends emails until the person pays.", "tr": "Evet ama bir döngü var. On ikinci satırdaki koşula bak. Kişi ödeyene kadar e-posta atıyor."},
+      {"s": 1, "en": "Oh. How many did Grace get?", "tr": "Eyvah. Grace'e kaç tane gitti?"},
+      {"s": 0, "en": "Two hundred. She owed three dollars.", "tr": "İki yüz. Üç dolar borcu vardı."},
+      {"s": 1, "en": "Did she pay?", "tr": "Ödedi mi?"},
+      {"s": 0, "en": "In coins, in a cup from the kitchen. My desk was full, so they're on your chair.", "tr": "Bozuk parayla, mutfaktan aldığı bir bardağın içinde. Benim masam doluydu, o yüzden senin sandalyende duruyor."},
+      {"s": 1, "en": "I can fix the function and add a parameter. One email a week?", "tr": "Fonksiyonu ben düzeltip bir parametre ekleyebilirim. Haftada bir e-posta mı?"},
+      {"s": 0, "en": "One a month. And thanks, Theo, but Grace wants to do it herself.", "tr": "Ayda bir. Sağ ol Theo ama Grace bunu kendisi yapmak istiyor."}
+    ],
+    "questions": [
+      {"en": "Why did Grace get so many emails?",
+        "options": ["She hadn't paid yet.", "Her name was on the list twice.", "Theo ran the script many times."],
+        "answer": 0, "line": 2},
+      {"en": "Who is going to change the script?",
+        "options": ["Lena", "Grace", "Theo"],
+        "answer": 1, "line": 8},
+      {"en": "How often does Lena want the emails to go out?",
+        "options": ["Once a day", "Once a month", "Once a week"],
+        "answer": 1, "line": 8}
+    ]
+  },
+  {
+    "unit": "tech-u05", "kind": "dialog",
+    "titleTr": "Oyundaki balık", "titleEn": "The fish in the game",
+    "speakers": ["Mia", "Ravi"],
+    "lines": [
+      {"s": 0, "en": "Ravi, the fish in our game is barking.", "tr": "Ravi, oyunumuzdaki balık havlıyor."},
+      {"s": 1, "en": "That's impossible. Every animal has its own sound method.", "tr": "İmkânsız. Her hayvanın kendi ses metodu var."},
+      {"s": 0, "en": "Not this one. Its class comes from the Dog class.", "tr": "Bunun yok. Sınıfı Köpek sınıfından geliyor."},
+      {"s": 1, "en": "I wanted to reuse the code. The duck isn't ready, the frog only jumps, and dogs can swim!", "tr": "Kodu yeniden kullanmak istedim. Ördek hazır değil, kurbağa yalnız zıplıyor, köpekler de yüzebiliyor!"},
+      {"s": 0, "en": "That's inheritance, Ravi. The fish got everything. It even has a field for its favorite bone.", "tr": "Kalıtım bu Ravi. Balık her şeyi almış. En sevdiği kemik için bir alanı bile var."},
+      {"s": 1, "en": "OK, I'll override the sound. What does a fish say?", "tr": "Tamam, sesi ezerim. Balık ne der?"},
+      {"s": 0, "en": "Nothing.", "tr": "Hiçbir şey."},
+      {"s": 1, "en": "That's easy. When do we show the game?", "tr": "O kolay. Oyunu ne zaman gösteriyoruz?"},
+      {"s": 0, "en": "At three, at the library. The school is too small, and the museum said no.", "tr": "Üçte, kütüphanede. Okul çok küçük, müze de olmaz dedi."},
+      {"s": 1, "en": "Then I have time.", "tr": "O zaman vaktim var."},
+      {"s": 0, "en": "The kids who tested it loved the barking. I don't. Make him quiet, please.", "tr": "Oyunu deneyen çocuklar havlamaya bayıldı. Ben bayılmadım. Sustur şunu lütfen."}
+    ],
+    "questions": [
+      {"en": "What does Mia decide about the fish?",
+        "options": ["It needs its own class.", "It can stay as it is.", "It should say nothing."],
+        "answer": 2, "line": 10},
+      {"en": "What does Ravi offer to do before the show?",
+        "options": ["Change the fish's sound", "Test the game with some kids", "Take away the fish's bone"],
+        "answer": 0, "line": 5},
+      {"en": "Where are they going to show the game?",
+        "options": ["At the library", "At the museum", "At the school"],
+        "answer": 0, "line": 8}
+    ]
+  },
+  {
+    "unit": "tech-u06", "kind": "dialog",
+    "titleTr": "Boş biletler", "titleEn": "Blank tickets",
+    "speakers": ["Kim", "Paolo"],
+    "lines": [
+      {"s": 0, "en": "Support, this is Kim. What's the problem?", "tr": "Destek hattı, ben Kim. Sorun nedir?"},
+      {"s": 1, "en": "I run the small swimming pool behind the theater, across from the museum. When I print tickets, I get a blank page.", "tr": "Tiyatronun arkasındaki, müzenin karşısındaki küçük yüzme havuzunu işletiyorum. Bilet yazdırınca boş sayfa çıkıyor."},
+      {"s": 0, "en": "Can you reproduce it now?", "tr": "Şu an aynı hatayı oluşturabilir misiniz?"},
+      {"s": 1, "en": "No, it's intermittent. Monday was fine. Tuesday was fine. Wednesday, nothing. My sister blames the printer, and my brother says it's a ghost.", "tr": "Hayır, arada bir oluyor. Pazartesi iyiydi. Salı iyiydi. Çarşamba hiçbir şey çıkmadı. Kız kardeşim yazıcıdan biliyor, abim de hayalet diyor."},
+      {"s": 0, "en": "Same browser? Same version?", "tr": "Tarayıcı aynı mı? Sürüm aynı mı?"},
+      {"s": 1, "en": "Yes. And the week before, it was a Wednesday, too.", "tr": "Evet. Ondan önceki hafta da çarşambaydı."},
+      {"s": 0, "en": "I think I've found the bug. The day goes in a small box on the ticket. That word is too long for it.", "tr": "Galiba hatayı buldum. Gün, biletteki küçük bir kutuya yazılıyor. O kelime kutuya sığmıyor."},
+      {"s": 1, "en": "So it isn't a ghost?", "tr": "Yani hayalet değil mi?"},
+      {"s": 0, "en": "No. And I don't need a screenshot. Just mail me one of the tickets.", "tr": "Hayır. Ekran görüntüsü de lazım değil. Siz bana biletlerden birini postalayın yeter."},
+      {"s": 1, "en": "A blank page?", "tr": "Boş sayfayı mı?"}
+    ],
+    "questions": [
+      {"en": "What does Kim want Paolo to send?",
+        "options": ["The name of his browser", "A picture of his screen", "One of the tickets"],
+        "answer": 2, "line": 8},
+      {"en": "On which day do the tickets go wrong?",
+        "options": ["On Monday", "On Wednesday", "On Tuesday"],
+        "answer": 1, "line": 5},
+      {"en": "What does Paolo's sister blame?",
+        "options": ["The printer", "The browser", "A ghost"],
+        "answer": 0, "line": 3}
+    ]
+  },
+  {
+    "unit": "tech-u07", "kind": "dialog",
+    "titleTr": "Bir dakikan var mı?", "titleEn": "Do you have a minute?",
+    "speakers": ["Aisha", "Pete"],
+    "lines": [
+      {"s": 0, "en": "Pete, do you have a minute? I'm stuck.", "tr": "Pete, bir dakikan var mı? Takıldım."},
+      {"s": 1, "en": "Sure. Let me get my coffee.", "tr": "Tabii. Kahvemi alayım."},
+      {"s": 0, "en": "The app is slow every morning. First I looked at the database and ruled it out. Then I read the logs.", "tr": "Uygulama her sabah yavaş. Önce veritabanına bakıp onu eledim. Sonra logları okudum."},
+      {"s": 1, "en": "Don't stop there. I'd check the jobs, too.", "tr": "Orada durma. Ben olsam görevlere de bakardım."},
+      {"s": 0, "en": "I suspected our new code after that. A bad assumption. OK, the jobs. The backup is fine, the update is fine, and... oh.", "tr": "Ondan sonra yeni koddan şüphelendim. Kötü bir varsayımdı. Peki, görevler. Yedekleme iyi, güncelleme iyi ve... aa."},
+      {"s": 1, "en": "Oh?", "tr": "Aa?"},
+      {"s": 0, "en": "It's the sales report! It should run at nine at night. I set it to nine in the morning.", "tr": "Satış raporu bu! Gece dokuzda çalışması lazım. Ben sabah dokuza ayarlamışım."},
+      {"s": 1, "en": "So that's the root cause?", "tr": "Yani kök neden bu mu?"},
+      {"s": 0, "en": "Yes! Pete, you're a genius.", "tr": "Evet! Pete, dâhisin."},
+      {"s": 1, "en": "I only told you where to look.", "tr": "Ben yalnız nereye bakacağını söyledim."},
+      {"s": 0, "en": "And that was good advice. Sara just listens, and Tom reads the logs with me.", "tr": "İyi bir tavsiyeydi işte. Sara yalnızca dinliyor, Tom da logları benimle birlikte okuyor."}
+    ],
+    "questions": [
+      {"en": "What did Aisha check first?",
+        "options": ["The new code", "The database", "The logs"],
+        "answer": 1, "line": 2},
+      {"en": "Which job runs at the wrong time?",
+        "options": ["The update", "The backup", "The sales report"],
+        "answer": 2, "line": 6},
+      {"en": "How did Pete help Aisha?",
+        "options": ["He gave her advice.", "He read the logs with her.", "He just listened."],
+        "answer": 0, "line": 10}
+    ]
+  },
+  {
+    "unit": "tech-u08", "kind": "monolog",
+    "titleTr": "Toplantıya gelemeyen Eli", "titleEn": "Eli can't come to standup",
+    "speakers": ["Eli"],
+    "lines": [
+      {"s": 0, "en": "Hi, team, it's Eli. I can't come up to the fifth floor for the standup, so here's my status.", "tr": "Selam ekip, ben Eli. Günlük toplantı için beşinci kata çıkamıyorum, durumumu buradan söylüyorum."},
+      {"s": 0, "en": "Yesterday I wrapped up the search page. This morning I picked up the ticket for the payment page, but now I'm blocked. The login page has to wait.", "tr": "Dün arama sayfasını bitirdim. Bu sabah ödeme sayfasının işini üstüme aldım ama şu an ilerleyemiyorum. Giriş sayfası bekleyecek."},
+      {"s": 0, "en": "I mean really blocked. I'm in the elevator, between the second and third floors.", "tr": "Gerçekten ilerleyemiyorum. Asansördeyim, ikinci katla üçüncü kat arasında."},
+      {"s": 0, "en": "The repair people estimate forty minutes, so I may be a little behind schedule.", "tr": "Tamirciler kırk dakika diyor, yani programın biraz gerisinde kalabilirim."},
+      {"s": 0, "en": "The good news is, it's very quiet in here, and I have my laptop. I've already closed four small things from the backlog.", "tr": "İyi haber şu: Burası çok sessiz, dizüstüm de yanımda. Bekleyen işlerden dört küçük işi kapattım bile."},
+      {"s": 0, "en": "Could somebody wait for me on the third floor and help me with the payment page? I can talk through the door. I have a sandwich and some tea. That page is my top priority.", "tr": "Biri beni üçüncü katta bekleyip ödeme sayfasında yardım edebilir mi? Kapının arkasından konuşabilirim. Sandviçim de çayım da var. Bir numaralı önceliğim o sayfa."}
+    ],
+    "questions": [
+      {"en": "Which page did Eli finish?",
+        "options": ["The payment page", "The search page", "The login page"],
+        "answer": 1, "line": 1},
+      {"en": "Where should somebody wait for Eli?",
+        "options": ["On the second floor", "On the fifth floor", "On the third floor"],
+        "answer": 2, "line": 5},
+      {"en": "What does Eli want from the team?",
+        "options": ["Help with some work", "Something to eat", "A little more time"],
+        "answer": 0, "line": 5}
+    ]
+  },
+  {
+    "unit": "tech-u09", "kind": "dialog",
+    "titleTr": "Kodun içindeki tarif", "titleEn": "A recipe in the code",
+    "speakers": ["Ivan", "Jo"],
+    "lines": [
+      {"s": 0, "en": "Jo, there's a soup recipe in our repository.", "tr": "Jo, kod depomuzda bir çorba tarifi var."},
+      {"s": 1, "en": "Oh no. I pushed it by mistake. I was on the wrong branch.", "tr": "Eyvah. Yanlışlıkla push'ladım. Yanlış daldaymışım."},
+      {"s": 0, "en": "I opened a pull request to take it out.", "tr": "Çıkarmak için bir pull request açtım."},
+      {"s": 1, "en": "Thank you. So it's gone?", "tr": "Sağ ol. Yani gitti mi?"},
+      {"s": 0, "en": "No. Sara commented that it needs less salt. Then Marco made his own commit. He added lemon.", "tr": "Hayır. Sara tuzu azaltmak lazım diye yorum yazdı. Sonra Marco kendi commit'ini attı. Limon ekledi."},
+      {"s": 1, "en": "Lemon? Mine has tomatoes. And there are no onions in it, I hope!", "tr": "Limon mu? Benimkinde domates var. İçine soğan koymamıştır umarım!"},
+      {"s": 0, "en": "I know. Now there's a merge conflict. We all want to try both soups, but nobody will approve anything until the recipe's gone.", "tr": "Biliyorum. Şimdi de birleştirme çakışması var. Hepimiz iki çorbayı da tatmak istiyoruz ama tarif çıkarılmadan kimse hiçbir şeyi onaylamayacak."},
+      {"s": 1, "en": "Fine, I'll take it out today. And I'll bring two pots on Thursday. Wednesday is bad for me, and nobody's here on Friday.", "tr": "Peki, bugün çıkarırım. Perşembe de iki tencere getiririm. Çarşamba bana uymaz, cuma da burada kimse olmuyor."},
+      {"s": 0, "en": "Great. Don't merge them.", "tr": "Harika. Yalnız onları birleştirme."}
+    ],
+    "questions": [
+      {"en": "Who added something to the recipe?",
+        "options": ["Sara", "Marco", "Ivan"],
+        "answer": 1, "line": 4},
+      {"en": "What does the team want before they approve anything?",
+        "options": ["To taste both soups", "To hear from Marco again", "To take the recipe out"],
+        "answer": 2, "line": 6},
+      {"en": "When will Jo bring the soup?",
+        "options": ["On Thursday", "On Friday", "On Wednesday"],
+        "answer": 0, "line": 7}
+    ]
+  },
+  {
+    "unit": "tech-u10", "kind": "monolog",
+    "titleTr": "Annemin çalışma masası", "titleEn": "My mother's desk",
+    "speakers": ["Teacher"],
+    "lines": [
+      {"s": 0, "en": "Let's look at three data structures on my family's desks.", "tr": "Üç veri yapısına bizim ailenin masalarında bakalım."},
+      {"s": 0, "en": "My mother keeps her letters in a pile. The newest goes on top, and she answers from the top. That's a stack.", "tr": "Annem mektuplarını üst üste koyar. En yenisi üste gelir, o da üstten cevaplar. Buna yığın denir."},
+      {"s": 0, "en": "It works well, unless you're at the bottom. My uncle just calls now.", "tr": "En altta değilsen gayet iyi işler. Dayım artık telefon ediyor."},
+      {"s": 0, "en": "My father is a queue. Oldest first, always in order. Very fair, and always late.", "tr": "Babam bir kuyruktur. Önce en eskisi, hep sırayla. Çok adil ve hep geç."},
+      {"s": 0, "en": "My sister is a hash table. Give her a name, that's the key, and the lookup takes a second. But it comes at a cost. She needs forty drawers.", "tr": "Ablam bir karma tablosu. Ona bir ad ver, anahtar o; araması bir saniye sürer. Ama bir bedeli var. Kırk çekmeceye ihtiyacı var."},
+      {"s": 0, "en": "My cousin waited two years for a reply because his letter was in the wrong one.", "tr": "Kuzenim, mektubu yanlış çekmeceye girdiği için iki yıl cevap bekledi."},
+      {"s": 0, "en": "For next week, draw your bedroom as a tree. The room is the root, and the closet is your first branch. Good luck in there.", "tr": "Gelecek haftaya yatak odanı bir ağaç olarak çiz. Kök, odanın kendisi; ilk dal da dolap. Orada kolay gelsin."}
+    ],
+    "questions": [
+      {"en": "Who answers the oldest letters first?",
+        "options": ["The sister", "The father", "The mother"],
+        "answer": 1, "line": 3},
+      {"en": "Why did the cousin wait two years?",
+        "options": ["The father is always late.", "Newer letters were always on top.", "The letter was lost in a drawer."],
+        "answer": 2, "line": 5},
+      {"en": "What should the students draw?",
+        "options": ["Their desk", "Their closet", "Their bedroom"],
+        "answer": 2, "line": 6}
+    ]
+  },
+  {
+    "unit": "tech-u11", "kind": "dialog",
+    "titleTr": "Mülakatta bir soru", "titleEn": "An interview question",
+    "speakers": ["Priya", "Glenn"],
+    "lines": [
+      {"s": 1, "en": "Here's the problem. You have a list of two hundred names. One is a duplicate. Find it.", "tr": "Soru şu. Elinizde iki yüz adlık bir liste var. Biri iki kere yazılmış. Bulun."},
+      {"s": 0, "en": "OK, let me think out loud. First idea: I'd sort the list, so the same names end up side by side.", "tr": "Peki, sesli düşüneyim. İlk fikrim: Listeyi sıralarım, aynı adlar yan yana gelir."},
+      {"s": 1, "en": "And if you're not allowed to change the order?", "tr": "Peki sırayı değiştirmeniz yasaksa?"},
+      {"s": 0, "en": "Then brute force. I'd compare every name with every other name. Two nested loops.", "tr": "O zaman kaba kuvvet. Her adı öbürlerinin hepsiyle karşılaştırırım. İç içe iki döngü."},
+      {"s": 1, "en": "Can we do better?", "tr": "Daha iyisini yapabilir miyiz?"},
+      {"s": 0, "en": "Yes. I'd go through it once and remember each name. That's linear. But why can't I change the order?", "tr": "Evet. Bir kere baştan sona geçip her adı aklımda tutarım. Bu doğrusal olur. Ama sırayı niye değiştiremiyorum?"},
+      {"s": 1, "en": "My sister wrote the names down, but my aunt put them in order for her seating plan. She'd notice.", "tr": "Adları kız kardeşim yazdı ama oturma planı için sıraya teyzem koydu. Fark eder."},
+      {"s": 0, "en": "Is this an edge case, or is it your party?", "tr": "Bu bir uç durum mu, yoksa sizin partiniz mi?"},
+      {"s": 1, "en": "It's on Saturday. I almost ordered one dinner too many, but that's fixed now. The invitations are the problem. They all say Sunday. Do you have a pencil?", "tr": "Cumartesi günü. Az kalsın bir yemek fazla sipariş ediyordum ama onu düzelttim. Sorun davetiyelerde. Hepsinde pazar yazıyor. Kaleminiz var mı?"}
+    ],
+    "questions": [
+      {"en": "What was Priya's first idea?",
+        "options": ["Put the names in order", "Compare each name with the others", "Go through the list once"],
+        "answer": 0, "line": 1},
+      {"en": "Who decided the order of the names?",
+        "options": ["Glenn himself", "Glenn's aunt", "Glenn's sister"],
+        "answer": 1, "line": 6},
+      {"en": "What mistake has Glenn made?",
+        "options": ["He's ordered an extra dinner.", "He's lost his aunt's plan.", "He's invited people for the wrong day."],
+        "answer": 2, "line": 8}
+    ]
+  },
+  {
+    "unit": "tech-u12", "kind": "dialog",
+    "titleTr": "Şemsiye raporu", "titleEn": "The umbrella report",
+    "speakers": ["Bea", "Ned"],
+    "lines": [
+      {"s": 0, "en": "Ned, my report takes forever. The store manager only wants the customers who bought an umbrella last year.", "tr": "Ned, raporum bir türlü bitmiyor. Mağaza müdürü yalnız geçen yıl şemsiye alan müşterileri istiyor."},
+      {"s": 1, "en": "How long is forever?", "tr": "Ne kadar sürüyor?"},
+      {"s": 0, "en": "I start the query and walk the dog. The park was too short, so now we go around the lake. Twelve minutes later, we're back, and it's only just done.", "tr": "Sorguyu başlatıp köpeği gezdiriyorum. Park kısa geliyordu, artık gölün çevresini dolaşıyoruz. On iki dakika sonra dönüyoruz, sorgu ancak bitmiş oluyor."},
+      {"s": 1, "en": "Let me take a look. Ah. It scans the whole table. Nine million rows, one by one.", "tr": "Bir bakayım. Hah. Bütün tabloyu tarıyor. Dokuz milyon satırı tek tek."},
+      {"s": 0, "en": "Is that bad? The sales team wrote it, not me.", "tr": "Kötü bir şey mi bu? Onu satış ekibi yazdı, ben değil."},
+      {"s": 1, "en": "People say it's like reading a phone book. To me, it's like looking for a lost dog, door by door. The product and the city have an index. I've added one for the date. Try it.", "tr": "Hep telefon rehberini baştan sona okumaya benzetirler. Bence kayıp bir köpeği kapı kapı aramak gibi. Ürünün ve şehrin indeksi var. Tarih için de bir tane ekledim. Hadi dene."},
+      {"s": 0, "en": "Oh. Two seconds.", "tr": "Aa. İki saniye."},
+      {"s": 1, "en": "You're welcome.", "tr": "Rica ederim."},
+      {"s": 0, "en": "Could you make it a little slower?", "tr": "Biraz yavaşlatabilir misin?"},
+      {"s": 1, "en": "Why?", "tr": "Niye?"},
+      {"s": 0, "en": "The dog's at the door. He heard me start the query.", "tr": "Köpek kapıda bekliyor. Sorguyu başlattığımı duydu."}
+    ],
+    "questions": [
+      {"en": "What does Ned say the old search was like?",
+        "options": ["Walking around a lake", "Looking for a lost dog", "Reading a phone book"],
+        "answer": 1, "line": 5},
+      {"en": "Where does Bea walk the dog now?",
+        "options": ["Around the lake", "Along the beach", "In the park"],
+        "answer": 0, "line": 2},
+      {"en": "Which column needed an index?",
+        "options": ["The city", "The product", "The date"],
+        "answer": 2, "line": 5}
+    ]
+  },
+  {
+    "unit": "tech-u13", "kind": "monolog",
+    "titleTr": "Aynı koltuk", "titleEn": "The same seat",
+    "speakers": ["Host"],
+    "lines": [
+      {"s": 0, "en": "In my first job, I wrote the booking system for a small theater. One night, two people bought the same seat in the same second.", "tr": "İlk işimde küçük bir tiyatronun rezervasyon sistemini yazmıştım. Bir gece iki kişi aynı saniyede aynı koltuğu satın aldı."},
+      {"s": 0, "en": "My code checked that the seat was free, and then it saved the record. No lock, no transaction. One simple constraint in the schema would've stopped it.", "tr": "Kodum koltuğun boş olduğuna bakıyor, sonra kaydı yazıyordu. Ne kilit vardı ne transaction. Şemaya konacak basit bir kısıt bunu önlerdi."},
+      {"s": 0, "en": "I went there to apologize. The manager had tried an extra chair, but it blocked the aisle, and the other rows were full. So he'd given them both free tickets for the next night.", "tr": "Özür dilemeye gittim. Müdür fazladan bir sandalye denemiş ama koridoru kapatmış, öbür sıralar da doluymuş. O da ikisine ertesi gece için bedava bilet vermiş."},
+      {"s": 0, "en": "They'd gone out for soup instead.", "tr": "Onlar da kalkıp çorba içmeye gitmişler."},
+      {"s": 0, "en": "I thought I'd fix it in one night. The manager gave me a month. The migration took a week.", "tr": "Bir gecede düzeltirim sanıyordum. Müdür bana bir ay verdi. Veritabanı geçişi (migration) bir hafta sürdü."},
+      {"s": 0, "en": "Years later, I got a postcard. He'd been a baker, and she'd sold flowers. They'd opened a bookstore together. It's called Row F.", "tr": "Yıllar sonra bir kartpostal geldi. Adam fırıncıymış, kadın da çiçek satıyormuş. Birlikte bir kitapçı açmışlar. Adı \"F Sırası.\""}
+    ],
+    "questions": [
+      {"en": "How did the manager solve the problem that night?",
+        "options": ["With seats in another row", "With free tickets", "With an extra chair"],
+        "answer": 1, "line": 2},
+      {"en": "How long did the repair of the system take?",
+        "options": ["A week", "A month", "A night"],
+        "answer": 0, "line": 4},
+      {"en": "What did the two customers open together?",
+        "options": ["A flower shop", "A bakery", "A bookstore"],
+        "answer": 2, "line": 5}
+    ]
+  },
+  {
+    "unit": "tech-u14", "kind": "dialog",
+    "titleTr": "Müzedeki dinozor", "titleEn": "The dinosaur at the museum",
+    "speakers": ["Ella", "Hank"],
+    "lines": [
+      {"s": 0, "en": "Tech support? The dinosaur's stopped again. His mouth is open, and a class of children is hiding behind me.", "tr": "Teknik destek mi? Dinozor yine durdu. Ağzı açık, bir sınıf dolusu çocuk da arkama saklandı."},
+      {"s": 1, "en": "When does he usually hang?", "tr": "Genelde ne zaman takılıyor?"},
+      {"s": 0, "en": "Around three, every day. We turn him on at ten, and the noon show is always fine.", "tr": "Her gün üç gibi. Onda açıyoruz, öğlen gösterisi hep sorunsuz geçiyor."},
+      {"s": 1, "en": "Sounds like a memory leak. Every time he roars, the process allocates some memory and never gives it back. Over time, there's none left.", "tr": "Bellek sızıntısına benziyor. Her kükreyişinde süreç biraz bellek ayırıyor ve hiç geri vermiyor. Zamanla bellek kalmıyor."},
+      {"s": 0, "en": "So he's full.", "tr": "Yani doydu."},
+      {"s": 1, "en": "That was my idea, too. But his memory's fine. It says here that somebody pressed the green button and terminated the process.", "tr": "Benim de aklıma o geldi. Ama belleği iyi. Burada birinin yeşil düğmeye basıp süreci sonlandırdığı yazıyor."},
+      {"s": 0, "en": "Oh. The cleaner's always here then, and she hates the noise.", "tr": "Haa. O saatte hep temizlikçi burada oluyor, gürültüden de nefret eder."},
+      {"s": 1, "en": "I'll talk to her tonight. Tell the children it's his operating system.", "tr": "Bu akşam onunla konuşurum. Sen çocuklara işletim sisteminden de."},
+      {"s": 0, "en": "They're six, Hank. I'll tell them he's at the dentist.", "tr": "Altı yaşındalar Hank. Dişçide derim."}
+    ],
+    "questions": [
+      {"en": "When does the dinosaur usually stop?",
+        "options": ["At ten", "At three", "At noon"],
+        "answer": 1, "line": 2},
+      {"en": "Why does the dinosaur stop every day?",
+        "options": ["Somebody presses the green button.", "The children stand too close.", "It uses up its memory."],
+        "answer": 0, "line": 5},
+      {"en": "What will Ella tell the children?",
+        "options": ["He's at the dentist.", "He's full.", "His operating system is old."],
+        "answer": 0, "line": 8}
+    ]
+  },
+  {
+    "unit": "tech-u15", "kind": "monolog",
+    "titleTr": "Bodrumdaki kablo", "titleEn": "The cable in the basement",
+    "speakers": ["Dale"],
+    "lines": [
+      {"s": 0, "en": "Hello, Ms. Ortega. This is Dale from Harbor Internet, getting back to you about your connection.", "tr": "Merhaba Ortega Hanım. Ben Harbor İnternet'ten Dale, bağlantınız için geri dönüyorum."},
+      {"s": 0, "en": "Everything looks fine on our side. No lost packets, normal latency. So I drove over to see why your office is unreachable every morning.", "tr": "Bizim tarafta her şey yolunda görünüyor. Kayıp paket yok, gecikme normal. Ben de ofisinize neden her sabah ulaşılamadığını görmeye geldim."},
+      {"s": 0, "en": "Your router was up, and the firewall was fine. Then I followed a cable down to the basement and found your switch, next to the bakery's back door.", "tr": "Yönlendiriciniz açıktı, güvenlik duvarında da sorun yoktu. Sonra bir kabloyu takip edip bodruma indim, switch'inizi fırının arka kapısının yanında buldum."},
+      {"s": 0, "en": "Before sunrise, the baker unplugs it and plugs in his mixer. He thought it was an old radio. His wife says it's for the doorbell.", "tr": "Fırıncı gün doğmadan onu prizden çekip mikserini takıyormuş. Eski bir radyo sanmış. Karısına göre de kapı ziline aitmiş."},
+      {"s": 0, "en": "He's very sorry. I've moved the switch up to your front desk. He had no bread left to give you, but he's fixed your doorbell on the second floor.", "tr": "Çok özür diliyor. Switch'i yukarıya, danışmanıza taşıdım. Size verecek ekmeği kalmamıştı ama ikinci kattaki kapı zilinizi tamir etti."}
+    ],
+    "questions": [
+      {"en": "What did the baker think the device was?",
+        "options": ["A doorbell", "An old radio", "A mixer"],
+        "answer": 1, "line": 3},
+      {"en": "Where is the device now?",
+        "options": ["On the second floor", "At the front desk", "In the basement"],
+        "answer": 1, "line": 4},
+      {"en": "What did the baker do to say sorry?",
+        "options": ["He left them some bread.", "He moved the switch upstairs.", "He fixed the doorbell."],
+        "answer": 2, "line": 4}
+    ]
+  },
+  {
+    "unit": "tech-u16", "kind": "dialog",
+    "titleTr": "Kar yüzünden kapalı", "titleEn": "Closed for snow",
+    "speakers": ["Ellis", "Joan"],
+    "lines": [
+      {"s": 0, "en": "Joan, why does the restaurant's site still say \"Closed for snow\"? It's May.", "tr": "Joan, restoranın sitesinde niye hâlâ \"Kar yüzünden kapalıyız\" yazıyor? Mayıstayız."},
+      {"s": 1, "en": "The backend's fine. I sent a request to the API, and the response says \"open.\"", "tr": "Arka uçta sorun yok. API'ye istek attım, cevapta \"açık\" yazıyor."},
+      {"s": 0, "en": "Then it's the cache.", "tr": "O zaman önbellektendir."},
+      {"s": 1, "en": "Yes. Somebody told the server to keep that page for a year, not an hour.", "tr": "Evet. Biri sunucuya o sayfayı bir saat değil, bir yıl sakla demiş."},
+      {"s": 0, "en": "Who would do that?", "tr": "Kim yapar bunu?"},
+      {"s": 1, "en": "It has your name on it, Ellis.", "tr": "Üstünde senin adın var Ellis."},
+      {"s": 0, "en": "From January? I was in Spain all month, Joan. You were using my login. Does the owner know?", "tr": "Ocaktan mı? Bütün ay İspanya'daydım Joan. Benim hesabımı sen kullanıyordun. Sahibi biliyor mu?"},
+      {"s": 1, "en": "Oh. Then it was me. No, she thinks people have stopped eating out.", "tr": "Aa. O zaman benmişim. Yok, insanlar artık dışarıda yemiyor sanıyor."},
+      {"s": 0, "en": "I'll clear it right now. Or tomorrow morning, before they open.", "tr": "Hemen temizliyorum. Ya da yarın sabah, onlar açmadan."},
+      {"s": 1, "en": "Wait until Monday. She's finished the bedroom, and now she finally has time to paint the kitchen. The bathroom's next.", "tr": "Pazartesiye kadar bekle. Yatak odasını bitirmiş, şimdi sonunda mutfağı boyayacak vakit bulmuş. Sırada banyo var."}
+    ],
+    "questions": [
+      {"en": "Whose mistake was it?",
+        "options": ["Joan's", "Ellis's", "The owner's"],
+        "answer": 0, "line": 7},
+      {"en": "When does Joan want to fix the page?",
+        "options": ["Right now", "Tomorrow morning", "On Monday"],
+        "answer": 2, "line": 9},
+      {"en": "Which room is the owner painting now?",
+        "options": ["The bedroom", "The kitchen", "The bathroom"],
+        "answer": 1, "line": 9}
+    ]
+  },
+  {
+    "unit": "tech-u17", "kind": "dialog",
+    "titleTr": "Tuhaf bir fonksiyon adı", "titleEn": "A strange function name",
+    "speakers": ["Rosa", "Kyle"],
+    "lines": [
+      {"s": 0, "en": "Before I approve this, Kyle, why is there a function called \"banana\"? Is it a joke?", "tr": "Bunu onaylamadan önce Kyle, neden \"muz\" diye bir fonksiyon var? Şaka mı bu?"},
+      {"s": 1, "en": "No, it was late, and I wanted something short. My wife thinks I was hungry.", "tr": "Yok, geç olmuştu, kısa bir şey olsun istedim. Karım aç olduğumu düşünüyor."},
+      {"s": 0, "en": "Think of readability. What does it do?", "tr": "Okunabilirliği düşün. Ne iş yapıyor?"},
+      {"s": 1, "en": "It adds the delivery fee. \"Apple\" adds the tax, and \"cherry\" adds the tip.", "tr": "Teslimat ücretini ekliyor. \"Elma\" vergiyi, \"kiraz\" da bahşişi ekliyor."},
+      {"s": 0, "en": "Then the naming should say so.", "tr": "O zaman adı da bunu söylesin."},
+      {"s": 1, "en": "That's a fair point. Anything else?", "tr": "Haklısın. Başka bir şey var mı?"},
+      {"s": 0, "en": "One nitpick. This comment says, \"Don't touch. Ask Martin.\" Who's Martin?", "tr": "Ufak bir not. Şu yorumda \"Dokunma. Martin'e sor\" yazıyor. Martin kim?"},
+      {"s": 1, "en": "A programmer. He left before I came, but he still plays soccer with our boss.", "tr": "Bir programcı. Ben gelmeden ayrılmış ama hâlâ patronla futbol oynuyor."},
+      {"s": 0, "en": "Have you considered deleting that part?", "tr": "O kısmı silmeyi düşündün mü?"},
+      {"s": 1, "en": "I tried. I thought we'd lose the comments, or a few old orders. All the prices turned into zeros.", "tr": "Denedim. Yorumlar gider, belki birkaç eski sipariş gider sanıyordum. Bütün fiyatlar sıfır oldu."},
+      {"s": 0, "en": "Then don't delete it. Get his number, and ask him about it. Rename the banana, and refactor the rest in a separate pull request.", "tr": "O zaman silme. Numarasını bulup ona sor. Muzun adını değiştir, kalanını da ayrı bir pull request'te düzenle."}
+    ],
+    "questions": [
+      {"en": "Why did Kyle choose the name \"banana\"?",
+        "options": ["It was short.", "It was funny.", "He was hungry."],
+        "answer": 0, "line": 1},
+      {"en": "What does \"banana\" add?",
+        "options": ["The tax", "The tip", "The delivery fee"],
+        "answer": 2, "line": 3},
+      {"en": "What does Rosa want to do with Martin's part?",
+        "options": ["Delete it this time", "Ask him about it", "Leave it alone"],
+        "answer": 1, "line": 10}
+    ]
+  },
+  {
+    "unit": "tech-u18", "kind": "dialog",
+    "titleTr": "Yine kırmızı", "titleEn": "Red again",
+    "speakers": ["Zoe", "Marc"],
+    "lines": [
+      {"s": 0, "en": "The build's red again. It's that flaky test, the one for the greeting.", "tr": "Build yine kırmızı. Yine o bir geçip bir kalan test, selamlama testi."},
+      {"s": 1, "en": "Did it pass this morning?", "tr": "Bu sabah geçmiş miydi?"},
+      {"s": 0, "en": "At ten, yes. At two, it failed. Nobody changed a line.", "tr": "Onda geçti. İkide kaldı. Kimse tek satır değiştirmedi."},
+      {"s": 1, "en": "Did you try it on staging?", "tr": "Staging'de denedin mi?"},
+      {"s": 0, "en": "On staging, on my laptop, on yours. It passes before lunch, and it fails after lunch.", "tr": "Staging'de, benim bilgisayarda, seninkinde. Öğleden önce geçiyor, öğleden sonra kalıyor."},
+      {"s": 1, "en": "What does the unit test expect?", "tr": "Birim testi ne bekliyor?"},
+      {"s": 0, "en": "After lunch, it expects \"Good afternoon.\" But the app still says... \"Good morning.\" Oh, come on.", "tr": "Öğleden sonra \"Tünaydın\" bekliyor. Ama uygulama hâlâ... \"Günaydın\" diyor. Yok artık."},
+      {"s": 1, "en": "So the test's right, and the app's wrong. Who writes code like that?", "tr": "Yani test doğru, uygulama yanlış. Böyle kodu kim yazar?"},
+      {"s": 0, "en": "Somebody who goes home at noon.", "tr": "Öğlen eve giden biri."},
+      {"s": 1, "en": "That was years ago, Zoe. I had a second job.", "tr": "Yıllar önceydi o Zoe. İkinci bir işim vardı."},
+      {"s": 0, "en": "I'll fix it. Can we still deploy this afternoon? Or tomorrow morning?", "tr": "Ben düzeltirim. Bugün öğleden sonra yine de canlıya alabilir miyiz? Ya da yarın sabah?"},
+      {"s": 1, "en": "Tonight. I want to release it before the next lunch.", "tr": "Bu gece. Yarınki öğleden önce yayınlamak istiyorum."}
+    ],
+    "questions": [
+      {"en": "What turns out to be wrong?",
+        "options": ["The app", "The test", "The staging server"],
+        "answer": 0, "line": 7},
+      {"en": "Why did Marc leave work early in the past?",
+        "options": ["He had another job.", "He started at breakfast time.", "He went home for lunch."],
+        "answer": 0, "line": 9},
+      {"en": "When does Marc want to release the app?",
+        "options": ["This afternoon", "Tomorrow morning", "Tonight"],
+        "answer": 2, "line": 11}
+    ]
+  },
+  {
+    "unit": "tech-u19", "kind": "dialog",
+    "titleTr": "Çiçekçide bir konuşma", "titleEn": "A talk at the flower shop",
+    "speakers": ["Mrs. Bloom", "Adil"],
+    "lines": [
+      {"s": 0, "en": "In plain English, please. I sell flowers.", "tr": "Lütfen sade bir dille. Ben çiçek satıyorum."},
+      {"s": 1, "en": "You have one big vulnerability. Everybody here uses the same credentials, even the students from last winter.", "tr": "Büyük bir açığınız var. Burada herkes aynı giriş bilgilerini kullanıyor, geçen kışki öğrenciler bile."},
+      {"s": 0, "en": "They were lovely kids. The driver was lazy, and my cousin was worse.", "tr": "Çok tatlı çocuklardı. Şoför tembeldi, kuzenim ondan da beterdi."},
+      {"s": 1, "en": "I'm sure. But think of it as one front door and a lot of copies of the key.", "tr": "Eminim. Ama şöyle düşünün: Tek bir kapı, bir sürü kopya anahtar."},
+      {"s": 0, "en": "Has somebody broken in?", "tr": "Biri mi girmiş?"},
+      {"s": 1, "en": "No clever exploit, no. But last week, somebody changed something on your website.", "tr": "Hayır, öyle zekice bir saldırı yok. Ama geçen hafta biri sitenizde bir şey değiştirmiş."},
+      {"s": 0, "en": "So that's why it's been so quiet! Is somebody else getting my calls?", "tr": "Demek o yüzden bu kadar sessizdi! Beni arayanlar başkasına mı gidiyor?"},
+      {"s": 1, "en": "No, the phone number's right. But the site says you're closed until spring. It's an authorization problem. Give everybody their own login, and let it expire when they leave.", "tr": "Hayır, telefon numarası doğru. Ama sitede bahara kadar kapalı olduğunuz yazıyor. Bu bir yetkilendirme sorunu. Herkese ayrı hesap verin, ayrılınca da süresi dolsun."},
+      {"s": 0, "en": "Closed! And we have far too many roses. The tulips and the lilies are gone.", "tr": "Kapalı ha! Bir de elimizde o kadar çok gül var ki. Laleler de zambaklar da bitti."}
+    ],
+    "questions": [
+      {"en": "Who did Mrs. Bloom like?",
+        "options": ["The driver", "The students", "Her cousin"],
+        "answer": 1, "line": 2},
+      {"en": "Why has the shop been so quiet?",
+        "options": ["The website says it's closed.", "The roses arrive too late.", "The calls go to another company."],
+        "answer": 0, "line": 7},
+      {"en": "Which flowers does the shop still have?",
+        "options": ["Roses", "Lilies", "Tulips"],
+        "answer": 0, "line": 8}
+    ]
+  },
+  {
+    "unit": "tech-u20", "kind": "monolog",
+    "titleTr": "Bir gecede yarım milyon", "titleEn": "Half a million in one evening",
+    "speakers": ["Tove"],
+    "lines": [
+      {"s": 0, "en": "My sister and I sell handmade hats. We make them in my kitchen and keep them in my basement, and until last spring, our website ran on an old machine in her garage.", "tr": "Ablamla el yapımı şapka satıyoruz. Onları benim mutfağımda yapıp benim bodrumumda saklıyoruz; geçen bahara kadar sitemiz de onun garajındaki eski bir makinede çalışıyordu."},
+      {"s": 0, "en": "Then we migrated to the cloud. Dad was afraid we'd lose the photos, and my sister kept asking about the bill. I just thought I'd never learn it.", "tr": "Sonra buluta geçtik. Babam fotoğrafları kaybederiz diye korkuyordu, ablam da durmadan faturayı soruyordu. Ben ise bunu hiç öğrenemem sanıyordum."},
+      {"s": 0, "en": "But there was autoscaling. More visitors, more virtual machines, and you only pay for what you use.", "tr": "Ama otomatik ölçeklenme vardı. Ziyaretçi artınca sanal makine de artıyor, yalnız kullandığın kadar ödüyorsun."},
+      {"s": 0, "en": "We'd sent hats to singers and actors, but in October, it was a chef who wore one on TV. Half a million people visited us in one evening.", "tr": "Şarkıcılara, oyunculara şapka yollamıştık ama ekimde televizyona bizim şapkayla çıkan bir şef oldu. Bir akşamda yarım milyon kişi geldi."},
+      {"s": 0, "en": "We had plenty of hats ready. But the infrastructure hit its quota in ten minutes, and the site was down until morning. We sold four.", "tr": "Elimizde bol bol şapka hazırdı. Ama altyapı on dakikada kotasına dayandı, site sabaha kadar kapalı kaldı. Dört tane sattık."},
+      {"s": 0, "en": "So now we have a bigger quota, and my sister and I each have two hundred hats.", "tr": "Artık daha büyük bir kotamız var, ablamla benim de kişi başı iki yüz şapkamız."}
+    ],
+    "questions": [
+      {"en": "What was the problem on the big evening?",
+        "options": ["The machine in the garage got too hot.", "The website went down for hours.", "There was almost nothing to sell."],
+        "answer": 1, "line": 4},
+      {"en": "What worried the sister about the move?",
+        "options": ["Losing the photos", "Learning something new", "The cost"],
+        "answer": 2, "line": 1},
+      {"en": "Who wore one of the hats on TV?",
+        "options": ["An actor", "A chef", "A singer"],
+        "answer": 1, "line": 3}
+    ]
+  },
+  {
+    "unit": "tech-u21", "kind": "dialog",
+    "titleTr": "Gece gelen alarm", "titleEn": "An alert at night",
+    "speakers": ["Nell", "Arjun"],
+    "lines": [
+      {"s": 0, "en": "Nell here. I'm on call.", "tr": "Ben Nell. Nöbetçiyim."},
+      {"s": 1, "en": "Sorry to wake you. We've got an incident. The map service is degraded, and errors crossed the threshold ten minutes ago.", "tr": "Uyandırdığım için özür dilerim. Bir olay var. Harita servisi yavaşladı, hatalar on dakika önce eşiği aştı."},
+      {"s": 0, "en": "How bad is it?", "tr": "Ne kadar kötü?"},
+      {"s": 1, "en": "One request in five is failing. The odd thing is, the whole spike is coming from the north coast.", "tr": "Beş istekten biri başarısız. Tuhaf olan şu: Artışın tamamı kuzey kıyısından geliyor."},
+      {"s": 0, "en": "An attack?", "tr": "Saldırı mı?"},
+      {"s": 1, "en": "That was my first thought. Then I looked at their searches. They're all looking for the same thing: home.", "tr": "İlk aklıma gelen oydu. Sonra aramalarına baktım. Hepsi aynı şeyi arıyor: Evi."},
+      {"s": 0, "en": "At this hour? Why on earth?", "tr": "Bu saatte mi? Ne alaka?"},
+      {"s": 1, "en": "The northern lights were out, so everybody drove up there. Now it's cloudy, the coast road's closed, and they're lost.", "tr": "Kuzey ışıkları çıkmıştı, herkes arabasına atlayıp oraya gitti. Şimdi hava bulutlu, sahil yolu kapalı, onlar da kaybolmuş."},
+      {"s": 0, "en": "So nothing's broken. We're just popular.", "tr": "Yani bozulan bir şey yok. Yalnızca çok seviliyoruz."},
+      {"s": 1, "en": "Popular and slow. I can mitigate it with a failover to the backup region, or we turn off the photos. Or we wait.", "tr": "Seviliyoruz ama yavaşız. Yedek bölgeye geçişle hafifletebilirim ya da fotoğrafları kapatırız. Ya da bekleriz."},
+      {"s": 0, "en": "Turn off the photos. You call our manager, and I'll write to customer support. And Arjun, which road is open? My sister's up there.", "tr": "Fotoğrafları kapat. Sen müdürümüzü ara, ben müşteri desteğe yazarım. Bir de Arjun, hangi yol açık? Ablam orada."}
+    ],
+    "questions": [
+      {"en": "Why are so many people using the map at once?",
+        "options": ["They can't find the way home.", "They're testing the backup region.", "They want a good view of the sky."],
+        "answer": 0, "line": 7},
+      {"en": "What does Nell choose to do about the slow map?",
+        "options": ["Move it to the backup region", "Wait until it gets better", "Turn off the photos"],
+        "answer": 2, "line": 10},
+      {"en": "Who is Nell going to write to?",
+        "options": ["The weather service", "Their manager", "Customer support"],
+        "answer": 2, "line": 10}
+    ]
+  },
+  {
+    "unit": "tech-u22", "kind": "monolog",
+    "titleTr": "Pazartesi günkü inceleme", "titleEn": "Monday's review",
+    "speakers": ["Manager"],
+    "lines": [
+      {"s": 0, "en": "Thanks for coming. This is a blameless postmortem, so nobody's on trial. That includes you, Rashid. You can take off the sunglasses.", "tr": "Geldiğiniz için sağ olun. Bu, suçlu aramayan bir inceleme, yani kimse yargılanmıyor. Buna sen de dâhilsin Rashid. Güneş gözlüğünü çıkarabilirsin."},
+      {"s": 0, "en": "The timeline, then. At four, a customer's orders vanished. At four thirty, our monitoring sent us a message. The customer is my mother-in-law. She has my number, but she only called at five.", "tr": "Zaman çizelgesine gelelim. Dörtte bir müşterinin siparişleri kayboldu. Dört buçukta izleme sistemimiz bize mesaj attı. Müşteri kayınvalidem. Numaram onda var ama ancak beşte aradı."},
+      {"s": 0, "en": "The runbook said, \"Delete the old folder.\" There were two, and both were called \"old.\" In hindsight, I'm amazed it took us three years.", "tr": "Kılavuzda \"Eski klasörü sil\" yazıyordu. İki tane vardı, ikisinin de adı \"eski\"ydi. Şimdi bakınca bunun üç yıl sonra başımıza gelmesine şaşıyorum."},
+      {"s": 0, "en": "What went well? Not the backup. It was a week old. But the store had everything on paper, and it was all back by six.", "tr": "İyi giden neydi? Yedek değil. Bir haftalıktı. Ama mağazada her şey kâğıtta duruyordu, saat altıda hepsi yerine gelmişti."},
+      {"s": 0, "en": "So, two action items. From now on, every folder has a person's name on it. Rashid offered to do that, but I'm the owner of that one. The other is to thank my mother-in-law.", "tr": "O hâlde iki iş maddesi var. Bundan sonra her klasörün üstünde bir kişinin adı olacak. Rashid yaparım dedi ama onun sorumlusu benim. Öbürü kayınvalideme teşekkür etmek."},
+      {"s": 0, "en": "For that, I'd like a volunteer.", "tr": "Onun için bir gönüllü arıyorum."}
+    ],
+    "questions": [
+      {"en": "When did the team notice the problem?",
+        "options": ["At four thirty", "At four", "At five"],
+        "answer": 0, "line": 1},
+      {"en": "How did the team hear about the missing orders?",
+        "options": ["A customer called the manager.", "The monitoring sent a message.", "Rashid saw it on the timeline."],
+        "answer": 1, "line": 1},
+      {"en": "Who is going to put names on the folders?",
+        "options": ["A volunteer", "Rashid", "The manager"],
+        "answer": 2, "line": 4}
+    ]
+  },
+  {
+    "unit": "tech-u23", "kind": "dialog",
+    "titleTr": "Elmaya bakan program", "titleEn": "Judging apples",
+    "speakers": ["Host", "Doctor Wen"],
+    "lines": [
+      {"s": 0, "en": "Doctor Wen, your team taught a computer to judge apples.", "tr": "Doktor Wen, ekibiniz bir bilgisayara elma değerlendirmeyi öğretti."},
+      {"s": 1, "en": "That was the idea. We had a dataset of six thousand photos, and after two weeks of training, the model's accuracy was ninety-eight percent.", "tr": "Amaç oydu. Altı bin fotoğraflık bir veri setimiz vardı, iki haftalık eğitimden sonra modelin doğruluğu yüzde doksan sekizdi."},
+      {"s": 0, "en": "And then?", "tr": "Sonra?"},
+      {"s": 1, "en": "Then we took it to an orchard, and it rejected everything. The farmer blamed the light, and my student blamed the camera.", "tr": "Sonra onu bir bahçeye götürdük, her şeyi reddetti. Çiftçi ışıktan bildi, öğrencim kameradan."},
+      {"s": 0, "en": "Who was right?", "tr": "Kim haklıydı?"},
+      {"s": 1, "en": "My colleague Ilse. First she thought it knew her face, because she was holding the good apples. Then she saw that the bad ones were always in the same box. It had learned the box.", "tr": "Meslektaşım Ilse. İyi elmaları kendisi tuttuğu için önce modelin onun yüzünü tanıdığını sandı. Sonra kötülerin hep aynı kutuda olduğunu gördü. Model kutuyu öğrenmiş."},
+      {"s": 0, "en": "How did you fix it?", "tr": "Nasıl düzelttiniz?"},
+      {"s": 1, "en": "New pictures, all on a plain table. We fine-tuned it, and now it gets ninety-one percent.", "tr": "Yeni fotoğraflarla, hepsi düz bir masada. İnce ayar yaptık, şimdi yüzde doksan bir tutturuyor."},
+      {"s": 0, "en": "So machine learning works without people now.", "tr": "Yani makine öğrenmesi artık insansız da çalışıyor."},
+      {"s": 1, "en": "Not entirely. Ilse wanted to check every box, the farmer wanted every second one, and now she does every tenth.", "tr": "Tam öyle değil. Ilse her kutuya bakmak istedi, çiftçi iki kutuda bir dedi, şimdi onuncu kutularda bakıyor."}
+    ],
+    "questions": [
+      {"en": "What had the model learned to recognize?",
+        "options": ["The box with the bad apples", "The farmer who grew the apples", "The person holding the good apples"],
+        "answer": 0, "line": 5},
+      {"en": "Who found the reason for the problem?",
+        "options": ["A student", "A colleague", "The farmer"],
+        "answer": 1, "line": 5},
+      {"en": "How often does somebody still check the boxes?",
+        "options": ["Every second box", "Every single box", "Every tenth box"],
+        "answer": 2, "line": 9}
+    ]
+  },
+  {
+    "unit": "tech-u24", "kind": "dialog",
+    "titleTr": "Üçüncü sıradan bir soru", "titleEn": "A question from the third row",
+    "speakers": ["Colin", "Guest"],
+    "lines": [
+      {"s": 0, "en": "So, to recap, our search is now twice as fast. That's the one takeaway I'd like you to keep. Questions? Yes, third row.", "tr": "Özetle, aramamız artık iki kat hızlı. Aklınızda tek bir şey kalacaksa bu kalsın. Soru var mı? Evet, üçüncü sıra."},
+      {"s": 1, "en": "Could you go back to the benchmark slide? Twice as fast as what? Your old version?", "tr": "Kıyaslama slaytına dönebilir misiniz? Neye göre iki kat hızlı? Eski sürümünüze göre mi?"},
+      {"s": 0, "en": "No, no. Our version from last month.", "tr": "Yok, yok. Geçen ayki sürümümüze göre."},
+      {"s": 1, "en": "And your main competitor's search?", "tr": "Peki en büyük rakibinizin araması?"},
+      {"s": 0, "en": "I don't have that number with me.", "tr": "O bilgi şu an yanımda değil."},
+      {"s": 1, "en": "It's at the bottom of the slide. In very small gray letters.", "tr": "Slaytın altında yazıyor. Minicik gri harflerle."},
+      {"s": 0, "en": "Ah. \"Competitor not included.\" I probably should've mentioned that caveat.", "tr": "Ah. \"Rakip dahil değildir.\" O çekinceyi herhâlde söylemeliydim."},
+      {"s": 1, "en": "A less friendly audience might call it misleading.", "tr": "Bu kadar anlayışlı olmayan bir salon buna yanıltıcı derdi."},
+      {"s": 0, "en": "If I understood you correctly, you'd like a fairer test.", "tr": "Doğru anladıysam daha adil bir test istiyorsunuz."},
+      {"s": 1, "en": "I'd like to run one, actually. I teach history, so I always read the fine print. My friend teaches statistics across the street, and her students need a project.", "tr": "Aslında o testi ben yaptırmak istiyorum. Tarih öğretiyorum, küçük yazıları hep okurum. Arkadaşım karşıda istatistik öğretiyor, öğrencilerine de bir proje lazım."},
+      {"s": 0, "en": "And what would that cost us? Coffee? T-shirts?", "tr": "Peki bu bize kaça patlar? Kahveye mi? Tişörte mi?"},
+      {"s": 1, "en": "Pizza. And larger letters.", "tr": "Pizzaya. Bir de daha büyük harflere."}
+    ],
+    "questions": [
+      {"en": "What bothers the guest about Colin's claim?",
+        "options": ["It leaves out the main competitor.", "It comes from Colin's own students.", "It's based on a very old product."],
+        "answer": 0, "line": 6},
+      {"en": "What does the guest teach?",
+        "options": ["Statistics", "History", "Design"],
+        "answer": 1, "line": 9},
+      {"en": "What does the guest ask for in return?",
+        "options": ["T-shirts", "Pizza", "Coffee"],
+        "answer": 1, "line": 11}
+    ]
+  },
+  {
+    "unit": "tech-u25", "kind": "dialog",
+    "titleTr": "Fırının yeni sistemi", "titleEn": "A new system for the bakery",
+    "speakers": ["Petra", "Sol"],
+    "lines": [
+      {"s": 0, "en": "At a high level, we split the monolith into eleven microservices, with a message queue in the middle and a load balancer in front.", "tr": "Genel hatlarıyla, tek parça uygulamayı on bir mikroservise bölüyoruz; ortada bir mesaj kuyruğu, önde de bir yük dengeleyici var."},
+      {"s": 1, "en": "Impressive. How many orders does the bakery get a day?", "tr": "Etkileyici. Fırına günde kaç sipariş geliyor?"},
+      {"s": 0, "en": "Sixty. But let's say it grows.", "tr": "Altmış. Ama diyelim ki büyüdü."},
+      {"s": 1, "en": "To what?", "tr": "Kaça?"},
+      {"s": 0, "en": "Seventy?", "tr": "Yetmişe?"},
+      {"s": 1, "en": "Petra, where's the bottleneck today?", "tr": "Petra, bugünkü darboğaz nerede?"},
+      {"s": 0, "en": "Honestly? The mixer. The ovens are fine, and so is the van.", "tr": "Dürüst olayım mı? Hamur makinesi. Fırınlar iyi, kamyonet de iyi."},
+      {"s": 1, "en": "And the single point of failure?", "tr": "Peki tek arıza noktası?"},
+      {"s": 0, "en": "That would be Mr. Haas. Nobody else knows the recipes, and he's going on vacation in August.", "tr": "O da Haas Bey. Tarifleri ondan başka bilen yok, ağustosta da tatile çıkıyor."},
+      {"s": 1, "en": "Then here's my design. We keep the monolith, Mr. Haas writes everything down before August, and the bakery buys a second mixer.", "tr": "O zaman benim tasarımım şu: Monolit kalıyor, Haas Bey ağustostan önce her şeyi yazıyor, fırın da ikinci bir hamur makinesi alıyor."},
+      {"s": 0, "en": "Can I at least keep the load balancer?", "tr": "Bari yük dengeleyici kalsa?"},
+      {"s": 1, "en": "For sixty orders? They've got a van.", "tr": "Altmış sipariş için mi? Kamyonetleri var ya."}
+    ],
+    "questions": [
+      {"en": "Why does Mr. Haas matter so much?",
+        "options": ["Only he can pay for the system.", "Only he knows the recipes.", "Only he can repair the mixer."],
+        "answer": 1, "line": 8},
+      {"en": "What does Sol want the bakery to buy?",
+        "options": ["A mixer", "An oven", "A van"],
+        "answer": 0, "line": 9},
+      {"en": "What is Mr. Haas going to do in August?",
+        "options": ["Open a second bakery", "Write down the recipes", "Go on vacation"],
+        "answer": 2, "line": 8}
+    ]
+  },
+  {
+    "unit": "tech-u26", "kind": "monolog",
+    "titleTr": "Köprünün yazılımı", "titleEn": "Software for a bridge",
+    "speakers": ["Engineer"],
+    "lines": [
+      {"s": 0, "en": "Good evening. I'm here to justify spending public money to replace software that's older than my assistant.", "tr": "İyi akşamlar. Bugün, asistanımdan yaşlı bir yazılımı değiştirmek için kamu parası harcamayı savunmaya geldim."},
+      {"s": 0, "en": "We looked at three options. I came in wanting to replace the bridge's control system and its motors all at once.", "tr": "Üç seçeneğe baktık. Ben başta köprünün kontrol sistemini de motorlarını da tek seferde değiştirmek istiyordum."},
+      {"s": 0, "en": "The hospital had even agreed to a closed bridge. But all those motors at once would've cost twice this year's budget.", "tr": "Hastane köprünün kapanmasına bile razı olmuştu. Ama bütün motorlar birden, bu yılki bütçenin iki katına mal olacaktı."},
+      {"s": 0, "en": "The cheaper alternative was a ready-made system. The drawback is that somebody has to sit beside it day and night.", "tr": "Daha ucuz seçenek hazır bir sistemdi. Kötü yanı, birinin gece gündüz başında oturması gerekiyor."},
+      {"s": 0, "en": "So my proposal is the dull one. A phased replacement, one motor at a time, on Tuesday nights. Mondays are for the ships, and Sundays are for the runners.", "tr": "O yüzden önerim sıkıcı olanı. Aşamalı bir değişim: Her seferinde bir motor, salı geceleri. Pazartesiler gemilerin, pazarlar koşucuların."},
+      {"s": 0, "en": "The trade-off is time. It'll take two years. But the way I see it, simplicity outweighs speed when people are standing on the thing.", "tr": "Bunun bedeli zaman. İki yıl sürecek. Ama bence, insanlar üstünde dururken sadelik hızdan ağır basar."},
+      {"s": 0, "en": "If I've done my job, you'll never hear from me again.", "tr": "İşimi iyi yaparsam benden bir daha haber almayacaksınız."}
+    ],
+    "questions": [
+      {"en": "Why did the engineer give up the first plan?",
+        "options": ["Somebody would have to watch it at night.", "The bridge would be closed for weeks.", "The new motors would cost too much."],
+        "answer": 2, "line": 2},
+      {"en": "What is the problem with the cheaper system?",
+        "options": ["The bridge has to close.", "Somebody has to watch it.", "It takes two years."],
+        "answer": 1, "line": 3},
+      {"en": "When will the crew work on the motors?",
+        "options": ["On Tuesday nights", "On Monday nights", "On Sunday nights"],
+        "answer": 0, "line": 4}
+    ]
+  }
+]}

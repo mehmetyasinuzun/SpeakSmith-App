@@ -9007,17 +9007,6 @@
     ]
   },
   {
-    "english": "race condition",
-    "turkish": "yarış durumu (işlemlerin sırasına bağlı hata)",
-    "example": "The duplicate orders come from a race condition when people double-click the button.",
-    "exampleTr": "Yinelenen siparişler, insanlar düğmeye çift tıkladığında oluşan bir yarış durumundan kaynaklanıyor.",
-    "level": "C1",
-    "tags": [
-      "technology",
-      "engineering"
-    ]
-  },
-  {
     "english": "memory leak",
     "turkish": "bellek sızıntısı",
     "example": "There's a memory leak somewhere, because the app gets slower the longer it runs.",
@@ -9027,18 +9016,6 @@
       "technology",
       "engineering"
     ]
-  },
-  {
-    "english": "technical debt",
-    "turkish": "teknik borç",
-    "example": "We spend every fourth sprint paying down technical debt, and it's made a real difference.",
-    "exampleTr": "Her dördüncü sprinti teknik borcu azaltmaya ayırıyoruz ve bu gerçekten fark yarattı.",
-    "level": "C1",
-    "tags": [
-      "technology",
-      "engineering"
-    ],
-    "tipTr": "\"pay down technical debt\" yerleşik bir eşdizimdir."
   },
   {
     "english": "defect",
@@ -12002,7 +11979,7 @@
     "english": "instruct",
     "turkish": "talimat vermek; ders vermek, eğitmek",
     "example": "Our teacher instructed us to write the essay without using any AI tools.",
-    "exampleTr": "Öğretmenimiz ödevi hiçbir yapay zekâ aracı kullanmadan yazmamızı söyledi.",
+    "exampleTr": "Öğretmenimiz kompozisyonu hiçbir yapay zekâ aracı kullanmadan yazmamız için talimat verdi.",
     "level": "C1",
     "tags": [
       "verbs",
@@ -19741,16 +19718,5 @@
       "media"
     ],
     "tipTr": "İngiliz İngilizcesi, gündelik; ABD'de \"TV\" denir."
-  },
-  {
-    "english": "brolly",
-    "turkish": "şemsiye (gündelik)",
-    "example": "Take a brolly with you; it's supposed to pour this afternoon.",
-    "exampleTr": "Yanına bir şemsiye al, öğleden sonra sağanak yağmur bekleniyor.",
-    "level": "C1",
-    "tags": [
-      "home"
-    ],
-    "tipTr": "İngiliz İngilizcesi, gündelik; ABD'de \"umbrella\" denir."
   }
 ]

@@ -1,0 +1,1941 @@
+{
+  "level": "Tech",
+  "track": "tech",
+  "version": 1,
+  "units": [
+    {
+      "id": "tech-u01",
+      "titleTr": "Bilgisayar ve donanım",
+      "titleEn": "Computers and hardware",
+      "words": [
+        "computer",
+        "device",
+        "hardware",
+        "keyboard",
+        "cable",
+        "plug in",
+        "storage",
+        "memory",
+        "CPU",
+        "monitor",
+        "restart",
+        "shut down",
+        "overheat"
+      ],
+      "synonyms": {},
+      "phrases": [
+        {
+          "phrase": "it doesn't turn on",
+          "turkish": "açılmıyor",
+          "example": "My monitor has a red light, but it doesn't turn on.",
+          "exampleTr": "Monitörümün kırmızı ışığı yanıyor ama açılmıyor."
+        },
+        {
+          "phrase": "it's really slow",
+          "turkish": "çok yavaş",
+          "example": "My computer is on, but it's really slow today.",
+          "exampleTr": "Bilgisayarım açık ama bugün çok yavaş."
+        },
+        {
+          "phrase": "run out of storage",
+          "turkish": "depolama alanı bitmek",
+          "example": "We run out of storage every month.",
+          "exampleTr": "Depolama alanımız her ay bitiyor."
+        },
+        {
+          "phrase": "try another",
+          "turkish": "başka bir … denemek",
+          "example": "Can you try another cable first?",
+          "exampleTr": "Önce başka bir kablo dener misin?"
+        },
+        {
+          "phrase": "turn it off and on again",
+          "turkish": "kapatıp yeniden açmak",
+          "example": "Turn it off and on again, and then call me.",
+          "exampleTr": "Kapatıp yeniden aç, sonra beni ara."
+        }
+      ],
+      "sayPrompts": [
+        {
+          "prompt": "Your computer is very slow today. Tell the IT person about it.",
+          "promptTr": "Bilgisayarın bugün çok yavaş. Bunu BT çalışanına anlat.",
+          "answer": "My computer is really slow today. I restarted it, but nothing changed. Maybe it needs more memory.",
+          "answerTr": "Bilgisayarım bugün çok yavaş. Yeniden başlattım ama bir şey değişmedi. Belki daha çok belleğe ihtiyacı var."
+        },
+        {
+          "prompt": "What devices do you use for work or study?",
+          "promptTr": "İş ya da ders için hangi cihazları kullanıyorsun?",
+          "answer": "I use a laptop and a big monitor. I also have a good keyboard because I write a lot.",
+          "answerTr": "Bir dizüstü ve büyük bir monitör kullanıyorum. Çok yazdığım için iyi bir klavyem de var."
+        },
+        {
+          "prompt": "Your friend's monitor doesn't turn on. What should she check first?",
+          "promptTr": "Arkadaşının monitörü açılmıyor. Önce neye bakmalı?",
+          "answer": "First, check the cable and plug it in again. Then restart the computer. If it still doesn't work, try another monitor.",
+          "answerTr": "Önce kabloya bak ve yeniden tak. Sonra bilgisayarı yeniden başlat. Hâlâ çalışmıyorsa başka bir monitör dene."
+        }
+      ]
+    },
+    {
+      "id": "tech-u02",
+      "titleTr": "Dosyalar ve programlar",
+      "titleEn": "Files and programs",
+      "words": [
+        "software",
+        "code",
+        "file",
+        "folder",
+        "save",
+        "install",
+        "run",
+        "update",
+        "freeze",
+        "crash",
+        "back up",
+        "log in",
+        "username",
+        "error message"
+      ],
+      "synonyms": {},
+      "phrases": [
+        {
+          "phrase": "I can't open",
+          "turkish": "…i açamıyorum",
+          "example": "I can't open the file you sent me.",
+          "exampleTr": "Bana gönderdiğin dosyayı açamıyorum."
+        },
+        {
+          "phrase": "it says",
+          "turkish": "(ekranda) … yazıyor",
+          "example": "I click the button, and it says \"access denied.\"",
+          "exampleTr": "Düğmeye tıklıyorum, ekranda \"erişim reddedildi\" yazıyor."
+        },
+        {
+          "phrase": "save it as",
+          "turkish": "… olarak kaydetmek",
+          "example": "Open the file and save it as a PDF.",
+          "exampleTr": "Dosyayı aç ve PDF olarak kaydet."
+        },
+        {
+          "phrase": "the latest version",
+          "turkish": "en son sürüm",
+          "example": "Do you have the latest version of the app?",
+          "exampleTr": "Uygulamanın en son sürümü sende var mı?"
+        },
+        {
+          "phrase": "every time I",
+          "turkish": "her … yaptığımda",
+          "example": "It crashes every time I open a big file.",
+          "exampleTr": "Her büyük dosya açtığımda çöküyor."
+        }
+      ],
+      "sayPrompts": [
+        {
+          "prompt": "An app on your computer crashes a lot. Explain when it happens.",
+          "promptTr": "Bilgisayarındaki bir uygulama sık sık çöküyor. Ne zaman olduğunu anlat.",
+          "answer": "It crashes every time I open a big file. First the screen freezes, and then I see an error message. I have the latest version.",
+          "answerTr": "Her büyük dosya açtığımda çöküyor. Önce ekran donuyor, sonra bir hata mesajı görüyorum. En son sürüm bende."
+        },
+        {
+          "prompt": "Where do you keep your important files?",
+          "promptTr": "Önemli dosyalarını nerede tutuyorsun?",
+          "answer": "I keep them in one folder with my name on it. I back up that folder every Friday.",
+          "answerTr": "Hepsini adımın yazdığı tek bir klasörde tutuyorum. O klasörü her cuma yedekliyorum."
+        },
+        {
+          "prompt": "You can't log in on your first day at work. Ask for help.",
+          "promptTr": "İşteki ilk gününde giriş yapamıyorsun. Yardım iste.",
+          "answer": "Hi, I can't log in to my computer. I think my username is wrong. Can you check it, please?",
+          "answerTr": "Merhaba, bilgisayarıma giriş yapamıyorum. Sanırım kullanıcı adım yanlış. Kontrol edebilir misin lütfen?"
+        }
+      ]
+    },
+    {
+      "id": "tech-u03",
+      "titleTr": "Değişkenler ve veri türleri",
+      "titleEn": "Variables and data types",
+      "words": [
+        "variable",
+        "value",
+        "data type",
+        "integer",
+        "string",
+        "character",
+        "boolean",
+        "null",
+        "constant",
+        "array",
+        "declare",
+        "assign",
+        "syntax"
+      ],
+      "synonyms": {},
+      "phrases": [
+        {
+          "phrase": "it stores",
+          "turkish": "…i tutuyor, saklıyor",
+          "example": "This variable is simple: it stores the total price.",
+          "exampleTr": "Bu değişken basit: toplam fiyatı tutuyor."
+        },
+        {
+          "phrase": "by default",
+          "turkish": "varsayılan olarak",
+          "example": "The value is zero by default.",
+          "exampleTr": "Değer varsayılan olarak sıfır."
+        },
+        {
+          "phrase": "set it to",
+          "turkish": "(değeri) … yapmak",
+          "example": "If the name is empty, set it to null.",
+          "exampleTr": "Ad boşsa değeri null yap."
+        },
+        {
+          "phrase": "stand for",
+          "turkish": "(kısaltma) … demek, …i temsil etmek",
+          "example": "What does the letter \"n\" stand for here?",
+          "exampleTr": "Buradaki \"n\" harfi neyi temsil ediyor?"
+        },
+        {
+          "phrase": "convert it to",
+          "turkish": "…e dönüştürmek",
+          "example": "The price is a string, so convert it to a number.",
+          "exampleTr": "Fiyat string, o yüzden sayıya dönüştür."
+        }
+      ],
+      "sayPrompts": [
+        {
+          "prompt": "A teammate asks why you store phone numbers as strings. Explain.",
+          "promptTr": "Ekip arkadaşın telefon numaralarını neden string olarak tuttuğunu soruyor. Açıkla.",
+          "answer": "Some phone numbers start with zero. If we store the value as an integer, we lose that zero. We also never do math with it, so a string is better.",
+          "answerTr": "Bazı telefon numaraları sıfırla başlıyor. Değeri tam sayı olarak saklarsak o sıfırı kaybederiz. Zaten onunla hesap da yapmıyoruz, yani string daha iyi."
+        },
+        {
+          "prompt": "Explain what a variable is to someone who has never written code.",
+          "promptTr": "Hiç kod yazmamış birine değişkenin ne olduğunu anlat.",
+          "answer": "A variable is like a box with a name on it. You put a value inside, and you can change it later. A constant is a box you can't open again.",
+          "answerTr": "Değişken, üzerinde adı yazan bir kutu gibidir. İçine bir değer koyarsın, sonra değiştirebilirsin. Sabit ise bir daha açamadığın kutudur."
+        },
+        {
+          "prompt": "Your code fails because one field is empty. Tell your teammate what's happening.",
+          "promptTr": "Bir alan boş olduğu için kodun hata veriyor. Ekip arkadaşına neler olduğunu anlat.",
+          "answer": "The email field is null for some users. My code expects a string, so it fails. I'll set it to an empty string by default.",
+          "answerTr": "Bazı kullanıcılarda e-posta alanı null. Kodum string bekliyor, o yüzden hata veriyor. Varsayılan olarak boş string vereceğim."
+        }
+      ]
+    },
+    {
+      "id": "tech-u04",
+      "titleTr": "Fonksiyonlar ve döngüler",
+      "titleEn": "Functions and loops",
+      "words": [
+        "function",
+        "parameter",
+        "argument",
+        "return",
+        "call",
+        "loop",
+        "condition",
+        "iterate",
+        "input",
+        "output",
+        "line",
+        "compile",
+        "library",
+        "script"
+      ],
+      "synonyms": {},
+      "phrases": [
+        {
+          "phrase": "go through",
+          "turkish": "tek tek üzerinden geçmek",
+          "example": "We go through the orders one by one.",
+          "exampleTr": "Siparişlerin üzerinden tek tek geçiyoruz."
+        },
+        {
+          "phrase": "it takes",
+          "turkish": "(girdi olarak) … alıyor",
+          "example": "This function is short: it takes a date and returns a day.",
+          "exampleTr": "Bu fonksiyon kısa: bir tarih alıp gün döndürüyor."
+        },
+        {
+          "phrase": "make sure",
+          "turkish": "…den emin olmak",
+          "example": "Make sure the list isn't empty before the loop starts.",
+          "exampleTr": "Döngü başlamadan önce listenin boş olmadığından emin ol."
+        },
+        {
+          "phrase": "in other words",
+          "turkish": "yani, başka bir deyişle",
+          "example": "In other words, the loop runs once for each user.",
+          "exampleTr": "Yani döngü her kullanıcı için bir kez çalışıyor."
+        },
+        {
+          "phrase": "under the hood",
+          "turkish": "arka planda, perde arkasında",
+          "example": "It looks simple, but it calls a library under the hood.",
+          "exampleTr": "Basit görünüyor ama arka planda bir kütüphane çağırıyor."
+        }
+      ],
+      "sayPrompts": [
+        {
+          "prompt": "Describe a small function you wrote or used: what it takes and what it returns.",
+          "promptTr": "Yazdığın ya da kullandığın küçük bir fonksiyonu anlat: ne alıyor, ne döndürüyor?",
+          "answer": "I wrote a function that takes a list of prices and returns the total. It goes through the list and adds each value.",
+          "answerTr": "Fiyat listesi alıp toplamı döndüren bir fonksiyon yazdım. Listenin üzerinden geçip her değeri ekliyor."
+        },
+        {
+          "prompt": "A new teammate asks what this loop does. It counts the users who are online.",
+          "promptTr": "Yeni bir ekip arkadaşın bu döngünün ne yaptığını soruyor. Döngü çevrim içi kullanıcıları sayıyor.",
+          "answer": "The loop iterates over all the users. If the condition is true, so the user is online, it adds one. At the end, we have the number of online users.",
+          "answerTr": "Bütün kullanıcıların üzerinden tek tek geçiyor. Koşul sağlanırsa, yani kullanıcı çevrim içiyse, bir ekliyor. Sonunda çevrim içi kullanıcı sayısını buluyoruz."
+        },
+        {
+          "prompt": "Your code doesn't compile after you changed one line. Ask a teammate for help.",
+          "promptTr": "Bir satırı değiştirdikten sonra kodun derlenmiyor. Ekip arkadaşından yardım iste.",
+          "answer": "Do you have a minute? I changed one line, and now the code doesn't compile. The error is on line twelve, but I don't see anything wrong there.",
+          "answerTr": "Bir dakikan var mı? Bir satırı değiştirdim, şimdi kod derlenmiyor. Hata on ikinci satırda ama orada yanlış bir şey göremiyorum."
+        }
+      ]
+    },
+    {
+      "id": "tech-u05",
+      "titleTr": "Sınıflar ve nesneler",
+      "titleEn": "Classes and objects",
+      "words": [
+        "class",
+        "object",
+        "instance",
+        "field",
+        "method",
+        "constructor",
+        "inheritance",
+        "interface",
+        "abstraction",
+        "polymorphism",
+        "override",
+        "reuse"
+      ],
+      "synonyms": {},
+      "phrases": [
+        {
+          "phrase": "a kind of",
+          "turkish": "bir tür …",
+          "example": "An admin is just a kind of user.",
+          "exampleTr": "Yönetici de sonuçta bir tür kullanıcı."
+        },
+        {
+          "phrase": "be responsible for",
+          "turkish": "…den sorumlu olmak",
+          "example": "One class should be responsible for one job.",
+          "exampleTr": "Bir sınıf tek bir işten sorumlu olmalı."
+        },
+        {
+          "phrase": "keep things simple",
+          "turkish": "işi basit tutmak",
+          "example": "We use one class here to keep things simple.",
+          "exampleTr": "İşi basit tutmak için burada tek sınıf kullanıyoruz."
+        },
+        {
+          "phrase": "that way",
+          "turkish": "böylece, öyle olunca",
+          "example": "That way, we can reuse the same code.",
+          "exampleTr": "Böylece aynı kodu yeniden kullanabiliyoruz."
+        },
+        {
+          "phrase": "where does it come from",
+          "turkish": "nereden geliyor",
+          "example": "This value looks strange. Where does it come from?",
+          "exampleTr": "Bu değer tuhaf görünüyor. Nereden geliyor?"
+        }
+      ],
+      "sayPrompts": [
+        {
+          "prompt": "Explain the difference between a class and an object with an everyday example.",
+          "promptTr": "Sınıf ile nesne arasındaki farkı günlük bir örnekle anlat.",
+          "answer": "A class is like a recipe, and an object is the cake. You can make many cakes from one recipe. Each cake is an instance.",
+          "answerTr": "Sınıf bir tarif gibidir, nesne ise kektir. Tek tariften birçok kek yapabilirsin. Her kek o tarifin bir örneğidir."
+        },
+        {
+          "prompt": "A teammate copied the same code into three classes. Suggest a better way.",
+          "promptTr": "Ekip arkadaşın aynı kodu üç sınıfa kopyalamış. Daha iyi bir yol öner.",
+          "answer": "I see the same method in three classes. Could we put it in one place and reuse it? That way, we only fix it once.",
+          "answerTr": "Aynı metodu üç sınıfta görüyorum. Tek bir yere koyup yeniden kullanabilir miyiz? Böylece onu yalnız bir kez düzeltiriz."
+        },
+        {
+          "prompt": "What does this class do? It's a Report class that creates PDF files.",
+          "promptTr": "Bu sınıf ne iş yapıyor? PDF dosyası üreten bir Report sınıfı.",
+          "answer": "This class is responsible for creating reports. The constructor takes the title and the date. Then one method makes the PDF file.",
+          "answerTr": "Bu sınıf rapor oluşturmaktan sorumlu. Kurucu metot başlığı ve tarihi alıyor. Sonra bir metot PDF dosyasını hazırlıyor."
+        }
+      ]
+    },
+    {
+      "id": "tech-u06",
+      "titleTr": "Hatayı tarif etmek",
+      "titleEn": "Describing a bug",
+      "words": [
+        "bug",
+        "reproduce",
+        "steps to reproduce",
+        "expected",
+        "actual",
+        "browser",
+        "version",
+        "trigger",
+        "affect",
+        "exception",
+        "throw",
+        "intermittent",
+        "severity",
+        "screenshot"
+      ],
+      "synonyms": {},
+      "phrases": [
+        {
+          "phrase": "it happens when",
+          "turkish": "… olunca oluyor",
+          "example": "It happens when you enter an old coupon.",
+          "exampleTr": "Eski bir kupon girince oluyor."
+        },
+        {
+          "phrase": "a blank page",
+          "turkish": "boş, bembeyaz bir sayfa",
+          "example": "I click Pay, and I see a blank page.",
+          "exampleTr": "Öde'ye tıklıyorum, bembeyaz bir sayfa görüyorum."
+        },
+        {
+          "phrase": "it works on my machine",
+          "turkish": "bende çalışıyor",
+          "example": "That's strange; it works on my machine.",
+          "exampleTr": "Tuhaf, bende çalışıyor."
+        },
+        {
+          "phrase": "instead of",
+          "turkish": "…in yerine",
+          "example": "I get an error instead of the receipt.",
+          "exampleTr": "Makbuz yerine hata alıyorum."
+        },
+        {
+          "phrase": "it only affects",
+          "turkish": "yalnız …i etkiliyor",
+          "example": "It only affects users with an old version.",
+          "exampleTr": "Yalnız eski sürümü kullananları etkiliyor."
+        }
+      ],
+      "sayPrompts": [
+        {
+          "prompt": "You found a bug: the search button does nothing on phones. Report it to a developer.",
+          "promptTr": "Bir hata buldun: Arama düğmesi telefonda hiçbir şey yapmıyor. Bunu bir yazılımcıya bildir.",
+          "answer": "I found a bug in the search. On my phone, I type a word and tap the button, but nothing happens. It works in the browser on my laptop.",
+          "answerTr": "Aramada bir hata buldum. Telefonda bir kelime yazıp düğmeye dokunuyorum ama hiçbir şey olmuyor. Dizüstümdeki tarayıcıda çalışıyor."
+        },
+        {
+          "prompt": "A user only writes \"It's broken.\" What do you ask?",
+          "promptTr": "Bir kullanıcı yalnız \"Bozuk.\" yazmış. Ona ne sorarsın?",
+          "answer": "Sorry about that. What did you do just before the error, and which version are you using? Could you also send me a screenshot?",
+          "answerTr": "Kusura bakmayın. Hatadan hemen önce ne yaptınız, hangi sürümü kullanıyorsunuz? Bir ekran görüntüsü de gönderebilir misiniz?"
+        },
+        {
+          "prompt": "Which is more serious: a wrong color or a payment error? Explain.",
+          "promptTr": "Hangisi daha ciddi: yanlış bir renk mi, ödeme hatası mı? Açıkla.",
+          "answer": "The payment error, of course. A wrong color doesn't stop anyone, so its severity is low. A payment error affects customers and costs money.",
+          "answerTr": "Elbette ödeme hatası. Yanlış renk kimseyi durdurmaz, o yüzden önem derecesi düşüktür. Ödeme hatası müşterileri etkiler ve para kaybettirir."
+        }
+      ]
+    },
+    {
+      "id": "tech-u07",
+      "titleTr": "Hatanın nedenini bulmak",
+      "titleEn": "Finding the cause",
+      "words": [
+        "debug",
+        "log",
+        "breakpoint",
+        "stack trace",
+        "root cause",
+        "workaround",
+        "narrow down",
+        "suspect",
+        "rule out",
+        "assumption",
+        "clue",
+        "stuck",
+        "double-check"
+      ],
+      "synonyms": {},
+      "phrases": [
+        {
+          "phrase": "I've already tried",
+          "turkish": "…i çoktan denedim",
+          "example": "I've already tried a clean install.",
+          "exampleTr": "Temiz kurulumu çoktan denedim."
+        },
+        {
+          "phrase": "it turns out",
+          "turkish": "meğer",
+          "example": "It turns out the date format was wrong.",
+          "exampleTr": "Meğer tarih biçimi yanlışmış."
+        },
+        {
+          "phrase": "do you have a minute",
+          "turkish": "bir dakikan var mı",
+          "example": "Do you have a minute to look at this log?",
+          "exampleTr": "Şu loga bakmak için bir dakikan var mı?"
+        },
+        {
+          "phrase": "as far as I can tell",
+          "turkish": "gördüğüm kadarıyla",
+          "example": "As far as I can tell, the database is fine.",
+          "exampleTr": "Gördüğüm kadarıyla veritabanında sorun yok."
+        },
+        {
+          "phrase": "for now",
+          "turkish": "şimdilik",
+          "example": "There's a simple workaround for now.",
+          "exampleTr": "Şimdilik basit bir geçici çözüm var."
+        }
+      ],
+      "sayPrompts": [
+        {
+          "prompt": "You've been stuck on a bug for two hours. Ask a senior teammate for help.",
+          "promptTr": "İki saattir bir hatada takılısın. Deneyimli bir ekip arkadaşından yardım iste.",
+          "answer": "Do you have a minute? I'm stuck on a login bug. I've already checked the logs and ruled out the database. Could you look at the stack trace with me?",
+          "answerTr": "Bir dakikan var mı? Bir giriş hatasında takıldım. Loglara baktım ve veritabanı ihtimalini eledim. Stack trace'e benimle birlikte bakar mısın?"
+        },
+        {
+          "prompt": "How do you usually find the cause of a bug?",
+          "promptTr": "Bir hatanın nedenini genelde nasıl bulursun?",
+          "answer": "First I reproduce it. Then I read the logs and look for a clue. After that, I use breakpoints to narrow down the problem.",
+          "answerTr": "Önce hatayı yeniden oluştururum. Sonra logları okuyup ipucu ararım. Ardından breakpoint koyarak sorunu daraltırım."
+        },
+        {
+          "prompt": "You found the cause, but the real fix will take a week. Tell your team.",
+          "promptTr": "Nedeni buldun ama gerçek düzeltme bir hafta sürecek. Ekibine anlat.",
+          "answer": "I found the root cause. The real fix needs about a week. There's a workaround for now: we can turn off old coupons.",
+          "answerTr": "Kök nedeni buldum. Gerçek düzeltme yaklaşık bir hafta ister. Şimdilik geçici bir çözüm var: Eski kuponları kapatabiliriz."
+        }
+      ]
+    },
+    {
+      "id": "tech-u08",
+      "titleTr": "Günlük durum toplantısı",
+      "titleEn": "The daily standup",
+      "words": [
+        "standup",
+        "sprint",
+        "backlog",
+        "ticket",
+        "blocker",
+        "blocked",
+        "on track",
+        "behind schedule",
+        "pick up",
+        "wrap up",
+        "estimate",
+        "priority",
+        "status",
+        "deadline"
+      ],
+      "synonyms": {},
+      "phrases": [
+        {
+          "phrase": "I'm still working on",
+          "turkish": "hâlâ … üzerinde çalışıyorum",
+          "example": "I'm still working on the export page.",
+          "exampleTr": "Hâlâ dışa aktarma sayfası üzerinde çalışıyorum."
+        },
+        {
+          "phrase": "I'm waiting for",
+          "turkish": "…i bekliyorum",
+          "example": "I'm waiting for a review on my pull request.",
+          "exampleTr": "Pull request'ime inceleme bekliyorum."
+        },
+        {
+          "phrase": "it's taking longer than",
+          "turkish": "…den uzun sürüyor",
+          "example": "It's taking longer than I expected.",
+          "exampleTr": "Beklediğimden uzun sürüyor."
+        },
+        {
+          "phrase": "let's talk after",
+          "turkish": "…den sonra konuşalım",
+          "example": "That's a long topic; let's talk after the standup.",
+          "exampleTr": "Bu uzun bir konu; daily'den sonra konuşalım."
+        },
+        {
+          "phrase": "no blockers",
+          "turkish": "beni durduran bir şey yok",
+          "example": "I'm finishing the tests today, no blockers.",
+          "exampleTr": "Bugün testleri bitiriyorum, beni durduran bir şey yok."
+        }
+      ],
+      "sayPrompts": [
+        {
+          "prompt": "Give your standup update: yesterday, today, and one problem.",
+          "promptTr": "Günlük durumunu anlat: dün, bugün ve bir sorun.",
+          "answer": "Yesterday I wrapped up the search ticket. Today I'll pick up the report page. I'm blocked by one thing: I'm waiting for access to the database.",
+          "answerTr": "Dün arama ticket'ını bitirdim. Bugün rapor sayfasını alacağım. Beni durduran tek şey var: Veritabanı erişimini bekliyorum."
+        },
+        {
+          "prompt": "Your task is late. Tell your team lead before she asks.",
+          "promptTr": "İşin gecikti. Takım liderin sormadan söyle.",
+          "answer": "I want to give you an update. The payment task is two days behind schedule. It's taking longer than I estimated, but I can finish by Thursday.",
+          "answerTr": "Sana durumu anlatmak istiyorum. Ödeme işi programın iki gün gerisinde. Tahmin ettiğimden uzun sürüyor ama perşembeye bitirebilirim."
+        },
+        {
+          "prompt": "Two tasks are both marked urgent. Ask which one is the priority.",
+          "promptTr": "İki iş de acil işaretlenmiş. Hangisinin öncelikli olduğunu sor.",
+          "answer": "I have two urgent tickets, and I can only finish one today. Which one is the priority? The report has a deadline on Friday.",
+          "answerTr": "İki acil ticket'ım var, bugün yalnız birini bitirebilirim. Hangisi öncelikli? Raporun son günü cuma."
+        }
+      ]
+    },
+    {
+      "id": "tech-u09",
+      "titleTr": "Git ile çalışmak",
+      "titleEn": "Working with Git",
+      "words": [
+        "repository",
+        "clone",
+        "branch",
+        "commit",
+        "push",
+        "pull",
+        "pull request",
+        "merge",
+        "merge conflict",
+        "rebase",
+        "cherry-pick",
+        "fork",
+        "revert",
+        "diff"
+      ],
+      "synonyms": {},
+      "phrases": [
+        {
+          "phrase": "open a pull request",
+          "turkish": "pull request açmak",
+          "example": "I'll open a pull request this afternoon.",
+          "exampleTr": "Bugün öğleden sonra bir pull request açacağım."
+        },
+        {
+          "phrase": "fix the conflict",
+          "turkish": "çakışmayı çözmek",
+          "example": "Can you help me fix the conflict?",
+          "exampleTr": "Çakışmayı çözmeme yardım eder misin?"
+        },
+        {
+          "phrase": "up to date with",
+          "turkish": "… ile güncel, eşit",
+          "example": "My branch isn't up to date with main.",
+          "exampleTr": "Branch'im main ile güncel değil."
+        },
+        {
+          "phrase": "by mistake",
+          "turkish": "yanlışlıkla",
+          "example": "I pushed to main by mistake.",
+          "exampleTr": "Yanlışlıkla main'e pushladım."
+        },
+        {
+          "phrase": "ready for review",
+          "turkish": "incelemeye hazır",
+          "example": "The pull request is ready for review.",
+          "exampleTr": "Pull request incelemeye hazır."
+        }
+      ],
+      "sayPrompts": [
+        {
+          "prompt": "You pushed to the wrong branch. Tell your team and say what you'll do.",
+          "promptTr": "Yanlış branch'e pushladın. Ekibine söyle ve ne yapacağını anlat.",
+          "answer": "Sorry, everyone. I pushed my commit to main by mistake. I'll revert it now and open a pull request from a new branch.",
+          "answerTr": "Kusura bakmayın arkadaşlar. Commit'imi yanlışlıkla main'e pushladım. Şimdi geri alıp yeni bir branch'ten pull request açacağım."
+        },
+        {
+          "prompt": "A new teammate asks how your team works with Git. Explain the steps.",
+          "promptTr": "Yeni ekip arkadaşın ekibin Git'i nasıl kullandığını soruyor. Adımları anlat.",
+          "answer": "First, clone the repo and create a branch. Keep your commits small. When you finish, push the branch and open a pull request. Someone reviews it, and then we merge.",
+          "answerTr": "Önce repoyu klonla ve bir branch aç. Commit'lerini küçük tut. Bitirince branch'i pushla ve pull request aç. Biri inceler, sonra merge ederiz."
+        },
+        {
+          "prompt": "You have a merge conflict with a teammate's code. Ask her about it.",
+          "promptTr": "Ekip arkadaşının koduyla merge conflict yaşıyorsun. Ona sor.",
+          "answer": "Hi, I have a merge conflict with your last commit. We both changed the login file. Do you have five minutes to look at the diff together?",
+          "answerTr": "Merhaba, son commit'inle merge conflict'im var. İkimiz de giriş dosyasını değiştirmişiz. Diff'e birlikte bakmak için beş dakikan var mı?"
+        }
+      ]
+    },
+    {
+      "id": "tech-u10",
+      "titleTr": "Veri yapıları",
+      "titleEn": "Data structures",
+      "words": [
+        "data structure",
+        "stack",
+        "queue",
+        "linked list",
+        "node",
+        "pointer",
+        "tree",
+        "heap",
+        "graph",
+        "edge",
+        "hash table",
+        "key",
+        "lookup"
+      ],
+      "synonyms": {},
+      "phrases": [
+        {
+          "phrase": "I'd go with",
+          "turkish": "ben … seçerdim",
+          "example": "For this problem, I'd go with a hash table.",
+          "exampleTr": "Bu problem için hash table seçerdim."
+        },
+        {
+          "phrase": "keep track of",
+          "turkish": "…i takip etmek, aklında tutmak",
+          "example": "We need a set to keep track of visited nodes.",
+          "exampleTr": "Ziyaret edilen düğümleri takip etmek için bir kümeye ihtiyacımız var."
+        },
+        {
+          "phrase": "in order",
+          "turkish": "sırayla, sıralı",
+          "example": "A queue handles the requests in order.",
+          "exampleTr": "Kuyruk istekleri sırayla işler."
+        },
+        {
+          "phrase": "it comes at a cost",
+          "turkish": "bunun bir bedeli var",
+          "example": "Fast lookup is great, but it comes at a cost: memory.",
+          "exampleTr": "Hızlı arama harika ama bir bedeli var: bellek."
+        },
+        {
+          "phrase": "depends on how",
+          "turkish": "nasıl … olduğuna bağlı",
+          "example": "The best choice depends on how we read the data.",
+          "exampleTr": "En iyi seçim veriyi nasıl okuduğumuza bağlı."
+        }
+      ],
+      "sayPrompts": [
+        {
+          "prompt": "You need to find users by email very often. Which data structure do you choose, and why?",
+          "promptTr": "Kullanıcıları çok sık e-postayla bulman gerekiyor. Hangi veri yapısını seçersin, neden?",
+          "answer": "I'd go with a hash table and use the email as the key. The lookup is almost instant, even with a million users. It uses more memory, but that's fine here.",
+          "answerTr": "Hash table seçer, anahtar olarak e-postayı kullanırdım. Bir milyon kullanıcıda bile arama neredeyse anında olur. Daha çok bellek kullanır ama burada sorun değil."
+        },
+        {
+          "prompt": "Explain the difference between a stack and a queue with an example from daily life.",
+          "promptTr": "Stack ile queue arasındaki farkı günlük hayattan bir örnekle anlat.",
+          "answer": "A stack is like a pile of plates: you take the last one first. A queue is like a line at a bakery: the first person gets served first.",
+          "answerTr": "Stack üst üste tabaklar gibidir: Önce son koyduğunu alırsın. Queue fırındaki sıra gibidir: İlk gelene önce bakılır."
+        },
+        {
+          "prompt": "How would you store a map of cities and roads in a program?",
+          "promptTr": "Şehirler ve yollardan oluşan bir haritayı programda nasıl saklarsın?",
+          "answer": "I'd use a graph. Each city is a node, and each road is an edge with a distance. Then I can find the shortest path between two cities.",
+          "answerTr": "Graf kullanırdım. Her şehir bir düğüm, her yol da üzerinde uzaklığı yazan bir kenar. Böylece iki şehir arasındaki en kısa yolu bulabilirim."
+        }
+      ]
+    },
+    {
+      "id": "tech-u11",
+      "titleTr": "Algoritma ve karmaşıklık",
+      "titleEn": "Algorithms and complexity",
+      "words": [
+        "algorithm",
+        "complexity",
+        "traversal",
+        "recursion",
+        "brute force",
+        "edge case",
+        "worst case",
+        "linear",
+        "constant time",
+        "sort",
+        "binary search",
+        "nested",
+        "duplicate",
+        "optimize"
+      ],
+      "synonyms": {},
+      "phrases": [
+        {
+          "phrase": "let me think out loud",
+          "turkish": "sesli düşüneyim",
+          "example": "Let me think out loud for a second.",
+          "exampleTr": "Bir saniye sesli düşüneyim."
+        },
+        {
+          "phrase": "can I assume",
+          "turkish": "…i varsayabilir miyim",
+          "example": "Can I assume the list is sorted?",
+          "exampleTr": "Listenin sıralı olduğunu varsayabilir miyim?"
+        },
+        {
+          "phrase": "the simplest way is",
+          "turkish": "en basit yol …",
+          "example": "The simplest way is to check every pair.",
+          "exampleTr": "En basit yol her çifti kontrol etmek."
+        },
+        {
+          "phrase": "we can do better",
+          "turkish": "daha iyisini yapabiliriz",
+          "example": "That works, but I think we can do better.",
+          "exampleTr": "Bu çalışır ama bence daha iyisini yapabiliriz."
+        },
+        {
+          "phrase": "walk you through",
+          "turkish": "sana adım adım anlatmak",
+          "example": "Let me walk you through my solution.",
+          "exampleTr": "Çözümümü sana adım adım anlatayım."
+        }
+      ],
+      "sayPrompts": [
+        {
+          "prompt": "In an interview, you need a minute to think. What do you say?",
+          "promptTr": "Mülakatta düşünmek için bir dakikaya ihtiyacın var. Ne dersin?",
+          "answer": "Let me think out loud for a moment. The simplest way is brute force, so I'll start there. Then I'll see if we can do better.",
+          "answerTr": "Biraz sesli düşüneyim. En basit yol kaba kuvvet, oradan başlayacağım. Sonra daha iyisini yapabilir miyiz, bakarım."
+        },
+        {
+          "prompt": "Explain to a junior why nested loops can be a problem.",
+          "promptTr": "Yeni başlayan birine iç içe döngülerin neden sorun olabileceğini anlat.",
+          "answer": "With ten items, a nested loop takes a hundred steps, and that's fine. With a million items, it takes a trillion steps, so you have to optimize it.",
+          "answerTr": "On ögede iç içe döngü yüz adım sürer, bu sorun değil. Bir milyon ögede ise bir trilyon adım sürer, yani optimize etmen gerekir."
+        },
+        {
+          "prompt": "You're searching for a name in a sorted list of a million names. How do you do it?",
+          "promptTr": "Bir milyon adlık sıralı bir listede bir ad arıyorsun. Nasıl yaparsın?",
+          "answer": "I'd use binary search because the list is already sorted. I look at the middle, and then I drop half of the list each time. Even in the worst case, it takes about twenty steps.",
+          "answerTr": "Liste zaten sıralı olduğu için ikili arama kullanırdım. Ortaya bakar, her seferinde listenin yarısını elerim. En kötü durumda bile yaklaşık yirmi adım sürer."
+        }
+      ]
+    },
+    {
+      "id": "tech-u12",
+      "titleTr": "Sorgular ve tablolar",
+      "titleEn": "Queries and tables",
+      "words": [
+        "SQL",
+        "query",
+        "table",
+        "column",
+        "row",
+        "record",
+        "primary key",
+        "foreign key",
+        "index",
+        "join",
+        "filter",
+        "fetch",
+        "scan",
+        "unique"
+      ],
+      "synonyms": {},
+      "phrases": [
+        {
+          "phrase": "it takes forever",
+          "turkish": "bitmek bilmiyor",
+          "example": "The monthly report is useful, but it takes forever to load.",
+          "exampleTr": "Aylık rapor işe yarıyor ama yüklenmesi bitmek bilmiyor."
+        },
+        {
+          "phrase": "based on",
+          "turkish": "…e göre, …e dayanarak",
+          "example": "We filter the orders based on their status.",
+          "exampleTr": "Siparişleri durumlarına göre filtreliyoruz."
+        },
+        {
+          "phrase": "only the ones that",
+          "turkish": "yalnız … olanları",
+          "example": "Show me only the ones that are still open.",
+          "exampleTr": "Bana yalnız hâlâ açık olanları göster."
+        },
+        {
+          "phrase": "take a look at",
+          "turkish": "…e bir bakmak",
+          "example": "Could you take a look at this query?",
+          "exampleTr": "Şu sorguya bir bakar mısın?"
+        },
+        {
+          "phrase": "how many of them",
+          "turkish": "onların kaçı",
+          "example": "How many of them have no email address?",
+          "exampleTr": "Onların kaçında e-posta adresi yok?"
+        }
+      ],
+      "sayPrompts": [
+        {
+          "prompt": "A manager asks for a list of customers who haven't ordered this year. Explain how you'll get it.",
+          "promptTr": "Bir yönetici bu yıl sipariş vermeyen müşterilerin listesini istiyor. Bunu nasıl çıkaracağını anlat.",
+          "answer": "I'll join the customers table with the orders table and keep only the ones that have no order this year. It's one query, so you'll have the list today.",
+          "answerTr": "Customers tablosunu orders tablosuyla birleştirip yalnız bu yıl siparişi olmayanları alacağım. Tek sorgu, liste bugün elinde olur."
+        },
+        {
+          "prompt": "A report page is slow. Explain why an index might help.",
+          "promptTr": "Bir rapor sayfası yavaş. İndeksin neden işe yarayabileceğini açıkla.",
+          "answer": "Right now, the database scans every row to find last week's orders. An index works like the index of a book: it takes you straight to the right page.",
+          "answerTr": "Şu an veritabanı geçen haftanın siparişlerini bulmak için her satırı tarıyor. İndeks, kitabın sonundaki dizin gibidir: Seni doğrudan doğru sayfaya götürür."
+        },
+        {
+          "prompt": "You found two records for the same customer. Tell the team and suggest a fix.",
+          "promptTr": "Aynı müşteri için iki kayıt buldun. Ekibe anlat ve bir çözüm öner.",
+          "answer": "I noticed some customers have two records with the same email. I think we should make the email column unique. Before that, we need to merge the old records.",
+          "answerTr": "Bazı müşterilerin aynı e-postayla iki kaydı olduğunu fark ettim. Bence e-posta kolonunu benzersiz yapmalıyız. Ondan önce eski kayıtları birleştirmemiz gerek."
+        }
+      ]
+    },
+    {
+      "id": "tech-u13",
+      "titleTr": "Şema ve veri bütünlüğü",
+      "titleEn": "Schema and data integrity",
+      "words": [
+        "schema",
+        "relational",
+        "normalization",
+        "redundant",
+        "constraint",
+        "transaction",
+        "migration",
+        "lock",
+        "deadlock",
+        "replica",
+        "integrity",
+        "batch"
+      ],
+      "synonyms": {},
+      "phrases": [
+        {
+          "phrase": "what if two people",
+          "turkish": "ya iki kişi …",
+          "example": "What if two people buy the last ticket at the same time?",
+          "exampleTr": "Ya iki kişi son bileti aynı anda alırsa?"
+        },
+        {
+          "phrase": "all or nothing",
+          "turkish": "ya hep ya hiç",
+          "example": "A transaction is all or nothing.",
+          "exampleTr": "Transaction ya hep ya hiçtir."
+        },
+        {
+          "phrase": "in small steps",
+          "turkish": "küçük adımlarla",
+          "example": "We should run the migration in small steps.",
+          "exampleTr": "Migration'ı küçük adımlarla çalıştırmalıyız."
+        },
+        {
+          "phrase": "out of sync",
+          "turkish": "birbirini tutmayan, senkronu bozuk",
+          "example": "The replica is a few seconds out of sync.",
+          "exampleTr": "Replikayla ana veritabanı birkaç saniye birbirini tutmuyor."
+        },
+        {
+          "phrase": "just to be safe",
+          "turkish": "ne olur ne olmaz",
+          "example": "Take a backup first, just to be safe.",
+          "exampleTr": "Ne olur ne olmaz, önce yedek al."
+        }
+      ],
+      "sayPrompts": [
+        {
+          "prompt": "Explain what a transaction is, using a bank transfer as an example.",
+          "promptTr": "Transaction'ın ne olduğunu banka havalesi örneğiyle anlat.",
+          "answer": "Money leaves my account and arrives in yours. Both steps run in one transaction, so it's all or nothing. If the second step fails, my money comes back.",
+          "answerTr": "Para benim hesabımdan çıkıp seninkine giriyor. İki adım tek transaction içinde çalışır, yani ya hep ya hiç. İkinci adım başarısız olursa param geri gelir."
+        },
+        {
+          "prompt": "A teammate wants to save the customer's address in every order. What do you say?",
+          "promptTr": "Ekip arkadaşın müşterinin adresini her siparişe kaydetmek istiyor. Ne dersin?",
+          "answer": "It depends. If we copy it everywhere, the data is redundant and can get out of sync. But for old orders, we may want to keep the address we actually shipped to.",
+          "answerTr": "Duruma bağlı. Her yere kopyalarsak aynı veri boşuna tekrarlanır ve birbirini tutmayabilir. Ama eski siparişlerde gerçekten gönderdiğimiz adresi saklamak isteyebiliriz."
+        },
+        {
+          "prompt": "You need to run a risky migration tonight. Tell the team your plan.",
+          "promptTr": "Bu gece riskli bir migration çalıştıracaksın. Ekibe planını anlat.",
+          "answer": "I'll take a backup first, just to be safe. Then I'll run the migration in small batches so it doesn't lock the table. If something goes wrong, we can stop after any batch.",
+          "answerTr": "Ne olur ne olmaz, önce yedek alacağım. Sonra tabloyu kilitlemesin diye migration'ı küçük batch'ler hâlinde çalıştıracağım. Bir şey ters giderse herhangi bir batch'ten sonra durabiliriz."
+        }
+      ]
+    },
+    {
+      "id": "tech-u14",
+      "titleTr": "İşletim sistemi",
+      "titleEn": "Operating systems",
+      "words": [
+        "operating system",
+        "process",
+        "thread",
+        "kernel",
+        "syscall",
+        "scheduler",
+        "virtual memory",
+        "virtualization",
+        "container",
+        "memory leak",
+        "race condition",
+        "allocate",
+        "terminate",
+        "hang"
+      ],
+      "synonyms": {},
+      "phrases": [
+        {
+          "phrase": "at the same time",
+          "turkish": "aynı anda",
+          "example": "Two threads write to the file at the same time.",
+          "exampleTr": "İki thread aynı anda dosyaya yazıyor."
+        },
+        {
+          "phrase": "over time",
+          "turkish": "zamanla",
+          "example": "Memory use grows slowly over time.",
+          "exampleTr": "Bellek kullanımı zamanla yavaş yavaş artıyor."
+        },
+        {
+          "phrase": "take up",
+          "turkish": "(yer, bellek) kaplamak",
+          "example": "The logs take up most of the disk.",
+          "exampleTr": "Loglar diskin çoğunu kaplıyor."
+        },
+        {
+          "phrase": "run in the background",
+          "turkish": "arka planda çalışmak",
+          "example": "These jobs run in the background every night.",
+          "exampleTr": "Bu işler her gece arka planda çalışıyor."
+        },
+        {
+          "phrase": "keep an eye on",
+          "turkish": "…e göz kulak olmak, izlemek",
+          "example": "Keep an eye on the memory after the restart.",
+          "exampleTr": "Yeniden başlattıktan sonra belleği izle."
+        }
+      ],
+      "sayPrompts": [
+        {
+          "prompt": "A server gets slower every day until someone restarts it. What do you think is wrong?",
+          "promptTr": "Bir sunucu, biri yeniden başlatana kadar her gün yavaşlıyor. Sence sorun ne?",
+          "answer": "It sounds like a memory leak. One process allocates memory and never gives it back, so memory use grows over time. Let's restart it now and look for the cause in the logs.",
+          "answerTr": "Bellek sızıntısına benziyor. Bir process bellek ayırıp hiç geri vermiyor, bellek kullanımı da zamanla artıyor. Şimdi yeniden başlatalım, sonra nedenini loglarda arayalım."
+        },
+        {
+          "prompt": "Explain the difference between a container and a virtual machine in simple words.",
+          "promptTr": "Konteyner ile sanal makine arasındaki farkı basit sözlerle anlat.",
+          "answer": "A virtual machine is like a separate house: it has its own operating system. A container is like an apartment: it shares the kernel with the others, so it's smaller and starts faster.",
+          "answerTr": "Sanal makine ayrı bir ev gibidir: Kendi işletim sistemi vardır. Konteyner apartman dairesi gibidir: Kernel'i ötekilerle paylaşır, o yüzden daha küçüktür ve hızlı açılır."
+        },
+        {
+          "prompt": "Two users booked the same seat at the same second. Explain what might have happened.",
+          "promptTr": "İki kullanıcı aynı saniyede aynı koltuğu ayırttı. Ne olmuş olabileceğini anlat.",
+          "answer": "I think it's a race condition. Two threads checked the seat at the same time, and both saw it was free. We need to lock the seat before we check it.",
+          "answerTr": "Bence bu bir yarış durumu. İki thread koltuğa aynı anda baktı, ikisi de boş gördü. Kontrol etmeden önce koltuğu kilitlememiz gerek."
+        }
+      ]
+    },
+    {
+      "id": "tech-u15",
+      "titleTr": "Ağ ve bağlantı",
+      "titleEn": "Networks and connections",
+      "words": [
+        "router",
+        "switch",
+        "IP address",
+        "DNS",
+        "TCP",
+        "HTTP",
+        "VPN",
+        "packet",
+        "port",
+        "latency",
+        "bandwidth",
+        "firewall",
+        "timeout",
+        "unreachable"
+      ],
+      "synonyms": {},
+      "phrases": [
+        {
+          "phrase": "can't connect to",
+          "turkish": "…e bağlanamamak",
+          "example": "Some users can't connect to the app this morning.",
+          "exampleTr": "Bazı kullanıcılar bu sabah uygulamaya bağlanamıyor."
+        },
+        {
+          "phrase": "on our side",
+          "turkish": "bizim tarafta",
+          "example": "Everything looks healthy on our side.",
+          "exampleTr": "Bizim tarafta her şey sağlıklı görünüyor."
+        },
+        {
+          "phrase": "it might be related to",
+          "turkish": "…ile ilgili olabilir",
+          "example": "It might be related to last night's DNS change.",
+          "exampleTr": "Dün geceki DNS değişikliğiyle ilgili olabilir."
+        },
+        {
+          "phrase": "get back to you",
+          "turkish": "sana dönmek, haber vermek",
+          "example": "I'll check the firewall and get back to you.",
+          "exampleTr": "Güvenlik duvarına bakıp sana döneceğim."
+        },
+        {
+          "phrase": "up and running",
+          "turkish": "çalışır durumda",
+          "example": "The network is up and running again.",
+          "exampleTr": "Ağ yeniden çalışır durumda."
+        }
+      ],
+      "sayPrompts": [
+        {
+          "prompt": "A coworker says \"The internet is slow.\" Ask questions to understand the problem.",
+          "promptTr": "İş arkadaşın \"İnternet yavaş.\" diyor. Sorunu anlamak için soru sor.",
+          "answer": "Is every site slow, or just one? Are you on the VPN right now? If only one site is slow, it might be related to that server, not to our network.",
+          "answerTr": "Her site mi yavaş, yalnız biri mi? Şu an VPN'de misin? Yalnız bir site yavaşsa sorun bizim ağda değil, o sunucuda olabilir."
+        },
+        {
+          "prompt": "What happens when you type a web address? Explain it to a beginner.",
+          "promptTr": "Bir web adresi yazınca ne olur? Yeni başlayan birine anlat.",
+          "answer": "First, DNS turns the name into an IP address, like a phone book. Then your browser opens a connection and sends an HTTP request. The server sends the page back in small packets.",
+          "answerTr": "Önce DNS adı bir IP adresine çevirir, telefon rehberi gibi. Sonra tarayıcın bağlantı açıp HTTP isteği gönderir. Sunucu da sayfayı küçük paketler hâlinde geri yollar."
+        },
+        {
+          "prompt": "A customer can't reach your server, but everyone else can. What do you tell the customer on the phone?",
+          "promptTr": "Bir müşteri sunucuna ulaşamıyor ama öteki herkes ulaşabiliyor. Telefonda ona ne söylersin?",
+          "answer": "Everything is up and running on our side, so the problem may be in your office network. Could you ask your team to check the firewall? I'll stay on the line.",
+          "answerTr": "Bizim tarafta her şey çalışıyor, o yüzden sorun ofisinizin ağında olabilir. Ekibinizden güvenlik duvarına bakmasını ister misiniz? Ben hatta kalıyorum."
+        }
+      ]
+    },
+    {
+      "id": "tech-u16",
+      "titleTr": "Web uygulamasının parçaları",
+      "titleEn": "Parts of a web app",
+      "words": [
+        "frontend",
+        "backend",
+        "API",
+        "REST",
+        "JSON",
+        "endpoint",
+        "request",
+        "response",
+        "framework",
+        "dependency",
+        "render",
+        "client",
+        "server",
+        "cache"
+      ],
+      "synonyms": {},
+      "phrases": [
+        {
+          "phrase": "behind the scenes",
+          "turkish": "perde arkasında",
+          "example": "Behind the scenes, the app calls three services.",
+          "exampleTr": "Perde arkasında uygulama üç servisi çağırıyor."
+        },
+        {
+          "phrase": "talk to",
+          "turkish": "(sistem) …ile haberleşmek",
+          "example": "Our two services talk to each other through one API.",
+          "exampleTr": "İki servisimiz birbiriyle tek bir API üzerinden haberleşiyor."
+        },
+        {
+          "phrase": "show up",
+          "turkish": "görünmek, ortaya çıkmak",
+          "example": "The new comment doesn't show up until you refresh.",
+          "exampleTr": "Yeni yorum sayfayı yenileyene kadar görünmüyor."
+        },
+        {
+          "phrase": "end up with",
+          "turkish": "sonunda …ile kalmak",
+          "example": "If we copy this code, we end up with two versions.",
+          "exampleTr": "Bu kodu kopyalarsak elimizde iki sürüm kalır."
+        },
+        {
+          "phrase": "on top of",
+          "turkish": "…in üzerine",
+          "example": "We built a small app on top of the API.",
+          "exampleTr": "API'nin üzerine küçük bir uygulama kurduk."
+        }
+      ],
+      "sayPrompts": [
+        {
+          "prompt": "A user changed his photo, but he still sees the old one. Explain why.",
+          "promptTr": "Bir kullanıcı fotoğrafını değiştirdi ama hâlâ eskisini görüyor. Nedenini açıkla.",
+          "answer": "It's probably the cache. The server already has the new photo, but your browser still shows the old copy. Please refresh the page, and it should show up.",
+          "answerTr": "Büyük olasılıkla önbellek yüzünden. Yeni fotoğraf sunucuda var ama tarayıcınız hâlâ eski kopyayı gösteriyor. Sayfayı yenileyin, görünmesi lazım."
+        },
+        {
+          "prompt": "Describe how an app you know works: what's in the frontend, and what's in the backend?",
+          "promptTr": "Bildiğin bir uygulamanın nasıl çalıştığını anlat: Frontend'de ne var, backend'de ne var?",
+          "answer": "In a food app, the frontend shows the restaurants and your cart. The backend keeps the orders and the prices. They talk to each other through an API.",
+          "answerTr": "Bir yemek uygulamasında frontend restoranları ve sepetini gösterir. Backend siparişleri ve fiyatları tutar. Birbirleriyle bir API üzerinden haberleşirler."
+        },
+        {
+          "prompt": "The frontend team says the bug is in the backend. How do you check it?",
+          "promptTr": "Frontend ekibi hatanın backend'de olduğunu söylüyor. Bunu nasıl kontrol edersin?",
+          "answer": "I'd call the endpoint myself and look at the response. If the JSON is correct, the problem is on the frontend. If it's empty or wrong, it's ours.",
+          "answerTr": "Endpoint'i kendim çağırıp cevaba bakardım. JSON doğruysa sorun frontend'dedir. Boş ya da yanlışsa bizdedir."
+        }
+      ]
+    },
+    {
+      "id": "tech-u17",
+      "titleTr": "Kod incelemesi",
+      "titleEn": "Code review",
+      "words": [
+        "code review",
+        "reviewer",
+        "refactor",
+        "readability",
+        "maintainable",
+        "side effect",
+        "nitpick",
+        "naming",
+        "convention",
+        "duplication",
+        "rationale",
+        "technical debt",
+        "overkill",
+        "approve"
+      ],
+      "synonyms": {},
+      "phrases": [
+        {
+          "phrase": "have you considered",
+          "turkish": "…i düşündün mü",
+          "example": "Have you considered moving this to a helper?",
+          "exampleTr": "Bunu yardımcı bir fonksiyona taşımayı düşündün mü?"
+        },
+        {
+          "phrase": "I'd push back on",
+          "turkish": "…e itiraz ederdim",
+          "example": "I'd push back on this one; it adds a new dependency.",
+          "exampleTr": "Buna itiraz ederdim, yeni bir bağımlılık ekliyor."
+        },
+        {
+          "phrase": "that's a fair point",
+          "turkish": "haklısın, yerinde bir itiraz",
+          "example": "That's a fair point; I'll add a test.",
+          "exampleTr": "Haklısın, bir test ekleyeceğim."
+        },
+        {
+          "phrase": "in a separate pull request",
+          "turkish": "ayrı bir pull request'te",
+          "example": "I'd rather do that in a separate pull request.",
+          "exampleTr": "Onu ayrı bir pull request'te yapmayı tercih ederim."
+        },
+        {
+          "phrase": "what do you think about",
+          "turkish": "…e ne dersin",
+          "example": "What do you think about a shorter name here?",
+          "exampleTr": "Burada daha kısa bir ada ne dersin?"
+        },
+        {
+          "phrase": "looks good to me",
+          "turkish": "bence tamam (LGTM)",
+          "example": "One small comment, but it looks good to me.",
+          "exampleTr": "Küçük bir yorumum var ama bence tamam."
+        }
+      ],
+      "sayPrompts": [
+        {
+          "prompt": "A junior's code works, but it has a lot of duplication. Give kind feedback with a question.",
+          "promptTr": "Yeni başlayan birinin kodu çalışıyor ama çok tekrar var. Soru sorarak nazik bir geri bildirim ver.",
+          "answer": "Nice, the tests pass. I see some duplication: the same ten lines are in three places. Have you considered a helper function? It would make the code more maintainable.",
+          "answerTr": "Güzel, testler geçiyor. Biraz tekrar görüyorum: Aynı on satır üç yerde var. Yardımcı bir fonksiyon yapmayı düşündün mü? Kodun bakımı kolaylaşır."
+        },
+        {
+          "prompt": "A reviewer wants you to rename every variable in the file. You disagree. Answer politely.",
+          "promptTr": "Reviewer dosyadaki her değişkenin adını değiştirmeni istiyor. Katılmıyorsun. Kibarca cevap ver.",
+          "answer": "That's a fair point about naming, and I'll change the two new variables. I'd push back on renaming everything, though. It would hide the real change in the diff.",
+          "answerTr": "Adlandırma konusunda haklısın, iki yeni değişkeni değiştireceğim. Ama hepsinin adını değiştirmeye itiraz ederim. Asıl değişiklik diff'te kaybolur."
+        },
+        {
+          "prompt": "Your pull request has waited for three days. Ask someone to review it.",
+          "promptTr": "Pull request'in üç gündür bekliyor. Birinden incelemesini iste.",
+          "answer": "Hi, I need a reviewer for my pull request. Do you have time? It's a small refactor, about fifty lines. If it looks good to you, could you approve it before Thursday?",
+          "answerTr": "Merhaba, pull request'ime bakacak biri lazım. Vaktin var mı? Küçük bir refactor, yaklaşık elli satır. Uygun bulursan perşembeden önce onaylar mısın?"
+        }
+      ]
+    },
+    {
+      "id": "tech-u18",
+      "titleTr": "Test ve yayın",
+      "titleEn": "Testing and release",
+      "words": [
+        "unit test",
+        "integration test",
+        "mock",
+        "test coverage",
+        "regression",
+        "flaky",
+        "build",
+        "pipeline",
+        "environment",
+        "staging",
+        "production",
+        "deploy",
+        "release",
+        "rollback"
+      ],
+      "synonyms": {},
+      "phrases": [
+        {
+          "phrase": "go live",
+          "turkish": "canlıya geçmek",
+          "example": "We go live on Monday at ten, right after the standup.",
+          "exampleTr": "Pazartesi onda, daily'den hemen sonra canlıya geçiyoruz."
+        },
+        {
+          "phrase": "behind a feature flag",
+          "turkish": "özellik anahtarının arkasında",
+          "example": "Let's ship it behind a feature flag first.",
+          "exampleTr": "Önce özellik anahtarının arkasında yayınlayalım."
+        },
+        {
+          "phrase": "in case something breaks",
+          "turkish": "bir şey bozulursa diye",
+          "example": "I'll stay online in case something breaks.",
+          "exampleTr": "Bir şey bozulursa diye çevrim içi kalacağım."
+        },
+        {
+          "phrase": "on the safe side",
+          "turkish": "işi sağlama almak için",
+          "example": "To be on the safe side, let's deploy on Monday.",
+          "exampleTr": "İşi sağlama almak için pazartesi deploy edelim."
+        },
+        {
+          "phrase": "the tests pass",
+          "turkish": "testler geçiyor",
+          "example": "All the tests pass on my branch.",
+          "exampleTr": "Branch'imde bütün testler geçiyor."
+        }
+      ],
+      "sayPrompts": [
+        {
+          "prompt": "It's Friday evening, and someone wants to deploy a big change. What do you say?",
+          "promptTr": "Cuma akşamı ve biri büyük bir değişikliği deploy etmek istiyor. Ne dersin?",
+          "answer": "I'd rather wait until Monday. If something breaks tonight, nobody will be here to do a rollback. We can deploy it to staging now and test it properly.",
+          "answerTr": "Pazartesiye kadar beklemeyi tercih ederim. Bu gece bir şey bozulursa rollback yapacak kimse olmaz. Şimdi staging'e deploy edip düzgünce test edebiliriz."
+        },
+        {
+          "prompt": "Explain why your team needs integration tests when you already have unit tests.",
+          "promptTr": "Birim testleriniz varken neden entegrasyon testine de ihtiyaç duyduğunuzu açıkla.",
+          "answer": "A unit test checks one small part alone, often with a mock. An integration test checks that the parts work together. Last month, every unit test passed, but checkout was broken.",
+          "answerTr": "Birim testi küçük bir parçayı tek başına, çoğu zaman mock ile sınar. Entegrasyon testi parçaların birlikte çalıştığını sınar. Geçen ay bütün birim testleri geçti ama ödeme bozuktu."
+        },
+        {
+          "prompt": "The build fails, but only sometimes. Tell your team about it.",
+          "promptTr": "Build başarısız oluyor ama yalnız bazen. Ekibine anlat.",
+          "answer": "One of our tests is flaky. It passes on my machine and fails in the pipeline about once a day. I'll fix it this week, so please don't ignore red builds.",
+          "answerTr": "Testlerimizden biri bir geçip bir kalıyor. Bende geçiyor, pipeline'da günde bir kez falan kalıyor. Bu hafta düzelteceğim, o yüzden kırmızı build'leri görmezden gelmeyin lütfen."
+        }
+      ]
+    },
+    {
+      "id": "tech-u19",
+      "titleTr": "Güvenliğin temelleri",
+      "titleEn": "Security basics",
+      "words": [
+        "authentication",
+        "authorization",
+        "credentials",
+        "encryption",
+        "hash",
+        "token",
+        "expire",
+        "OAuth",
+        "JWT",
+        "OWASP",
+        "vulnerability",
+        "exploit",
+        "injection",
+        "validate"
+      ],
+      "synonyms": {},
+      "phrases": [
+        {
+          "phrase": "have access to",
+          "turkish": "…e erişimi olmak",
+          "example": "Only two people have access to production.",
+          "exampleTr": "Canlı ortama yalnız iki kişinin erişimi var."
+        },
+        {
+          "phrase": "in plain English",
+          "turkish": "sade bir dille, herkesin anlayacağı gibi",
+          "example": "In plain English, someone could read your messages.",
+          "exampleTr": "Sade bir dille söylersem: Biri mesajlarını okuyabilir."
+        },
+        {
+          "phrase": "think of it as",
+          "turkish": "bunu … gibi düşün",
+          "example": "Think of it as a hotel key card.",
+          "exampleTr": "Bunu bir otel kartı gibi düşün."
+        },
+        {
+          "phrase": "a matter of time",
+          "turkish": "an meselesi",
+          "example": "If we don't fix it, an attack is only a matter of time.",
+          "exampleTr": "Bunu düzeltmezsek saldırı an meselesi."
+        },
+        {
+          "phrase": "better safe than sorry",
+          "turkish": "sonradan pişman olmaktansa tedbirli olmak iyidir",
+          "example": "Let's reset all the tokens; better safe than sorry.",
+          "exampleTr": "Bütün token'ları sıfırlayalım, tedbirli olmak iyidir."
+        }
+      ],
+      "sayPrompts": [
+        {
+          "prompt": "Explain the difference between authentication and authorization to a non-technical person.",
+          "promptTr": "Teknik olmayan birine kimlik doğrulama ile yetkilendirme arasındaki farkı anlat.",
+          "answer": "Think of it as a hotel. At the desk, you show your ID, and that's authentication. Your key card opens your room but not the others, and that's authorization.",
+          "answerTr": "Bunu bir otel gibi düşün. Resepsiyonda kimliğini gösterirsin, bu kimlik doğrulamadır. Kartın kendi odanı açar, ötekileri açmaz; bu da yetkilendirmedir."
+        },
+        {
+          "prompt": "You found credentials in the source code. Tell your team without blaming anyone.",
+          "promptTr": "Kaynak kodda kimlik bilgisi buldun. Kimseyi suçlamadan ekibine söyle.",
+          "answer": "I found some credentials in the repo. Deleting them isn't enough, because they stay in the history, so let's change them today. After that, we can add an automatic check.",
+          "answerTr": "Repoda birtakım kimlik bilgileri buldum. Silmek yetmez, geçmişte kalıyorlar, o yüzden bugün değiştirelim. Sonra otomatik bir kontrol ekleyebiliriz."
+        },
+        {
+          "prompt": "A manager asks, \"Why do users have to log in again every day?\" Answer in plain English.",
+          "promptTr": "Bir yönetici \"Kullanıcılar neden her gün yeniden giriş yapıyor?\" diye soruyor. Sade bir dille cevap ver.",
+          "answer": "Every login gives you a token, and ours expires after a day. If someone steals a phone, the token stops working soon. It's a small cost for much better security.",
+          "answerTr": "Her giriş sana bir token verir, bizimkinin süresi bir günde doluyor. Biri telefonu çalarsa token kısa sürede işe yaramaz olur. Çok daha iyi güvenlik için küçük bir bedel."
+        }
+      ]
+    },
+    {
+      "id": "tech-u20",
+      "titleTr": "Bulut ve altyapı",
+      "titleEn": "Cloud and infrastructure",
+      "words": [
+        "cloud",
+        "cloud provider",
+        "on-premises",
+        "data center",
+        "region",
+        "virtual machine",
+        "cluster",
+        "orchestration",
+        "serverless",
+        "autoscaling",
+        "infrastructure",
+        "uptime",
+        "migrate",
+        "quota"
+      ],
+      "synonyms": {},
+      "phrases": [
+        {
+          "phrase": "pay for what you use",
+          "turkish": "kullandığın kadar ödemek",
+          "example": "In the cloud, you only pay for what you use.",
+          "exampleTr": "Bulutta yalnız kullandığın kadar ödersin."
+        },
+        {
+          "phrase": "in the long run",
+          "turkish": "uzun vadede",
+          "example": "It's more expensive now but cheaper in the long run.",
+          "exampleTr": "Şimdi daha pahalı ama uzun vadede daha ucuz."
+        },
+        {
+          "phrase": "handle the traffic",
+          "turkish": "gelen trafiği kaldırmak",
+          "example": "Two servers can't handle the traffic on sale days.",
+          "exampleTr": "Kampanya günlerinde iki sunucu trafiği kaldıramıyor."
+        },
+        {
+          "phrase": "what we can do is",
+          "turkish": "şunu yapabiliriz: …",
+          "example": "What we can do is move one service first.",
+          "exampleTr": "Şunu yapabiliriz: Önce tek bir servisi taşırız."
+        },
+        {
+          "phrase": "it's up to you",
+          "turkish": "karar senin",
+          "example": "Both options are safe, so it's up to you.",
+          "exampleTr": "İki seçenek de güvenli, karar senin."
+        }
+      ],
+      "sayPrompts": [
+        {
+          "prompt": "Your manager thinks the cloud is always cheaper. Give a balanced answer.",
+          "promptTr": "Yöneticin bulutun her zaman daha ucuz olduğunu düşünüyor. Dengeli bir cevap ver.",
+          "answer": "Not always. In the cloud, you pay for what you use, so autoscaling is great when traffic changes a lot. For a system with the same load every day, on-premises servers may be cheaper in the long run.",
+          "answerTr": "Her zaman değil. Bulutta kullandığın kadar ödersin, bu yüzden trafik çok değişiyorsa otomatik ölçekleme harika. Her gün aynı yükü taşıyan bir sistemde ise kendi binamızdaki sunucular uzun vadede daha ucuz olabilir."
+        },
+        {
+          "prompt": "A customer asks where their data is stored. What do you say?",
+          "promptTr": "Bir müşteri verilerinin nerede saklandığını soruyor. Ne dersin?",
+          "answer": "Your data stays in one region in Europe. Our cloud provider runs three data centers there, so your files are safe even if one of them has a problem.",
+          "answerTr": "Verileriniz Avrupa'daki tek bir bölgede kalıyor. Bulut sağlayıcımızın orada üç veri merkezi var, birinde sorun çıksa bile dosyalarınız güvende."
+        },
+        {
+          "prompt": "Your site goes down every time there's a big sale. Suggest a solution.",
+          "promptTr": "Siten her büyük kampanyada çöküyor. Bir çözüm öner.",
+          "answer": "Our two servers can't handle the traffic on those days. What we can do is migrate the shop to the cloud and turn on autoscaling. It adds servers when we need them and removes them at night.",
+          "answerTr": "O günlerde iki sunucumuz trafiği kaldıramıyor. Mağazayı buluta taşıyıp otomatik ölçeklemeyi açabiliriz. Gerektiğinde sunucu ekler, gece kaldırır."
+        }
+      ]
+    },
+    {
+      "id": "tech-u21",
+      "titleTr": "Kesinti anında",
+      "titleEn": "During an outage",
+      "words": [
+        "outage",
+        "incident",
+        "monitoring",
+        "alert",
+        "on-call",
+        "threshold",
+        "spike",
+        "dashboard",
+        "degraded",
+        "downtime",
+        "mitigate",
+        "escalate",
+        "failover",
+        "restore"
+      ],
+      "synonyms": {},
+      "phrases": [
+        {
+          "phrase": "here's what we know so far",
+          "turkish": "şu ana kadar bildiklerimiz şunlar",
+          "example": "Here's what we know so far: only card payments are failing.",
+          "exampleTr": "Şu ana kadar bildiğimiz şu: Yalnız kartlı ödemeler çalışmıyor."
+        },
+        {
+          "phrase": "we're looking into it",
+          "turkish": "araştırıyoruz",
+          "example": "We're looking into it and will post an update at noon.",
+          "exampleTr": "Araştırıyoruz, öğlen bir güncelleme paylaşacağız."
+        },
+        {
+          "phrase": "back to normal",
+          "turkish": "normale dönmüş",
+          "example": "Error rates were back to normal by three o'clock.",
+          "exampleTr": "Hata oranları saat üçte normale dönmüştü."
+        },
+        {
+          "phrase": "go down",
+          "turkish": "(sistem) çökmek, kapanmak",
+          "example": "If the payment provider has a problem, we go down too.",
+          "exampleTr": "Ödeme sağlayıcısında sorun çıkarsa biz de çöküyoruz."
+        },
+        {
+          "phrase": "a false alarm",
+          "turkish": "yanlış alarm",
+          "example": "It was a false alarm; the sensor was broken.",
+          "exampleTr": "Yanlış alarmmış, sensör bozukmuş."
+        }
+      ],
+      "sayPrompts": [
+        {
+          "prompt": "You're on call, and payments have stopped. Give the support team a first update.",
+          "promptTr": "Nöbetçisin ve ödemeler durdu. Destek ekibine ilk bilgiyi ver.",
+          "answer": "Here's what we know so far: card payments have been failing since two o'clock. We're looking into it, and I've escalated it to the payments team. Expect another update in twenty minutes.",
+          "answerTr": "Şu ana kadar bildiğimiz şu: Kartlı ödemeler saat ikiden beri başarısız. Araştırıyoruz, ödeme ekibine de ilettim. Yirmi dakika sonra yeniden bilgi vereceğiz."
+        },
+        {
+          "prompt": "Your team gets two hundred alerts a day, and people ignore them. What would you change?",
+          "promptTr": "Ekibine günde iki yüz alarm geliyor ve kimse bakmıyor. Neyi değiştirirdin?",
+          "answer": "I'd raise the threshold on the noisy ones and delete the alerts nobody acts on. An alert should mean that someone has to do something now. The rest can stay on a dashboard.",
+          "answerTr": "Gereksiz çalanların eşiğini yükseltir, kimsenin işlem yapmadığı alarmları silerdim. Alarm, birinin hemen bir şey yapması gerektiği anlamına gelmeli. Gerisi panelde durabilir."
+        },
+        {
+          "prompt": "The service is back, but it's slower than usual. How do you explain that to customers?",
+          "promptTr": "Hizmet geri geldi ama her zamankinden yavaş. Bunu müşterilere nasıl anlatırsın?",
+          "answer": "The outage is over, and you can place orders again. Performance is still degraded, so some pages may load slowly. We expect everything to be back to normal by this evening.",
+          "answerTr": "Kesinti bitti, yeniden sipariş verebilirsiniz. Performans hâlâ düşük, o yüzden bazı sayfalar yavaş açılabilir. Bu akşama kadar her şeyin normale dönmesini bekliyoruz."
+        }
+      ]
+    },
+    {
+      "id": "tech-u22",
+      "titleTr": "Olay sonrası inceleme",
+      "titleEn": "The postmortem",
+      "words": [
+        "postmortem",
+        "timeline",
+        "impact",
+        "detect",
+        "contributing factor",
+        "blameless",
+        "overlook",
+        "gap",
+        "safeguard",
+        "runbook",
+        "action item",
+        "owner",
+        "recurrence",
+        "hindsight"
+      ],
+      "synonyms": {},
+      "phrases": [
+        {
+          "phrase": "it could've happened to anyone",
+          "turkish": "herkesin başına gelebilirdi",
+          "example": "Don't worry about it; it could've happened to anyone.",
+          "exampleTr": "Takma kafana, herkesin başına gelebilirdi."
+        },
+        {
+          "phrase": "by the time we",
+          "turkish": "biz … ana kadar",
+          "example": "By the time we noticed, five hundred orders had failed.",
+          "exampleTr": "Biz fark edene kadar beş yüz sipariş başarısız olmuştu."
+        },
+        {
+          "phrase": "what went well",
+          "turkish": "nelerin iyi gittiği",
+          "example": "Let's start with what went well.",
+          "exampleTr": "Önce nelerin iyi gittiğiyle başlayalım."
+        },
+        {
+          "phrase": "make sure it doesn't happen again",
+          "turkish": "bir daha olmamasını sağlamak",
+          "example": "One automatic check will make sure it doesn't happen again.",
+          "exampleTr": "Otomatik bir kontrol bunun bir daha olmamasını sağlar."
+        },
+        {
+          "phrase": "within minutes",
+          "turkish": "dakikalar içinde",
+          "example": "We rolled back within minutes of the first alert.",
+          "exampleTr": "İlk alarmdan dakikalar sonra geri aldık."
+        }
+      ],
+      "sayPrompts": [
+        {
+          "prompt": "Tell the story of an outage in four sentences: start, impact, fix, and cause.",
+          "promptTr": "Bir kesintiyi dört cümlede anlat: başlangıç, etki, çözüm, neden.",
+          "answer": "The outage started at 2:05 after a configuration change. The impact was serious: for thirty minutes, customers couldn't log in. We rolled back the change within minutes of finding it. The root cause was a wrong value that our tests had overlooked.",
+          "answerTr": "Kesinti 14.05'te bir ayar değişikliğinden sonra başladı. Etkisi ciddiydi: Otuz dakika boyunca müşteriler giriş yapamadı. Nedenini bulduktan dakikalar sonra değişikliği geri aldık. Kök neden, testlerimizin gözden kaçırdığı yanlış bir değerdi."
+        },
+        {
+          "prompt": "In the meeting, someone starts blaming one engineer. Steer the discussion back.",
+          "promptTr": "Toplantıda biri tek bir mühendisi suçlamaya başlıyor. Konuşmayı asıl konuya döndür.",
+          "answer": "I'd like to keep this blameless. It could've happened to anyone, because the system let one person change production without a review. That's the gap we should talk about.",
+          "answerTr": "Burada suçlu aramayalım istiyorum. Herkesin başına gelebilirdi, çünkü sistem tek kişinin incelemesiz canlı ortamı değiştirmesine izin verdi. Konuşmamız gereken eksik bu."
+        },
+        {
+          "prompt": "Suggest two action items after an outage that nobody noticed for an hour.",
+          "promptTr": "Bir saat boyunca kimsenin fark etmediği bir kesintiden sonra iki aksiyon maddesi öner.",
+          "answer": "First, we need an alert that can detect a drop in orders within minutes. I can own that one. Second, let's update the runbook so the on-call engineer knows who to phone.",
+          "answerTr": "Birincisi, siparişlerdeki düşüşü dakikalar içinde yakalayan bir alarm gerekiyor. Onu ben üstlenebilirim. İkincisi, nöbetçi mühendis kimi arayacağını bilsin diye runbook'u güncelleyelim."
+        }
+      ]
+    },
+    {
+      "id": "tech-u23",
+      "titleTr": "Yapay zekâ ve makine öğrenmesi",
+      "titleEn": "AI and machine learning",
+      "words": [
+        "machine learning",
+        "model",
+        "dataset",
+        "training",
+        "inference",
+        "neural network",
+        "gradient",
+        "overfitting",
+        "embedding",
+        "transformer",
+        "accuracy",
+        "fine-tune",
+        "prompt",
+        "hallucination"
+      ],
+      "synonyms": {},
+      "phrases": [
+        {
+          "phrase": "learn from examples",
+          "turkish": "örneklerden öğrenmek",
+          "example": "Nobody writes the rules; these systems learn from examples.",
+          "exampleTr": "Kuralları kimse yazmıyor, bu sistemler örneklerden öğreniyor."
+        },
+        {
+          "phrase": "get it wrong",
+          "turkish": "yanılmak, yanlış yapmak",
+          "example": "Even good models get it wrong sometimes.",
+          "exampleTr": "İyi modeller bile bazen yanılır."
+        },
+        {
+          "phrase": "data it has never seen",
+          "turkish": "hiç görmediği veri",
+          "example": "We always test the model on data it has never seen.",
+          "exampleTr": "Modeli hep hiç görmediği veriyle sınıyoruz."
+        },
+        {
+          "phrase": "keep a human in the loop",
+          "turkish": "sürece bir insanı dahil etmek",
+          "example": "For refunds, we keep a human in the loop.",
+          "exampleTr": "İadelerde süreçte mutlaka bir insan bulunduruyoruz."
+        },
+        {
+          "phrase": "good at",
+          "turkish": "…de iyi olmak",
+          "example": "It's good at short answers but weak with numbers.",
+          "exampleTr": "Kısa cevaplarda iyi ama sayılarda zayıf."
+        }
+      ],
+      "sayPrompts": [
+        {
+          "prompt": "Your boss says, \"Let's use AI for everything.\" Give a careful answer.",
+          "promptTr": "Patronun \"Her şeyde yapay zekâ kullanalım.\" diyor. Temkinli bir cevap ver.",
+          "answer": "A language model is good at drafts and summaries, so I'd start there. For prices and refunds, the accuracy isn't good enough, and one hallucination can cost us money. I'd keep a human in the loop for anything a customer pays for.",
+          "answerTr": "Dil modeli taslak ve özette iyi, bu yüzden oradan başlarım. Fiyat ve iadelerde doğruluk yeterli değil, tek bir uydurma bize para kaybettirebilir. Müşterinin para ödediği her işte bir insanı devrede tutarım."
+        },
+        {
+          "prompt": "Explain overfitting with a school example.",
+          "promptTr": "Aşırı öğrenmeyi okul örneğiyle anlat.",
+          "answer": "Imagine a student who memorizes last year's exam. He answers those questions perfectly but fails the new exam. A model does the same when it learns the training data by heart.",
+          "answerTr": "Geçen yılın sınavını ezberleyen bir öğrenci düşün. O soruları kusursuz cevaplar ama yeni sınavda kalır. Model de eğitim verisini ezberlediğinde aynısını yapar."
+        },
+        {
+          "prompt": "A colleague trusts every answer from a chatbot. Warn her.",
+          "promptTr": "Bir iş arkadaşın sohbet botunun her cevabına güveniyor. Onu uyar.",
+          "answer": "I'd be careful with that. These models can sound sure and still be wrong. It's called a hallucination. I use it for ideas, but I check every name, date, and number myself.",
+          "answerTr": "Ben olsam dikkat ederdim. Bu modeller emin konuşup yine de yanılabilir. Buna halüsinasyon deniyor. Fikir almak için kullanıyorum ama her adı, tarihi ve sayıyı kendim kontrol ediyorum."
+        }
+      ]
+    },
+    {
+      "id": "tech-u24",
+      "titleTr": "Teknik sunum ve sorular",
+      "titleEn": "Technical talks and Q&A",
+      "words": [
+        "overview",
+        "slide",
+        "demo",
+        "audience",
+        "jargon",
+        "analogy",
+        "benchmark",
+        "limitation",
+        "caveat",
+        "misleading",
+        "elaborate",
+        "rephrase",
+        "recap",
+        "takeaway"
+      ],
+      "synonyms": {},
+      "phrases": [
+        {
+          "phrase": "let me start with",
+          "turkish": "…le başlayayım",
+          "example": "Let me start with the problem we had last year.",
+          "exampleTr": "Geçen yıl yaşadığımız sorunla başlayayım."
+        },
+        {
+          "phrase": "moving on to",
+          "turkish": "…e geçersek",
+          "example": "Moving on to the results, two numbers matter.",
+          "exampleTr": "Sonuçlara geçersek, iki sayı önemli."
+        },
+        {
+          "phrase": "that's a good question",
+          "turkish": "güzel soru",
+          "example": "That's a good question, and the honest answer is no.",
+          "exampleTr": "Güzel soru, dürüst cevap da hayır."
+        },
+        {
+          "phrase": "I don't have that number",
+          "turkish": "o rakam şu an elimde yok",
+          "example": "I don't have that number here, but I'll send it today.",
+          "exampleTr": "O rakam şu an elimde yok ama bugün gönderirim."
+        },
+        {
+          "phrase": "if I understood you correctly",
+          "turkish": "seni doğru anladıysam",
+          "example": "If I understood you correctly, you're asking about cost.",
+          "exampleTr": "Doğru anladıysam maliyeti soruyorsunuz."
+        },
+        {
+          "phrase": "to wrap up",
+          "turkish": "toparlarsam",
+          "example": "To wrap up, we saved time and lost nothing.",
+          "exampleTr": "Toparlarsam, zaman kazandık ve hiçbir şey kaybetmedik."
+        }
+      ],
+      "sayPrompts": [
+        {
+          "prompt": "Open a three-minute technical talk: say who you are, the topic, and the plan.",
+          "promptTr": "Üç dakikalık teknik bir sunumu aç: kim olduğunu, konuyu ve planı söyle.",
+          "answer": "Hi, everyone. I'm Deniz, and I work on the search team. Today I'll give you a short overview of how we made search faster. I'll cover the problem, the fix, and the results, and then we'll do a quick demo.",
+          "answerTr": "Herkese merhaba. Ben Deniz, arama ekibindeyim. Bugün aramayı nasıl hızlandırdığımıza kısaca bakacağız. Sorunu, çözümü ve sonuçları anlatacağım, sonra da kısa bir demo yapacağız."
+        },
+        {
+          "prompt": "Someone asks a question, and you don't know the answer. Respond without making something up.",
+          "promptTr": "Biri cevabını bilmediğin bir soru soruyor. Uydurmadan cevap ver.",
+          "answer": "That's a good question, and I don't have that number with me. Our benchmark only covered small files, so I'd rather not guess. I'll test a large one and send you the result tomorrow.",
+          "answerTr": "Güzel soru, o rakam yanımda değil. Kıyaslama testimiz yalnız küçük dosyaları kapsıyordu, o yüzden tahmin yürütmek istemem. Büyük bir dosyayla deneyip sonucu yarın gönderirim."
+        },
+        {
+          "prompt": "A listener looks lost. Rephrase this idea: \"The cache reduces latency for repeated requests.\"",
+          "promptTr": "Bir dinleyici kaybolmuş görünüyor. Şu fikri başka sözlerle anlat: \"The cache reduces latency for repeated requests.\"",
+          "answer": "Let me rephrase that. Imagine a waiter who remembers your usual order, so he doesn't have to ask you again. The cache works the same way: it remembers the last answer, so your second visit is much faster.",
+          "answerTr": "Bunu başka türlü söyleyeyim. Her zamanki siparişini hatırlayan, sana yeniden sormasına gerek kalmayan bir garson düşün. Önbellek de böyle çalışır: Son cevabı hatırlar, ikinci gelişin çok daha hızlı olur."
+        }
+      ]
+    },
+    {
+      "id": "tech-u25",
+      "titleTr": "Büyüyen sistemi tasarlamak",
+      "titleEn": "Designing a system that grows",
+      "words": [
+        "scalable",
+        "monolith",
+        "microservice",
+        "load balancer",
+        "sharding",
+        "replication",
+        "availability",
+        "consistency",
+        "eventual consistency",
+        "throughput",
+        "bottleneck",
+        "single point of failure",
+        "message queue",
+        "rate limiting"
+      ],
+      "synonyms": {},
+      "phrases": [
+        {
+          "phrase": "at a high level",
+          "turkish": "ana hatlarıyla",
+          "example": "At a high level, there are three parts.",
+          "exampleTr": "Ana hatlarıyla üç bölüm var."
+        },
+        {
+          "phrase": "let's say",
+          "turkish": "diyelim ki",
+          "example": "Let's say ten thousand people open the app together.",
+          "exampleTr": "Diyelim ki on bin kişi uygulamayı aynı anda açtı."
+        },
+        {
+          "phrase": "sit in front of",
+          "turkish": "…in önünde durmak",
+          "example": "Two caches sit in front of the database.",
+          "exampleTr": "Veritabanının önünde iki önbellek duruyor."
+        },
+        {
+          "phrase": "what happens if",
+          "turkish": "… olursa ne olur",
+          "example": "What happens if this queue fills up?",
+          "exampleTr": "Bu kuyruk dolarsa ne olur?"
+        },
+        {
+          "phrase": "for our scale",
+          "turkish": "bizim ölçeğimiz için",
+          "example": "For our scale, one database is still enough.",
+          "exampleTr": "Bizim ölçeğimiz için tek veritabanı hâlâ yeterli."
+        }
+      ],
+      "sayPrompts": [
+        {
+          "prompt": "Describe the architecture of an app you know, from the user's click to the database.",
+          "promptTr": "Bildiğin bir uygulamanın mimarisini, kullanıcının tıklamasından veritabanına kadar anlat.",
+          "answer": "At a high level, there are three parts. The request first hits a load balancer, which sends it to one of our servers. The server reads from a cache, and if the data isn't there, it asks the database.",
+          "answerTr": "Ana hatlarıyla üç bölüm var. İstek önce yük dengeleyiciye geliyor, o da sunucularımızdan birine gönderiyor. Sunucu önbellekten okuyor, veri orada yoksa veritabanına soruyor."
+        },
+        {
+          "prompt": "A startup with two developers wants twenty microservices. What do you advise?",
+          "promptTr": "İki yazılımcılı yeni bir şirket yirmi mikroservis istiyor. Ne önerirsin?",
+          "answer": "For your scale, I'd start with a monolith. Twenty services mean twenty deployments and a lot of monitoring for two people. You can split out one part later, when it becomes a real bottleneck.",
+          "answerTr": "Sizin ölçeğiniz için tek parça bir uygulamayla başlardım. Yirmi servis, iki kişi için yirmi ayrı deploy ve bir sürü izleme demek. Bir bölüm gerçekten darboğaz olunca onu sonra ayırabilirsiniz."
+        },
+        {
+          "prompt": "What happens if one server in your design fails? Explain how the system stays up.",
+          "promptTr": "Tasarımındaki bir sunucu çökerse ne olur? Sistemin nasıl ayakta kaldığını anlat.",
+          "answer": "The load balancer notices within seconds and stops sending traffic there. The other two servers handle the requests. The database was a single point of failure, so we added replication.",
+          "answerTr": "Yük dengeleyici saniyeler içinde fark edip oraya trafik göndermeyi bırakır. İstekleri öbür iki sunucu karşılar. Veritabanı tek arıza noktasıydı, o yüzden replikasyon ekledik."
+        }
+      ]
+    },
+    {
+      "id": "tech-u26",
+      "titleTr": "Kararı savunmak",
+      "titleEn": "Defending a decision",
+      "words": [
+        "trade-off",
+        "requirement",
+        "proposal",
+        "alternative",
+        "feasible",
+        "justify",
+        "drawback",
+        "outweigh",
+        "overhead",
+        "simplicity",
+        "phased",
+        "backward compatible",
+        "revisit",
+        "long-term"
+      ],
+      "synonyms": {},
+      "phrases": [
+        {
+          "phrase": "the way I see it",
+          "turkish": "bana göre, gördüğüm kadarıyla",
+          "example": "The way I see it, we have two real options.",
+          "exampleTr": "Bana göre iki gerçek seçeneğimiz var."
+        },
+        {
+          "phrase": "I'd argue that",
+          "turkish": "bence …, şunu savunurum: …",
+          "example": "I'd argue that the simple option is safer.",
+          "exampleTr": "Bence basit seçenek daha güvenli."
+        },
+        {
+          "phrase": "at the cost of",
+          "turkish": "… pahasına",
+          "example": "We gain speed at the cost of memory.",
+          "exampleTr": "Bellek pahasına hız kazanıyoruz."
+        },
+        {
+          "phrase": "it's worth it",
+          "turkish": "buna değer",
+          "example": "It takes two more weeks, but it's worth it.",
+          "exampleTr": "İki hafta daha sürer ama buna değer."
+        },
+        {
+          "phrase": "if we had to",
+          "turkish": "mecbur kalırsak",
+          "example": "If we had to, we could go back in an hour.",
+          "exampleTr": "Mecbur kalırsak bir saatte geri dönebiliriz."
+        },
+        {
+          "phrase": "we looked at",
+          "turkish": "…i inceledik",
+          "example": "We looked at three alternatives before this one.",
+          "exampleTr": "Bundan önce üç seçeneği inceledik."
+        }
+      ],
+      "sayPrompts": [
+        {
+          "prompt": "Defend a decision you made: what you chose, what you gave up, and why.",
+          "promptTr": "Verdiğin bir kararı savun: neyi seçtin, neyi feda ettin, niçin?",
+          "answer": "We looked at two alternatives and chose the simpler one. We gave up some speed, but the team can maintain it without help. The way I see it, that trade-off was worth it.",
+          "answerTr": "İki seçeneği inceleyip daha basit olanı seçtik. Biraz hızdan vazgeçtik ama ekip bakımını yardım almadan yapabiliyor. Bana göre bu ödünleşime değerdi."
+        },
+        {
+          "prompt": "Your proposal was rejected because of cost. Suggest a cheaper, phased version.",
+          "promptTr": "Önerin maliyet yüzünden reddedildi. Daha ucuz, aşamalı bir sürüm öner.",
+          "answer": "I understand the concern about cost. What if we do it in two phases? Phase one covers only payments and fits this year's budget. We can revisit the rest once we have real numbers.",
+          "answerTr": "Maliyet kaygısını anlıyorum. İki aşamada yapsak nasıl olur? Birinci aşama yalnız ödemeleri kapsıyor ve bu yılın bütçesine sığıyor. Gerçek rakamlar elimize gelince kalanını yeniden ele alabiliriz."
+        },
+        {
+          "prompt": "A colleague proposes a tool you don't like. Disagree, but be fair about its strengths.",
+          "promptTr": "Bir iş arkadaşın hoşuna gitmeyen bir araç öneriyor. Katılma ama güçlü yanlarını da hakkıyla söyle.",
+          "answer": "It's a strong tool, and I can see why you like it. The drawback for us is the overhead: three people would have to learn it. I'd argue that the long-term cost outweighs the benefit.",
+          "answerTr": "Güçlü bir araç, neden sevdiğini anlıyorum. Bizim için olumsuz yanı getireceği ek yük: Üç kişinin onu öğrenmesi gerekecek. Bence uzun vadeli maliyeti yararından ağır basıyor."
+        }
+      ]
+    }
+  ]
+}

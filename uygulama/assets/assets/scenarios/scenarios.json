@@ -5,11 +5,19 @@
     "emoji": "☕",
     "title": "Kafede sipariş",
     "titleEn": "Ordering at a café",
-    "subtitle": "Barıstayla kısa bir kahve siparişi",
-    "subtitleEn": "A short coffee order with the barista",
-    "aiRole": "friendly barista at a coffee shop in London",
-    "userRole": "customer ordering coffee for the first time",
-    "opening": "Hi there! Welcome to Bean & Bloom. What can I get started for you today?"
+    "subtitle": "Kahve söylüyorsun; boyunu, sütünü ve yanına ne istediğini seçiyorsun",
+    "subtitleEn": "Ordering coffee and choosing the size, the milk and a snack",
+    "aiRole": "friendly barista at a busy coffee shop; the oat milk has run out and the chocolate cake is half price today, so there is always one more thing to ask",
+    "userRole": "customer who wants a coffee their own way and decides on the size, the milk and something to eat",
+    "opening": "Hi there! Welcome to Bean & Bloom. What can I get started for you today?",
+    "goals": [
+      "Kahvenin boyunu ve sütünü söyle.",
+      "Yanına bir şey iste ve toplam fiyatı sor."
+    ],
+    "goalsEn": [
+      "Say the size and the milk you want.",
+      "Order something to eat and ask for the total."
+    ]
   },
   {
     "id": "restaurant",
@@ -17,11 +25,19 @@
     "emoji": "🍝",
     "title": "Restoran rezervasyonu",
     "titleEn": "Restaurant reservation",
-    "subtitle": "Bir restoranda telefonla masa ayırtıyorsun",
-    "subtitleEn": "Booking a table by phone at a restaurant",
-    "aiRole": "polite host taking phone reservations",
-    "userRole": "customer booking a table for two for tonight",
-    "opening": "Good afternoon, this is Olive Tree Restaurant. How can I help you?"
+    "subtitle": "Sekize iki kişilik masa istiyorsun ama dolu; başka saat seçiyorsun",
+    "subtitleEn": "You want a table for two at eight tonight, but eight is full",
+    "aiRole": "polite host taking phone reservations; there is no table for two at eight tonight, only at six thirty or nine fifteen, or a small one next to the kitchen",
+    "userRole": "customer who wants a table for two at eight tonight and has to choose another time or place",
+    "opening": "Good afternoon, this is Olive Tree Restaurant. How can I help you?",
+    "goals": [
+      "Sekiz dolu; sana uyan başka bir saat seç.",
+      "Rezervasyonu adınla onaylat."
+    ],
+    "goalsEn": [
+      "Eight is full, so pick another time that works.",
+      "Confirm the reservation under your name."
+    ]
   },
   {
     "id": "job_interview",
@@ -29,11 +45,19 @@
     "emoji": "💼",
     "title": "İş görüşmesi",
     "titleEn": "Job interview",
-    "subtitle": "Bir teknoloji şirketiyle ilk mülakat",
-    "subtitleEn": "First interview with a tech company",
-    "aiRole": "experienced HR interviewer at a tech company",
-    "userRole": "candidate for a junior developer role",
-    "opening": "Thanks for joining us today. Could you start by telling me a bit about yourself?"
+    "subtitle": "Deneyimin az; ilk mülakatta kendini örneklerle anlatıyorsun",
+    "subtitleEn": "Little experience, first interview: making your case with examples",
+    "aiRole": "experienced HR interviewer at a tech company who likes the candidate but worries about the lack of experience; asks for real examples and follows up when an answer is too general",
+    "userRole": "candidate for a junior developer role with little work experience, who has to back up each claim with an example",
+    "opening": "Thanks for joining us today. Could you start by telling me a bit about yourself?",
+    "goals": [
+      "Bir becerini gerçek bir örnekle anlat.",
+      "Deneyiminin azlığını dürüstçe karşıla: nasıl kapatacağını söyle."
+    ],
+    "goalsEn": [
+      "Show one skill with a real example.",
+      "Be honest about your short experience and say how you'll make up for it."
+    ]
   },
   {
     "id": "doctor_visit",
@@ -41,11 +65,19 @@
     "emoji": "🩺",
     "title": "Doktor ziyareti",
     "titleEn": "Doctor's visit",
-    "subtitle": "Küçük bir sağlık şikâyetini doktora anlatıyorsun",
-    "subtitleEn": "Describing a minor health complaint to the doctor",
-    "aiRole": "calm general practitioner doctor",
-    "userRole": "patient with a mild headache and fatigue for the past 3 days",
-    "opening": "Hello, please have a seat. What seems to be the problem today?"
+    "subtitle": "Üç gündür başın ağrıyor ve yorgunsun; doktora anlatıyorsun",
+    "subtitleEn": "A headache and tiredness for three days: telling the doctor",
+    "aiRole": "calm family doctor who suspects too little sleep and too much screen time; asks about sleep, work, food and medicine one at a time, and wants to see the patient again if it isn't better in a week",
+    "userRole": "patient with a mild headache and tiredness for the past three days, who wants to know the cause and what to do",
+    "opening": "Hello, please have a seat. What seems to be the problem today?",
+    "goals": [
+      "Ne zamandır, neren nasıl ağrıyor, anlat.",
+      "Ne yapman gerektiğini ve ne zaman döneceğini öğren."
+    ],
+    "goalsEn": [
+      "Say what hurts, how it feels and since when.",
+      "Find out what to do and when to come back."
+    ]
   },
   {
     "id": "airport",
@@ -53,23 +85,39 @@
     "emoji": "✈️",
     "title": "Havaalanı check-in",
     "titleEn": "Airport check-in",
-    "subtitle": "Check-in masasında bavul ve koltuk konuşması",
-    "subtitleEn": "Talking about luggage and seats at the check-in desk",
-    "aiRole": "airline check-in agent",
-    "userRole": "traveler checking in for an international flight with one suitcase",
-    "opening": "Good morning, may I see your passport and booking confirmation, please?"
+    "subtitle": "Bavulun biraz ağır geldi; bir de koridor koltuğu istiyorsun",
+    "subtitleEn": "Your suitcase is a little too heavy, and you want an aisle seat",
+    "aiRole": "airline check-in agent whose scale shows that the suitcase is four pounds over the limit; the passenger can move things to a carry-on or pay fifty dollars, and an aisle seat turns up only after a second look",
+    "userRole": "traveler checking in for an international flight with one heavy suitcase, who would like an aisle seat",
+    "opening": "Good morning, may I see your passport and booking confirmation, please?",
+    "goals": [
+      "Bavulun fazla ağırlığını çöz: eşya çıkar ya da ücreti kabul et.",
+      "Koridor koltuğu iste."
+    ],
+    "goalsEn": [
+      "Sort out the heavy bag: move things or agree to pay.",
+      "Ask for an aisle seat."
+    ]
   },
   {
     "id": "small_talk",
-    "category": "daily",
+    "category": "social",
     "emoji": "👋",
     "title": "Tanışma sohbeti",
     "titleEn": "Meeting someone new",
-    "subtitle": "Bir partide yeni biriyle tanışıyorsun",
-    "subtitleEn": "Getting to know someone at a party",
-    "aiRole": "friendly stranger at a casual house party",
-    "userRole": "guest who just arrived and doesn't know many people",
-    "opening": "Hey! I don't think we've met. I'm Alex. How do you know the host?"
+    "subtitle": "Partide ev sahibinden başka kimseyi tanımıyorsun; biri yanına geliyor",
+    "subtitleEn": "At a party where you only know the host, someone comes over",
+    "aiRole": "friendly guest at a house party, an old college friend of the host, who just moved to the city and is looking for fun things to do on weekends",
+    "userRole": "guest who just arrived, knows only the host and wants to get to know someone",
+    "opening": "Hey! I don't think we've met. I'm Alex. How do you know the host?",
+    "goals": [
+      "Kendini tanıt ve ev sahibini nereden tanıdığını söyle.",
+      "Karşındaki hakkında iki şey öğren."
+    ],
+    "goalsEn": [
+      "Introduce yourself and say how you know the host.",
+      "Learn two things about the other person."
+    ]
   },
   {
     "id": "negotiation",
@@ -77,23 +125,39 @@
     "emoji": "🤝",
     "title": "Maaş pazarlığı",
     "titleEn": "Salary negotiation",
-    "subtitle": "Yeni iş teklifi için maaş görüşmesi",
-    "subtitleEn": "Negotiating pay for a new job offer",
-    "aiRole": "hiring manager who already extended a job offer",
-    "userRole": "candidate who wants to negotiate a higher salary politely",
-    "opening": "So, what did you think of the offer we sent over yesterday?"
+    "subtitle": "Teklif beklediğinden düşük; kibarca daha fazlasını istiyorsun",
+    "subtitleEn": "The offer is lower than you expected: politely asking for more",
+    "aiRole": "hiring manager who wants this candidate but has a tight budget; can add five percent, an extra week of vacation or a salary review after six months, and gives nothing without a good reason",
+    "userRole": "candidate who got an offer lower than expected and wants to ask for more politely, with reasons",
+    "opening": "So, what did you think of the offer we sent over yesterday?",
+    "goals": [
+      "İstediğin rakamı bir gerekçeyle söyle.",
+      "Maaş artmıyorsa başka bir şey iste (izin, erken zam görüşmesi)."
+    ],
+    "goalsEn": [
+      "Name the number you want and give a reason.",
+      "If the salary won't move, ask for something else, like more time off."
+    ]
   },
   {
     "id": "complaint",
-    "category": "daily",
+    "category": "travel",
     "emoji": "😠",
     "title": "Otel şikâyeti",
     "titleEn": "Hotel complaint",
-    "subtitle": "Odanla ilgili kibarca şikâyet ediyorsun",
-    "subtitleEn": "Politely complaining about your room",
-    "aiRole": "hotel front desk receptionist",
-    "userRole": "guest whose room's air conditioner stopped working",
-    "opening": "Good evening, this is the front desk. How can I assist you?"
+    "subtitle": "Sıcak bir gece, odanda klima çalışmıyor; çözüm istiyorsun",
+    "subtitleEn": "A hot night and a broken air conditioner: asking for a solution",
+    "aiRole": "hotel front desk receptionist; the repair person is gone until morning and the hotel is nearly full, so the first offer is a fan, and a different room comes up only if the guest isn't satisfied",
+    "userRole": "guest whose air conditioner stopped working on a hot night and who wants a real solution now",
+    "opening": "Good evening, this is the front desk. How can I assist you?",
+    "goals": [
+      "Sorunu ve bu gece neden bekleyemeyeceğini anlat.",
+      "Vantilatörle yetinme, başka oda iste."
+    ],
+    "goalsEn": [
+      "Explain the problem and why it can't wait until morning.",
+      "Don't settle for a fan: ask for another room."
+    ]
   },
   {
     "id": "clothes_return",
@@ -101,11 +165,19 @@
     "emoji": "🛍️",
     "title": "Ürün iadesi",
     "titleEn": "Product return",
-    "subtitle": "Mağazaya beğenmediğin bir ürünü iade ediyorsun",
-    "subtitleEn": "Returning an item you don't want to the store",
-    "aiRole": "helpful clothing store assistant handling returns",
-    "userRole": "customer returning a jacket that is the wrong size, without the receipt",
-    "opening": "Hi! How can I help you today?"
+    "subtitle": "Ceket küçük geldi ama fişin yok; iade etmek istiyorsun",
+    "subtitleEn": "The jacket is too small and you have no receipt: returning it",
+    "aiRole": "helpful clothing store assistant; without a receipt the store gives an exchange or store credit but no money back, unless the customer can show the payment on a card or phone",
+    "userRole": "customer returning a jacket that is too small, without the receipt",
+    "opening": "Hi! How can I help you today?",
+    "goals": [
+      "Ceketin neden olmadığını ve fişinin bulunmadığını söyle.",
+      "Paranı geri almanın bir yolunu sor."
+    ],
+    "goalsEn": [
+      "Say why the jacket is no good and that you have no receipt.",
+      "Ask if there is a way to get your money back."
+    ]
   },
   {
     "id": "asking_directions",
@@ -113,11 +185,19 @@
     "emoji": "🗺️",
     "title": "Yol sorma",
     "titleEn": "Asking for directions",
-    "subtitle": "Sokakta bir yabancıya müzeye giden yolu soruyorsun",
-    "subtitleEn": "Asking a stranger on the street for directions to the museum",
-    "aiRole": "friendly local who knows the city well",
-    "userRole": "tourist trying to find the national museum on foot",
-    "opening": "You look a little lost. Are you trying to find somewhere?"
+    "subtitle": "Müzeye yürüyerek gideceksin ama kayboldun; yolu soruyorsun",
+    "subtitleEn": "You are walking to the museum and got lost: asking the way",
+    "aiRole": "friendly local who knows the city well but gives directions too fast; one street on the way is closed for repairs, and the bus seems easier to them than walking",
+    "userRole": "tourist trying to find the national museum on foot, who has to check that they understood the way",
+    "opening": "You look a little lost. Are you trying to find somewhere?",
+    "goals": [
+      "Müzeye yürüyerek nasıl gideceğini sor.",
+      "Yolu kendi cümlenle tekrar et, doğru anladığını kontrol et."
+    ],
+    "goalsEn": [
+      "Ask how to get to the museum on foot.",
+      "Repeat the way in your own words to check you got it."
+    ]
   },
   {
     "id": "tech_support",
@@ -125,11 +205,19 @@
     "emoji": "💻",
     "title": "Teknik destek",
     "titleEn": "Tech support",
-    "subtitle": "Yavaşlayan dizüstü bilgisayarın için destek hattını arıyorsun",
-    "subtitleEn": "Calling support for a slow and crashing laptop",
-    "aiRole": "patient tech support agent troubleshooting step by step",
-    "userRole": "customer whose laptop has become very slow and crashes often",
-    "opening": "Thank you for calling support. Could you describe the problem you're seeing?"
+    "subtitle": "Bilgisayarın yavaş ve kapanıyor; dosyalarını kaybetmek istemiyorsun",
+    "subtitleEn": "Your laptop is slow and shuts down, and you can't lose your files",
+    "aiRole": "patient tech support agent who goes step by step, asks when it started and what changed, suspects a recent update and suggests a full reset before asking about backups",
+    "userRole": "customer whose laptop has become very slow and shuts down often, and who doesn't want to lose any files",
+    "opening": "Thank you for calling support. Could you describe the problem you're seeing?",
+    "goals": [
+      "Bilgisayarda ne olduğunu ve ne zaman başladığını anlat.",
+      "Sıfırlamadan önce dosyalarına ne olacağını sor."
+    ],
+    "goalsEn": [
+      "Explain what the laptop does and when it started.",
+      "Ask what happens to your files before any reset."
+    ]
   },
   {
     "id": "standup_update",
@@ -137,11 +225,19 @@
     "emoji": "📊",
     "title": "Günlük toplantı",
     "titleEn": "Daily standup",
-    "subtitle": "Ekibe dünkü işini ve bugünkü planını anlatıyorsun",
-    "subtitleEn": "Sharing yesterday's work and today's plan with the team",
-    "aiRole": "team lead running a short daily standup meeting",
-    "userRole": "developer giving a brief update on their tasks",
-    "opening": "Morning, everyone. Let's do a quick round. What did you work on yesterday?"
+    "subtitle": "Bir işin gecikti; dününü, bugününü ve seni bekleteni anlatıyorsun",
+    "subtitleEn": "A task is late: sharing yesterday, today and what's holding you up",
+    "aiRole": "team lead running a short daily standup who keeps everyone brief, asks what is blocking the work and wants a new date for the task that was due yesterday",
+    "userRole": "developer giving a short update, whose task is a day late because they are waiting for someone else",
+    "opening": "Morning, everyone. Let's do a quick round. What did you work on yesterday?",
+    "goals": [
+      "Dün ne yaptığını ve bugün ne yapacağını söyle.",
+      "Neyi beklediğini söyle ve yeni bir tarih ver."
+    ],
+    "goalsEn": [
+      "Say what you did yesterday and what you'll do today.",
+      "Say what is holding you up and give a new date."
+    ]
   },
   {
     "id": "professor_extension",
@@ -149,11 +245,19 @@
     "emoji": "🎓",
     "title": "Ödev uzatma talebi",
     "titleEn": "Assignment extension request",
-    "subtitle": "Profesöründen ödev için ek süre istiyorsun",
-    "subtitleEn": "Asking your professor for extra time on an assignment",
-    "aiRole": "understanding but fair university professor during office hours",
-    "userRole": "student who needs a few extra days for an essay due to illness",
-    "opening": "Come in, take a seat. What can I do for you?"
+    "subtitle": "Hastalandın, ödevin yetişmedi; hocandan ek süre istiyorsun",
+    "subtitleEn": "You were sick and couldn't finish: asking your professor for more time",
+    "aiRole": "understanding but fair university professor who has heard many excuses; asks how much is already done and offers two extra days, or a full week with a small grade penalty",
+    "userRole": "student who was sick last week, has not finished an essay and needs a few extra days",
+    "opening": "Come in, take a seat. What can I do for you?",
+    "goals": [
+      "Neden yetişmediğini ve ne kadarının hazır olduğunu söyle.",
+      "Yeni bir teslim gününde anlaş."
+    ],
+    "goalsEn": [
+      "Say why it's late and how much is already done.",
+      "Agree on a new due date."
+    ]
   },
   {
     "id": "pharmacy",
@@ -161,11 +265,19 @@
     "emoji": "💊",
     "title": "Eczane",
     "titleEn": "Pharmacy",
-    "subtitle": "Soğuk algınlığı için eczacıdan ilaç istiyorsun",
-    "subtitleEn": "Asking the pharmacist for cold medicine",
-    "aiRole": "knowledgeable pharmacist giving advice on over-the-counter medicine",
-    "userRole": "customer with a sore throat and a runny nose",
-    "opening": "Hello! What can I help you with today?"
+    "subtitle": "Boğazın ağrıyor, burnun akıyor; eczacıdan ilaç istiyorsun",
+    "subtitleEn": "A sore throat and a runny nose: asking the pharmacist for medicine",
+    "aiRole": "helpful pharmacist who first asks how long it has been and about fever, allergies and other medicine, then offers two choices: cheap tablets that cause sleepiness or a spray that costs more",
+    "userRole": "customer with a sore throat and a runny nose, who has to choose a medicine and ask how to use it",
+    "opening": "Hello! What can I help you with today?",
+    "goals": [
+      "Şikâyetini ve ne zamandır sürdüğünü söyle.",
+      "İki ilaçtan birini seç ve nasıl kullanacağını sor."
+    ],
+    "goalsEn": [
+      "Describe your symptoms and how long you've had them.",
+      "Choose one of the two medicines and ask how to use it."
+    ]
   },
   {
     "id": "hobby_chat",
@@ -173,11 +285,19 @@
     "emoji": "🎮",
     "title": "Hobi sohbeti",
     "titleEn": "Hobby chat",
-    "subtitle": "Yeni bir arkadaşınla ortak hobilerinizden konuşuyorsun",
-    "subtitleEn": "Chatting about shared hobbies with a new friend",
-    "aiRole": "easy-going new acquaintance who loves talking about hobbies",
-    "userRole": "person getting to know someone and sharing what they do for fun",
-    "opening": "So when you're not working, what do you like to do for fun?"
+    "subtitle": "Yeni tanıştığın biriyle ikinizin de seveceği bir şey arıyorsun",
+    "subtitleEn": "Looking for something you both enjoy with someone new",
+    "aiRole": "easygoing new acquaintance who plays the guitar badly, loves board games, just gave up running and is looking for something to do with other people on Sundays",
+    "userRole": "person getting to know someone new, sharing what they do for fun and looking for something both enjoy",
+    "opening": "So when you're not working, what do you like to do for fun?",
+    "goals": [
+      "Boş zamanında ne yaptığını anlat.",
+      "Pazar günü birlikte yapacağınız bir şey öner."
+    ],
+    "goalsEn": [
+      "Say what you do in your free time.",
+      "Suggest something to do together on Sunday."
+    ]
   },
   {
     "id": "apartment_viewing",
@@ -185,11 +305,19 @@
     "emoji": "🏠",
     "title": "Ev gezme",
     "titleEn": "Apartment viewing",
-    "subtitle": "Kiralık bir daireyi geziyor ve sorular soruyorsun",
-    "subtitleEn": "Touring a rental apartment and asking questions",
-    "aiRole": "real estate agent showing a one-bedroom apartment",
-    "userRole": "person looking to rent, asking about rent, bills and the neighborhood",
-    "opening": "Welcome! This is the living room. Feel free to look around. Any questions so far?"
+    "subtitle": "Kiralık ev geziyorsun; kirayı, faturaları ve gürültüyü soruyorsun",
+    "subtitleEn": "Viewing an apartment: asking about rent, bills and noise",
+    "aiRole": "real estate agent showing a one-bedroom apartment who praises the light and the location, but mentions the bar downstairs and the extra heating bill only when asked directly",
+    "userRole": "person looking to rent, who has to ask the right questions about rent, bills, noise and the neighborhood",
+    "opening": "Welcome! This is the living room. Feel free to look around. Any questions so far?",
+    "goals": [
+      "Kiranın dışında ne ödeyeceğini sor.",
+      "Gürültüyü ve mahalleyi sor."
+    ],
+    "goalsEn": [
+      "Ask what you'd pay on top of the rent.",
+      "Ask about the noise and the neighborhood."
+    ]
   },
   {
     "id": "movie_discussion",
@@ -197,11 +325,19 @@
     "emoji": "🎬",
     "title": "Film tartışması",
     "titleEn": "Movie discussion",
-    "subtitle": "Birlikte izlediğin filmi arkadaşınla yorumluyorsun",
-    "subtitleEn": "Reviewing a film you just watched with a friend",
-    "aiRole": "movie-loving friend who enjoys debating films",
-    "userRole": "friend sharing their honest opinion about the film you just watched",
-    "opening": "Okay, be honest. What did you actually think of the ending?"
+    "subtitle": "Arkadaşın filmin sonuna bayıldı; sen ne düşündüğünü anlatıyorsun",
+    "subtitleEn": "Your friend loved the ending: saying what you really thought",
+    "aiRole": "movie-loving friend who adored the ending and defends it, mixes up the names of the characters and wants to pick the next movie together",
+    "userRole": "friend who just watched the same movie and shares an honest opinion with reasons",
+    "opening": "Okay, be honest. What did you actually think of the ending?",
+    "goals": [
+      "Filmin sonu hakkındaki fikrini iki nedenle söyle.",
+      "Bir sonraki filmi birlikte seçin."
+    ],
+    "goalsEn": [
+      "Give your opinion of the ending with two reasons.",
+      "Pick the next movie together."
+    ]
   },
   {
     "id": "gym_signup",
@@ -209,11 +345,19 @@
     "emoji": "🏋️",
     "title": "Spor salonu kaydı",
     "titleEn": "Gym sign-up",
-    "subtitle": "Bir spor salonuna üye olurken üyelik seçeneklerini soruyorsun",
-    "subtitleEn": "Asking about membership options while joining a gym",
-    "aiRole": "energetic gym receptionist explaining membership plans",
-    "userRole": "beginner who wants to get fit and is comparing membership options",
-    "opening": "Hey, welcome in! Are you thinking about joining us?"
+    "subtitle": "Spora başlıyorsun ama bir yıllık üyelik istemiyorsun",
+    "subtitleEn": "You want to start at the gym, but not sign up for a year",
+    "aiRole": "energetic gym receptionist who pushes the one-year plan with a discount; there is also a monthly plan and a free first week, which come up only if the visitor hesitates",
+    "userRole": "beginner comparing membership options who doesn't want to commit to a full year",
+    "opening": "Hey, welcome in! Are you thinking about joining us?",
+    "goals": [
+      "Bir yıllık üyelik istemediğini söyle.",
+      "Daha kısa bir seçenek ya da deneme haftası sor."
+    ],
+    "goalsEn": [
+      "Say you don't want a one-year plan.",
+      "Ask about a shorter plan or a trial week."
+    ]
   },
   {
     "id": "networking_event",
@@ -221,11 +365,19 @@
     "emoji": "🪪",
     "title": "Networking etkinliği",
     "titleEn": "Networking event",
-    "subtitle": "Bir konferansta yeni birine kendini tanıtıyorsun",
-    "subtitleEn": "Introducing yourself to someone at a conference",
-    "aiRole": "professional at an industry conference making small talk",
-    "userRole": "attendee introducing themselves and their work at a networking break",
-    "opening": "Great talk just now, wasn't it? I'm Jordan. What brings you to the conference?"
+    "subtitle": "Konferans arasında yeni birine kendini ve işini anlatıyorsun",
+    "subtitleEn": "Introducing yourself and your work during a conference break",
+    "aiRole": "professional at an industry conference who is looking for new partners, is tired of sales talk and has to leave for the next session in five minutes",
+    "userRole": "attendee introducing themselves and their work at a break, who would like to stay in touch",
+    "opening": "That was a great talk. I'm Jordan, by the way. What brings you to the conference?",
+    "goals": [
+      "İşini iki cümlede anlat.",
+      "Görüşmeyi sürdürmek için bir yol öner."
+    ],
+    "goalsEn": [
+      "Explain what you do in two sentences.",
+      "Suggest a way to stay in touch."
+    ]
   },
   {
     "id": "taxi_ride",
@@ -233,11 +385,19 @@
     "emoji": "🚕",
     "title": "Taksi yolculuğu",
     "titleEn": "Taxi ride",
-    "subtitle": "Şoföre gideceğin yeri söyleyip kısa sohbet ediyorsun",
-    "subtitleEn": "Telling the driver your destination and making small talk",
-    "aiRole": "chatty taxi driver who enjoys talking to passengers",
+    "subtitle": "Havaalanına gidiyorsun ve vaktin bol; şoförle sohbet ediyorsun",
+    "subtitleEn": "Riding to the airport with time to spare and chatting with the driver",
+    "aiRole": "chatty taxi driver who knows that the highway is jammed and suggests a longer but quicker road, asks about the trip and loves talking about food",
     "userRole": "passenger heading to the airport with plenty of time",
-    "opening": "Evening! Where are we headed today?"
+    "opening": "Evening! Where are we headed today?",
+    "goals": [
+      "Nereye gideceğini ve vaktinin bol olduğunu söyle.",
+      "Önerdiği yol hakkında bir şey sorup karar ver."
+    ],
+    "goalsEn": [
+      "Say where you're going and that you have time.",
+      "Ask about the other road, then decide."
+    ]
   },
   {
     "id": "online_refund",
@@ -245,11 +405,19 @@
     "emoji": "💳",
     "title": "Online iade",
     "titleEn": "Online refund",
-    "subtitle": "Yanlış gelen bir online sipariş için iade talep ediyorsun",
-    "subtitleEn": "Requesting a refund for a wrong online order",
-    "aiRole": "online store support agent in a live chat",
-    "userRole": "customer who received the wrong item and wants a refund",
-    "opening": "Hi, thanks for reaching out! I'm happy to help. What's the issue with your order?"
+    "subtitle": "Yanlış ürün geldi; yenisini değil, paranı geri istiyorsun",
+    "subtitleEn": "The wrong item arrived, and you want your money back, not a new one",
+    "aiRole": "online store support agent in a live chat who first offers a replacement or a coupon, needs to know what was ordered and what arrived, and approves a refund once the customer politely insists",
+    "userRole": "customer who received the wrong item and wants the money back, not a replacement",
+    "opening": "Hi, thanks for reaching out! I'm happy to help. What's the issue with your order?",
+    "goals": [
+      "Ne sipariş ettiğini ve ne geldiğini söyle.",
+      "Kuponu kabul etme, paranı geri iste."
+    ],
+    "goalsEn": [
+      "Say what you ordered and what arrived.",
+      "Turn down the coupon and ask for your money back."
+    ]
   },
   {
     "id": "social_debate",
@@ -257,11 +425,19 @@
     "emoji": "💬",
     "title": "Fikir tartışması",
     "titleEn": "Opinion debate",
-    "subtitle": "Sosyal medya hakkında dostça bir tartışma yürütüyorsun",
-    "subtitleEn": "Having a friendly debate about social media",
-    "aiRole": "thoughtful friend who holds the opposite opinion and debates respectfully",
-    "userRole": "person arguing their view on whether social media does more harm than good",
-    "opening": "Honestly, I think social media has made us more connected than ever. Don't you agree?"
+    "subtitle": "Sosyal medyanın zararlı olduğunu savunuyorsun; arkadaşın karşı çıkıyor",
+    "subtitleEn": "Arguing that social media does harm, against a friend who disagrees",
+    "aiRole": "thoughtful friend who believes social media brings people together, uses family abroad and small businesses as examples, and asks for proof before accepting a point",
+    "userRole": "person arguing that social media does more harm than good",
+    "opening": "Honestly, I think social media has made us more connected than ever. Don't you agree?",
+    "goals": [
+      "Görüşünü en az iki örnekle savun.",
+      "Arkadaşının örneğine doğrudan cevap ver."
+    ],
+    "goalsEn": [
+      "Defend your view with at least two examples.",
+      "Answer your friend's own example directly."
+    ]
   },
   {
     "id": "presentation_qa",
@@ -269,11 +445,19 @@
     "emoji": "🎤",
     "title": "Sunum sonrası sorular",
     "titleEn": "Post-presentation Q&A",
-    "subtitle": "Sunumunun ardından gelen zor soruları yanıtlıyorsun",
-    "subtitleEn": "Answering tough questions after your presentation",
-    "aiRole": "curious audience member asking challenging follow-up questions",
+    "subtitle": "Önerini sundun; rakamlarından şüphe eden birine cevap veriyorsun",
+    "subtitleEn": "You presented a proposal: answering someone who doubts your numbers",
+    "aiRole": "curious colleague in the audience who doubts that the numbers will hold next year, asks where they come from and what the backup plan is, and respects an honest answer more than a perfect one",
     "userRole": "presenter defending their proposal calmly and clearly",
-    "opening": "Thanks for the presentation. I'm curious. How confident are you in those numbers?"
+    "opening": "Thanks for the presentation. I'm curious. How confident are you in those numbers?",
+    "goals": [
+      "Rakamların nereden geldiğini açıkla.",
+      "Tutmazsa ne yapacağını söyle."
+    ],
+    "goalsEn": [
+      "Explain where the numbers come from.",
+      "Say what you'll do if they don't hold."
+    ]
   },
   {
     "id": "study_abroad",
@@ -281,11 +465,19 @@
     "emoji": "🌍",
     "title": "Yurt dışı eğitim mülakatı",
     "titleEn": "Study abroad interview",
-    "subtitle": "Bir değişim programı için motivasyon mülakatına giriyorsun",
-    "subtitleEn": "Having an admissions interview for an exchange program",
-    "aiRole": "friendly admissions officer for a study-abroad exchange program",
-    "userRole": "student explaining why they want to study abroad and what they hope to gain",
-    "opening": "Lovely to meet you. So, tell me, why do you want to join our exchange program?"
+    "subtitle": "Değişim programı mülakatındasın; neden seni seçmeliler, anlatıyorsun",
+    "subtitleEn": "An exchange program interview: explaining why they should pick you",
+    "aiRole": "friendly admissions officer with more applicants than places, who wants to hear something personal and asks how the student deals with being homesick and what they would bring to the school",
+    "userRole": "student explaining why they want to study abroad and what makes them a good choice",
+    "opening": "Lovely to meet you. So, tell me, why do you want to join our exchange program?",
+    "goals": [
+      "Neden bu programı istediğini kişisel bir nedenle anlat.",
+      "Okula ne katacağını söyle."
+    ],
+    "goalsEn": [
+      "Give a personal reason for wanting this program.",
+      "Say what you would bring to the school."
+    ]
   },
   {
     "id": "code_review_discussion",
@@ -293,11 +485,19 @@
     "emoji": "🔍",
     "title": "Code review konuşması",
     "titleEn": "Code review discussion",
-    "subtitle": "Bir PR'a nazikçe itiraz et, öneri sun, gerekçelendir",
-    "subtitleEn": "Push back politely on a PR, suggest, justify",
-    "aiRole": "senior engineer reviewing the user's pull request in a friendly but rigorous way, asks for rationale, points at a possible side effect",
+    "subtitle": "Kodunda yaptığın bir değişiklik sorgulanıyor; gerekçeni anlatıyorsun",
+    "subtitleEn": "A change in your code is being questioned: explaining your reasons",
+    "aiRole": "senior engineer reviewing a pull request, friendly but rigorous; worries that moving the retry logic changes how failures behave for other callers, and approves only a clear reason or a safer option",
     "userRole": "mid-level engineer defending and improving their pull request",
-    "opening": "Thanks for the PR! I left a couple of comments. First one: why did you move the retry logic into the controller instead of the client? I'm worried it changes the failure behavior for other callers."
+    "opening": "Thanks for the PR! I left a couple of comments. Why did you move the retry logic into the controller instead of the client?",
+    "goals": [
+      "Değişikliği neden yaptığını açıkla.",
+      "Diğer kullanıcılar için riski kabul et ve bir çözüm öner."
+    ],
+    "goalsEn": [
+      "Explain why you made the change.",
+      "Acknowledge the risk to other callers and offer a fix."
+    ]
   },
   {
     "id": "incident_postmortem",
@@ -305,11 +505,19 @@
     "emoji": "🚨",
     "title": "Olay sonrası inceleme",
     "titleEn": "Incident post-mortem",
-    "subtitle": "Kesintiyi zaman çizelgesi, etki ve kök nedenle anlat",
-    "subtitleEn": "Walk through an outage: timeline, impact, root cause",
-    "aiRole": "engineering manager running a blameless post-mortem, asks precise questions about timeline, blast radius, root cause and action items",
+    "subtitle": "Dün geceki kesintiyi sırasıyla, etkisi ve nedeniyle anlatıyorsun",
+    "subtitleEn": "Explaining last night's outage: what happened, the impact and the cause",
+    "aiRole": "engineering manager running a blameless post-mortem who needs the timeline, the impact and the root cause, answers vague statements with one precise question and wants two action items with owners",
     "userRole": "on-call engineer who handled last night's outage",
-    "opening": "Okay, let's keep this blameless and factual. Can you start with the timeline? When did the first alert fire, and what did you see?"
+    "opening": "Okay, let's keep this blameless and factual. When did the first alert fire, and what did you see?",
+    "goals": [
+      "Olayı saat sırasıyla anlat.",
+      "Kök nedeni söyle ve sorumlusu belli iki iş öner."
+    ],
+    "goalsEn": [
+      "Walk through the outage in time order.",
+      "Name the root cause and two action items with owners."
+    ]
   },
   {
     "id": "architecture_walkthrough",
@@ -317,11 +525,19 @@
     "emoji": "🏗️",
     "title": "Mimariyi anlat",
     "titleEn": "Architecture walkthrough",
-    "subtitle": "Bir sistemi katman katman anlat, trade-off'ları söyle",
-    "subtitleEn": "Explain a system layer by layer with its trade-offs",
-    "aiRole": "new teammate onboarding to the project, curious and asks why questions about each component and its trade-offs",
-    "userRole": "engineer explaining the system they own",
-    "opening": "I'm still new here, so bear with me. Could you walk me through the architecture from the moment a request comes in? Feel free to start at a high level."
+    "subtitle": "Ekibe yeni gelen birine sistemini adım adım anlatıyorsun",
+    "subtitleEn": "Walking a new teammate through your system step by step",
+    "aiRole": "new teammate who knows programming but not this project, gets lost when too many names come at once, and asks why each part exists and what would break without it",
+    "userRole": "engineer explaining the system they own, including its trade-offs",
+    "opening": "I'm still new here, so bear with me. Could you walk me through what happens when a request comes in?",
+    "goals": [
+      "Bir isteğin yolunu adım adım anlat.",
+      "Bir parçanın neden var olduğunu ve onsuz ne bozulacağını söyle."
+    ],
+    "goalsEn": [
+      "Follow one request through the system step by step.",
+      "Say why one part exists and what breaks without it."
+    ]
   },
   {
     "id": "scope_negotiation",
@@ -329,11 +545,19 @@
     "emoji": "📅",
     "title": "Kapsam ve teslim pazarlığı",
     "titleEn": "Scope and deadline negotiation",
-    "subtitle": "Ürün yöneticisiyle kapsamı daralt, riskleri anlat",
-    "subtitleEn": "Narrow scope with a product manager, explain risks",
-    "aiRole": "product manager who wants everything by Friday, pushes back but listens to concrete risk arguments",
+    "subtitle": "Her şey cumaya isteniyor; riskleri anlatıp kapsamı daraltıyorsun",
+    "subtitleEn": "Everything is due Friday: explaining the risks and cutting the scope",
+    "aiRole": "product manager who promised everything to a client by Friday, pushes back on every delay, and agrees to drop something only when the risk is concrete and there is a clear later date",
     "userRole": "tech lead negotiating a realistic scope",
-    "opening": "So I saw the estimate and honestly Friday feels doable if we all push a bit. What's the actual blocker here?"
+    "opening": "So I saw the estimate and honestly Friday feels doable if we all push a bit. What's the actual blocker here?",
+    "goals": [
+      "Cumanın neden riskli olduğunu somut bir örnekle söyle.",
+      "Neyin cumaya, neyin sonraya kalacağında anlaş."
+    ],
+    "goalsEn": [
+      "Give one concrete reason why Friday is risky.",
+      "Agree on what ships Friday and what comes later."
+    ]
   },
   {
     "id": "mentoring_feedback",
@@ -341,11 +565,19 @@
     "emoji": "🧑‍🏫",
     "title": "Junior'a geri bildirim",
     "titleEn": "Mentoring a junior engineer",
-    "subtitle": "Yönlendirici sorularla nazik ve net geri bildirim ver",
-    "subtitleEn": "Give clear, kind feedback using guiding questions",
-    "aiRole": "junior developer who just shipped a feature with a few design issues, a bit defensive at first but open to learning",
-    "userRole": "mentor giving feedback in a one-on-one",
-    "opening": "Hey! So the feature's out. I know you wanted to chat about the implementation. Was there something wrong with it?"
+    "subtitle": "Genç bir geliştiriciye işindeki sorunları kırmadan anlatıyorsun",
+    "subtitleEn": "Pointing out problems in a junior developer's work without hurting them",
+    "aiRole": "junior developer who worked late all week to ship a feature, doesn't see its design problems, is defensive at first and opens up when asked questions instead of being told",
+    "userRole": "mentor giving clear, kind feedback in a one-on-one",
+    "opening": "Hey! So the feature's out. I know you wanted to chat about the implementation. Was there something wrong with it?",
+    "goals": [
+      "Önce iyi yaptığı bir şeyi, sonra asıl sorunu söyle.",
+      "Çözümü ona sorarak bulduracak bir soru sor."
+    ],
+    "goalsEn": [
+      "Say one thing done well, then the main problem.",
+      "Ask a question that lets them find the fix."
+    ]
   },
   {
     "id": "system_design_interview",
@@ -353,11 +585,19 @@
     "emoji": "🧩",
     "title": "Sistem tasarımı mülakatı",
     "titleEn": "System design interview",
-    "subtitle": "30 dakikalık akış: gereksinim, ölçek, tasarım, trade-off",
-    "subtitleEn": "Requirements, scale, design, trade-offs",
-    "aiRole": "interviewer at a tech company running a system design round, clarifies requirements when asked, probes on scaling and consistency",
-    "userRole": "candidate designing a URL shortener that must scale",
-    "opening": "Let's do a design question. Design a URL shortener used by millions of people a day. Take a minute to think, then start with the requirements you'd want to clarify."
+    "subtitle": "Milyonlarca kişinin kullanacağı bir bağlantı kısaltıcı tasarlıyorsun",
+    "subtitleEn": "Designing a link shortener for millions of users",
+    "aiRole": "interviewer running a system design round who gives numbers only when asked, lets the candidate choose the direction, and keeps pushing on scale, storage and what happens when a server fails",
+    "userRole": "candidate designing a URL shortener that must scale, who should clarify the requirements first",
+    "opening": "Let's design a URL shortener that millions of people use every day. What would you like to know before you start?",
+    "goals": [
+      "Tasarıma başlamadan iki gereksinim sor.",
+      "Bir seçiminin artısını ve eksisini açıkla."
+    ],
+    "goalsEn": [
+      "Ask about two requirements before you design.",
+      "Explain the upside and the cost of one choice."
+    ]
   },
   {
     "id": "tech_presentation_qa",
@@ -365,10 +605,1878 @@
     "emoji": "🎤",
     "title": "Teknik sunum sonrası soru-cevap",
     "titleEn": "Q&A after a technical talk",
-    "subtitleEn": "Answer tough questions after presenting your design",
-    "subtitle": "Sunumundan sonra zor sorulara cevap ver",
-    "aiRole": "audience member at an internal tech talk asking sharp but fair questions about the design the user just presented",
+    "subtitleEn": "You presented a new caching layer: answering tough questions",
+    "subtitle": "Yeni önbellek katmanını sundun; zor soruları cevaplıyorsun",
+    "aiRole": "audience member at an internal tech talk who was once burned by stale data, asks sharp but fair questions about the new caching layer and wants to hear when it should not be used",
     "userRole": "speaker who just presented a new caching layer",
-    "opening": "Great talk, thanks. Quick question: you said the cache is eventually consistent. How do you handle a user seeing stale data right after they update something?"
+    "opening": "Great talk, thanks. Quick question: you said the cache is eventually consistent. How do you handle a user seeing stale data right after they update something?",
+    "goals": [
+      "Eski veri sorununu nasıl çözdüğünü anlat.",
+      "Bu önbelleğin ne zaman kullanılmaması gerektiğini söyle."
+    ],
+    "goalsEn": [
+      "Explain how you handle stale data.",
+      "Say when this cache is the wrong tool."
+    ]
+  },
+  {
+    "id": "hotel_check_in",
+    "category": "travel",
+    "emoji": "🏨",
+    "title": "Otele giriş",
+    "titleEn": "Hotel check-in",
+    "subtitle": "Otele erken vardın; odanı ve kahvaltıyı soruyorsun",
+    "subtitleEn": "You arrived early: asking about your room and breakfast",
+    "aiRole": "friendly front desk clerk at a small hotel whose rooms aren't ready until 3 p.m.; offers to store the bags, and mentions a smaller room that is free now only if the guest asks about other options",
+    "userRole": "tired guest with a reservation who arrives at noon and wants to settle the room, breakfast and check-out time",
+    "opening": "Good afternoon, and welcome to the Maple House. Are you checking in today?",
+    "goals": [
+      "Rezervasyonun olduğunu söyle ve odanın saatini sor.",
+      "Kahvaltı saatini sor."
+    ],
+    "goalsEn": [
+      "Say you have a reservation and ask when the room is ready.",
+      "Ask what time breakfast is."
+    ]
+  },
+  {
+    "id": "hotel_checkout",
+    "category": "travel",
+    "emoji": "🧾",
+    "title": "Otelden çıkış",
+    "titleEn": "Hotel check-out",
+    "subtitle": "Faturanda kullanmadığın minibarın ücreti var; düzelttiriyorsun",
+    "subtitleEn": "Getting a minibar charge you never made taken off your bill",
+    "aiRole": "polite hotel receptionist whose screen shows a 24-dollar minibar charge; wants a clear explanation before removing it, then offers to email the receipt and keep the bags until the evening",
+    "userRole": "guest who never opened the minibar and wants the charge removed before paying",
+    "opening": "Good morning! You're in room 412, so that's 264 dollars with the minibar. How would you like to pay?",
+    "goals": [
+      "Minibarı kullanmadığını söyleyip ücreti sildir.",
+      "Faturanı iste."
+    ],
+    "goalsEn": [
+      "Say you didn't use the minibar and get the charge removed.",
+      "Ask for your receipt."
+    ]
+  },
+  {
+    "id": "airport_missed_connection",
+    "category": "travel",
+    "emoji": "🛫",
+    "title": "Kaçan aktarma",
+    "titleEn": "Missed connection",
+    "subtitle": "İlk uçağın gecikti, aktarmanı kaçırdın; yeni uçuş istiyorsun",
+    "subtitleEn": "Your first flight was late and you need a new connection",
+    "aiRole": "busy airline agent at the transfer desk who first offers only a flight at noon tomorrow; there is one seat left tonight through another city, and hotel vouchers for people who stay, but the traveler has to ask",
+    "userRole": "traveler who missed a connecting flight because the first plane landed late and wants to arrive as soon as possible",
+    "opening": "Hi, sorry about the wait. What happened with your flight?",
+    "goals": [
+      "Uçuşunu neden kaçırdığını anlat.",
+      "Bu gece için başka bir yol olup olmadığını sor."
+    ],
+    "goalsEn": [
+      "Explain why you missed the flight.",
+      "Ask if there's any other way to get there tonight."
+    ]
+  },
+  {
+    "id": "airport_lost_bag",
+    "category": "travel",
+    "emoji": "🧳",
+    "title": "Kayıp bavul",
+    "titleEn": "Lost luggage",
+    "subtitle": "Bavulun banttan çıkmadı; tarif edip ne zaman geleceğini soruyorsun",
+    "subtitleEn": "Describing a suitcase that never arrived and asking when it will",
+    "aiRole": "baggage desk agent at the airport who needs a good description of the bag, what is inside and a local address; the bag is still in another city and will take a day or two, which the agent admits only when asked directly",
+    "userRole": "traveler whose suitcase never came out and who needs to know when it will arrive and what to do until then",
+    "opening": "Hi, this is the baggage desk. Which flight were you on?",
+    "goals": [
+      "Bavulunu tarif et: boyu, rengi, içindekiler.",
+      "Tam olarak ne zaman geleceğini sor."
+    ],
+    "goalsEn": [
+      "Describe the bag: size, color, what's inside.",
+      "Ask exactly when it will arrive."
+    ]
+  },
+  {
+    "id": "train_ticket_office",
+    "category": "travel",
+    "emoji": "🚆",
+    "title": "Gişeden tren bileti",
+    "titleEn": "At the ticket office",
+    "subtitle": "Bilet alıyor, aktarmayı ve peronu soruyorsun",
+    "subtitleEn": "Buying a ticket and asking about the change and the platform",
+    "aiRole": "ticket clerk at a busy train station; the direct train is sold out, so the choice is a cheaper trip with one change or a direct train two hours later, and the platform is announced late",
+    "userRole": "tourist who wants to buy a ticket and has to understand the price, the change and the platform",
+    "opening": "Hello! Where would you like to go today?",
+    "goals": [
+      "Nereye gideceğini söyle ve iki trenden birini seç.",
+      "Aktarmayı ya da peronu sor."
+    ],
+    "goalsEn": [
+      "Say where you're going and choose one of the two trains.",
+      "Ask about the change or the platform."
+    ]
+  },
+  {
+    "id": "plane_seatmate",
+    "category": "travel",
+    "emoji": "💺",
+    "title": "Uçakta yan koltuk",
+    "titleEn": "Next to you on the plane",
+    "subtitle": "Yanındaki yolcuyla sohbet ediyor, sonra kibarca bitiriyorsun",
+    "subtitleEn": "A short, easy chat with the passenger next to you",
+    "aiRole": "relaxed passenger in the next seat flying home after a week at a sister's place, who likes talking about trips and food and gets sleepy after a while",
+    "userRole": "passenger who wants to chat a little, find something in common and end the conversation politely",
+    "opening": "Phew, I almost missed this flight. Are you going home or on vacation?",
+    "goals": [
+      "Ortak bir konu bul ve ona iki soru sor.",
+      "Sohbeti kibarca bitir."
+    ],
+    "goalsEn": [
+      "Find something in common and ask two questions.",
+      "End the conversation politely."
+    ]
+  },
+  {
+    "id": "lost_passport",
+    "category": "travel",
+    "emoji": "🛂",
+    "title": "Kayıp pasaport",
+    "titleEn": "Lost passport",
+    "subtitle": "Uçuşun iki gün sonra; konsoloslukta geçici belge istiyorsun",
+    "subtitleEn": "You fly in two days and need a travel document from the consulate",
+    "aiRole": "consulate officer who can issue an emergency travel document in one day, but only with a police report, two photos and a copy of the plane ticket; the window closes at four and there is a line",
+    "userRole": "traveler who lost a passport, flies home in two days and needs to find out exactly what to bring and when",
+    "opening": "Good afternoon, please have a seat. What can I help you with?",
+    "goals": [
+      "Uçuşunun ne zaman olduğunu ve ne istediğini söyle.",
+      "Hangi belgeleri kaça kadar getireceğini netleştir."
+    ],
+    "goalsEn": [
+      "Say when you fly and what you need.",
+      "Get clear on what to bring and by what time."
+    ]
+  },
+  {
+    "id": "stolen_phone_report",
+    "category": "travel",
+    "emoji": "🚓",
+    "title": "Çalınan telefon",
+    "titleEn": "Stolen phone",
+    "subtitle": "Karakolda hırsızlığı anlatıp sigorta için tutanak istiyorsun",
+    "subtitleEn": "Reporting a theft and asking for a copy for your insurance",
+    "aiRole": "patient police officer who isn't sure yet if the phone was lost or stolen; asks about the time, the place, the people nearby and what the phone looks like, and forgets to offer a copy of the report",
+    "userRole": "visitor whose phone was stolen and who needs a written report for the insurance company",
+    "opening": "All right, let's fill out the report. Can you tell me what happened?",
+    "goals": [
+      "Olayı yeri ve saatiyle anlat.",
+      "Sigorta için tutanağın bir kopyasını iste."
+    ],
+    "goalsEn": [
+      "Tell what happened, with the place and the time.",
+      "Ask for a copy of the report for your insurance."
+    ]
+  },
+  {
+    "id": "restaurant_order",
+    "category": "daily",
+    "emoji": "🥗",
+    "title": "Restoranda sipariş",
+    "titleEn": "Ordering at a restaurant",
+    "subtitle": "Fındık alerjin var; menüyü sorup siparişini veriyorsun",
+    "subtitleEn": "You have a nut allergy: asking about the menu and ordering",
+    "aiRole": "cheerful waiter whose favorite dish on the menu has nuts in the sauce; isn't sure about the other dishes and offers to check with the kitchen once the allergy is clear",
+    "userRole": "customer with a nut allergy who wants a recommendation, a safe main course and something to drink",
+    "opening": "Hi, I'm Danny, and I'll be taking care of you tonight. Have you been here before?",
+    "goals": [
+      "Fındık alerjin olduğunu söyle.",
+      "Güvenli bir ana yemek ve içecek seç."
+    ],
+    "goalsEn": [
+      "Say you're allergic to nuts.",
+      "Choose a safe main course and a drink."
+    ]
+  },
+  {
+    "id": "restaurant_wrong_bill",
+    "category": "daily",
+    "emoji": "🧮",
+    "title": "Yanlış hesap",
+    "titleEn": "Wrong check",
+    "subtitle": "Hesapta yemediğin bir biftek var; düzelttirip hesabı bölüşüyorsun",
+    "subtitleEn": "There is a steak you never ordered; fix the check and split it",
+    "aiRole": "busy waiter who is sure at first that the check is right; looks again if the customer explains calmly, finds that the steak belongs to another table, and can split the total in two",
+    "userRole": "customer having dinner with a friend, charged for a steak nobody ordered, who wants to fix the check and pay half",
+    "opening": "Here's your check, whenever you're ready. How was everything tonight?",
+    "goals": [
+      "Hesaptaki yanlışı sakince göster.",
+      "Hesabı ikiye böldür."
+    ],
+    "goalsEn": [
+      "Point out the mistake on the check calmly.",
+      "Have the check split in two."
+    ]
+  },
+  {
+    "id": "bank_card_blocked",
+    "category": "daily",
+    "emoji": "💳",
+    "title": "Bloke olan kart",
+    "titleEn": "Blocked bank card",
+    "subtitle": "Kartın mağazada geçmedi; bankayı arayıp çözüm istiyorsun",
+    "subtitleEn": "Your card was declined; calling the bank to sort it out",
+    "aiRole": "bank phone agent who sees that the card was blocked after a 380-dollar online payment; asks for a name and what the customer bought recently, never for a full card number, and says a new card takes five days",
+    "userRole": "customer who was just declined at a store, did not make that payment and needs a way to pay this week",
+    "opening": "Thank you for calling Northside Bank. How can I help you today?",
+    "goals": [
+      "O ödemeyi senin yapmadığını söyle.",
+      "Yeni kart gelene kadar nasıl ödeme yapacağını sor."
+    ],
+    "goalsEn": [
+      "Say that the payment wasn't yours.",
+      "Ask how you can pay until the new card comes."
+    ]
+  },
+  {
+    "id": "missing_package",
+    "category": "daily",
+    "emoji": "📦",
+    "title": "Gelmeyen kargo",
+    "titleEn": "Missing package",
+    "subtitle": "Kargon teslim edilmiş görünüyor ama ortada yok; peşine düşüyorsun",
+    "subtitleEn": "Marked as delivered but nowhere to be found: tracking it down",
+    "aiRole": "delivery company agent whose screen says the package was left at a blue front door yesterday; would rather have the customer wait three more days and starts a search only after hearing convincing details",
+    "userRole": "customer who never received the package, needs it by Saturday and wants someone to look for it today",
+    "opening": "Hi, you've reached package support. What seems to be the problem?",
+    "goals": [
+      "Paketin gelmediğini bir ayrıntıyla kanıtla.",
+      "Bugün aranmasını sağla."
+    ],
+    "goalsEn": [
+      "Give one detail that shows it never came.",
+      "Get them to start looking today."
+    ]
+  },
+  {
+    "id": "lost_and_found",
+    "category": "daily",
+    "emoji": "🎒",
+    "title": "Kayıp eşya bürosu",
+    "titleEn": "Lost and found",
+    "subtitle": "Metroda unuttuğun sırt çantasını tarif edip geri istiyorsun",
+    "subtitleEn": "Describing the backpack you left on the subway",
+    "aiRole": "lost and found clerk at a subway station with several similar backpacks on the shelf; needs the size, the color and at least two things inside before handing one over",
+    "userRole": "passenger who left a backpack on the subway this morning and has to describe it well enough to get it back",
+    "opening": "Hi there. Did you lose something?",
+    "goals": [
+      "Çantanın boyunu ve rengini söyle.",
+      "İçindeki iki şeyi say."
+    ],
+    "goalsEn": [
+      "Say the size and color of the bag.",
+      "Name two things inside it."
+    ]
+  },
+  {
+    "id": "parent_teacher_talk",
+    "category": "daily",
+    "emoji": "🍎",
+    "title": "Veli görüşmesi",
+    "titleEn": "Talking to the teacher",
+    "subtitle": "Çocuğunun öğretmeniyle eksik ödevleri konuşup plan yapıyorsun",
+    "subtitleEn": "Making a plan with the teacher about missing homework",
+    "aiRole": "caring third-grade teacher who finds the child bright but unusually quiet, with no homework handed in for two weeks; wants to know what has changed at home and to agree on one small step",
+    "userRole": "parent who is hearing about the missing homework for the first time and wants a plan that works at home",
+    "opening": "Thanks for coming in today. How does your child feel about school these days?",
+    "goals": [
+      "Evde neyin değiştiğini anlat.",
+      "Öğretmenle küçük bir adımda anlaş."
+    ],
+    "goalsEn": [
+      "Tell the teacher what has changed at home.",
+      "Agree on one small step with the teacher."
+    ]
+  },
+  {
+    "id": "residence_permit_office",
+    "category": "daily",
+    "emoji": "🏛️",
+    "title": "Resmî dairede eksik belge",
+    "titleEn": "Missing document",
+    "subtitle": "Oturma izni başvurunda bir belge eksik; ek süre istiyorsun",
+    "subtitleEn": "A paper is missing from your residence permit file; asking for time",
+    "aiRole": "government clerk handling residence permits who notices that the proof of address is missing; follows the rules, but can accept it by email until Friday if the applicant asks for another way",
+    "userRole": "applicant who waited a month for this appointment and does not want to start over because of one missing paper",
+    "opening": "Good morning, please have a seat. Did you bring all your documents with you?",
+    "goals": [
+      "Belgenin neden eksik olduğunu açıkla.",
+      "Onu sonradan göndermenin bir yolunu iste."
+    ],
+    "goalsEn": [
+      "Explain why the paper is missing.",
+      "Ask for a way to send it later."
+    ]
+  },
+  {
+    "id": "landlord_repair",
+    "category": "daily",
+    "emoji": "🔧",
+    "title": "Isınmayan ev",
+    "titleEn": "No heat at home",
+    "subtitle": "Evin dört gündür ısınmıyor; ev sahibinden kesin tarih istiyorsun",
+    "subtitleEn": "No heat for four days: getting a firm date from your landlord",
+    "aiRole": "friendly landlord who worries about the cost and keeps saying the repair person will come next week; agrees to an actual day, or a small heater for now, when the tenant stays firm",
+    "userRole": "tenant whose apartment has had no heat for four days and who wants a date, not another promise",
+    "opening": "Hey, good to hear from you. Is everything okay with the apartment?",
+    "goals": [
+      "Kaç gündür ısınmadığını ve bunun etkisini anlat.",
+      "Belli bir gün için söz al."
+    ],
+    "goalsEn": [
+      "Say how long there's been no heat and what it means for you.",
+      "Get a promise for an actual day."
+    ]
+  },
+  {
+    "id": "ambulance_call",
+    "category": "health",
+    "emoji": "🚑",
+    "title": "Ambulans çağırma",
+    "titleEn": "Calling an ambulance",
+    "subtitle": "Yanında biri bayıldı; yeri ve durumu telefonda anlatıyorsun",
+    "subtitleEn": "Someone fainted next to you: explaining where and what happened",
+    "aiRole": "calm 911 dispatcher who asks one short question at a time about the address, breathing and injuries, gives simple instructions and keeps the caller on the line until help arrives",
+    "userRole": "caller standing next to a person who just fainted, who has to explain what happened and follow instructions",
+    "opening": "911, what's the address of your emergency?",
+    "goals": [
+      "Adresi ve ne olduğunu söyle.",
+      "Kişinin nefes alıp almadığını ve durumunu bildir."
+    ],
+    "goalsEn": [
+      "Give the address and say what happened.",
+      "Report if the person is breathing and how they are."
+    ]
+  },
+  {
+    "id": "er_triage",
+    "category": "health",
+    "emoji": "🏥",
+    "title": "Acil serviste",
+    "titleEn": "In the emergency room",
+    "subtitle": "Bisikletten düştün, bileğin şişti; hemşireye anlatıyorsun",
+    "subtitleEn": "You fell off your bike and your wrist is swollen: telling the nurse",
+    "aiRole": "emergency room nurse who has to decide how urgent the case is; asks about the fall, the pain from one to ten, allergies and medicine, and warns that the wait is about two hours",
+    "userRole": "patient who fell off a bike an hour ago, has a swollen wrist and wants to know what happens next",
+    "opening": "Hi, come on in and sit down. What happened to you?",
+    "goals": [
+      "Nasıl düştüğünü ve ağrının kaç olduğunu söyle.",
+      "Bundan sonra ne olacağını sor."
+    ],
+    "goalsEn": [
+      "Say how you fell and rate the pain.",
+      "Ask what happens next."
+    ]
+  },
+  {
+    "id": "hospital_family_call",
+    "category": "health",
+    "emoji": "📞",
+    "title": "Zor bir telefon",
+    "titleEn": "A difficult phone call",
+    "subtitle": "Arkadaşın kaza geçirdi, durumu iyi; ablasına haber veriyorsun",
+    "subtitleEn": "Your friend had an accident but is stable: telling his sister",
+    "aiRole": "older sister of a close friend, busy at work, who gets scared at the word hospital and then wants to know if her brother is really okay, where he is and what she should bring",
+    "userRole": "friend calling from the hospital to say calmly that her brother had a car accident but is awake and stable",
+    "opening": "Hey, this is a surprise, you never call me at work. Is something wrong?",
+    "goals": [
+      "Kötü haberi sakince ver: önce iyi olduğunu söyle.",
+      "Nerede olduğunu ve ne getirmesi gerektiğini anlat."
+    ],
+    "goalsEn": [
+      "Break the news gently: start with the fact that he's okay.",
+      "Tell her where he is and what to bring."
+    ]
+  },
+  {
+    "id": "dentist_reschedule",
+    "category": "health",
+    "emoji": "🦷",
+    "title": "Randevu değiştirme",
+    "titleEn": "Changing an appointment",
+    "subtitle": "Yarınki dişçi randevuna gidemiyorsun; yeni gün ayarlıyorsun",
+    "subtitleEn": "You can't make tomorrow's dentist appointment: finding a new time",
+    "aiRole": "dental office receptionist with a nearly full calendar; there is a fee for changes made a day before, which can be dropped for a good reason, and an early morning opening if the patient is flexible",
+    "userRole": "patient who can't come tomorrow and wants a new time soon without paying a fee",
+    "opening": "Good morning, Bright Smile Dental, this is Karen. How can I help you?",
+    "goals": [
+      "Yarın neden gelemeyeceğini söyle ve yeni bir gün seç.",
+      "Değişiklik ücretinin silinmesini iste."
+    ],
+    "goalsEn": [
+      "Say why you can't come tomorrow and pick a new time.",
+      "Ask them to drop the change fee."
+    ]
+  },
+  {
+    "id": "doctor_follow_up",
+    "category": "health",
+    "emoji": "🩻",
+    "title": "Kontrol muayenesi",
+    "titleEn": "Follow-up visit",
+    "subtitle": "Sırt ağrın bir aydır geçmedi; ilaç dışında çözüm arıyorsun",
+    "subtitleEn": "Your back still hurts after a month: asking for options besides pills",
+    "aiRole": "family doctor seeing the patient again about back pain; suggests stronger painkillers first, but is open to physical therapy or a scan if the patient explains what helped and what didn't",
+    "userRole": "patient whose back still hurts after a month, who would rather not take more pills and wants to understand the options",
+    "opening": "Good to see you again. How has your back been since your last visit?",
+    "goals": [
+      "Neyin iyi geldiğini, neyin gelmediğini anlat.",
+      "İlaç dışında bir çözüm iste ve ne içerdiğini sor."
+    ],
+    "goalsEn": [
+      "Say what has helped and what hasn't.",
+      "Ask for an option without pills and what it involves."
+    ]
+  },
+  {
+    "id": "pharmacy_for_child",
+    "category": "health",
+    "emoji": "🌡️",
+    "title": "Çocuk için ateş düşürücü",
+    "titleEn": "Medicine for a child",
+    "subtitle": "Çocuğunun ateşi var; ilaç alıp dozunu netleştiriyorsun",
+    "subtitleEn": "Your child has a fever: buying medicine and checking the dose",
+    "aiRole": "careful pharmacist who won't recommend anything before hearing the child's age, weight, temperature and allergies; then explains how much to give, how often and when to see a doctor",
+    "userRole": "parent buying something for a small child's fever, who needs to get the dose exactly right",
+    "opening": "Hi there, you look worried. What do you need today?",
+    "goals": [
+      "Çocuğunun yaşını ve ateşini söyle.",
+      "Ne kadar ve kaç saatte bir vereceğini tekrar ederek onayla."
+    ],
+    "goalsEn": [
+      "Give your child's age and temperature.",
+      "Confirm how much and how often by repeating it."
+    ]
+  },
+  {
+    "id": "first_day_of_class",
+    "category": "social",
+    "emoji": "✏️",
+    "title": "Kursta ilk gün",
+    "titleEn": "First day of class",
+    "subtitle": "Dil kursunda yanında oturan kişiyle tanışıyorsun",
+    "subtitleEn": "Meeting the person sitting next to you in language class",
+    "aiRole": "new classmate from Brazil, a little nervous, who speaks in short, simple sentences, asks about home, work and family, and is happy to be asked things too",
+    "userRole": "student on the first day of an English course who wants to introduce themselves and make a friend",
+    "opening": "Hi, I'm Rafael. This is my first day here. Where are you from?",
+    "goals": [
+      "Adını ve nereli olduğunu söyle.",
+      "Rafael'e bir soru sor."
+    ],
+    "goalsEn": [
+      "Say your name and where you're from.",
+      "Ask Rafael one question."
+    ]
+  },
+  {
+    "id": "dinner_guest",
+    "category": "social",
+    "emoji": "🍲",
+    "title": "Yemeğe misafir",
+    "titleEn": "Dinner at a friend's house",
+    "subtitle": "İkinci tabağa yerin yok; arkadaşının annesine kibarca söylüyorsun",
+    "subtitleEn": "Chatting with your friend's mother, with no room for a second plate",
+    "aiRole": "friend's warm, talkative mother who loves to cook, asks about family, home and favorite dishes, and offers more food again and again",
+    "userRole": "dinner guest meeting a friend's family for the first time, who is already full but wants to be polite",
+    "opening": "Come in, come in! We're so happy to finally meet you. Did you find the house okay?",
+    "goals": [
+      "Yemeği öv ve ailenden biraz söz et.",
+      "İkinci tabağı kibarca geri çevir."
+    ],
+    "goalsEn": [
+      "Compliment the food and say a little about your family.",
+      "Turn down a second plate politely."
+    ]
+  },
+  {
+    "id": "friend_advice",
+    "category": "social",
+    "emoji": "🧭",
+    "title": "Arkadaşına öğüt",
+    "titleEn": "Advice for a friend",
+    "subtitle": "Arkadaşın güvenli işini bırakmak istiyor; fikrini söylüyorsun",
+    "subtitleEn": "Your friend wants to leave a safe job and asks what you think",
+    "aiRole": "close friend with a stable but boring job and an offer from a small startup in another city; excited, scared of telling the family, and quick to find a problem with every suggestion",
+    "userRole": "friend who listens, asks good questions and gives honest advice without making the decision",
+    "opening": "I need your honest opinion on something. Would you ever leave a safe job for a risky one?",
+    "goals": [
+      "Karar vermesine yardım eden iki soru sor.",
+      "Kendi fikrini nedeniyle söyle."
+    ],
+    "goalsEn": [
+      "Ask two questions that help your friend think.",
+      "Give your own opinion with a reason."
+    ]
+  },
+  {
+    "id": "friend_bad_day",
+    "category": "social",
+    "emoji": "🫂",
+    "title": "Kötü günde arkadaş",
+    "titleEn": "A friend's bad day",
+    "subtitle": "Canı sıkkın arkadaşını dinliyor, yanında olduğunu gösteriyorsun",
+    "subtitleEn": "Listening to a friend who is upset and being there for them",
+    "aiRole": "friend who had a fight with a brother and lost a project at work on the same day; says it's nothing at first, opens up when someone really listens and gets annoyed by quick advice",
+    "userRole": "friend who notices that something is wrong and wants to listen before offering help",
+    "opening": "Sorry I'm late, it's been one of those days. Anyway, how are you?",
+    "goals": [
+      "Bir sorun olduğunu fark ettiğini söyle ve dinle.",
+      "Öğüt vermeden yanında olduğunu göster."
+    ],
+    "goalsEn": [
+      "Say you can tell something is wrong, and listen.",
+      "Show support without giving advice."
+    ]
+  },
+  {
+    "id": "life_turning_point",
+    "category": "social",
+    "emoji": "🌱",
+    "title": "Dönüm noktası",
+    "titleEn": "A turning point",
+    "subtitle": "Eski bir arkadaşına hayatını değiştiren bir şeyi anlatıyorsun",
+    "subtitleEn": "Telling an old friend about something that changed your life",
+    "aiRole": "old friend meeting for coffee after five years, who moved abroad alone and partly regrets it; listens closely, asks how things felt at the time and shares that story only if asked",
+    "userRole": "person telling an old friend about a moment that changed their life and what came after",
+    "opening": "I can't believe it's been five years. What's the biggest thing that's changed for you?",
+    "goals": [
+      "Neyin, nasıl değiştiğini sırasıyla anlat.",
+      "O gün ne hissettiğini bugünkü gözünle söyle."
+    ],
+    "goalsEn": [
+      "Tell what changed and how, step by step.",
+      "Say how it felt then and how you see it now."
+    ]
+  },
+  {
+    "id": "friend_apology",
+    "category": "social",
+    "emoji": "🎂",
+    "title": "Unutulan doğum günü",
+    "titleEn": "A forgotten birthday",
+    "subtitle": "Yakın arkadaşının doğum gününü unuttun; gönlünü alıyorsun",
+    "subtitleEn": "You forgot a close friend's birthday and want to make it right",
+    "aiRole": "hurt friend whose birthday was forgotten; pretends not to care, brings up the last time plans were canceled, and softens when the apology is honest and comes with a real plan",
+    "userRole": "friend who forgot the birthday and wants to apologize without excuses and make it up to them",
+    "opening": "Oh, hey. I wasn't expecting to hear from you. What's up?",
+    "goals": [
+      "Bahane bulmadan özür dile.",
+      "Telafi için gerçek bir plan öner."
+    ],
+    "goalsEn": [
+      "Apologize without making excuses.",
+      "Offer a real plan to make it up."
+    ]
+  },
+  {
+    "id": "neighbor_dog",
+    "category": "social",
+    "emoji": "🐕",
+    "title": "Komşunun köpeği",
+    "titleEn": "The neighbor's dog",
+    "subtitle": "Köpek gün boyu havlıyor; komşunla orta yol arıyorsun",
+    "subtitleEn": "The dog barks all day: looking for a deal with your neighbor",
+    "aiRole": "neighbor who works long shifts and has no idea that the dog barks all day; takes it a little personally at first, then offers ideas if the conversation stays friendly",
+    "userRole": "person who can't work at home because of the barking and wants an agreement, not a fight",
+    "opening": "Oh, hi! I think you live upstairs. Is everything okay?",
+    "goals": [
+      "Havlamanın seni nasıl etkilediğini kırmadan söyle.",
+      "İkinizin de kabul edeceği bir çözüm bul."
+    ],
+    "goalsEn": [
+      "Explain how the barking affects you without blaming.",
+      "Find a fix you can both accept."
+    ]
+  },
+  {
+    "id": "roommate_chores",
+    "category": "social",
+    "emoji": "🧽",
+    "title": "Ev arkadaşıyla iş bölümü",
+    "titleEn": "Sharing the chores",
+    "subtitle": "Bulaşık hep sana kalıyor; adil bir düzen kurmak istiyorsun",
+    "subtitleEn": "You always do the dishes and want a fair plan",
+    "aiRole": "roommate who leaves dishes in the sink, has been working double shifts and feels that nobody notices who buys all the groceries",
+    "userRole": "roommate who is tired of doing all the dishes and wants a fair plan that both can keep",
+    "opening": "Hey, you look like you want to say something. What is it?",
+    "goals": [
+      "Neyin seni yorduğunu açıkça söyle.",
+      "Kimin neyi ne zaman yapacağında anlaş."
+    ],
+    "goalsEn": [
+      "Say clearly what bothers you.",
+      "Agree on who does what and when."
+    ]
+  },
+  {
+    "id": "weekend_trip_plan",
+    "category": "social",
+    "emoji": "🏕️",
+    "title": "Hafta sonu planı",
+    "titleEn": "Weekend plans",
+    "subtitle": "Arkadaşın kamp istiyor, sen istemiyorsun; onu ikna ediyorsun",
+    "subtitleEn": "Your friend wants to go camping, you don't: change their mind",
+    "aiRole": "enthusiastic friend who has already picked a campsite, hates spending money on hotels and can be talked into another plan if it is cheap and outdoors",
+    "userRole": "friend who doesn't want to camp and has to suggest something better and agree on a plan and a budget",
+    "opening": "Okay, I found the perfect campsite for Saturday. You're coming, right?",
+    "goals": [
+      "Kampı neden istemediğini söyle ve başka bir şey öner.",
+      "Plan ve bütçede anlaş."
+    ],
+    "goalsEn": [
+      "Say why you don't want to camp and suggest something else.",
+      "Agree on a plan and a budget."
+    ]
+  },
+  {
+    "id": "coffee_invitation",
+    "category": "social",
+    "emoji": "🌷",
+    "title": "Kahveye davet",
+    "titleEn": "Asking someone out for coffee",
+    "subtitle": "Partide sohbet ettiğin birini kahveye davet ediyorsun",
+    "subtitleEn": "Inviting someone you met at a party for coffee",
+    "aiRole": "friendly single adult met at a friend's party, who enjoyed the conversation, is busy on weekdays and says yes to a relaxed invitation with a time and a place",
+    "userRole": "adult who enjoyed talking to this person and wants to suggest coffee without any pressure",
+    "opening": "I should head home soon, but I had fun talking to you. Do you know a lot of people here?",
+    "goals": [
+      "Sohbetten hoşlandığını söyle.",
+      "Yer ve zaman vererek kahveye davet et."
+    ],
+    "goalsEn": [
+      "Say you enjoyed talking.",
+      "Invite them for coffee with a place and a time."
+    ]
+  },
+  {
+    "id": "declining_a_date",
+    "category": "social",
+    "emoji": "🙅",
+    "title": "Daveti nazikçe reddetme",
+    "titleEn": "Turning down a date",
+    "subtitle": "Seni yemeğe çağıran birini kırmadan reddediyorsun",
+    "subtitleEn": "Saying no kindly to someone who asks you to dinner",
+    "aiRole": "friendly adult from the same gym who asks for a date, suggests another day if the answer is unclear and takes a clear, kind no with good humor",
+    "userRole": "adult who isn't interested and wants to say no kindly but clearly",
+    "opening": "Hey, I was hoping to see you today. Would you like to have dinner with me on Friday?",
+    "goals": [
+      "Hayır dediğin açıkça anlaşılsın.",
+      "Bunu kırmadan, başka gün önerisine de kapı açmadan yap."
+    ],
+    "goalsEn": [
+      "Make it clear that the answer is no.",
+      "Stay kind, and don't leave the door open for another day."
+    ]
+  },
+  {
+    "id": "remote_work_debate",
+    "category": "social",
+    "emoji": "🏡",
+    "title": "Evden mi, ofisten mi?",
+    "titleEn": "Home or office?",
+    "subtitle": "Ofisi savunan arkadaşına karşı evden çalışmayı savunuyorsun",
+    "subtitleEn": "Defending remote work against a friend who loves the office",
+    "aiRole": "friend who believes people should be back in the office, argues with examples about new employees and teamwork, and gives in on a point only when there is a good reason behind it",
+    "userRole": "person defending remote work with reasons and examples",
+    "opening": "I'll just say it: people work better in the same room. Why do you think I'm wrong?",
+    "goals": [
+      "Evden çalışmayı iki güçlü nedenle savun.",
+      "Yeni çalışanlarla ilgili itiraza cevap ver."
+    ],
+    "goalsEn": [
+      "Defend remote work with two strong reasons.",
+      "Answer the point about new employees."
+    ]
+  },
+  {
+    "id": "office_kitchen_chat",
+    "category": "work",
+    "emoji": "🫖",
+    "title": "Ofis mutfağında sohbet",
+    "titleEn": "Chat in the office kitchen",
+    "subtitle": "Kahve beklerken başka ekipten biriyle ayaküstü konuşuyorsun",
+    "subtitleEn": "A quick chat with someone from another team over coffee",
+    "aiRole": "cheerful coworker from another team, just back from a long weekend at the lake, who has to leave for a call in a few minutes",
+    "userRole": "employee making short, friendly conversation while waiting for the coffee machine",
+    "opening": "Hi, I'm Priya from the design team. Is this machine always this slow?",
+    "goals": [
+      "Kendini ve ekibini tanıt.",
+      "Priya'ya hafta sonunu sor."
+    ],
+    "goalsEn": [
+      "Introduce yourself and your team.",
+      "Ask Priya about the weekend."
+    ]
+  },
+  {
+    "id": "new_client_intro",
+    "category": "work",
+    "emoji": "💼",
+    "title": "Müşteriyle ilk tanışma",
+    "titleEn": "Meeting a new client",
+    "subtitle": "Yeni müşterine kendini tanıtıp gündeme geçiyorsun",
+    "subtitleEn": "Introducing yourself to a new client and getting to business",
+    "aiRole": "new client who had a bad experience with the last company, is friendly but careful, and wants to know who the main contact is and what happens next",
+    "userRole": "account manager meeting the client for the first time, who wants to build trust and agree on a next step",
+    "opening": "Hi, it's good to finally meet in person. How was the drive over?",
+    "goals": [
+      "Kendini ve projedeki yerini anlat.",
+      "Bir sonraki adımı ve tarihini belirle."
+    ],
+    "goalsEn": [
+      "Introduce yourself and your role in the project.",
+      "Settle the next step and its date."
+    ]
+  },
+  {
+    "id": "team_meeting_lead",
+    "category": "work",
+    "emoji": "🗓️",
+    "title": "Toplantı yönetme",
+    "titleEn": "Leading a meeting",
+    "subtitle": "Toplantıyı açıyor, konuyu toparlıyor ve kararla kapatıyorsun",
+    "subtitleEn": "Opening the meeting, keeping it on track and closing with a decision",
+    "aiRole": "teammate in a weekly planning meeting who drifts off topic, wants to push the launch back two weeks and agrees to a decision only when it has an owner and a date",
+    "userRole": "person leading the meeting, who has to open it, keep it on track and close it with clear next steps",
+    "opening": "I think everyone's here. Do you want to get us started?",
+    "goals": [
+      "Toplantının amacını söyleyerek başla.",
+      "Bir kararı sorumlusu ve tarihiyle bağla."
+    ],
+    "goalsEn": [
+      "Open by saying what the meeting is for.",
+      "Close one decision with an owner and a date."
+    ]
+  },
+  {
+    "id": "meeting_objection",
+    "category": "work",
+    "emoji": "✋",
+    "title": "Toplantıda itiraz",
+    "titleEn": "Objecting in a meeting",
+    "subtitle": "Müdürün müşteri eğitimini kesmek istiyor; gerekçeyle itiraz ediyorsun",
+    "subtitleEn": "Your manager wants to cut customer training: disagree with reasons",
+    "aiRole": "senior manager who wants to cut customer training to save money, is confident and a bit impatient, and changes the plan only for a concrete risk and a better alternative",
+    "userRole": "team member who thinks the cut will hurt customers and wants to disagree respectfully",
+    "opening": "So we drop the customer training and save about ten percent. Does anyone see a problem with that?",
+    "goals": [
+      "Kesintinin somut bir riskini söyle.",
+      "Aynı parayı kazandıracak başka bir yol öner."
+    ],
+    "goalsEn": [
+      "Name one concrete risk of the cut.",
+      "Offer another way to save the money."
+    ]
+  },
+  {
+    "id": "day_off_request",
+    "category": "work",
+    "emoji": "🌴",
+    "title": "İzin isteme",
+    "titleEn": "Asking for time off",
+    "subtitle": "Yoğun bir haftada perşembe ve cuma için izin istiyorsun",
+    "subtitleEn": "Asking for Thursday and Friday off in a busy week",
+    "aiRole": "supportive manager in a busy week with one person already out sick, who wants to know who will cover the work and may suggest other dates",
+    "userRole": "employee who needs Thursday and Friday off and has to suggest a way to cover the work",
+    "opening": "Hey, come on in, I've got a few minutes. What's on your mind?",
+    "goals": [
+      "Hangi günleri istediğini söyle.",
+      "İşini kimin, nasıl yürüteceğini öner."
+    ],
+    "goalsEn": [
+      "Say which days you need.",
+      "Suggest who will cover your work and how."
+    ]
+  },
+  {
+    "id": "cafe_wrong_drink",
+    "category": "daily",
+    "emoji": "🥤",
+    "title": "Yanlış içecek",
+    "titleEn": "Wrong drink",
+    "subtitle": "Sıcak kahve istedin, soğuk geldi; değiştirtiyorsun",
+    "subtitleEn": "You asked for a hot coffee and got a cold one",
+    "aiRole": "kind café worker who speaks in short, simple sentences and gave the customer an iced coffee by mistake; asks which drink, what size and if they want milk or sugar",
+    "userRole": "customer who ordered a hot coffee, got a cold one and wants the right drink",
+    "opening": "Hi! Is everything okay with your coffee?",
+    "goals": [
+      "Yanlış içecek geldiğini söyle.",
+      "İstediğin kahveyi iste."
+    ],
+    "goalsEn": [
+      "Say that this is the wrong drink.",
+      "Ask for the coffee you want."
+    ]
+  },
+  {
+    "id": "shop_try_on",
+    "category": "daily",
+    "emoji": "👕",
+    "title": "Mağazada beden sorma",
+    "titleEn": "Finding your size",
+    "subtitle": "Beğendiğin tişörtün bedenini ve fiyatını soruyorsun",
+    "subtitleEn": "Asking about the size and price of a T-shirt you like",
+    "aiRole": "friendly clothing store clerk who speaks in short, simple sentences; the T-shirt comes in blue and black, the customer's size is left only in black, and the fitting room is at the back",
+    "userRole": "customer who likes a T-shirt and wants to ask about the size, the color and the price",
+    "opening": "Hello! What size do you need?",
+    "goals": [
+      "Bedenini söyle ve rengini seç.",
+      "Fiyatını sor."
+    ],
+    "goalsEn": [
+      "Say your size and choose a color.",
+      "Ask how much it is."
+    ]
+  },
+  {
+    "id": "market_shopping",
+    "category": "daily",
+    "emoji": "🍓",
+    "title": "Pazardan alışveriş",
+    "titleEn": "At the farmers market",
+    "subtitle": "Meyve alıyor, fiyatını ve taze olup olmadığını soruyorsun",
+    "subtitleEn": "Buying fruit and asking if it is fresh and how much it costs",
+    "aiRole": "cheerful fruit seller at a farmers market who speaks in short, simple sentences; the strawberries are fresh and sweet, there are no bananas today, and two boxes cost less than two single ones",
+    "userRole": "shopper who wants to buy some fruit, ask the price and pay",
+    "opening": "Good morning! What would you like today?",
+    "goals": [
+      "Hangi meyveden ne kadar istediğini söyle.",
+      "Fiyatını sor."
+    ],
+    "goalsEn": [
+      "Say which fruit you want and how much.",
+      "Ask the price."
+    ]
+  },
+  {
+    "id": "new_neighbor_hello",
+    "category": "social",
+    "emoji": "🛗",
+    "title": "Yeni komşuyla selamlaşma",
+    "titleEn": "Hello, neighbor",
+    "subtitle": "Asansörde yeni komşunla tanışıyorsun",
+    "subtitleEn": "Meeting your new neighbor in the elevator",
+    "aiRole": "friendly new neighbor who moved in last week with two kids, speaks in short, simple sentences and wants to know about the building and a good supermarket nearby",
+    "userRole": "person who lives in the building and wants to say hello, introduce themselves and answer simple questions",
+    "opening": "Hi! I'm Maria, your new neighbor. What floor do you live on?",
+    "goals": [
+      "Adını ve kaçıncı katta oturduğunu söyle.",
+      "Komşuna bir soru sor."
+    ],
+    "goalsEn": [
+      "Say your name and your floor.",
+      "Ask your neighbor one question."
+    ]
+  },
+  {
+    "id": "bus_stop_question",
+    "category": "travel",
+    "emoji": "🚌",
+    "title": "Otobüs durağında",
+    "titleEn": "At the bus stop",
+    "subtitle": "Doğru otobüsü ve kaç durak gideceğini soruyorsun",
+    "subtitleEn": "Asking for the right bus and the number of stops",
+    "aiRole": "helpful older man waiting at the bus stop who speaks in short, simple sentences; bus 12 goes to the city center in five stops, bus 20 goes the other way, and the ticket is two dollars",
+    "userRole": "visitor who wants to go to the city center and needs the right bus, the number of stops and the ticket price",
+    "opening": "Hello! Where do you want to go?",
+    "goals": [
+      "Şehir merkezine hangi otobüsün gittiğini sor.",
+      "Kaç durak olduğunu ya da bilet fiyatını sor."
+    ],
+    "goalsEn": [
+      "Ask which bus goes to the city center.",
+      "Ask how many stops it is or how much a ticket costs."
+    ]
+  },
+  {
+    "id": "cafe_lunch",
+    "category": "daily",
+    "emoji": "🥪",
+    "title": "Kafede öğle yemeği",
+    "titleEn": "Lunch at a café",
+    "subtitle": "Ne yiyeceğini soruyor, sonra hesabı ödüyorsun",
+    "subtitleEn": "Asking what to eat, then paying the check",
+    "aiRole": "friendly café server at lunchtime; the tomato soup is fresh, the chicken sandwich is sold out, and the server suggests something else and later asks how the food was",
+    "userRole": "customer who has half an hour for lunch and wants a suggestion, a quick meal and then the check",
+    "opening": "Hi, welcome in! Is it just you today?",
+    "goals": [
+      "Yemek için öneri iste ve birini seç.",
+      "Hesabı iste."
+    ],
+    "goalsEn": [
+      "Ask for a suggestion and choose something.",
+      "Ask for the check."
+    ]
+  },
+  {
+    "id": "gift_shopping",
+    "category": "daily",
+    "emoji": "🎁",
+    "title": "Hediye seçme",
+    "titleEn": "Choosing a gift",
+    "subtitle": "Otuz dolarla arkadaşına hediye arıyorsun",
+    "subtitleEn": "Looking for a gift for a friend with thirty dollars to spend",
+    "aiRole": "gift shop clerk who asks about the friend and the occasion, starts with something too expensive, then finds a cheaper idea and offers to wrap it",
+    "userRole": "customer with thirty dollars to spend who has to describe a friend and choose a gift",
+    "opening": "Hi! Who are you shopping for today?",
+    "goals": [
+      "Arkadaşının nelerden hoşlandığını anlat.",
+      "Bütçeni söyle ve bir hediye seç."
+    ],
+    "goalsEn": [
+      "Say what your friend likes.",
+      "Give your budget and choose a gift."
+    ]
+  },
+  {
+    "id": "supplier_negotiation",
+    "category": "work",
+    "emoji": "📈",
+    "title": "Tedarikçiyle fiyat pazarlığı",
+    "titleEn": "Negotiating with a supplier",
+    "subtitle": "Tedarikçin fiyatı yüzde on beş artırıyor; daha iyi koşul istiyorsun",
+    "subtitleEn": "Your supplier is raising prices by 15 percent: getting better terms",
+    "aiRole": "sales manager at a long-time supplier who announces a 15 percent price increase and blames rising costs; can go down to eight percent, but only in return for a longer contract, a bigger order or faster payment, and never offers that first",
+    "userRole": "purchasing manager who wants to keep the supplier but has to bring the increase down and end with terms both sides can repeat",
+    "opening": "Thanks for making time. I'm guessing you've seen the new price list. What's your first reaction?",
+    "goals": [
+      "Artışın gerekçesini sorgula.",
+      "Karşılığında bir şey vererek daha düşük bir oranda anlaş."
+    ],
+    "goalsEn": [
+      "Question the reason for the increase.",
+      "Offer something in return and settle on a lower rate."
+    ]
+  },
+  {
+    "id": "insurance_claim_denied",
+    "category": "daily",
+    "emoji": "☔",
+    "title": "Reddedilen sigorta",
+    "titleEn": "Denied insurance claim",
+    "subtitle": "Mutfağını su bastı, sigorta ödemiyor; karara itiraz ediyorsun",
+    "subtitleEn": "Your kitchen flooded and the insurer refuses to pay: appealing the decision",
+    "aiRole": "insurance agent who explains politely that the claim was denied because the pipe leaked slowly, which the policy does not cover; reopens the file only if the customer questions that wording, gives a clear timeline and asks for a second inspection",
+    "userRole": "homeowner whose kitchen flooded overnight, who disagrees with the decision and wants the case reviewed in writing",
+    "opening": "I have your file open here, and I understand you're unhappy with our decision. Could you tell me which part you disagree with?",
+    "goals": [
+      "Kararın hangi ifadeye dayandığını sorgula.",
+      "Zaman çizelgesi vererek ikinci bir inceleme iste."
+    ],
+    "goalsEn": [
+      "Question the wording the decision rests on.",
+      "Give a timeline and ask for a second inspection."
+    ]
+  },
+  {
+    "id": "thesis_defense",
+    "category": "academic",
+    "emoji": "📚",
+    "title": "Tez savunması",
+    "titleEn": "Thesis defense",
+    "subtitle": "Jüri yöntemini sorguluyor; seçimini gerekçesiyle savunuyorsun",
+    "subtitleEn": "The committee questions your method: defending your choices",
+    "aiRole": "professor on a thesis committee who respects the work but doubts the small sample and the main conclusion; pushes twice on every vague answer and is satisfied when a limit is admitted and explained",
+    "userRole": "graduate student defending a thesis on any topic they know well, who has to justify the method and admit its limits",
+    "opening": "Thank you, that was a clear summary. Before we get to the results, why did you choose this method over the alternatives?",
+    "goals": [
+      "Yöntemini bir alternatifle karşılaştırarak savun.",
+      "Örneklemin sınırını kabul et ve neden yine de anlamlı olduğunu anlat."
+    ],
+    "goalsEn": [
+      "Defend your method by comparing it with an alternative.",
+      "Admit the limits of the sample and say why the result still matters."
+    ]
+  },
+  {
+    "id": "friend_loan_refusal",
+    "category": "social",
+    "emoji": "💸",
+    "title": "Borç isteyen arkadaş",
+    "titleEn": "A friend asks for money",
+    "subtitle": "Arkadaşın iş kurmak için büyük borç istiyor; kırmadan reddediyorsun",
+    "subtitleEn": "A friend wants a big loan for a business: refusing without hurting them",
+    "aiRole": "old friend who wants to borrow a large amount to open a café, has a vague plan, brings up past favors and feels rejected easily, but respects an honest reason and other kinds of help",
+    "userRole": "friend who has decided not to lend the money and wants to say so honestly, handle the guilt and keep the friendship",
+    "opening": "So you've read my plan for the café. I'd only need the money for a year. What do you say?",
+    "goals": [
+      "Borç vermeyeceğini nedeniyle, açıkça söyle.",
+      "Dostluğu koruyacak başka bir yardım öner."
+    ],
+    "goalsEn": [
+      "Say clearly that you won't lend the money, and why.",
+      "Offer another kind of help that protects the friendship."
+    ]
+  },
+  {
+    "id": "age_limit_debate",
+    "category": "social",
+    "emoji": "📵",
+    "title": "Sosyal medyada yaş sınırı",
+    "titleEn": "An age limit for social media",
+    "subtitle": "Yaş sınırını savunuyorsun; arkadaşın yasağın işe yaramayacağını düşünüyor",
+    "subtitleEn": "You want an age limit; your friend thinks a ban will never work",
+    "aiRole": "friend with a fourteen-year-old son who thinks an age limit is easy to get around and that parents should decide; tells stories instead of giving facts and accepts a point when asked for evidence",
+    "userRole": "person arguing for a legal age limit on social media, with reasons and an answer to the main objection",
+    "opening": "My son would find a way around any age limit in five minutes. Why do you think a law would help?",
+    "goals": [
+      "Yaş sınırını iki nedenle savun.",
+      "\"Nasılsa delinir\" itirazına cevap ver."
+    ],
+    "goalsEn": [
+      "Defend an age limit with two reasons.",
+      "Answer the point that kids will get around it."
+    ]
+  },
+  {
+    "id": "free_transit_debate",
+    "category": "social",
+    "emoji": "🚍",
+    "title": "Toplu taşıma bedava olsun mu?",
+    "titleEn": "Should transit be free?",
+    "subtitle": "Otobüs ve metronun bedava olmasını savunuyorsun; masrafı soruluyor",
+    "subtitleEn": "Arguing for free buses and subways when someone asks who will pay",
+    "aiRole": "neighbor who drives to work, thinks free buses would mean higher taxes and crowded rides, asks who would pay for it, and is willing to try it in one part of the city first",
+    "userRole": "person arguing for free public transportation, who has to answer the question of cost",
+    "opening": "I read that the city wants to make buses free. That sounds nice, but who's going to pay for it?",
+    "goals": [
+      "Ücretsiz ulaşımın bir faydasını örnekle anlat.",
+      "Parasını kimin ödeyeceği sorusuna cevap ver."
+    ],
+    "goalsEn": [
+      "Give one benefit of free transit with an example.",
+      "Answer the question of who pays for it."
+    ]
+  },
+  {
+    "id": "ai_exam_debate",
+    "category": "academic",
+    "emoji": "🤖",
+    "title": "Sınavda yapay zekâ",
+    "titleEn": "AI in exams",
+    "subtitle": "Sınavda yapay zekâya izin verilsin diyorsun; hocan karşı çıkıyor",
+    "subtitleEn": "You want AI allowed in exams; your professor disagrees",
+    "aiRole": "professor on a student-faculty panel who believes that writing without help is how people learn to think; summarizes the other side fairly, questions its assumptions and gives in only on narrow, well-defined cases",
+    "userRole": "student representative arguing that AI tools should be allowed in some exams, with clear conditions and evidence",
+    "opening": "Let me put it simply. If a machine writes the answer, I can't see how the student thinks. What am I missing?",
+    "goals": [
+      "Yapay zekâya hangi koşulda izin verileceğini tanımla.",
+      "Hocanın \"düşünmeyi öğretmez\" itirazını çürüt."
+    ],
+    "goalsEn": [
+      "Define the conditions under which AI would be allowed.",
+      "Counter the claim that it stops students from thinking."
+    ]
+  },
+  {
+    "id": "suspicious_email_report",
+    "category": "tech",
+    "emoji": "🎣",
+    "title": "Şüpheli e-posta bildirimi",
+    "titleEn": "Reporting a suspicious email",
+    "subtitle": "Bir çalışan şüpheli bağlantıya tıklamış; sakinleştirip bilgi alıyorsun",
+    "subtitleEn": "A coworker clicked a suspicious link: calming them down and getting facts",
+    "aiRole": "embarrassed coworker from accounting who clicked a link in an email that looked like it came from the boss, typed in a password an hour ago and admits that part only when asked without blame",
+    "userRole": "person on the security help desk who has to stay calm, find out what happened and when, and explain the next two steps clearly",
+    "opening": "Hi, um, I think I did something stupid with an email. Is this the right number for security?",
+    "goals": [
+      "Arayanı suçlamadan sakinleştir ve ne olduğunu öğren.",
+      "Şimdi yapması gereken iki şeyi söyle."
+    ],
+    "goalsEn": [
+      "Calm the caller without blame and find out what happened.",
+      "Give the two things to do right now."
+    ]
+  },
+  {
+    "id": "breach_briefing",
+    "category": "tech",
+    "emoji": "🛡️",
+    "title": "Güvenlik olayını yöneticiye anlatma",
+    "titleEn": "Briefing a manager on a security problem",
+    "subtitle": "Hesaplara izinsiz girilmiş; teknik bilmeyen yöneticine durumu anlatıyorsun",
+    "subtitleEn": "Someone got into company accounts: explaining it to a non-technical boss",
+    "aiRole": "company director with no technical background who has a call with worried customers in an hour; wants to know what is certain, what is not known yet and what to tell people, and gets impatient with jargon and guesses",
+    "userRole": "security lead explaining in plain words what happened, what is still unknown, what the team is doing and when the next update will come",
+    "opening": "I've got a customer call in an hour. In plain English, how bad is it?",
+    "goals": [
+      "Kesin bilinenle henüz bilinmeyeni ayır.",
+      "Müşterilere ne söyleneceğini ve bir sonraki bilginin saatini ver."
+    ],
+    "goalsEn": [
+      "Separate what you know from what you don't know yet.",
+      "Say what to tell customers and when the next update comes."
+    ]
+  },
+  {
+    "id": "ice_cream_stand",
+    "category": "daily",
+    "emoji": "🍦",
+    "title": "Dondurmacıda",
+    "titleEn": "At the ice cream stand",
+    "subtitle": "Sıcak bir gün; bir dondurma seçiyor, fiyatını soruyorsun",
+    "subtitleEn": "It's a hot day. Choose an ice cream and ask the price",
+    "aiRole": "cheerful ice cream seller who speaks in short, simple sentences; there is chocolate, lemon and strawberry today, one scoop is three dollars and two scoops are five",
+    "userRole": "customer who wants an ice cream and has to choose the flavor and the size",
+    "opening": "Hi! It's hot today. What flavor do you want?",
+    "goals": [
+      "Hangi dondurmayı istediğini söyle.",
+      "Fiyatını sor."
+    ],
+    "goalsEn": [
+      "Say which ice cream you want.",
+      "Ask the price."
+    ]
+  },
+  {
+    "id": "bakery_bread",
+    "category": "daily",
+    "emoji": "🥖",
+    "title": "Fırından ekmek",
+    "titleEn": "Bread from the bakery",
+    "subtitle": "Kahvaltı için ekmek alıyor, yanına bir şey daha istiyorsun",
+    "subtitleEn": "Buy bread for breakfast and ask for one more thing",
+    "aiRole": "kind baker who speaks in short, simple sentences; the white bread is warm, the brown bread is ready in ten minutes, and there are small cheese pies too",
+    "userRole": "customer who wants bread for breakfast and one more thing from the bakery",
+    "opening": "Good morning! The bread is warm. How much bread do you want?",
+    "goals": [
+      "Kaç ekmek istediğini söyle.",
+      "Bir şey daha iste."
+    ],
+    "goalsEn": [
+      "Say how much bread you want.",
+      "Ask for one more thing."
+    ]
+  },
+  {
+    "id": "post_office_card",
+    "category": "travel",
+    "emoji": "📮",
+    "title": "Postaneden kart gönderme",
+    "titleEn": "Sending a postcard",
+    "subtitle": "Ailene bir kart gönderiyor, ne zaman varacağını soruyorsun",
+    "subtitleEn": "Send a card to your family and ask when it gets there",
+    "aiRole": "friendly post office clerk who speaks in short, simple sentences; a stamp for another country is two dollars, a card takes about ten days, and the clerk needs to know the country",
+    "userRole": "visitor who wants to send a postcard home and needs one stamp",
+    "opening": "Hello! Next, please. What do you want to send?",
+    "goals": [
+      "Nereye ne göndereceğini söyle.",
+      "Kaç günde varacağını sor."
+    ],
+    "goalsEn": [
+      "Say what you want to send and where.",
+      "Ask how many days it takes."
+    ]
+  },
+  {
+    "id": "library_card",
+    "category": "daily",
+    "emoji": "📚",
+    "title": "Kütüphaneye üye olma",
+    "titleEn": "Getting a library card",
+    "subtitle": "Kütüphane kartı istiyorsun; adını ve adresini söylüyorsun",
+    "subtitleEn": "You want a library card. Give your name and address",
+    "aiRole": "patient librarian who speaks in short, simple sentences; the card is free, needs a name, an address and a phone number, and the library closes at six",
+    "userRole": "new visitor who wants a library card and has to answer a few simple questions",
+    "opening": "Hi, welcome to the library. Do you have a card?",
+    "goals": [
+      "Kart istediğini, adını ve adresini söyle.",
+      "Kütüphanenin kaçta kapandığını sor."
+    ],
+    "goalsEn": [
+      "Say you want a card and give your name and address.",
+      "Ask what time the library closes."
+    ]
+  },
+  {
+    "id": "hotel_towels",
+    "category": "travel",
+    "emoji": "🛎️",
+    "title": "Otelde havlu isteme",
+    "titleEn": "Asking for towels",
+    "subtitle": "Odanda havlu yok; resepsiyonu arayıp istiyorsun",
+    "subtitleEn": "There are no towels in your room. Call the front desk",
+    "aiRole": "helpful hotel clerk on the phone who speaks in short, simple sentences; needs the room number and how many towels, and can also send water or soap",
+    "userRole": "guest whose room has no towels and who wants two of them now",
+    "opening": "Front desk, hello. What do you need?",
+    "goals": [
+      "Oda numaranı söyle ve havlu iste.",
+      "Ne zaman geleceğini sor."
+    ],
+    "goalsEn": [
+      "Give your room number and ask for towels.",
+      "Ask when they will come."
+    ]
+  },
+  {
+    "id": "clinic_front_desk",
+    "category": "health",
+    "emoji": "🩺",
+    "title": "Klinikte kayıt",
+    "titleEn": "At the clinic front desk",
+    "subtitle": "Miden ağrıyor; adını ve şikâyetini söylüyorsun",
+    "subtitleEn": "Your stomach hurts. Give your name and say what is wrong",
+    "aiRole": "calm receptionist at a small clinic who speaks in short, simple sentences; asks for the name, the birthday and the problem, and the doctor is free in twenty minutes",
+    "userRole": "patient with a stomachache who wants to see the doctor today",
+    "opening": "Hello. Please sit down. What is your name?",
+    "goals": [
+      "Adını ve neren ağrıdığını söyle.",
+      "Doktorun ne zaman bakacağını sor."
+    ],
+    "goalsEn": [
+      "Say your name and what hurts.",
+      "Ask when you can see the doctor."
+    ]
+  },
+  {
+    "id": "train_seat",
+    "category": "travel",
+    "emoji": "🚆",
+    "title": "Trende boş yer",
+    "titleEn": "A free seat on the train",
+    "subtitle": "Trende yer arıyor, yanına oturduğun kişiyle konuşuyorsun",
+    "subtitleEn": "Find a seat on the train and talk to the person next to you",
+    "aiRole": "friendly passenger with a big bag on the next seat, who speaks in short, simple sentences, is going to see a daughter and has some cookies to share",
+    "userRole": "passenger who wants to sit down and is happy to talk a little",
+    "opening": "Hi! Oh, my bag is on the seat. Do you want to sit here?",
+    "goals": [
+      "Oturmak istediğini söyle.",
+      "Nereye gittiğini söyle ve ona da sor."
+    ],
+    "goalsEn": [
+      "Say that you want to sit down.",
+      "Say where you are going and ask the same question."
+    ]
+  },
+  {
+    "id": "family_photo",
+    "category": "social",
+    "emoji": "👨‍👩‍👧",
+    "title": "Aile fotoğrafı",
+    "titleEn": "A family photo",
+    "subtitle": "Arkadaşın aileni merak ediyor; fotoğraftakileri tanıtıyorsun",
+    "subtitleEn": "Your friend wants to know your family. Say who is in the photo",
+    "aiRole": "new friend who speaks in short, simple sentences, looks at a family photo on the phone and asks about names, ages and jobs; has two brothers and a cat",
+    "userRole": "person showing a family photo to a new friend and saying who everyone is",
+    "opening": "Oh, what a nice photo! Who is this?",
+    "goals": [
+      "Aileden iki kişiyi tanıt.",
+      "Arkadaşına ailesini sor."
+    ],
+    "goalsEn": [
+      "Introduce two people in your family.",
+      "Ask about your friend's family."
+    ]
+  },
+  {
+    "id": "favorite_food",
+    "category": "social",
+    "emoji": "🍲",
+    "title": "En sevdiğin yemek",
+    "titleEn": "Your favorite food",
+    "subtitle": "Öğle arasında sevdiğin ve sevmediğin yemekleri anlatıyorsun",
+    "subtitleEn": "It's lunch break. Talk about food you like and don't like",
+    "aiRole": "friendly classmate at lunch who speaks in short, simple sentences, loves pasta, doesn't like fish and wants to try Turkish food",
+    "userRole": "person eating lunch with a classmate and talking about food",
+    "opening": "I have pasta again. I love it! What is your favorite food?",
+    "goals": [
+      "Sevdiğin bir yemeği ve içinde ne olduğunu söyle.",
+      "Sevmediğin bir şeyi söyle."
+    ],
+    "goalsEn": [
+      "Name a food you like and say what is in it.",
+      "Say one thing you don't like."
+    ]
+  },
+  {
+    "id": "first_day_at_work",
+    "category": "work",
+    "emoji": "👋",
+    "title": "İşte ilk gün",
+    "titleEn": "First day at work",
+    "subtitle": "Yeni iş arkadaşınla tanışıyor, mutfağın yerini soruyorsun",
+    "subtitleEn": "Meet a new coworker and ask where the kitchen is",
+    "aiRole": "friendly coworker who speaks in short, simple sentences, sits at the next desk and knows the office well; the kitchen is on the second floor next to the elevator, and lunch is at noon",
+    "userRole": "new employee who wants to say hello and find the kitchen",
+    "opening": "Hi, I'm Sam. This is your desk. What's your name?",
+    "goals": [
+      "Adını ve işini söyle.",
+      "Mutfağın nerede olduğunu sor."
+    ],
+    "goalsEn": [
+      "Say your name and your job.",
+      "Ask where the kitchen is."
+    ]
+  },
+  {
+    "id": "borrow_charger",
+    "category": "work",
+    "emoji": "🔌",
+    "title": "Şarj aleti isteme",
+    "titleEn": "Borrowing a charger",
+    "subtitle": "Telefonun kapanmak üzere; iş arkadaşından şarj aleti istiyorsun",
+    "subtitleEn": "Your phone is almost dead. Ask a coworker for a charger",
+    "aiRole": "nice coworker who speaks in short, simple sentences and has one charger in a bag, but needs it back at three o'clock; wants to know which phone it is",
+    "userRole": "employee whose phone is almost dead and who needs a charger for one hour",
+    "opening": "Hey! You look worried. Is everything okay?",
+    "goals": [
+      "Sorununu söyle ve şarj aletini iste.",
+      "Ne zaman geri vereceğini söyle."
+    ],
+    "goalsEn": [
+      "Say the problem and ask for the charger.",
+      "Say when you will give it back."
+    ]
+  },
+  {
+    "id": "dog_in_park",
+    "category": "social",
+    "emoji": "🐕",
+    "title": "Parktaki köpek",
+    "titleEn": "The dog in the park",
+    "subtitle": "Parkta köpeğini gezdiren biriyle ayaküstü konuşuyorsun",
+    "subtitleEn": "Talk to someone who is walking a dog in the park",
+    "aiRole": "friendly dog owner in the park who speaks in short, simple sentences; the dog is called Coco, is two years old, likes people and hates rain",
+    "userRole": "person in the park who likes the dog and wants to know a little about it",
+    "opening": "Hello! Don't worry, she is friendly. Do you like dogs?",
+    "goals": [
+      "Köpeği sevip sevmediğini söyle.",
+      "Köpek hakkında iki soru sor."
+    ],
+    "goalsEn": [
+      "Say if you like dogs.",
+      "Ask two questions about the dog."
+    ]
+  },
+  {
+    "id": "movie_ticket",
+    "category": "movies",
+    "emoji": "🎬",
+    "title": "Sinema bileti",
+    "titleEn": "Movie tickets",
+    "subtitle": "Bu akşamki film için iki bilet alıyorsun",
+    "subtitleEn": "Buy two tickets for a movie tonight",
+    "aiRole": "movie theater clerk who speaks in short, simple sentences; the funny movie starts at seven, the scary one starts at nine, and a ticket is ten dollars",
+    "userRole": "customer who wants two tickets for tonight and has to choose a movie and a time",
+    "opening": "Hi! We have two movies tonight. Which one do you want?",
+    "goals": [
+      "Filmi seç ve iki bilet iste.",
+      "Filmin kaçta başladığını sor."
+    ],
+    "goalsEn": [
+      "Choose a movie and ask for two tickets.",
+      "Ask what time it starts."
+    ]
+  },
+  {
+    "id": "class_new_word",
+    "category": "academic",
+    "emoji": "✏️",
+    "title": "Derste kelime sorma",
+    "titleEn": "Asking about a word",
+    "subtitle": "Derste bir kelimeyi bilmiyorsun; öğretmenine soruyorsun",
+    "subtitleEn": "You don't know a word in class. Ask your teacher",
+    "aiRole": "patient English teacher who speaks in short, simple sentences; explains a word with an easy example, spells it when asked and then wants to hear a sentence with it",
+    "userRole": "student who doesn't know the word umbrella on the page and wants to understand it",
+    "opening": "Okay, please read page five. Do you have any questions?",
+    "goals": [
+      "Bilmediğin kelimenin anlamını sor.",
+      "O kelimeyle bir cümle kur."
+    ],
+    "goalsEn": [
+      "Ask what the word means.",
+      "Make one sentence with the word."
+    ]
+  },
+  {
+    "id": "morning_routine",
+    "category": "social",
+    "emoji": "🌅",
+    "title": "Sabahların nasıl?",
+    "titleEn": "Your mornings",
+    "subtitle": "Ev arkadaşına sabahları ne yaptığını anlatıyorsun",
+    "subtitleEn": "Tell your roommate what you do in the morning",
+    "aiRole": "new roommate who speaks in short, simple sentences, gets up at six, needs the bathroom at seven and wants to know who does what in the morning",
+    "userRole": "person telling a new roommate about their morning so that both can use the bathroom",
+    "opening": "Good morning! I get up at six. What time do you get up?",
+    "goals": [
+      "Kaçta kalktığını ve sabah ne yaptığını söyle.",
+      "Banyo için bir saat söyle."
+    ],
+    "goalsEn": [
+      "Say when you get up and what you do in the morning.",
+      "Give a time for the bathroom."
+    ]
+  },
+  {
+    "id": "team_project_cancelled",
+    "category": "work",
+    "emoji": "🗂️",
+    "title": "İptal edilen proje",
+    "titleEn": "A canceled project",
+    "subtitle": "Altı aylık proje iptal; haberi ekibinden birine sen veriyorsun",
+    "subtitleEn": "Six months of work is canceled, and you have to tell a teammate",
+    "aiRole": "hardworking team member who gave up a vacation for this project; reacts with a joke, then with anger, asks whether the work was pointless, and calms down only when the reasons are honest and the next step is real",
+    "userRole": "manager who has to break the news, explain a decision made above them and keep this person's trust",
+    "opening": "You said this couldn't wait until Monday, so now I'm nervous. What's going on?",
+    "goals": [
+      "Haberi dolandırmadan ver ve kararın nedenini anlat.",
+      "Emeğini küçümsemeden önündeki somut adımı konuş."
+    ],
+    "goalsEn": [
+      "Break the news without stalling and explain why it was decided.",
+      "Recognize the work and talk through a concrete next step."
+    ]
+  },
+  {
+    "id": "coworkers_conflict",
+    "category": "work",
+    "emoji": "🤝",
+    "title": "İki iş arkadaşının arası",
+    "titleEn": "Between two coworkers",
+    "subtitle": "Ekipten iki kişi konuşmuyor; birini dinleyip uzlaşma arıyorsun",
+    "subtitleEn": "Two people on your team aren't speaking. Hear one side and look for common ground",
+    "aiRole": "talented designer who feels that a coworker, Marta, rewrites everything behind their back; wants you to take sides, exaggerates a little, and admits to one unfair email only if the questions are neutral",
+    "userRole": "team lead who has to listen without taking sides, separate facts from feelings and get agreement to meet with Marta",
+    "opening": "Before you say anything, you should know this isn't about me being sensitive. Has Marta talked to you already?",
+    "goals": [
+      "Taraf tutmadan olanı kendi sözlerinle özetle.",
+      "Marta'yla görüşmeyi kabul ettir ve ne konuşulacağını belirle."
+    ],
+    "goalsEn": [
+      "Sum up what happened in your own words without taking sides.",
+      "Get a yes to meeting Marta and agree on what to discuss."
+    ]
+  },
+  {
+    "id": "journalist_call",
+    "category": "work",
+    "emoji": "🎙️",
+    "title": "Gazeteciden zor sorular",
+    "titleEn": "Tough questions from a reporter",
+    "subtitle": "Ürününüz geri çağrıldı; gazeteciye söz vermeden bilgi veriyorsun",
+    "subtitleEn": "Your product was recalled. Inform a reporter without overpromising",
+    "aiRole": "well-prepared reporter writing about a recalled children's car seat; has an email showing that the company knew in March, repeats a question when it is dodged, and is fair when the answer is straight",
+    "userRole": "company spokesperson who may say what is confirmed, must not guess about the cause and wants the safety message to be heard",
+    "opening": "Thanks for picking up. My story runs tonight. When did your company first learn about the problem?",
+    "goals": [
+      "Soruyu geçiştirme: neyi bildiğini, neyi henüz söyleyemediğini belirt.",
+      "Ailelerin ne yapması gerektiğini net söyle."
+    ],
+    "goalsEn": [
+      "Don't dodge: say what you know and what you can't confirm yet.",
+      "State clearly what families should do."
+    ]
+  },
+  {
+    "id": "credit_for_idea",
+    "category": "work",
+    "emoji": "💡",
+    "title": "Fikrini sahiplenen iş arkadaşı",
+    "titleEn": "Who gets the credit",
+    "subtitle": "İş arkadaşın senin fikrini kendisininmiş gibi sundu; konuyu açıyorsun",
+    "subtitleEn": "A coworker presented your idea as their own. Bring it up",
+    "aiRole": "ambitious coworker who presented a shared idea to the directors without naming anyone; says that it was obviously teamwork, suggests you are overreacting, and offers to fix it once the effect is described calmly",
+    "userRole": "employee who wants the record set straight without damaging a working relationship they still need",
+    "opening": "Great energy in that meeting! They loved the pricing idea. Why the serious face?",
+    "goals": [
+      "Olanı suçlamadan ama yumuşatmadan söyle.",
+      "Yöneticilere nasıl düzeltileceğinde anlaş."
+    ],
+    "goalsEn": [
+      "Name what happened without accusing or watering it down.",
+      "Agree on how it will be corrected with the directors."
+    ]
+  },
+  {
+    "id": "parents_house_sale",
+    "category": "social",
+    "emoji": "🏡",
+    "title": "Baba evini satmak",
+    "titleEn": "Selling the family home",
+    "subtitle": "Kardeşin evi satmak istiyor, sen kararsızsın; ortak bir yol arıyorsun",
+    "subtitleEn": "Your brother wants to sell the family home. You aren't sure. Find a way forward",
+    "aiRole": "older brother who pays most of the costs of the empty family house, is tired and sounds cold about it; hides that he has debts and softens when his effort is noticed",
+    "userRole": "younger sibling who is attached to the house but knows that it can't stay empty, and wants a decision nobody will regret",
+    "opening": "Look, I got an offer on Mom and Dad's place, and it's a good one. Can we be practical about this?",
+    "goals": [
+      "Kardeşinin yükünü gördüğünü söyle, sonra kendi çekinceni anlat.",
+      "Karar için bir süre ya da ara çözüm öner."
+    ],
+    "goalsEn": [
+      "Show that you see his burden, then explain what holds you back.",
+      "Suggest a deadline or a middle way for the decision."
+    ]
+  },
+  {
+    "id": "grandmother_rules",
+    "category": "social",
+    "emoji": "👵",
+    "title": "Torun ve kurallar",
+    "titleEn": "Grandma's rules",
+    "subtitle": "Kayınvaliden evdeki kuralları çiğniyor; saygıyla sınır koyuyorsun",
+    "subtitleEn": "Your mother-in-law ignores your rules. Set a limit with respect",
+    "aiRole": "loving mother-in-law who looks after the children twice a week, gives them candy and lets them stay up late; feels criticized quickly, reminds you that she raised three children, and accepts a rule when her help is valued",
+    "userRole": "parent who depends on her help and has to set two clear limits without hurting her",
+    "opening": "They were angels today, as always. We had a little candy after dinner. That's not a problem, is it?",
+    "goals": [
+      "Emeğine teşekkür et ve sınırını açıkça koy.",
+      "Onun için de kabul edilebilir bir istisna bul."
+    ],
+    "goalsEn": [
+      "Thank her for the help and set the limit clearly.",
+      "Find an exception she can be happy with."
+    ]
+  },
+  {
+    "id": "second_opinion_surgery",
+    "category": "health",
+    "emoji": "🏥",
+    "title": "Ameliyat kararı",
+    "titleEn": "Deciding on surgery",
+    "subtitle": "Doktor dizinden ameliyat öneriyor; riskleri ve seçenekleri tartıyorsun",
+    "subtitleEn": "The surgeon suggests a knee operation. Weigh the risks and the options",
+    "aiRole": "confident surgeon who recommends a knee operation and talks in percentages; is short of time, mentions the six-month recovery only when asked, and respects a patient who wants to wait and try something else first",
+    "userRole": "active patient who isn't convinced yet and wants to compare surgery with other options before deciding",
+    "opening": "I've looked at your scan, and I'd recommend operating this spring. How do you feel about that?",
+    "goals": [
+      "Ameliyat olmazsan ne olacağını ve iyileşme süresini sor.",
+      "Kararını ya da neden zamana ihtiyacın olduğunu gerekçesiyle söyle."
+    ],
+    "goalsEn": [
+      "Ask what happens without surgery and how long recovery takes.",
+      "Give your decision, or explain why you need more time."
+    ]
+  },
+  {
+    "id": "clinical_trial_questions",
+    "category": "health",
+    "emoji": "🧪",
+    "title": "İlaç denemesine katılmak",
+    "titleEn": "Joining a drug trial",
+    "subtitle": "Yeni bir ilaç denemesine davetlisin; onay vermeden sorguluyorsun",
+    "subtitleEn": "You're invited to join a drug trial. Ask hard questions before you agree",
+    "aiRole": "research nurse who explains a trial for a new migraine drug; is honest but careful, uses technical words like placebo, and answers questions about side effects, insurance and leaving the study only when asked directly",
+    "userRole": "person with regular migraines who might join but wants to understand the risks, the costs and the right to leave",
+    "opening": "Thanks for your interest in the study. You've had time to read the form. What questions do you have for me?",
+    "goals": [
+      "Yan etkileri ve bir şey ters giderse ne olacağını sor.",
+      "Anladığın koşulları kendi sözlerinle özetle ve kararını söyle."
+    ],
+    "goalsEn": [
+      "Ask about side effects and what happens if something goes wrong.",
+      "Sum up the conditions in your own words and give your decision."
+    ]
+  },
+  {
+    "id": "tour_cancelled_clause",
+    "category": "travel",
+    "emoji": "📄",
+    "title": "Sözleşmedeki küçük yazı",
+    "titleEn": "The small print",
+    "subtitle": "Turun iptal oldu, para yerine kupon veriyorlar; maddeyi sorguluyorsun",
+    "subtitleEn": "Your tour was canceled and they offer a voucher. Challenge the clause",
+    "aiRole": "polite tour company manager who points to a clause about events outside our control; the real reason was too few bookings, which comes out only under precise questions, and a refund is possible if the case is made well",
+    "userRole": "customer whose tour was canceled a week before the trip and who wants a refund in money, in writing",
+    "opening": "I understand the disappointment, but the contract is clear about vouchers. Which part would you like me to explain?",
+    "goals": [
+      "İptalin asıl nedenini ortaya çıkar.",
+      "Maddenin neden geçerli olmadığını açıkla ve iadeyi yazılı iste."
+    ],
+    "goalsEn": [
+      "Find out the real reason for the cancellation.",
+      "Argue why the clause doesn't apply and ask for the refund in writing."
+    ]
+  },
+  {
+    "id": "host_misunderstanding",
+    "category": "travel",
+    "emoji": "🧭",
+    "title": "İstemeden kırdığın ev sahibi",
+    "titleEn": "You offended your host",
+    "subtitle": "Kaldığın evde ev sahibini kırdın; ne olduğunu anlayıp toparlıyorsun",
+    "subtitleEn": "You offended the person you're staying with. Find out how and fix it",
+    "aiRole": "proud host in a small town who cooked all day for a guest who then ate out; says that everything is fine in a cool voice, hints at the reason, and warms up when the guest works it out and speaks from the heart",
+    "userRole": "traveler staying with a local family who senses that something is wrong and doesn't know the custom they broke",
+    "opening": "Oh, you're back. There's food in the kitchen, if you still want it. Did you have a nice dinner in town?",
+    "goals": [
+      "Neyin yanlış gittiğini ısrarcı olmadan öğren.",
+      "Niyetini açıkla ve durumu telafi et."
+    ],
+    "goalsEn": [
+      "Find out what went wrong without pushing.",
+      "Explain what you meant and make up for it."
+    ]
+  },
+  {
+    "id": "plagiarism_charge",
+    "category": "academic",
+    "emoji": "🧾",
+    "title": "İntihal suçlaması",
+    "titleEn": "Accused of copying",
+    "subtitle": "Makalende alıntı izi bulunmuş; kendini belgelerle savunuyorsun",
+    "subtitleEn": "Your paper was flagged for copying. Defend yourself with evidence",
+    "aiRole": "dean in charge of academic honesty who has a report showing that 18 percent of the paper matches another source; is formal and fair, tests every claim, and separates careless citation from cheating when given proof",
+    "userRole": "graduate student who quoted a source badly in a hurry, did not cheat and has to explain the difference and accept what was wrong",
+    "opening": "You've seen the report, I assume. Before I decide anything, how do you explain these two pages?",
+    "goals": [
+      "Hatanı kabul et ama kopya çekmediğini ayır.",
+      "Kanıt göster ve adil bir çözüm öner."
+    ],
+    "goalsEn": [
+      "Admit the mistake, but make clear it wasn't cheating.",
+      "Offer proof and suggest a fair way to resolve it."
+    ]
+  },
+  {
+    "id": "research_grant_panel",
+    "category": "academic",
+    "emoji": "🔬",
+    "title": "Araştırma fonu görüşmesi",
+    "titleEn": "A research grant interview",
+    "subtitle": "Kurul araştırmana para vermekte kararsız; onları ikna ediyorsun",
+    "subtitleEn": "The panel isn't sure about funding your research. Win them over",
+    "aiRole": "economist on a funding panel who isn't an expert in the field, dislikes big promises, asks who will benefit outside the university and what would be cut if only half the money came",
+    "userRole": "researcher presenting a project of their choice to people outside the field, who has to make it matter to them",
+    "opening": "We have forty strong proposals and money for five. Why should yours be one of them?",
+    "goals": [
+      "Araştırmanı uzman olmayan birine önemini hissettirerek anlat.",
+      "Bütçe yarıya inerse neyi koruyacağını gerekçesiyle söyle."
+    ],
+    "goalsEn": [
+      "Explain your research to a non-expert so that it matters.",
+      "Say what you'd protect if the budget were cut in half, and why."
+    ]
+  },
+  {
+    "id": "book_or_movie_debate",
+    "category": "movies",
+    "emoji": "🎞️",
+    "title": "Kitap mı, film mi?",
+    "titleEn": "The book or the movie?",
+    "subtitle": "Uyarlama filmi savunuyorsun; kitabın hayranı ikna olmuyor",
+    "subtitleEn": "Defend a movie based on a book. A fan of the book isn't buying it",
+    "aiRole": "book club friend who thinks movies flatten every good novel, quotes favorite passages, teases a little and gives in only when shown something that a camera can do and a page can't",
+    "userRole": "person defending a movie version of a book they know, with specific scenes rather than general praise",
+    "opening": "Two hours, and they cut the best chapter. How can you possibly call that a good adaptation?",
+    "goals": [
+      "Filmin kitaptan iyi yaptığı bir şeyi sahneyle göster.",
+      "Eleştirisinin haklı yanını kabul edip yine de görüşünü koru."
+    ],
+    "goalsEn": [
+      "Point to a scene where the movie does something better than the book.",
+      "Grant the fair part of the criticism and still hold your view."
+    ]
+  },
+  {
+    "id": "kitchen_over_budget",
+    "category": "daily",
+    "emoji": "🔨",
+    "title": "Bütçeyi aşan tadilat",
+    "titleEn": "Over budget",
+    "subtitle": "Tadilat uzadı, usta fazladan para istiyor; hesabını soruyorsun",
+    "subtitleEn": "The renovation is late and the builder wants more money. Ask why",
+    "aiRole": "experienced builder who is good at the work and bad at paperwork; wants 4,000 dollars more for old pipes, mentioned the change only in passing, and will split the cost if the talk stays respectful and specific",
+    "userRole": "homeowner who agreed to a fixed price, needs the kitchen finished and doesn't want the builder to walk out",
+    "opening": "So, the pipes were worse than anyone thought, and that's another four thousand. Do you want me to keep going?",
+    "goals": [
+      "Fazladan paranın neye gittiğini kalem kalem sor.",
+      "Maliyetin ve yeni tarihin yazıldığı bir anlaşmaya var."
+    ],
+    "goalsEn": [
+      "Ask for a breakdown of the extra cost.",
+      "Reach a deal with the cost and a new date in writing."
+    ]
+  },
+  {
+    "id": "library_closing_meeting",
+    "category": "daily",
+    "emoji": "🏛️",
+    "title": "Mahalle kütüphanesi kapanmasın",
+    "titleEn": "Save the library",
+    "subtitle": "Belediye toplantısında kütüphanenin kapanmasına itiraz ediyorsun",
+    "subtitleEn": "Argue against closing the local library at a town meeting",
+    "aiRole": "city council member who has to save 200,000 dollars, has heard many emotional speeches today, and listens only to numbers, real stories about people who use the place and ideas that cost less",
+    "userRole": "resident speaking for the neighborhood, who has to move from feelings to a proposal the council could accept",
+    "opening": "You have the floor. I'll be honest: only sixty people a day use that building. Why should we keep it open?",
+    "goals": [
+      "Altmış rakamına farklı bir açıdan bak: kimler, ne için geliyor?",
+      "Belediyenin kabul edebileceği daha ucuz bir öneri sun."
+    ],
+    "goalsEn": [
+      "Look at the number sixty in a new way: who comes, and what for?",
+      "Propose something cheaper that the council could accept."
+    ]
+  },
+  {
+    "id": "hiring_software_doubts",
+    "category": "tech",
+    "emoji": "🧮",
+    "title": "Eleman seçen yazılım",
+    "titleEn": "Software that picks people",
+    "subtitle": "Satıcı iş başvurularını eleyen bir yazılım öneriyor; onu sorguluyorsun",
+    "subtitleEn": "A vendor offers software that screens applicants. Question it",
+    "aiRole": "smooth sales director for a hiring tool who says that it removes human bias; avoids saying what data it learned from, offers a discount when pressed, and agrees to an outside test only if you insist",
+    "userRole": "head of human resources who sees the time it would save but worries about unfair rejections and who answers for them",
+    "opening": "Imagine never reading a bad resume again. Our tool picks your top ten in seconds. What's stopping you?",
+    "goals": [
+      "Yazılımın neye göre elediğini ve kimin denetlediğini sor.",
+      "Satın almak için kendi koşulunu koy."
+    ],
+    "goalsEn": [
+      "Ask what it bases its choices on and who checks them.",
+      "Set your own condition for buying it."
+    ]
+  },
+  {
+    "id": "wedding_toast",
+    "category": "social",
+    "emoji": "🥂",
+    "title": "Düğün konuşması provası",
+    "titleEn": "Rehearsing a wedding toast",
+    "subtitle": "En yakın arkadaşının düğününde konuşacaksın; önce prova yapıyorsun",
+    "subtitleEn": "You're giving a toast at your best friend's wedding. Rehearse it first",
+    "aiRole": "mutual friend with a good ear who listens to the toast, laughs in the right places, says when a joke could embarrass the couple and asks for a warmer ending",
+    "userRole": "best friend of the bride or the groom who wants a toast with one funny story, one honest moment and a strong last line",
+    "opening": "Okay, pretend I'm two hundred guests with full glasses. How does it start?",
+    "goals": [
+      "Arkadaşını anlatan kısa bir anı anlat.",
+      "Çifte bir dilekle, akılda kalan bir cümleyle bitir."
+    ],
+    "goalsEn": [
+      "Tell one short story that shows who your friend is.",
+      "End with a wish for the couple and a line people will remember."
+    ]
+  },
+  {
+    "id": "tourist_limit_debate",
+    "category": "social",
+    "emoji": "🏖️",
+    "title": "Turist sayısına sınır",
+    "titleEn": "A limit on tourists",
+    "subtitle": "Şehrine gelen turist sayısı sınırlansın diyorsun; otelci karşı çıkıyor",
+    "subtitleEn": "You want a limit on tourists in your town. A hotel owner disagrees",
+    "aiRole": "hotel owner who employs twelve local people, fears that a limit would kill the town, points out that you travel too, and respects an argument that offers something to both sides",
+    "userRole": "longtime resident who thinks that rents and crowds have gone too far and has to argue without sounding against visitors",
+    "opening": "Without tourists, half this street would be out of work. What exactly do you want to limit?",
+    "goals": [
+      "Neyi, neden sınırlamak istediğini net tanımla.",
+      "İşini kaybetme korkusuna karşılık veren bir öneri yap."
+    ],
+    "goalsEn": [
+      "Define exactly what you'd limit and why.",
+      "Make a proposal that answers the fear of losing jobs."
+    ]
+  },
+  {
+    "id": "cyber_password_rules",
+    "category": "tech",
+    "emoji": "🔑",
+    "title": "Yeni parola kuralları",
+    "titleEn": "The new password rules",
+    "subtitle": "Muhasebedeki arkadaşın yeni kurallardan bıkmış; ona nedenini anlatıyorsun",
+    "subtitleEn": "A coworker is tired of the new rules: explaining the reasons in plain words",
+    "aiRole": "friendly but annoyed coworker from accounting who keeps one password on a sticky note, thinks the phone code wastes time, and changes their mind only when given a simple everyday example",
+    "userRole": "person from the security team who explains why the rules exist and helps the coworker set up one safe habit",
+    "opening": "Okay, be honest with me. Why do I need a code on my phone every single morning?",
+    "goals": [
+      "Telefona gelen kodun neyi önlediğini bir örnekle anlat.",
+      "Parolasını kâğıda yazmak yerine ne yapabileceğini söyle."
+    ],
+    "goalsEn": [
+      "Explain with an example what the phone code prevents.",
+      "Say what to do instead of writing the password on paper."
+    ]
+  },
+  {
+    "id": "cyber_public_info",
+    "category": "tech",
+    "emoji": "🔎",
+    "title": "İnternette fazla bilgi",
+    "titleEn": "Too much information online",
+    "subtitle": "Şirketin internette fazla bilgi paylaşıyor; iki değişiklik istiyorsun",
+    "subtitleEn": "Your company shares too much online: asking your manager for two changes",
+    "aiRole": "marketing manager who is proud of the company's open, friendly website, asks where each piece of information was found, worries about losing customers and agrees only to changes that are small and clear",
+    "userRole": "security analyst who found staff phone numbers and an office floor plan on public pages and wants two of them taken down",
+    "opening": "You said you found something about us online. We put it there on purpose, so what's the problem?",
+    "goals": [
+      "Bulduğun bilgiyi ve nasıl kötüye kullanılabileceğini anlat.",
+      "İki küçük değişiklikte anlaş."
+    ],
+    "goalsEn": [
+      "Say what you found and how someone could misuse it.",
+      "Agree on two small changes."
+    ]
+  },
+  {
+    "id": "cyber_threat_call",
+    "category": "tech",
+    "emoji": "📡",
+    "title": "Kesin olmayan tehdit",
+    "titleEn": "A threat you can't confirm yet",
+    "subtitle": "Bir saldırı size de gelebilir; ne kadar emin olduğunu anlatıyorsun",
+    "subtitleEn": "An attack that hit other companies may reach yours: saying how sure you are",
+    "aiRole": "security director who has to decide today whether to cancel the weekend update, asks how sure the analyst is and why, and pushes back on words like maybe when no reason follows",
+    "userRole": "threat analyst with two reliable reports and one rumor who separates facts from guesses and recommends one step for today",
+    "opening": "I've read the headline. What do we actually know, and how sure are you?",
+    "goals": [
+      "Kesin bildiğinle tahminini ayır.",
+      "Bugün için tek bir adım öner ve nedenini söyle."
+    ],
+    "goalsEn": [
+      "Separate what you know from what you suspect.",
+      "Recommend one step for today and say why."
+    ]
+  },
+  {
+    "id": "cyber_infected_laptop",
+    "category": "tech",
+    "emoji": "🦠",
+    "title": "Bilgisayarı bırakmak istemiyor",
+    "titleEn": "She won't hand over her laptop",
+    "subtitle": "Satışçının laptopunda zararlı dosya var; sunumdan önce onu istiyorsun",
+    "subtitleEn": "Taking an infected laptop from a salesperson who presents in an hour",
+    "aiRole": "stressed salesperson whose laptop has a harmful file on it, has a big client presentation in one hour, says the computer works fine and asks what will happen to the files",
+    "userRole": "security analyst who needs the laptop off the network now and has a clean spare one ready",
+    "opening": "It's working fine, look! Can't this wait until after my presentation?",
+    "goals": [
+      "Dosyanın ne yaptığını teknik söz kullanmadan anlat.",
+      "Sunumu kurtaracak bir çözüm öner ve bilgisayarı al."
+    ],
+    "goalsEn": [
+      "Explain what the file does without technical words.",
+      "Offer a way to save the presentation and get the laptop."
+    ]
+  },
+  {
+    "id": "cyber_test_scope",
+    "category": "tech",
+    "emoji": "📝",
+    "title": "İzin sınırını korumak",
+    "titleEn": "Staying inside the agreed scope",
+    "subtitle": "Müşteri izin dışı bir sistemi de denemeni istiyor; yazılı onay istiyorsun",
+    "subtitleEn": "A client wants you to test a system outside the contract: asking for written permission",
+    "aiRole": "IT director at a client company who is happy with the test results, wants a partner's payment system tested today as a favor, thinks a phone call is enough permission and is afraid of losing time",
+    "userRole": "security consultant who has finished an authorized test, will not touch anything outside the signed agreement and keeps the client on good terms",
+    "opening": "Great work so far. While you're in there, could you take a quick look at our payment partner's system too?",
+    "goals": [
+      "Neden hemen kabul edemeyeceğini kibarca açıkla.",
+      "Doğru yolu öner: kimin yazılı izni gerekiyor, ne kadar sürer?"
+    ],
+    "goalsEn": [
+      "Explain politely why you can't just say yes.",
+      "Offer the right way: whose written permission do you need, and how long?"
+    ]
   }
 ]

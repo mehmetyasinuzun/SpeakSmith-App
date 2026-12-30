@@ -1,0 +1,411 @@
+{"version": 1, "items": [
+{
+  "unit": "travel-u01", "kind": "dialog",
+  "titleTr": "Ağır bavul", "titleEn": "A heavy suitcase",
+  "speakers": ["Agent", "Mr. Bell"],
+  "lines": [
+    {"s": 0, "en": "Good morning. Your passport and ticket, please.", "tr": "Günaydın. Pasaportunuz ve biletiniz lütfen."},
+    {"s": 1, "en": "Here you go.", "tr": "Buyurun."},
+    {"s": 0, "en": "Your suitcase is fifty-two pounds. Fifty is okay. Can you take out some books?", "tr": "Bavulunuz elli iki pound. Elli olur. Birkaç kitap çıkarabilir misiniz?"},
+    {"s": 1, "en": "They're a present. But I can wear my coat, and my shoes can go in my backpack.", "tr": "Onlar hediye. Ama paltomu giyerim, ayakkabılarım da sırt çantama girer."},
+    {"s": 0, "en": "Good. It's forty-nine now.", "tr": "Güzel. Şimdi kırk dokuz."},
+    {"s": 1, "en": "Can I have an aisle seat, please?", "tr": "Koridor koltuğu alabilir miyim lütfen?"},
+    {"s": 0, "en": "Sorry, I only have a window seat.", "tr": "Üzgünüm, yalnız cam kenarı kaldı."},
+    {"s": 1, "en": "That's fine. My son usually brings me a pillow, but today my daughter gave me one. I'm going to sleep!", "tr": "Olsun. Yastığı genelde oğlum getirir ama bugün kızım verdi. Uyuyacağım!"}
+  ],
+  "questions": [
+    {"en": "What does Mr. Bell put in his backpack?", "tr": "Bay Bell sırt çantasına ne koyuyor?",
+     "options": ["His coat.", "His books.", "His shoes."],
+     "optionsTr": ["Paltosunu.", "Kitaplarını.", "Ayakkabılarını."], "answer": 2, "line": 3},
+    {"en": "Which seat did Mr. Bell want?", "tr": "Bay Bell hangi koltuğu istedi?",
+     "options": ["A seat at the front.", "A seat at the window.", "A seat on the aisle."],
+     "optionsTr": ["Önde bir koltuk.", "Cam kenarı.", "Koridor koltuğu."], "answer": 2, "line": 5},
+    {"en": "Who gave Mr. Bell a pillow today?", "tr": "Bugün Bay Bell'e kim yastık verdi?",
+     "options": ["His son.", "His daughter.", "His wife."],
+     "optionsTr": ["Oğlu.", "Kızı.", "Karısı."], "answer": 1, "line": 7}
+  ]
+},
+{
+  "unit": "travel-u02", "kind": "monolog",
+  "titleTr": "Boston yolcularına anons", "titleEn": "Flight two ten to Boston",
+  "speakers": ["Airport announcement"],
+  "lines": [
+    {"s": 0, "en": "Good morning. This is for flight two ten to Boston.", "tr": "Günaydın. Bu anons iki yüz on numaralı Boston uçuşu içindir."},
+    {"s": 0, "en": "Your gate has changed from twelve to nineteen. Please go to gate nineteen.", "tr": "Kapınız on ikiden on dokuza değişti. Lütfen on dokuz numaralı kapıya gidin."},
+    {"s": 0, "en": "It's in this terminal, next to the bookstore. There's a coffee shop on the way.", "tr": "Bu terminalde, kitapçının yanında. Yolda bir kafe de var."},
+    {"s": 0, "en": "There is no delay. Boarding starts at nine twenty, and the plane leaves at ten.", "tr": "Gecikme yok. Biniş dokuz yirmide başlıyor, uçak onda kalkıyor."},
+    {"s": 0, "en": "And did you lose a laptop at security? We had two. The one with a red heart is with its owner now. The one with a yellow star is still in a tray.", "tr": "Bir de, güvenlikte dizüstü bilgisayarınızı mı unuttunuz? İki tane vardı. Kırmızı kalpli olan sahibinde. Sarı yıldızlı olan hâlâ bir kutunun içinde."}
+  ],
+  "questions": [
+    {"en": "Where does the flight leave from now?", "tr": "Uçak artık nereden kalkıyor?",
+     "options": ["Gate nineteen.", "Gate twelve.", "Gate ten."],
+     "optionsTr": ["On dokuz numaralı kapıdan.", "On iki numaralı kapıdan.", "On numaralı kapıdan."], "answer": 0, "line": 1},
+    {"en": "What is next to the right gate?", "tr": "Doğru kapının yanında ne var?",
+     "options": ["A bookstore.", "A restaurant.", "A coffee shop."],
+     "optionsTr": ["Bir kitapçı.", "Bir restoran.", "Bir kafe."], "answer": 0, "line": 2},
+    {"en": "Which laptop is still at security?", "tr": "Hangi bilgisayar hâlâ güvenlikte?",
+     "options": ["The one with a star.", "The one with a flower.", "The one with a heart."],
+     "optionsTr": ["Yıldızlı olan.", "Çiçekli olan.", "Kalpli olan."], "answer": 0, "line": 4}
+  ]
+},
+{
+  "unit": "travel-u03", "kind": "dialog",
+  "titleTr": "Pasaport kontrolünde", "titleEn": "At passport control",
+  "speakers": ["Officer", "Deniz"],
+  "lines": [
+    {"s": 0, "en": "Hello. What's the purpose of your visit?", "tr": "Merhaba. Ziyaretinizin amacı nedir?"},
+    {"s": 1, "en": "Vacation. I'm staying with a relative, my aunt.", "tr": "Tatil. Bir akrabamda, teyzemde kalacağım."},
+    {"s": 0, "en": "What's her phone number?", "tr": "Telefon numarası nedir?"},
+    {"s": 1, "en": "I don't know, but this is her address. My cousin is waiting for me outside. My aunt is at home. She's cooking.", "tr": "Bilmiyorum ama adresi burada. Kuzenim beni dışarıda bekliyor. Teyzem evde. Yemek yapıyor."},
+    {"s": 0, "en": "How long are you staying?", "tr": "Ne kadar kalacaksınız?"},
+    {"s": 1, "en": "Ten days. Here's my return ticket.", "tr": "On gün. Dönüş biletim burada."},
+    {"s": 0, "en": "Do you have anything to declare?", "tr": "Beyan edeceğiniz bir şey var mı?"},
+    {"s": 1, "en": "Some olives. My uncle wanted cheese, but I couldn't carry it.", "tr": "Biraz zeytin var. Eniştem peynir istemişti ama taşıyamadım."},
+    {"s": 0, "en": "Okay. Get your bag first, and then show the olives at customs.", "tr": "Tamam. Önce bavulunuzu alın, sonra zeytinleri gümrükte gösterin."}
+  ],
+  "questions": [
+    {"en": "Where is Deniz's aunt now?", "tr": "Deniz'in teyzesi şimdi nerede?",
+     "options": ["Outside the airport.", "At her house.", "At customs."],
+     "optionsTr": ["Havaalanının dışında.", "Evinde.", "Gümrükte."], "answer": 1, "line": 3},
+    {"en": "What doesn't Deniz know?", "tr": "Deniz neyi bilmiyor?",
+     "options": ["The date of his return.", "His aunt's address.", "His aunt's phone number."],
+     "optionsTr": ["Dönüş tarihini.", "Teyzesinin adresini.", "Teyzesinin telefonunu."], "answer": 2, "line": 3},
+    {"en": "What food does Deniz have with him?", "tr": "Deniz'in yanında hangi yiyecek var?",
+     "options": ["Cheese.", "Bread.", "Olives."],
+     "optionsTr": ["Peynir.", "Ekmek.", "Zeytin."], "answer": 2, "line": 7}
+  ]
+},
+{
+  "unit": "travel-u04", "kind": "monolog",
+  "titleTr": "Havaalanından mesaj", "titleEn": "A message from the airport",
+  "speakers": ["Airport worker"],
+  "lines": [
+    {"s": 0, "en": "Hello, Ms. Diaz. This is baggage services at Boston Airport. We have two missing suitcases here, a blue one and a green one. The green one is yours!", "tr": "Merhaba, Bayan Diaz. Boston Havaalanı bagaj hizmetlerinden arıyorum. Burada iki kayıp bavul var, biri mavi, biri yeşil. Yeşil olan sizin!"},
+    {"s": 0, "en": "It went to Denver yesterday, but now it's here.", "tr": "Dün Denver'a gitmiş ama şimdi burada."},
+    {"s": 0, "en": "I'm sorry, one wheel is damaged.", "tr": "Üzgünüm, bir tekerleği hasar görmüş."},
+    {"s": 0, "en": "We can't deliver it this afternoon, but we can bring it to your hotel at seven tonight.", "tr": "Bu öğleden sonra getiremiyoruz ama akşam yedide otelinize bırakabiliriz."},
+    {"s": 0, "en": "Please call us with your reference number. And one question. What's your hotel's address? Oh, and something in your suitcase is singing. Don't worry. We like the song.", "tr": "Lütfen referans numaranızla bizi arayın. Bir de bir soru. Otelinizin adresi ne? Ha, bavulunuzda bir şey şarkı söylüyor. Merak etmeyin. Şarkıyı sevdik."}
+  ],
+  "questions": [
+    {"en": "Where was the suitcase yesterday?", "tr": "Bavul dün neredeydi?",
+     "options": ["In Boston.", "In Denver.", "At the hotel."],
+     "optionsTr": ["Boston'da.", "Denver'da.", "Otelde."], "answer": 1, "line": 1},
+    {"en": "What does the worker ask Ms. Diaz about?", "tr": "Görevli Bayan Diaz'a neyi soruyor?",
+     "options": ["The hotel's address.", "The broken wheel.", "A strange sound."],
+     "optionsTr": ["Otelin adresini.", "Kırık tekerleği.", "Tuhaf bir sesi."], "answer": 0, "line": 4},
+    {"en": "When will the suitcase come?", "tr": "Bavul ne zaman gelecek?",
+     "options": ["In the evening.", "In the afternoon.", "Tomorrow morning."],
+     "optionsTr": ["Akşam.", "Öğleden sonra.", "Yarın sabah."], "answer": 0, "line": 3}
+  ]
+},
+{
+  "unit": "travel-u05", "kind": "dialog",
+  "titleTr": "Bay Novak'ın odası", "titleEn": "Mr. Novak's room",
+  "speakers": ["Front desk", "Mr. Novak"],
+  "lines": [
+    {"s": 1, "en": "Hi. I'm here for tonight and tomorrow. I have a reservation under Novak.", "tr": "Merhaba. Bu gece ve yarın buradayım. Novak adına rezervasyonum var."},
+    {"s": 0, "en": "I see two rooms. A double room on the ninth floor, and a single room.", "tr": "İki oda görünüyor. Dokuzuncu katta çift kişilik, bir de tek kişilik."},
+    {"s": 1, "en": "Yes! My wife is coming tomorrow. The ninth floor has a view, right?", "tr": "Evet! Eşim yarın geliyor. Dokuzuncu katta manzara var, değil mi?"},
+    {"s": 0, "en": "It does. But that room isn't ready yet. Tonight you're in the single, on the second floor.", "tr": "Var. Ama o oda henüz hazır değil. Bu gece ikinci kattaki tek kişilik odadasınız."},
+    {"s": 1, "en": "Did my wife ask for that? She says I'm not very quiet at night.", "tr": "Bunu eşim mi istedi? Geceleri pek sessiz olmadığımı söyler de."},
+    {"s": 0, "en": "No, sir. It was our idea. Here's your key card. The stairs are on the right, and the elevator is on the left.", "tr": "Hayır efendim. Bizim fikrimizdi. Kart anahtarınız burada. Merdiven sağda, asansör solda."}
+  ],
+  "questions": [
+    {"en": "Whose idea was it to use two rooms?", "tr": "İki oda kullanmak kimin fikriydi?",
+     "options": ["Mr. Novak's.", "The hotel's.", "Mrs. Novak's."],
+     "optionsTr": ["Bay Novak'ın.", "Otelin.", "Bayan Novak'ın."], "answer": 1, "line": 5},
+    {"en": "Which room is for Mr. Novak tonight?", "tr": "Bay Novak bu gece hangi odada?",
+     "options": ["The one on the second floor.", "The one on the left.", "The one on the ninth floor."],
+     "optionsTr": ["İkinci kattakinde.", "Soldakinde.", "Dokuzuncu kattakinde."], "answer": 0, "line": 3},
+    {"en": "Where is the elevator?", "tr": "Asansör nerede?",
+     "options": ["On the right.", "Behind the desk.", "On the left."],
+     "optionsTr": ["Sağda.", "Danışmanın arkasında.", "Solda."], "answer": 2, "line": 5}
+  ]
+},
+{
+  "unit": "travel-u06", "kind": "dialog",
+  "titleTr": "Gece resepsiyona telefon", "titleEn": "A late call to the front desk",
+  "speakers": ["Front desk", "Ms. Reed"],
+  "lines": [
+    {"s": 1, "en": "Hi, this is room forty. There's a problem with my shower.", "tr": "Merhaba, kırk numaralı odadan arıyorum. Duşumda bir sorun var."},
+    {"s": 0, "en": "Is there no hot water?", "tr": "Sıcak su mu yok?"},
+    {"s": 1, "en": "Oh, there is. It's all over the bedroom floor!", "tr": "Var var. Yatak odasının zemini sıcak su içinde!"},
+    {"s": 0, "en": "I'm so sorry. I'll call maintenance. Do you need more towels?", "tr": "Çok özür dilerim. Teknik servisi arıyorum. Fazladan havlu ister misiniz?"},
+    {"s": 1, "en": "I need a boat. Can I switch rooms?", "tr": "Bana kayık lazım. Oda değiştirebilir miyim?"},
+    {"s": 0, "en": "I have a small one above the restaurant. It's a little noisy.", "tr": "Restoranın üstünde küçük bir oda var. Biraz gürültülü."},
+    {"s": 1, "en": "I like music. But I need more space! Do you have one near the pool?", "tr": "Müziği severim. Ama bana daha geniş bir yer lazım! Havuza yakın bir oda var mı?"},
+    {"s": 0, "en": "No, sorry. But you can take the big room on the top floor. Same price.", "tr": "Yok, üzgünüm. Ama en üst kattaki büyük odayı alabilirsiniz. Fiyatı aynı."},
+    {"s": 1, "en": "Please don't fix that shower!", "tr": "O duşu sakın tamir etmeyin!"}
+  ],
+  "questions": [
+    {"en": "What is wrong in Ms. Reed's room?", "tr": "Bayan Reed'in odasında ne sorunu var?",
+     "options": ["There's water on the floor.", "There's no hot water.", "There aren't any towels."],
+     "optionsTr": ["Yerde su var.", "Sıcak su yok.", "Hiç havlu yok."], "answer": 0, "line": 2},
+    {"en": "Why doesn't she take the first room?", "tr": "İlk odayı neden almıyor?",
+     "options": ["It's on the top floor.", "It's too small.", "It's too loud."],
+     "optionsTr": ["En üst katta.", "Çok küçük.", "Çok gürültülü."], "answer": 1, "line": 6},
+    {"en": "Which room does Ms. Reed get?", "tr": "Bayan Reed hangi odayı alıyor?",
+     "options": ["The one on the top floor.", "The one near the pool.", "The one above the restaurant."],
+     "optionsTr": ["En üst kattakini.", "Havuza yakın olanı.", "Restoranın üstündekini."], "answer": 0, "line": 7}
+  ]
+},
+{
+  "unit": "travel-u07", "kind": "dialog",
+  "titleTr": "Restoranı bulmak", "titleEn": "Finding the restaurant",
+  "speakers": ["Adam", "Nora"],
+  "lines": [
+    {"s": 0, "en": "Nora, I'm lost. Could you tell me where the restaurant is?", "tr": "Nora, kayboldum. Restoranın yerini söyler misin?"},
+    {"s": 1, "en": "Sure. What do you see around you?", "tr": "Tabii. Etrafında ne görüyorsun?"},
+    {"s": 0, "en": "A bridge, a big square, and a statue of a lion. No, sorry, it's a horse.", "tr": "Bir köprü, büyük bir meydan, bir de aslan heykeli. Yok, pardon, at heykeliymiş."},
+    {"s": 1, "en": "Perfect, that's a landmark. Don't cross the bridge. Go straight ahead, past the bank, and turn left at the traffic light.", "tr": "Harika, orası bilinen bir yer. Köprüden geçme. Dümdüz git, bankayı geç, trafik ışığından sola dön."},
+    {"s": 0, "en": "I can see two lights. The second one?", "tr": "İki ışık görüyorum. İkincisinden mi?"},
+    {"s": 1, "en": "The first one. It's across from the library. You can't miss it.", "tr": "Birincisinden. Kütüphanenin karşısında. Görmemen imkânsız."},
+    {"s": 0, "en": "Okay, I'm here, but it's completely dark inside. Is it closed?", "tr": "Tamam, geldim ama içerisi kapkaranlık. Kapalı mı?"},
+    {"s": 1, "en": "No, no. Just open the door, birthday boy.", "tr": "Yok canım. Sen kapıyı aç, doğum günü çocuğu."}
+  ],
+  "questions": [
+    {"en": "Where does Adam have to turn?",
+     "options": ["Just after the bridge.", "At the first light.", "At the second light."], "answer": 1, "line": 5},
+    {"en": "What is the restaurant across from?",
+     "options": ["The library.", "The church.", "The bank."], "answer": 0, "line": 5},
+    {"en": "What animal can Adam see in the square?",
+     "options": ["A bird.", "A lion.", "A horse."], "answer": 2, "line": 2}
+  ]
+},
+{
+  "unit": "travel-u08", "kind": "monolog",
+  "titleTr": "Beşi çeyrek geçe treni", "titleEn": "The five fifteen train",
+  "speakers": ["Station announcer"],
+  "lines": [
+    {"s": 0, "en": "Attention, please. The five fifteen train to Riverside will not leave from platform two. Please go to platform six.", "tr": "Dikkat lütfen. Riverside'a giden beşi çeyrek geçe treni ikinci perondan kalkmayacaktır. Lütfen altıncı perona geçin."},
+    {"s": 0, "en": "I know. This is the fourth schedule change today, and I'm tired of my own voice, too.", "tr": "Biliyorum. Tarifede bugünkü dördüncü değişiklik bu, ben de kendi sesimden bıktım."},
+    {"s": 0, "en": "This train will not stop at Central Market. If you're going there, get off at Oak Street and take the free bus outside. Hill Street has no bus today.", "tr": "Bu tren Central Market'ta durmayacaktır. Oraya gidiyorsanız Oak Street'te inip dışarıdaki ücretsiz otobüse binin. Hill Street'te bugün otobüs yok."},
+    {"s": 0, "en": "Your train ticket is no good on the bus. Show the driver your transit card. I don't know why.", "tr": "Tren biletiniz otobüste geçmiyor. Şoföre ulaşım kartınızı gösterin. Nedenini ben de bilmiyorum."},
+    {"s": 0, "en": "It's rush hour, so the platform is crowded. Please let people get off before you get on. Thank you, and good luck.", "tr": "En yoğun saatteyiz, peron kalabalık. Lütfen binmeden önce inenlere yol verin. Teşekkürler, kolay gelsin."}
+  ],
+  "questions": [
+    {"en": "Which platform does the Riverside train leave from now?",
+     "options": ["Platform four.", "Platform six.", "Platform two."], "answer": 1, "line": 0},
+    {"en": "Where should people change to the bus?",
+     "options": ["At Hill Street.", "At Central Market.", "At Oak Street."], "answer": 2, "line": 2},
+    {"en": "What does the bus driver need to see?",
+     "options": ["A transit card.", "A train ticket.", "A phone."], "answer": 0, "line": 3}
+  ]
+},
+{
+  "unit": "travel-u09", "kind": "dialog",
+  "titleTr": "Üç acılık derecesi", "titleEn": "Three kinds of hot",
+  "speakers": ["Server", "Helen"],
+  "lines": [
+    {"s": 1, "en": "What do you recommend for a main course?", "tr": "Ana yemek için ne tavsiye edersiniz?"},
+    {"s": 0, "en": "The noodles. They come in three levels. Mild, spicy, and my grandmother's.", "tr": "Erişteyi. Üç derecesi var. Az acılı, acılı ve büyükannemin usulü."},
+    {"s": 1, "en": "Who orders your grandmother's?", "tr": "Büyükannenizin usulünü kim istiyor?"},
+    {"s": 0, "en": "Only the chef. He cries every time.", "tr": "Yalnız aşçımız. Her seferinde de ağlıyor."},
+    {"s": 1, "en": "I'll have the mild one. Oh, does it contain peanuts? I'm allergic.", "tr": "Ben az acılı olanı alayım. Bu arada, içinde yer fıstığı var mı? Alerjim var."},
+    {"s": 0, "en": "No, it's safe. But our mild is still hot. Can you eat chili?", "tr": "Yok, güvenli. Ama bizim azı da acıdır. Acı yiyebiliyor musunuz?"},
+    {"s": 1, "en": "Not at all.", "tr": "Hiç yiyemem."},
+    {"s": 0, "en": "Then I'd go with the steamed fish. The fried one has chili, and the grilled one is for two people.", "tr": "O zaman buğulama balığı öneririm. Kızartmada acı var, ızgara da iki kişilik."},
+    {"s": 1, "en": "Great. The fish, please, with rice as a side dish.", "tr": "Harika. Balık lütfen, yanına da pilav."},
+    {"s": 0, "en": "Good choice. My grandmother will never know.", "tr": "İyi seçim. Büyükannemin haberi olmaz."}
+  ],
+  "questions": [
+    {"en": "Who eats the hottest noodles?",
+     "options": ["The chef.", "The server.", "The grandmother."], "answer": 0, "line": 3},
+    {"en": "How is Helen's fish cooked?",
+     "options": ["It's steamed.", "It's fried.", "It's grilled."], "answer": 0, "line": 7},
+    {"en": "What is the problem with the mild noodles?",
+     "options": ["There are peanuts in the sauce.", "They're too spicy for Helen.", "The chef doesn't cook them."], "answer": 1, "line": 5}
+  ]
+},
+{
+  "unit": "travel-u10", "kind": "dialog",
+  "titleTr": "Hesap geldi", "titleEn": "The check is here",
+  "speakers": ["Rita", "Paul"],
+  "lines": [
+    {"s": 0, "en": "Paul, look at the check. The total is ninety dollars.", "tr": "Paul, hesaba bak. Toplam doksan dolar."},
+    {"s": 1, "en": "Ninety? Is that with the tip?", "tr": "Doksan mı? Bahşiş dahil mi?"},
+    {"s": 0, "en": "No, just tax and a service charge. They charged us for three desserts!", "tr": "Hayır, yalnız vergi ve servis ücreti var. Üç tatlı yazmışlar!"},
+    {"s": 1, "en": "We didn't have any. We split a main course.", "tr": "Biz hiç yemedik ki. Bir ana yemeği bölüştük."},
+    {"s": 0, "en": "And a bottle of wine, and two coffees. We had tea.", "tr": "Bir de bir şişe şarap, iki de kahve. Biz çay içtik."},
+    {"s": 1, "en": "I think there's a mistake. Wait. It says table nine at the top. We're at table six.", "tr": "Bence bir hata var. Dur. Üstünde dokuz numaralı masa yazıyor. Biz altıdayız."},
+    {"s": 0, "en": "So table nine has our check?", "tr": "Yani bizim hesap dokuz numarada mı?"},
+    {"s": 1, "en": "They do. And they're smiling at it.", "tr": "Onlarda. Hem de hesaba bakıp gülümsüyorlar."},
+    {"s": 0, "en": "Of course they are. Two teas and one main course!", "tr": "Tabii gülümserler. İki çay, bir ana yemek!"},
+    {"s": 1, "en": "Quick, let's go over there before they pay ours. I'm not paying for three desserts!", "tr": "Çabuk, onlar bizimkini ödemeden yanlarına gidelim. Üç tatlının parasını vermem!"}
+  ],
+  "questions": [
+    {"en": "What did Rita and Paul drink?",
+     "options": ["Wine.", "Coffee.", "Tea."], "answer": 2, "line": 4},
+    {"en": "What did Rita and Paul share?",
+     "options": ["One dessert.", "Three desserts.", "A main course."], "answer": 2, "line": 3},
+    {"en": "Where are Rita and Paul sitting?",
+     "options": ["At table six.", "At table nine.", "At table ten."], "answer": 0, "line": 5}
+  ]
+},
+{
+  "unit": "travel-u11", "kind": "dialog",
+  "titleTr": "İade bankosunda", "titleEn": "At the return desk",
+  "speakers": ["Clerk", "Tina"],
+  "lines": [
+    {"s": 1, "en": "Hi. I'd like to return this green jacket. I bought it on Monday, and the price tag is still on.", "tr": "Merhaba. Bu yeşil ceketi iade etmek istiyorum. Pazartesi aldım, etiketi hâlâ üstünde."},
+    {"s": 0, "en": "Is it the wrong size?", "tr": "Bedeni mi olmadı?"},
+    {"s": 1, "en": "Yes, it's too tight. I don't mind that my husband went back on Tuesday and bought one, too. We look like a team.", "tr": "Evet, çok dar. Eşimin salı günü gidip kendine de almasına bir şey demiyorum. Takım gibi görünüyoruz."},
+    {"s": 0, "en": "I understand. It's on sale until Sunday, and we don't give refunds on sale items. But you can exchange it.", "tr": "Anlıyorum. Bu ceket pazara kadar indirimde, indirimli ürünlerde para iadesi yapmıyoruz. Ama değiştirebilirsiniz."},
+    {"s": 1, "en": "Do you have a bigger one in blue?", "tr": "Daha büyüğünün mavisi var mı?"},
+    {"s": 0, "en": "Only in red. Blue is sold out. But red isn't on sale, so it's fifteen dollars more. Sixteen, with tax.", "tr": "Yalnız kırmızısı var. Mavisi tükendi. Ama kırmızı indirimde değil, on beş dolar daha fazla. Vergiyle on altı."},
+    {"s": 1, "en": "Fine. I'll try it on.", "tr": "Olsun. Bir deneyeyim."},
+    {"s": 0, "en": "Just don't tell your husband where you got it.", "tr": "Yalnız, nereden aldığınızı eşinize söylemeyin."}
+  ],
+  "questions": [
+    {"en": "When did Tina buy the jacket?",
+     "options": ["On Sunday.", "On Monday.", "On Tuesday."], "answer": 1, "line": 0},
+    {"en": "Why is Tina bringing the jacket back?",
+     "options": ["Her husband has the same one.", "It's the wrong size.", "She found one on sale."], "answer": 1, "line": 2},
+    {"en": "Which color does she try on?",
+     "options": ["Red.", "Blue.", "Green."], "answer": 0, "line": 5}
+  ]
+},
+{
+  "unit": "travel-u12", "kind": "dialog",
+  "titleTr": "Arabayı geri verirken", "titleEn": "Bringing the car back",
+  "speakers": ["Clerk", "Victor"],
+  "lines": [
+    {"s": 0, "en": "Thanks for bringing back your rental car. On Thursday, like you said. There's a scratch on the door, though, and a dent in the roof.", "tr": "Kiralık arabanızı getirdiğiniz için teşekkürler. Dediğiniz gibi perşembe günü. Yalnız kapıda bir çizik, tavanda da bir göçük var."},
+    {"s": 1, "en": "The scratch was already there. I took photos on Sunday, on the first day. Here.", "tr": "Çizik zaten vardı. Pazar günü, ilk gün fotoğraf çektim. Buyurun."},
+    {"s": 0, "en": "You're right. Same scratch. I'll take it off the bill. Is that a goat?", "tr": "Haklısınız. Aynı çizik. Hesaptan düşüyorum. Bu bir keçi mi?"},
+    {"s": 1, "en": "That's a different photo.", "tr": "O başka bir fotoğraf."},
+    {"s": 0, "en": "From Sunday?", "tr": "Pazardan mı?"},
+    {"s": 1, "en": "From Tuesday. We had a flat tire near a farm. The goat just watched. But when we left, the gate came down on us.", "tr": "Salıdan. Bir çiftliğin yakınında lastiğimiz patladı. Keçi yalnızca seyretti. Ama biz çıkarken kapı üstümüze indi."},
+    {"s": 0, "en": "So that explains the dent.", "tr": "Demek göçük ondan."},
+    {"s": 1, "en": "Does the insurance cover gates?", "tr": "Sigorta kapıları da kapsıyor mu?"},
+    {"s": 0, "en": "I've worked here for ten years. I've never had to check.", "tr": "On yıldır burada çalışıyorum. Buna bakmam hiç gerekmemişti."}
+  ],
+  "questions": [
+    {"en": "What made the dent?",
+     "options": ["An animal.", "A heavy suitcase.", "A gate at the farm."], "answer": 2, "line": 5},
+    {"en": "When were they near the farm?",
+     "options": ["On Tuesday.", "On Thursday.", "On Sunday."], "answer": 0, "line": 5},
+    {"en": "Why did they stop near the farm?",
+     "options": ["They wanted to take photos.", "They had a problem with a tire.", "They were out of gas."], "answer": 1, "line": 5}
+  ]
+},
+{
+  "unit": "travel-u13", "kind": "monolog",
+  "titleTr": "Yarınki gezi", "titleEn": "Tomorrow's day trip",
+  "speakers": ["Lucia"],
+  "lines": [
+    {"s": 0, "en": "Hi, this is Lucia, your guide for tomorrow's day trip. We've had to change the itinerary.", "tr": "Merhaba, ben Lucia, yarınki günübirlik gezinizin rehberiyim. Programı değiştirmek zorunda kaldık."},
+    {"s": 0, "en": "The boats can't go out because of the wind, so we're not going to the island. The museum is closed, so we're taking a bus to the old castle.", "tr": "Rüzgâr yüzünden tekneler çıkamıyor, yani adaya gitmiyoruz. Müze de kapalı, o yüzden otobüsle eski kaleye gidiyoruz."},
+    {"s": 0, "en": "The meeting point is still the clock tower, but please be there at seven thirty, not eight thirty.", "tr": "Buluşma noktası yine saat kulesi ama lütfen sekiz buçukta değil, yedi buçukta orada olun."},
+    {"s": 0, "en": "Admission is included, and our group can skip the line. But lunch isn't included, so please bring something to eat.", "tr": "Giriş ücreti dahil, grubumuz sıra beklemeden geçiyor. Ama öğle yemeği dahil değil, o yüzden lütfen yiyecek bir şey getirin."},
+    {"s": 0, "en": "You won't need a warm jacket. The scenery is amazing, and after six hundred years, the castle finally has heating.", "tr": "Kalın cekete gerek yok. Manzara harika, kaleye de altı yüz yıl sonra nihayet ısıtma geldi."},
+    {"s": 0, "en": "If you'd like your money back, call me before six tonight.", "tr": "Paranızı geri almak isterseniz bu akşam altıdan önce beni arayın."}
+  ],
+  "questions": [
+    {"en": "Where is the group going tomorrow?",
+     "options": ["To a castle.", "To an island.", "To a museum."], "answer": 0, "line": 1},
+    {"en": "What is different about the meeting?",
+     "options": ["The time.", "The guide.", "The place."], "answer": 0, "line": 2},
+    {"en": "What should people bring with them?",
+     "options": ["Warm clothes.", "Something to eat.", "Money for the entrance."], "answer": 1, "line": 3}
+  ]
+},
+{
+  "unit": "travel-u14", "kind": "dialog",
+  "titleTr": "Haritalı adam", "titleEn": "The man with the map",
+  "speakers": ["Officer", "Marta"],
+  "lines": [
+    {"s": 1, "en": "I'd like to report a theft. Someone stole my wallet outside the station.", "tr": "Bir hırsızlık bildirmek istiyorum. Biri istasyonun önünde cüzdanımı çaldı."},
+    {"s": 0, "en": "Tell me about the incident.", "tr": "Olayı anlatın."},
+    {"s": 1, "en": "A man approached me with a map and asked for directions. While I was helping, somebody opened my bag from behind.", "tr": "Bir adam elinde haritayla yanıma yaklaşıp yol sordu. Ben yardım ederken biri arkadan çantamı açtı."},
+    {"s": 0, "en": "A common trick. One distracts you, the other steals. Did you see the second one?", "tr": "Bilinen bir numara. Biri dikkatinizi dağıtır, öbürü çalar. İkincisini gördünüz mü?"},
+    {"s": 1, "en": "I didn't get a good look at her. Just red hair. But the man was tall, in a gray cap. He wasn't very friendly. He was in a great hurry.", "tr": "Kadını iyi göremedim. Yalnız kızıl saçını gördüm. Ama adam uzundu, gri kasketliydi. Pek güler yüzlü değildi. Çok acelesi vardı."},
+    {"s": 0, "en": "Of course he was. Anything else for the statement?", "tr": "Tabii vardır. İfadeye ekleyeceğiniz başka bir şey var mı?"},
+    {"s": 1, "en": "He wanted to get to the Laguna Hotel. Most people ask for the museum. He said they were staying there until Friday. I drew the way on his map.", "tr": "Laguna Oteli'ne gitmek istiyordu. Çoğu kişi müzeyi sorar. Cumaya kadar orada kaldıklarını söyledi. Yolu haritasına çizdim."},
+    {"s": 0, "en": "He told you where they're staying?", "tr": "Nerede kaldıklarını size söyledi mi?"},
+    {"s": 1, "en": "I was only trying to be helpful.", "tr": "Yalnız yardımcı olmaya çalışıyordum."},
+    {"s": 0, "en": "Believe me, you have been.", "tr": "İnanın, oldunuz da."}
+  ],
+  "questions": [
+    {"en": "Where did the man want to go?",
+     "options": ["To the station.", "To a museum.", "To a hotel."], "answer": 2, "line": 6},
+    {"en": "Which of the two did Marta see better?",
+     "options": ["She saw both equally well.", "The one with the cap.", "The one with red hair."], "answer": 1, "line": 4},
+    {"en": "How did the man behave?",
+     "options": ["He was in a great hurry.", "He looked afraid of the police.", "He was friendly and polite."], "answer": 0, "line": 4}
+  ]
+},
+{
+  "unit": "travel-u15", "kind": "monolog",
+  "titleTr": "Konsolosluğun kaydı", "titleEn": "After hours at the consulate",
+  "speakers": ["Recorded message"],
+  "lines": [
+    {"s": 0, "en": "You have reached the consulate. Monday is a holiday, so we are closed until Tuesday at nine.", "tr": "Konsolosluğu aradınız. Pazartesi resmî tatil olduğu için salı saat dokuza kadar kapalıyız."},
+    {"s": 0, "en": "If you are a citizen and your passport is lost or stolen, you can apply for an emergency travel document.", "tr": "Vatandaşımızsanız ve pasaportunuz kaybolduysa ya da çalındıysa geçici seyahat belgesine başvurabilirsiniz."},
+    {"s": 0, "en": "Please bring a police report, two passport photos, and proof of identity. A picture on your phone is not enough. We need a printed photocopy.", "tr": "Lütfen polis tutanağı, iki vesikalık fotoğraf ve kimliğinizi kanıtlayan bir belge getirin. Telefonunuzdaki resim yeterli değildir. Basılı bir fotokopi gerekir."},
+    {"s": 0, "en": "The processing time is one working day. You can fill out the application online, but the fee must be paid here, in cash. We do not accept cards.", "tr": "İşlem süresi bir iş günüdür. Başvuru formunu internetten doldurabilirsiniz ama harç burada, nakit ödenir. Kart kabul etmiyoruz."},
+    {"s": 0, "en": "If you are flying before Wednesday, that is urgent. Press one, and an officer will call you back tonight.", "tr": "Çarşambadan önce uçuyorsanız durumunuz acildir. Bire basın, bir görevli bu gece sizi arasın."},
+    {"s": 0, "en": "Please do not press one to ask about our opening hours. You have just heard them.", "tr": "Lütfen çalışma saatlerini sormak için bire basmayın. Az önce dinlediniz."}
+  ],
+  "questions": [
+    {"en": "When will the consulate open again?",
+     "options": ["On Wednesday.", "On Monday.", "On Tuesday."], "answer": 2, "line": 0},
+    {"en": "How do you pay the fee?",
+     "options": ["Online, with the application.", "At the consulate, in cash.", "At the consulate, by card."], "answer": 1, "line": 3},
+    {"en": "What happens if you press one?",
+     "options": ["You hear the opening hours.", "You start your application.", "You get a call from an officer."], "answer": 2, "line": 4}
+  ]
+},
+{
+  "unit": "travel-u16", "kind": "dialog",
+  "titleTr": "Viyana'ya yetişmek", "titleEn": "Getting to Vienna",
+  "speakers": ["Agent", "Simon"],
+  "lines": [
+    {"s": 1, "en": "I missed my connection because of the crew strike. I have to be in Vienna by noon tomorrow, for my sister's wedding.", "tr": "Mürettebat grevi yüzünden aktarmamı kaçırdım. Kız kardeşimin düğünü için yarın öğlene kadar Viyana'da olmam lazım."},
+    {"s": 0, "en": "I'm sorry. The next flight I can confirm is on Thursday.", "tr": "Üzgünüm. Kesin yer verebildiğim ilk uçuş perşembe günü."},
+    {"s": 1, "en": "By Thursday she'll be on her honeymoon. What are my options?", "tr": "Perşembeye balayında olur. Başka seçeneğim ne?"},
+    {"s": 0, "en": "I could put you on standby for the first flight tomorrow, but between us, it's already overbooked by four.", "tr": "Sizi yarınki ilk uçağın yedek listesine yazabilirim ama aramızda kalsın, şimdiden dört kişi fazla satılmış."},
+    {"s": 1, "en": "What if you rerouted me? Not through Zurich again. Through Munich? I'd take the train from there.", "tr": "Peki rotamı değiştirseniz? Yine Zürih olmasın. Münih üzerinden? Oradan trene binerim."},
+    {"s": 0, "en": "That would work. You'd get to Vienna at eleven thirty. Your checked bag, however, would follow a day later.", "tr": "Bu olur. Viyana'ya on bir buçukta varırsınız. Yalnız bavulunuz bir gün sonra gelir."},
+    {"s": 1, "en": "That's a problem. My sister has her dress, and I have the rings. But my suit's in it.", "tr": "İşte bu sorun. Kız kardeşimin gelinliği yanında, yüzükler de bende. Ama takım elbisem o bavulda."},
+    {"s": 0, "en": "I'm sure you could borrow something for the ceremony.", "tr": "Eminim tören için birinden bir şey ödünç alabilirsiniz."},
+    {"s": 1, "en": "I'm six foot eight. And I've been in these shorts since Sunday.", "tr": "Boyum iki metreyi geçiyor. Pazardan beri de bu şortlayım."},
+    {"s": 0, "en": "Stay right there. I'm going down to get that bag myself.", "tr": "Sakın bir yere gitmeyin. O bavulu almaya bizzat iniyorum."}
+  ],
+  "questions": [
+    {"en": "What's wrong with the first flight tomorrow?",
+     "options": ["It has no crew because of the strike.", "It has too many passengers.", "It gets to Vienna too late."], "answer": 1, "line": 3},
+    {"en": "Which city is Simon going to fly to now?",
+     "options": ["Prague.", "Munich.", "Zurich."], "answer": 1, "line": 4},
+    {"en": "Why does the agent go down for the bag?",
+     "options": ["Simon has nothing else to wear.", "The bride needs what's inside.", "It's on the plane to Munich."], "answer": 0, "line": 8}
+  ]
+},
+{
+  "unit": "travel-u17", "kind": "dialog",
+  "titleTr": "Havayoluyla görüşme", "titleEn": "On the phone with the airline",
+  "speakers": ["Agent", "Ms. Ward"],
+  "lines": [
+    {"s": 0, "en": "As I mentioned, Ms. Ward, we can offer you a three-hundred-dollar voucher.", "tr": "Dediğim gibi Bayan Ward, size üç yüz dolarlık bir kupon verebiliriz."},
+    {"s": 1, "en": "That's kind, and it's enough. But it can only be used for taxis, and I'm home now. I paid for a hotel, a dinner, and two taxis out of pocket.", "tr": "Naziksiniz, tutarı da yeterli. Ama yalnız taksilerde geçiyor, ben de artık evdeyim. Bir oteli, bir akşam yemeğini ve iki taksiyi cebimden ödedim."},
+    {"s": 0, "en": "Unfortunately, we only reimburse expenses under certain circumstances.", "tr": "Ne yazık ki masrafları yalnız belirli koşullarda geri ödüyoruz."},
+    {"s": 1, "en": "According to page nine, I'm entitled to the taxis after a delay of six hours. Mine was eleven.", "tr": "Dokuzuncu sayfaya göre altı saatlik gecikmeden sonra taksi hakkım var. Benimki on bir saatti."},
+    {"s": 0, "en": "Nobody reads page nine.", "tr": "Dokuzuncu sayfayı kimse okumaz."},
+    {"s": 1, "en": "I had eleven hours.", "tr": "On bir saatim vardı."},
+    {"s": 0, "en": "Well, the hotel isn't covered, and neither is the dinner. The taxis, I can approve today.", "tr": "Peki, otel kapsam dışı, yemek de öyle. Taksileri bugün onaylayabilirim."},
+    {"s": 1, "en": "And the compensation for the delay itself?", "tr": "Ya gecikmenin kendisi için tazminat?"},
+    {"s": 0, "en": "I'm not allowed to bring that up. However, if a customer were to send us a claim in writing, before the thirtieth, we'd have to answer it.", "tr": "O konuyu benim açmam yasak. Ama bir müşteri ayın otuzundan önce bize yazılı bir talep gönderirse, yanıtlamak zorunda kalırız."},
+    {"s": 1, "en": "The thirteenth or the thirtieth?", "tr": "On üçü mü, otuzu mu?"},
+    {"s": 0, "en": "The thirtieth. And I never said any of this.", "tr": "Otuzu. Ben de bunların hiçbirini söylemedim."},
+    {"s": 1, "en": "Of course not. You've been extremely unhelpful.", "tr": "Tabii ki. Hiç yardımcı olmadınız."}
+  ],
+  "questions": [
+    {"en": "What will the airline pay for today?",
+     "options": ["The dinner.", "The hotel.", "The taxis."], "answer": 2, "line": 6},
+    {"en": "Why doesn't Ms. Ward want the voucher?",
+     "options": ["It can only be used for taxis.", "It doesn't cover what she's paid.", "It's against the airline's policy."], "answer": 0, "line": 1},
+    {"en": "Which date is important for the claim?",
+     "options": ["The thirteenth.", "The thirtieth.", "The twentieth."], "answer": 1, "line": 10}
+  ]
+}
+]}

@@ -5,9 +5,9 @@
     "titleTr": "Toplantıya geç kaldın",
     "titleEn": "Running late",
     "briefTr": "Metro tünelde arızalandı ve sabah toplantısına en az yirmi dakika geç kalacaksın. Yöneticini ara, durumu anlat ve saat kaçta orada olacağını söyle.",
-    "sceneEn": "The learner phones their manager from a stalled metro train to say they will be late for the morning meeting.",
+    "sceneEn": "The learner calls their manager from a stalled subway train to say they will be late for the morning meeting.",
     "goalEn": "apologize, explain the delay and give a clear arrival time",
-    "partnerRole": "line manager waiting in the meeting room",
+    "partnerRole": "manager waiting in the meeting room",
     "userRole": "employee stuck on a delayed train",
     "level": "A2",
     "tags": [
@@ -17,7 +17,7 @@
     ],
     "turns": 3,
     "usefulPhrases": [
-      "I'm stuck on the metro.",
+      "I'm stuck on the subway.",
       "Sorry to keep you waiting.",
       "I'll be there by ten.",
       "Could you start without me?"
@@ -101,7 +101,7 @@
     "titleTr": "Hasta olduğunu bildir",
     "titleEn": "Calling in sick",
     "briefTr": "Gece ateşin çıktı ve bu sabah işe gidecek durumda değilsin. Yöneticini ara, nasıl hissettiğini anlat ve bugünkü işlerin için ne yapılabileceğini söyle.",
-    "sceneEn": "The learner phones their manager early in the morning to say they have a fever and cannot come to work.",
+    "sceneEn": "The learner calls their manager early in the morning to say they have a fever and cannot come to work.",
     "goalEn": "explain that you're sick, say you won't come in and suggest what happens to today's tasks",
     "partnerRole": "understanding but busy manager",
     "userRole": "employee who woke up with a fever",
@@ -114,7 +114,7 @@
     "turns": 3,
     "usefulPhrases": [
       "I'm not feeling well today.",
-      "I've got a high temperature.",
+      "I have a fever.",
       "I can't come in today.",
       "Emma can cover my meeting."
     ]
@@ -173,7 +173,7 @@
     "titleTr": "Müşteriyi karşıla",
     "titleEn": "Welcoming a client",
     "briefTr": "Önemli bir müşteri erken geldi, yöneticin ise hâlâ başka bir görüşmede. Resepsiyonda onu karşıla, kendini tanıt, bir içecek teklif et ve biraz beklemesi gerektiğini açıkla.",
-    "sceneEn": "An important client arrives early; the learner greets them in reception while their manager is still in another meeting.",
+    "sceneEn": "An important client arrives early; the learner greets them at the front desk while their manager is still in another meeting.",
     "goalEn": "welcome the client, offer a drink and explain the short wait politely",
     "partnerRole": "visiting client who arrived early",
     "userRole": "team member sent to greet the client",
@@ -296,7 +296,7 @@
     "sceneEn": "The learner calls a client to admit they sent an invoice with the wrong amount, which the client has already overpaid.",
     "goalEn": "own the mistake, apologize and explain clearly how the difference will be refunded",
     "partnerRole": "client's finance officer, surprised and a little annoyed",
-    "userRole": "accounts assistant who made the error",
+    "userRole": "accounting assistant who made the error",
     "level": "B1",
     "tags": [
       "work",
@@ -435,11 +435,11 @@
     "id": "work_interview_cv_gap",
     "emoji": "💼",
     "titleTr": "Özgeçmişteki boşluk",
-    "titleEn": "The CV gap",
+    "titleEn": "The resume gap",
     "briefTr": "Mülakatta karşındaki kişi özgeçmişindeki bir yıllık boşluğu ve önceki işten neden ayrıldığını üst üste soruyor. Dürüst kal ama savunmaya geçmeden, o dönemi kendi lehine çevir.",
-    "sceneEn": "An interviewer presses the learner about a one-year gap in their CV and why they left their previous job.",
+    "sceneEn": "An interviewer presses the learner about a one-year gap in their resume and why they left their previous job.",
     "goalEn": "explain the gap honestly and frame it as a strength without sounding defensive",
-    "partnerRole": "interviewer probing the candidate's CV",
+    "partnerRole": "interviewer probing the candidate's resume",
     "userRole": "candidate in a second-round interview",
     "level": "B2",
     "tags": [
@@ -483,7 +483,7 @@
     "id": "work_resignation_counteroffer",
     "emoji": "🚪",
     "titleTr": "İstifa ve karşı teklif",
-    "titleEn": "Handing in your notice",
+    "titleEn": "Giving your notice",
     "briefTr": "Başka bir şirketin teklifini kabul ettin ve bugün yöneticine istifa ettiğini söyleyeceksin. Yöneticin seni tutmak için karşı teklif yapacak; kararlı ama minnettar kal ve devir sürecini konuş.",
     "sceneEn": "The learner tells their manager they are resigning to join another company; the manager responds with a counter-offer.",
     "goalEn": "resign clearly and graciously, decline the counter-offer and agree a handover plan",
@@ -571,7 +571,7 @@
     "usefulPhrases": [
       "That's a good question.",
       "These figures are based on...",
-      "I don't have that number to hand.",
+      "I don't have that number on hand.",
       "I'll get back to you by Thursday."
     ]
   },
@@ -608,7 +608,7 @@
     "sceneEn": "The learner makes the case for a raise to a manager who insists the budget is frozen and tries to close the conversation down.",
     "goalEn": "make an evidence-based case for a raise and keep the conversation open despite the refusal",
     "partnerRole": "manager hiding behind a frozen budget",
-    "userRole": "employee asking for a pay rise",
+    "userRole": "employee asking for a raise",
     "level": "C1",
     "tags": [
       "work",
@@ -644,7 +644,7 @@
       "Can I add some context here?",
       "To be fair, the brief changed twice.",
       "I don't think that's quite the whole picture.",
-      "Shall we look at how to stop it happening again?"
+      "Can we look at how to keep it from happening again?"
     ]
   },
   {
@@ -653,7 +653,7 @@
     "titleTr": "Veri sızıntısı krizi",
     "titleEn": "Data breach call",
     "briefTr": "Şirketinizin yazılımındaki bir hata yüzünden en büyük kurumsal müşterinizin bazı verileri başka kullanıcılara göründü ve müşteri çok öfkeli. Telefonda ne olduğunu şeffafça açıkla, sorumluluğu üstlen ama henüz bilmediğin konularda söz verme ve güveni onarmak için somut adımlar sun.",
-    "sceneEn": "After a software bug exposed some of a major client's data to other users, the learner phones the client's furious head of IT.",
+    "sceneEn": "After a software bug exposed some of a major client's data to other users, the learner calls the client's furious head of IT.",
     "goalEn": "explain transparently, take responsibility without over-promising, and set out concrete steps to rebuild trust",
     "partnerRole": "furious head of IT at the client company",
     "userRole": "account director handling the incident",
@@ -677,7 +677,7 @@
     "titleTr": "Arkadaşının yöneticisi oldun",
     "titleEn": "Managing a former peer",
     "briefTr": "Terfi aldın ve artık aynı pozisyona başvuran yakın arkadaşının yöneticisisin; o günden beri toplantılarda sessiz ve işlerini geciktiriyor. Onunla birebir görüş, kırgınlığını kabul et ama beklentilerini net koy.",
-    "sceneEn": "Newly promoted, the learner has a one-to-one with a close friend who also applied for the role, now reports to them, and has become withdrawn and slow to deliver.",
+    "sceneEn": "Newly promoted, the learner has a one-on-one with a close friend who also applied for the role, now reports to them, and has become withdrawn and slow to deliver.",
     "goalEn": "acknowledge their disappointment, set clear expectations and keep both the friendship and the working relationship intact",
     "partnerRole": "close friend and former peer, now a resentful direct report",
     "userRole": "newly promoted team lead",
@@ -717,6 +717,194 @@
       "If investors find out later, it'll cost us more.",
       "What we can honestly say is...",
       "Let's lead with the progress we've made."
+    ]
+  },
+  {
+    "id": "work_ask_for_break",
+    "emoji": "☕",
+    "titleTr": "Kısa bir mola",
+    "titleEn": "A short break",
+    "briefTr": "Üç saattir çalışıyorsun ve yoruldun. Ekip arkadaşına yorulduğunu söyle ve birlikte kahve içmeyi teklif et.",
+    "sceneEn": "The learner is tired after three hours of work and asks a coworker to have coffee together.",
+    "goalEn": "say that you are tired and ask your coworker to have coffee with you",
+    "partnerRole": "coworker who likes tea more than coffee",
+    "userRole": "tired employee",
+    "level": "A1",
+    "tags": [
+      "work",
+      "small-talk",
+      "invitations"
+    ],
+    "turns": 3,
+    "usefulPhrases": [
+      "I'm tired.",
+      "Do you want a coffee?",
+      "Let's go."
+    ]
+  },
+  {
+    "id": "work_find_meeting_room",
+    "emoji": "🚪",
+    "titleTr": "Toplantı odası nerede?",
+    "titleEn": "Where is the meeting room?",
+    "briefTr": "İlk kez geldiğin bir ofistesin ve toplantı beş dakika sonra başlıyor. Resepsiyona adını söyle ve odanın yerini sor.",
+    "sceneEn": "The learner is new in an office building and has a meeting in five minutes.",
+    "goalEn": "say your name and ask where the meeting room is",
+    "partnerRole": "receptionist in a big office building",
+    "userRole": "visitor with a meeting in five minutes",
+    "level": "A1",
+    "tags": [
+      "work",
+      "directions",
+      "introductions"
+    ],
+    "turns": 3,
+    "usefulPhrases": [
+      "I have a meeting.",
+      "Where is room five?",
+      "Is it on this floor?"
+    ]
+  },
+  {
+    "id": "work_introduce_yourself",
+    "emoji": "🙂",
+    "titleTr": "Ekibe kendini tanıtma",
+    "titleEn": "Meeting the team",
+    "briefTr": "Yeni işindesin ve ekipten biri seninle tanışmak istiyor. Adını, işini ve nerede yaşadığını söyle, sonra ona da bir şey sor.",
+    "sceneEn": "The learner has a new job and tells a teammate their name, their job and where they live.",
+    "goalEn": "say your name, your job and where you live, then ask one question back",
+    "partnerRole": "friendly teammate at the next desk",
+    "userRole": "new team member",
+    "level": "A1",
+    "tags": [
+      "work",
+      "introductions",
+      "small-talk"
+    ],
+    "turns": 3,
+    "usefulPhrases": [
+      "My name is...",
+      "I work in...",
+      "And you?"
+    ]
+  },
+  {
+    "id": "work_need_help_computer",
+    "emoji": "🖥️",
+    "titleTr": "Bilgisayar açılmıyor",
+    "titleEn": "The computer doesn't start",
+    "briefTr": "Sabah işe geldin ama bilgisayarın açılmıyor. Yan masadaki arkadaşına sorunu söyle ve yardım iste.",
+    "sceneEn": "The learner's computer does not start in the morning and they ask a coworker for help.",
+    "goalEn": "say that your computer doesn't work and ask for help",
+    "partnerRole": "helpful coworker who is good with computers",
+    "userRole": "employee who can't start work",
+    "level": "A1",
+    "tags": [
+      "work",
+      "technology",
+      "requests"
+    ],
+    "turns": 3,
+    "usefulPhrases": [
+      "My computer doesn't start.",
+      "Can you help me?",
+      "The screen is black."
+    ]
+  },
+  {
+    "id": "work_ending_contract",
+    "emoji": "📉",
+    "titleTr": "Sözleşmeyi bitirmek",
+    "titleEn": "Ending a contract",
+    "briefTr": "Bütçe kesildi ve iki yıldır birlikte çalıştığın serbest tasarımcının sözleşmesini yenilemeyeceksin. Haberi sen ver: lafı dolandırma, işini öv ama boş umut verme, geçiş için ne sunabildiğini söyle.",
+    "sceneEn": "The learner tells a freelance designer of two years that the contract will not be renewed.",
+    "goalEn": "deliver the news clearly and kindly, without false hope, and agree on how to wrap things up",
+    "partnerRole": "freelance designer who thought that the contract was safe",
+    "userRole": "manager who has to end the contract",
+    "level": "C1",
+    "tags": [
+      "work",
+      "difficult-conversation",
+      "feedback"
+    ],
+    "turns": 6,
+    "usefulPhrases": [
+      "There's no easy way to say this.",
+      "It's no reflection on your work.",
+      "I don't want to give you false hope.",
+      "Here's what I can do."
+    ]
+  },
+  {
+    "id": "work_burned_out_employee",
+    "emoji": "🕯️",
+    "titleTr": "Tükenmiş çalışan",
+    "titleEn": "Someone running on empty",
+    "briefTr": "Ekibindeki en iyi kişi son haftalarda sessizleşti, hata yapıyor ve gece yarısı mesaj atıyor. Onunla konuş: sorguya çekmeden neler olduğunu öğren ve yükünü hafifletecek somut bir adımda anlaş.",
+    "sceneEn": "The learner talks to their best team member, who has gone quiet, makes mistakes and works at midnight.",
+    "goalEn": "find out what is going on without prying and agree on one concrete change to the workload",
+    "partnerRole": "proud employee who insists that everything is fine",
+    "userRole": "team lead who is worried about them",
+    "level": "C1",
+    "tags": [
+      "work",
+      "support",
+      "difficult-conversation"
+    ],
+    "turns": 6,
+    "usefulPhrases": [
+      "I've noticed a few things, and I wanted to check in.",
+      "You don't have to tell me everything.",
+      "What would take some weight off?",
+      "Let's try that for two weeks."
+    ]
+  },
+  {
+    "id": "work_merger_rumors",
+    "emoji": "🏢",
+    "titleTr": "Birleşme söylentisi",
+    "titleEn": "Rumors of a merger",
+    "briefTr": "Şirketin satılacağı konuşuluyor. Doğruyu biliyorsun ama cuma gününe kadar söyleyemezsin. Ekibinden biri doğrudan soruyor: yalan söylemeden, sırrı da vermeden cevap ver ve güvenini koru.",
+    "sceneEn": "A team member asks the learner directly about a sale of the company that the learner knows about but cannot discuss until Friday.",
+    "goalEn": "answer honestly without revealing the secret and keep the person's trust",
+    "partnerRole": "worried team member with a new mortgage",
+    "userRole": "manager who knows more than they can say",
+    "level": "C1",
+    "tags": [
+      "work",
+      "honesty",
+      "difficult-conversation"
+    ],
+    "turns": 6,
+    "usefulPhrases": [
+      "I'm going to be straight with you.",
+      "There are things I can't discuss yet.",
+      "What I can tell you is...",
+      "You'll hear it from me first."
+    ]
+  },
+  {
+    "id": "work_conference_challenge",
+    "emoji": "🎤",
+    "titleTr": "Panelde itiraz",
+    "titleEn": "Challenged on stage",
+    "briefTr": "Bir paneldesin ve yanındaki konuşmacı, savunduğun fikrin yalnız büyük şirketlerde işe yaradığını söyledi. Seyircinin önünde ona saygıyla karşı çık: haklı olduğu yeri kabul et, sonra örnekle cevap ver.",
+    "sceneEn": "On a conference panel another speaker claims that the learner's idea works only for big companies.",
+    "goalEn": "disagree with respect in front of an audience, grant one point and answer with a real example",
+    "partnerRole": "well-known speaker who enjoys an argument",
+    "userRole": "panel speaker defending an idea",
+    "level": "C1",
+    "tags": [
+      "work",
+      "debate",
+      "public-speaking"
+    ],
+    "turns": 6,
+    "usefulPhrases": [
+      "You have a point there, up to a point.",
+      "Let me push back on that.",
+      "Take a small shop, for example.",
+      "I think we agree on more than it seems."
     ]
   }
 ]

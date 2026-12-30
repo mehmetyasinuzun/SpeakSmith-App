@@ -1,0 +1,1379 @@
+[
+  {
+    "english": "report to",
+    "turkish": "(birine) bağlı çalışmak, (yöneticisi) … olmak",
+    "example": "I report to the sales director, not to the office manager.",
+    "exampleTr": "Ofis müdürüne değil, satış direktörüne bağlıyım.",
+    "level": "BUSINESS",
+    "tags": [
+      "business"
+    ],
+    "tipTr": "\"Who do you report to?\" sorusu \"Yöneticin kim?\" demektir; rapor yazmakla ilgisi yok."
+  },
+  {
+    "english": "team lead",
+    "turkish": "takım lideri, ekip lideri",
+    "example": "Our team lead checks every order before it goes out.",
+    "exampleTr": "Takım liderimiz her siparişi çıkmadan önce kontrol eder.",
+    "level": "BUSINESS",
+    "tags": [
+      "business"
+    ]
+  },
+  {
+    "english": "coworker",
+    "turkish": "iş arkadaşı",
+    "example": "My coworker covers for me when I'm on vacation.",
+    "exampleTr": "Ben izindeyken işlerime iş arkadaşım bakıyor.",
+    "level": "BUSINESS",
+    "tags": [
+      "business"
+    ],
+    "tipTr": "\"colleague\" ile aynı anlamdadır; Amerikan konuşmasında \"coworker\" daha gündelik durur."
+  },
+  {
+    "english": "networking",
+    "turkish": "iş çevresi edinmek, iş için tanışıp bağlantı kurmak (networking)",
+    "example": "I found my first two clients through networking at local events.",
+    "exampleTr": "İlk iki müşterimi yerel etkinliklerde tanışarak buldum.",
+    "level": "BUSINESS",
+    "tags": [
+      "business"
+    ],
+    "tipTr": "Türkçede de \"networking yapmak\" denir; İngilizcede \"do some networking\" ya da yalnız \"network\" (fiil) kullanılır."
+  },
+  {
+    "english": "booth",
+    "turkish": "(fuarda) stant",
+    "example": "Stop by our booth and try the new coffee machine.",
+    "exampleTr": "Standımıza uğrayın, yeni kahve makinesini deneyin.",
+    "level": "BUSINESS",
+    "tags": [
+      "business"
+    ],
+    "tipTr": "Fuardaki stant \"booth\"tur; \"stand\" İngiliz İngilizcesinde duyulur."
+  },
+  {
+    "english": "business card",
+    "turkish": "kartvizit",
+    "example": "I ran out of business cards on the first day.",
+    "exampleTr": "Kartvizitlerim ilk gün bitti.",
+    "level": "BUSINESS",
+    "tags": [
+      "business"
+    ]
+  },
+  {
+    "english": "small talk",
+    "turkish": "havadan sudan sohbet, ayaküstü sohbet",
+    "example": "A little small talk makes the first meeting much easier.",
+    "exampleTr": "Biraz havadan sudan sohbet ilk görüşmeyi çok kolaylaştırır.",
+    "level": "BUSINESS",
+    "tags": [
+      "business"
+    ],
+    "tipTr": "Sayılamaz: \"make small talk\" denir, \"a small talk\" kısa bir konuşma (sunum) gibi anlaşılır."
+  },
+  {
+    "english": "connection",
+    "turkish": "(iş çevresinden) tanıdık, bağlantı",
+    "example": "I made some useful connections at the fair.",
+    "exampleTr": "Fuarda işime yarayacak insanlarla tanıştım.",
+    "level": "BUSINESS",
+    "tags": [
+      "business"
+    ]
+  },
+  {
+    "english": "partner",
+    "turkish": "iş ortağı (kişi ya da firma)",
+    "example": "We need a local partner to enter that market.",
+    "exampleTr": "O pazara girmek için yerel bir iş ortağına ihtiyacımız var.",
+    "level": "BUSINESS",
+    "tags": [
+      "business"
+    ]
+  },
+  {
+    "english": "freelancer",
+    "turkish": "serbest çalışan, freelance çalışan",
+    "example": "We hired a freelancer to redesign the website.",
+    "exampleTr": "İnternet sitesini yenilemesi için serbest çalışan biriyle anlaştık.",
+    "level": "BUSINESS",
+    "tags": [
+      "business"
+    ]
+  },
+  {
+    "english": "subject line",
+    "turkish": "(e-postada) konu satırı",
+    "example": "Put the order number in the subject line, please.",
+    "exampleTr": "Lütfen sipariş numarasını konu satırına yaz.",
+    "level": "BUSINESS",
+    "tags": [
+      "business"
+    ]
+  },
+  {
+    "english": "recipient",
+    "turkish": "(e-postada) alıcı",
+    "example": "Check the recipient before you press send.",
+    "exampleTr": "Gönder'e basmadan önce alıcıyı kontrol et.",
+    "level": "BUSINESS",
+    "tags": [
+      "business"
+    ]
+  },
+  {
+    "english": "cc",
+    "turkish": "bilgiye eklemek (e-postada CC)",
+    "example": "Please cc me when you write to the client.",
+    "exampleTr": "Müşteriye yazarken lütfen beni de bilgiye ekle.",
+    "level": "BUSINESS",
+    "tags": [
+      "business"
+    ],
+    "tipTr": "Fiil gibi kullanılır: \"Can you cc Anna?\", \"I cc'd my manager.\" Okunuşu \"si-si\"."
+  },
+  {
+    "english": "regarding",
+    "turkish": "… hakkında, … ile ilgili",
+    "example": "I have a quick question regarding your last invoice.",
+    "exampleTr": "Son faturanızla ilgili kısa bir sorum var.",
+    "level": "BUSINESS",
+    "tags": [
+      "business"
+    ],
+    "tipTr": "Konuşurken \"about\" yeter; \"regarding\" e-postada ve resmî konuşmada durur."
+  },
+  {
+    "english": "forward",
+    "turkish": "(e-posta, mesaj) iletmek",
+    "example": "Can you forward that email to the whole team?",
+    "exampleTr": "O e-postayı bütün ekibe iletir misin?",
+    "level": "BUSINESS",
+    "tags": [
+      "business"
+    ],
+    "tipTr": "Kısaca \"FW:\" ya da \"Fwd:\" konu satırında iletilmiş e-postayı gösterir."
+  },
+  {
+    "english": "inbox",
+    "turkish": "gelen kutusu",
+    "example": "I have about two hundred unread emails in my inbox.",
+    "exampleTr": "Gelen kutumda iki yüz kadar okunmamış e-posta var.",
+    "level": "BUSINESS",
+    "tags": [
+      "business"
+    ]
+  },
+  {
+    "english": "update",
+    "turkish": "son durum, güncel bilgi; son durumu bildirmek",
+    "example": "Do you have any update on my order?",
+    "exampleTr": "Siparişimle ilgili son durum nedir?",
+    "level": "BUSINESS",
+    "tags": [
+      "business"
+    ]
+  },
+  {
+    "english": "get back to",
+    "turkish": "(birine) sonra dönmek, cevap vermek",
+    "example": "I don't know yet, but I'll get back to you today.",
+    "exampleTr": "Henüz bilmiyorum ama bugün size dönerim.",
+    "level": "BUSINESS",
+    "tags": [
+      "business"
+    ],
+    "tipTr": "Araya kişi girer: \"get back to you\", \"get back to her\". Bilmediğin soruda zaman kazandırır."
+  },
+  {
+    "english": "heads-up",
+    "turkish": "önden haber, önceden uyarı",
+    "example": "Thanks for the heads-up about the road work.",
+    "exampleTr": "Yol çalışmasını önden haber verdiğin için sağ ol.",
+    "level": "BUSINESS",
+    "tags": [
+      "business"
+    ],
+    "tipTr": "\"Just a heads-up: …\" kötü olmayan, bilgi amaçlı bir uyarıdır."
+  },
+  {
+    "english": "reach out",
+    "turkish": "(birine) ulaşmak, yazmak ya da aramak",
+    "example": "Reach out to the IT desk if your password expires.",
+    "exampleTr": "Şifrenin süresi dolarsa bilgi işlem masasına ulaş.",
+    "level": "BUSINESS",
+    "tags": [
+      "business"
+    ]
+  },
+  {
+    "english": "touch base",
+    "turkish": "kısaca haberleşmek, durumu konuşmak",
+    "example": "Let's touch base on Friday before the long weekend.",
+    "exampleTr": "Uzun hafta sonundan önce cuma günü kısaca haberleşelim.",
+    "level": "BUSINESS",
+    "tags": [
+      "business"
+    ]
+  },
+  {
+    "english": "loop in",
+    "turkish": "(birini) yazışmaya ya da konuya dahil etmek",
+    "example": "Could you loop in the legal team on this one?",
+    "exampleTr": "Bu konuya hukuk ekibini de dahil eder misin?",
+    "level": "BUSINESS",
+    "tags": [
+      "business"
+    ],
+    "tipTr": "Kişi araya girebilir: \"loop her in\". \"Keep me in the loop\" ise \"beni haberdar et\" demektir."
+  },
+  {
+    "english": "ping",
+    "turkish": "(kısaca) mesaj atmak, yazmak",
+    "example": "Ping me when the client joins the call.",
+    "exampleTr": "Müşteri görüşmeye girince bana yaz.",
+    "level": "BUSINESS",
+    "tags": [
+      "business"
+    ],
+    "tipTr": "Ekip içinde kullanılır; müşteriye \"I'll message you\" de."
+  },
+  {
+    "english": "thread",
+    "turkish": "(e-posta, mesaj) yazışma dizisi",
+    "example": "The address is somewhere in this email thread.",
+    "exampleTr": "Adres bu yazışmanın içinde bir yerde.",
+    "level": "BUSINESS",
+    "tags": [
+      "business"
+    ]
+  },
+  {
+    "english": "typo",
+    "turkish": "yazım hatası (parmak kayması)",
+    "example": "There's a typo in the customer's name on page one.",
+    "exampleTr": "İlk sayfada müşterinin adında yazım hatası var.",
+    "level": "BUSINESS",
+    "tags": [
+      "business"
+    ]
+  },
+  {
+    "english": "calendar",
+    "turkish": "takvim",
+    "example": "Your vacation isn't on the team calendar yet.",
+    "exampleTr": "İznin henüz ekip takviminde görünmüyor.",
+    "level": "BUSINESS",
+    "tags": [
+      "business"
+    ]
+  },
+  {
+    "english": "time zone",
+    "turkish": "saat dilimi",
+    "example": "We work in three time zones, so mornings are difficult.",
+    "exampleTr": "Üç ayrı saat diliminde çalışıyoruz, o yüzden sabahlar zor.",
+    "level": "BUSINESS",
+    "tags": [
+      "business"
+    ]
+  },
+  {
+    "english": "conflict",
+    "turkish": "(takvimde) çakışma",
+    "example": "I have a conflict at two. Could we start at three?",
+    "exampleTr": "Saat ikide başka işimle çakışıyor. Üçte başlayabilir miyiz?",
+    "level": "BUSINESS",
+    "tags": [
+      "business"
+    ],
+    "tipTr": "Tek başına \"I have a conflict\" takvim için söylenir, kavga anlamına gelmez."
+  },
+  {
+    "english": "reschedule",
+    "turkish": "başka güne ya da saate almak",
+    "example": "The client is sick, so we had to reschedule the visit.",
+    "exampleTr": "Müşteri hasta, o yüzden ziyareti başka güne almak zorunda kaldık.",
+    "level": "BUSINESS",
+    "tags": [
+      "business"
+    ]
+  },
+  {
+    "english": "push back",
+    "turkish": "ertelemek, daha ileri bir tarihe almak",
+    "example": "They pushed back the opening by two weeks.",
+    "exampleTr": "Açılışı iki hafta ertelediler.",
+    "level": "BUSINESS",
+    "tags": [
+      "business"
+    ],
+    "tipTr": "\"push back\" ileri tarihe, \"move up\" daha erkene almaktır; ikisi kolay karışır."
+  },
+  {
+    "english": "move up",
+    "turkish": "öne almak, daha erkene almak",
+    "example": "Can we move up the meeting to nine?",
+    "exampleTr": "Toplantıyı dokuza, daha erkene alabilir miyiz?",
+    "level": "BUSINESS",
+    "tags": [
+      "business"
+    ]
+  },
+  {
+    "english": "deliverable",
+    "turkish": "teslim edilecek iş, çıktı",
+    "example": "The first deliverable is a short video for the website.",
+    "exampleTr": "Teslim edilecek ilk iş, internet sitesi için kısa bir video.",
+    "level": "BUSINESS",
+    "tags": [
+      "business"
+    ],
+    "tipTr": "Proje sonunda karşı tarafa verdiğin somut şeydir: rapor, tasarım, dosya."
+  },
+  {
+    "english": "on track",
+    "turkish": "yolunda, plana uygun",
+    "example": "The kitchen project is on track for a May opening.",
+    "exampleTr": "Mutfak projesi mayıstaki açılış için yolunda.",
+    "level": "BUSINESS",
+    "tags": [
+      "business"
+    ]
+  },
+  {
+    "english": "behind schedule",
+    "turkish": "programın gerisinde, gecikmiş",
+    "example": "We're two days behind schedule because of the rain.",
+    "exampleTr": "Yağmur yüzünden programın iki gün gerisindeyiz.",
+    "level": "BUSINESS",
+    "tags": [
+      "business"
+    ]
+  },
+  {
+    "english": "overdue",
+    "turkish": "tarihi geçmiş, gecikmiş",
+    "example": "That library payment is a week overdue.",
+    "exampleTr": "O kütüphane ödemesinin tarihi bir hafta geçti.",
+    "level": "BUSINESS",
+    "tags": [
+      "business"
+    ],
+    "tipTr": "\"due Friday\" cumaya kadar demektir, \"overdue\" ise günü geçmiş."
+  },
+  {
+    "english": "point",
+    "turkish": "(söylenmek istenen) nokta, haklı görüş",
+    "example": "That's a good point. I didn't think about the holidays.",
+    "exampleTr": "İyi bir nokta. Tatilleri düşünmemiştim.",
+    "level": "BUSINESS",
+    "tags": [
+      "business"
+    ],
+    "tipTr": "\"make a point\" bir görüş söylemek, \"get to the point\" sadede gelmek demektir."
+  },
+  {
+    "english": "input",
+    "turkish": "görüş, (fikirle) katkı",
+    "example": "I'd like your input before we choose a color.",
+    "exampleTr": "Renk seçmeden önce görüşünü almak isterim.",
+    "level": "BUSINESS",
+    "tags": [
+      "business"
+    ]
+  },
+  {
+    "english": "bring up",
+    "turkish": "(konuyu) açmak, gündeme getirmek",
+    "example": "Nobody wanted to bring up the budget.",
+    "exampleTr": "Kimse bütçe konusunu açmak istemedi.",
+    "level": "BUSINESS",
+    "tags": [
+      "business"
+    ]
+  },
+  {
+    "english": "jump in",
+    "turkish": "(konuşmaya) girmek, araya girmek",
+    "example": "Feel free to jump in if you have a question.",
+    "exampleTr": "Sorunuz olursa araya girmekten çekinmeyin.",
+    "level": "BUSINESS",
+    "tags": [
+      "business"
+    ]
+  },
+  {
+    "english": "brainstorm",
+    "turkish": "beyin fırtınası yapmak, hep birlikte fikir üretmek",
+    "example": "Let's brainstorm a few names for the new service.",
+    "exampleTr": "Yeni hizmet için birkaç isim üretelim, beyin fırtınası yapalım.",
+    "level": "BUSINESS",
+    "tags": [
+      "business"
+    ]
+  },
+  {
+    "english": "item",
+    "turkish": "(gündemde) madde",
+    "example": "We only have one item left to discuss.",
+    "exampleTr": "Konuşacak tek maddemiz kaldı.",
+    "level": "BUSINESS",
+    "tags": [
+      "business"
+    ]
+  },
+  {
+    "english": "attendee",
+    "turkish": "(toplantıda, etkinlikte) katılımcı",
+    "example": "Every attendee gets the notes after the meeting.",
+    "exampleTr": "Toplantıdan sonra her katılımcı notları alır.",
+    "level": "BUSINESS",
+    "tags": [
+      "business"
+    ]
+  },
+  {
+    "english": "chair",
+    "turkish": "(toplantıya) başkanlık etmek, yönetmek",
+    "example": "Who's going to chair the meeting while Ayla is away?",
+    "exampleTr": "Ayla yokken toplantıyı kim yönetecek?",
+    "level": "BUSINESS",
+    "tags": [
+      "business"
+    ]
+  },
+  {
+    "english": "minutes",
+    "turkish": "toplantı tutanağı",
+    "example": "I'll email the minutes to everyone this afternoon.",
+    "exampleTr": "Tutanağı bu öğleden sonra herkese e-postayla göndereceğim.",
+    "level": "BUSINESS",
+    "tags": [
+      "business"
+    ],
+    "tipTr": "Bu anlamda hep çoğuldur ve \"take minutes\" denir, \"write\" değil."
+  },
+  {
+    "english": "move on",
+    "turkish": "(sonraki konuya) geçmek",
+    "example": "If there are no questions, we can move on.",
+    "exampleTr": "Soru yoksa geçebiliriz.",
+    "level": "BUSINESS",
+    "tags": [
+      "business"
+    ]
+  },
+  {
+    "english": "table",
+    "turkish": "(konuyu) sonraya bırakmak, ertelemek",
+    "example": "Let's table the logo discussion until next month.",
+    "exampleTr": "Logo tartışmasını gelecek aya bırakalım.",
+    "level": "BUSINESS",
+    "tags": [
+      "business"
+    ],
+    "tipTr": "Amerika'da \"ertelemek\", İngiltere'de tam tersi \"gündeme almak\" demektir. Karışık ekipte \"let's postpone it\" daha güvenlidir."
+  },
+  {
+    "english": "circle back",
+    "turkish": "(konuya) sonra dönmek",
+    "example": "Let's circle back to this after lunch.",
+    "exampleTr": "Buna öğle yemeğinden sonra dönelim.",
+    "level": "BUSINESS",
+    "tags": [
+      "business"
+    ]
+  },
+  {
+    "english": "recap",
+    "turkish": "kısa özet; kısaca özetlemek",
+    "example": "Can you give me a quick recap of the meeting?",
+    "exampleTr": "Bana toplantının kısa bir özetini geçer misin?",
+    "level": "BUSINESS",
+    "tags": [
+      "business"
+    ]
+  },
+  {
+    "english": "wrap up",
+    "turkish": "toparlamak, bitirmek",
+    "example": "It's almost noon, so let's wrap up.",
+    "exampleTr": "Neredeyse öğlen oldu, toparlayalım.",
+    "level": "BUSINESS",
+    "tags": [
+      "business"
+    ]
+  },
+  {
+    "english": "action item",
+    "turkish": "(toplantıdan çıkan) yapılacak iş, görev maddesi",
+    "example": "The first action item is to call the printer.",
+    "exampleTr": "Yapılacak ilk iş matbaayı aramak.",
+    "level": "BUSINESS",
+    "tags": [
+      "business"
+    ],
+    "tipTr": "Her \"action item\" için bir isim ve bir tarih söylenir: \"Can, by Friday.\""
+  },
+  {
+    "english": "video call",
+    "turkish": "görüntülü görüşme",
+    "example": "We have a video call with the Madrid office at four.",
+    "exampleTr": "Dörtte Madrid ofisiyle görüntülü görüşmemiz var.",
+    "level": "BUSINESS",
+    "tags": [
+      "business"
+    ]
+  },
+  {
+    "english": "webcam",
+    "turkish": "bilgisayar kamerası",
+    "example": "My webcam is broken, so I'll join with audio only.",
+    "exampleTr": "Kameram bozuk, yalnız sesle katılacağım.",
+    "level": "BUSINESS",
+    "tags": [
+      "business"
+    ]
+  },
+  {
+    "english": "headset",
+    "turkish": "mikrofonlu kulaklık",
+    "example": "Your voice is much clearer with the headset.",
+    "exampleTr": "Kulaklıkla sesin çok daha net geliyor.",
+    "level": "BUSINESS",
+    "tags": [
+      "business"
+    ]
+  },
+  {
+    "english": "mute",
+    "turkish": "(mikrofonu) kapatmak, sesini kapatmak",
+    "example": "Please mute yourself if you aren't speaking.",
+    "exampleTr": "Konuşmuyorsanız lütfen mikrofonunuzu kapatın.",
+    "level": "BUSINESS",
+    "tags": [
+      "business"
+    ]
+  },
+  {
+    "english": "unmute",
+    "turkish": "(mikrofonu) açmak",
+    "example": "Just unmute and ask your question.",
+    "exampleTr": "Mikrofonunu aç ve sorunu sor.",
+    "level": "BUSINESS",
+    "tags": [
+      "business"
+    ]
+  },
+  {
+    "english": "lag",
+    "turkish": "gecikme, geriden gelme (görüntü, ses)",
+    "example": "There's a two-second lag, so we keep interrupting each other.",
+    "exampleTr": "İki saniye gecikme var, o yüzden sürekli birbirimizin sözünü kesiyoruz.",
+    "level": "BUSINESS",
+    "tags": [
+      "business"
+    ]
+  },
+  {
+    "english": "cut out",
+    "turkish": "(ses, bağlantı) kesilmek",
+    "example": "Your sound cut out for a second. What was the last part?",
+    "exampleTr": "Sesin bir an kesildi. Son kısım neydi?",
+    "level": "BUSINESS",
+    "tags": [
+      "business"
+    ]
+  },
+  {
+    "english": "breakout room",
+    "turkish": "(çevrimiçi toplantıda) küçük grup odası",
+    "example": "We had four people in our breakout room.",
+    "exampleTr": "Bizim küçük grup odamızda dört kişi vardı.",
+    "level": "BUSINESS",
+    "tags": [
+      "business"
+    ]
+  },
+  {
+    "english": "customize",
+    "turkish": "(müşteriye göre) özelleştirmek, uyarlamak",
+    "example": "We can customize the boxes with your logo.",
+    "exampleTr": "Kutuları sizin logonuzla özelleştirebiliriz.",
+    "level": "BUSINESS",
+    "tags": [
+      "business"
+    ]
+  },
+  {
+    "english": "trial",
+    "turkish": "deneme süresi, deneme",
+    "example": "You can cancel any time during the trial.",
+    "exampleTr": "Deneme süresinde istediğiniz zaman iptal edebilirsiniz.",
+    "level": "BUSINESS",
+    "tags": [
+      "business"
+    ]
+  },
+  {
+    "english": "demo",
+    "turkish": "ürünü gösterme, tanıtım (demo)",
+    "example": "The demo takes about twenty minutes, plus questions.",
+    "exampleTr": "Demo yaklaşık yirmi dakika sürüyor, artı sorular.",
+    "level": "BUSINESS",
+    "tags": [
+      "business"
+    ]
+  },
+  {
+    "english": "quote",
+    "turkish": "fiyat teklifi",
+    "example": "Their quote was lower, but it didn't include delivery.",
+    "exampleTr": "Onların fiyat teklifi daha düşüktü ama teslimat dahil değildi.",
+    "level": "BUSINESS",
+    "tags": [
+      "business"
+    ],
+    "tipTr": "\"quote\" bağlayıcı bir fiyattır; \"estimate\" yaklaşık tahmindir, sonradan değişebilir."
+  },
+  {
+    "english": "purchase order",
+    "turkish": "satın alma siparişi, sipariş formu (PO)",
+    "example": "We can't ship anything without a purchase order.",
+    "exampleTr": "Satın alma siparişi olmadan bir şey gönderemiyoruz.",
+    "level": "BUSINESS",
+    "tags": [
+      "business"
+    ],
+    "tipTr": "Yazıda ve konuşmada sık sık \"PO\" diye kısaltılır: \"What's the PO number?\""
+  },
+  {
+    "english": "upfront",
+    "turkish": "peşin, önceden",
+    "example": "We ask for half of the money upfront.",
+    "exampleTr": "Paranın yarısını peşin istiyoruz.",
+    "level": "BUSINESS",
+    "tags": [
+      "business"
+    ]
+  },
+  {
+    "english": "setback",
+    "turkish": "aksilik, işi geriye atan sorun",
+    "example": "Losing the driver was a setback, but we found another.",
+    "exampleTr": "Şoförü kaybetmek bir aksilikti ama başkasını bulduk.",
+    "level": "BUSINESS",
+    "tags": [
+      "business"
+    ]
+  },
+  {
+    "english": "shipment",
+    "turkish": "gönderi, sevkiyat",
+    "example": "Your shipment left the port last night.",
+    "exampleTr": "Gönderiniz dün gece limandan çıktı.",
+    "level": "BUSINESS",
+    "tags": [
+      "business"
+    ]
+  },
+  {
+    "english": "underestimate",
+    "turkish": "olduğundan az tahmin etmek, hafife almak",
+    "example": "We underestimated the cost of moving the machines.",
+    "exampleTr": "Makineleri taşımanın maliyetini az tahmin etmişiz.",
+    "level": "BUSINESS",
+    "tags": [
+      "business"
+    ]
+  },
+  {
+    "english": "oversight",
+    "turkish": "gözden kaçan hata",
+    "example": "It was an oversight. Nobody checked the second page.",
+    "exampleTr": "Gözden kaçmış. İkinci sayfaya kimse bakmamış.",
+    "level": "BUSINESS",
+    "tags": [
+      "business"
+    ],
+    "tipTr": "\"mistake\"e göre daha yumuşak ve resmîdir: kasıt yok, atlanmış bir şey var."
+  },
+  {
+    "english": "inconvenience",
+    "turkish": "zahmet, (verilen) rahatsızlık",
+    "example": "I know this is an inconvenience, so we'll come to you.",
+    "exampleTr": "Bunun sizin için zahmetli olduğunu biliyorum, o yüzden biz geleceğiz.",
+    "level": "BUSINESS",
+    "tags": [
+      "business"
+    ],
+    "tipTr": "Kurumsal özürde kalıptır; ciddi zararda soğuk durur. Orada ne olduğunu açıkça söyle."
+  },
+  {
+    "english": "ownership",
+    "turkish": "(bir işin ya da hatanın sorumluluğunu) sahiplenme",
+    "example": "She took ownership of the problem and fixed it.",
+    "exampleTr": "Sorunu sahiplendi ve çözdü.",
+    "level": "BUSINESS",
+    "tags": [
+      "business"
+    ],
+    "tipTr": "\"take ownership of\" mal sahibi olmak değil, işi üstlenmek demektir."
+  },
+  {
+    "english": "one-on-one",
+    "turkish": "(yöneticiyle) bire bir görüşme",
+    "example": "I have a one-on-one with my manager every other Friday.",
+    "exampleTr": "İki haftada bir cuma günü yöneticimle bire bir görüşmem var.",
+    "level": "BUSINESS",
+    "tags": [
+      "business"
+    ]
+  },
+  {
+    "english": "constructive",
+    "turkish": "yapıcı",
+    "example": "His comments were tough, but they were constructive.",
+    "exampleTr": "Yorumları sertti ama yapıcıydı.",
+    "level": "BUSINESS",
+    "tags": [
+      "business"
+    ],
+    "tipTr": "Eleştiriyi övmeden kabul etmenin yolu: \"Thanks, that's constructive.\""
+  },
+  {
+    "english": "bandwidth",
+    "turkish": "(işe ayıracak) vakit ve güç, kapasite",
+    "example": "Nobody on the team has the bandwidth for this today.",
+    "exampleTr": "Bugün ekipte kimsenin buna ayıracak vakti yok.",
+    "level": "BUSINESS",
+    "tags": [
+      "business"
+    ],
+    "tipTr": "Aslı internet bant genişliğidir; işte \"I don't have the bandwidth\" kibar bir \"yetişemem\"dir."
+  },
+  {
+    "english": "overwhelmed",
+    "turkish": "işe boğulmuş, altından kalkamaz hâlde",
+    "example": "I felt overwhelmed in my first month here.",
+    "exampleTr": "Buradaki ilk ayımda işe boğulmuş hissettim.",
+    "level": "BUSINESS",
+    "tags": [
+      "business"
+    ]
+  },
+  {
+    "english": "burnout",
+    "turkish": "(işten) tükenmişlik",
+    "example": "After two years without a vacation, he had burnout.",
+    "exampleTr": "İki yıl izin yapmayınca tükenmişlik yaşadı.",
+    "level": "BUSINESS",
+    "tags": [
+      "business"
+    ]
+  },
+  {
+    "english": "decline",
+    "turkish": "kibarca reddetmek, geri çevirmek",
+    "example": "I had to decline the invitation because of a deadline.",
+    "exampleTr": "Teslim tarihim yüzünden daveti geri çevirmek zorunda kaldım.",
+    "level": "BUSINESS",
+    "tags": [
+      "business"
+    ]
+  },
+  {
+    "english": "commit",
+    "turkish": "söz vermek, (bir tarihe, işe) bağlanmak",
+    "example": "I can't commit to a date before I see the files.",
+    "exampleTr": "Dosyaları görmeden bir tarihe söz veremem.",
+    "level": "BUSINESS",
+    "tags": [
+      "business"
+    ]
+  },
+  {
+    "english": "unrealistic",
+    "turkish": "gerçekçi olmayan",
+    "example": "Two days for a new website is unrealistic.",
+    "exampleTr": "Yeni bir internet sitesi için iki gün gerçekçi değil.",
+    "level": "BUSINESS",
+    "tags": [
+      "business"
+    ]
+  },
+  {
+    "english": "resume",
+    "turkish": "özgeçmiş (CV)",
+    "example": "Keep your resume to one page if you can.",
+    "exampleTr": "Mümkünse özgeçmişin tek sayfa olsun.",
+    "level": "BUSINESS",
+    "tags": [
+      "business"
+    ],
+    "tipTr": "İsimken \"REZ-yu-mey\" okunur, \"résumé\" diye de yazılır. Fiil \"resume\" (rı-ZUM) devam etmek demektir."
+  },
+  {
+    "english": "lead",
+    "turkish": "(ekibi, işi) yönetmek",
+    "example": "I led the project from start to finish.",
+    "exampleTr": "Projeyi baştan sona ben yönettim.",
+    "level": "BUSINESS",
+    "tags": [
+      "business"
+    ]
+  },
+  {
+    "english": "track record",
+    "turkish": "(kanıtlanmış) geçmiş başarılar, sicil",
+    "example": "She has a strong track record in sales.",
+    "exampleTr": "Satışta güçlü bir geçmişi var.",
+    "level": "BUSINESS",
+    "tags": [
+      "business"
+    ]
+  },
+  {
+    "english": "hands-on",
+    "turkish": "uygulamalı, işin içinde kazanılan",
+    "example": "The internship gave me hands-on experience with real clients.",
+    "exampleTr": "Staj bana gerçek müşterilerle uygulamalı deneyim kazandırdı.",
+    "level": "BUSINESS",
+    "tags": [
+      "business"
+    ]
+  },
+  {
+    "english": "raise",
+    "turkish": "zam (maaş artışı)",
+    "example": "I asked for a raise after my second year.",
+    "exampleTr": "İkinci yılımdan sonra zam istedim.",
+    "level": "BUSINESS",
+    "tags": [
+      "business"
+    ],
+    "tipTr": "Amerikan kullanımı \"raise\"dir; \"pay rise\" İngiliz İngilizcesidir."
+  },
+  {
+    "english": "benefits",
+    "turkish": "(işin sağladığı) yan haklar",
+    "example": "The benefits include health insurance and free lunch.",
+    "exampleTr": "Yan haklar arasında sağlık sigortası ve ücretsiz öğle yemeği var.",
+    "level": "BUSINESS",
+    "tags": [
+      "business"
+    ]
+  },
+  {
+    "english": "negotiable",
+    "turkish": "pazarlığa açık, konuşulabilir",
+    "example": "The start date is negotiable, so tell us what works.",
+    "exampleTr": "Başlangıç tarihi konuşulabilir, size uyanı söyleyin.",
+    "level": "BUSINESS",
+    "tags": [
+      "business"
+    ]
+  },
+  {
+    "english": "relocate",
+    "turkish": "(iş için) başka şehre taşınmak",
+    "example": "Would you be willing to relocate to Chicago?",
+    "exampleTr": "Chicago'ya taşınmaya razı olur musunuz?",
+    "level": "BUSINESS",
+    "tags": [
+      "business"
+    ]
+  },
+  {
+    "english": "onboarding",
+    "turkish": "işe alıştırma süreci (oryantasyon)",
+    "example": "Onboarding takes two weeks, and you'll have a mentor.",
+    "exampleTr": "İşe alıştırma iki hafta sürüyor ve bir mentorun olacak.",
+    "level": "BUSINESS",
+    "tags": [
+      "business"
+    ]
+  },
+  {
+    "english": "slide",
+    "turkish": "slayt",
+    "example": "I have only six slides, so this will be quick.",
+    "exampleTr": "Yalnız altı slaytım var, çabuk biter.",
+    "level": "BUSINESS",
+    "tags": [
+      "business"
+    ]
+  },
+  {
+    "english": "overview",
+    "turkish": "genel bakış, ana hatlar",
+    "example": "Let me start with a quick overview of the project.",
+    "exampleTr": "Projeye kısa bir genel bakışla başlayayım.",
+    "level": "BUSINESS",
+    "tags": [
+      "business"
+    ]
+  },
+  {
+    "english": "present",
+    "turkish": "sunmak, sunum yapmak",
+    "example": "I'm presenting the results to the board on Tuesday.",
+    "exampleTr": "Sonuçları salı günü yönetim kuruluna sunuyorum.",
+    "level": "BUSINESS",
+    "tags": [
+      "business"
+    ],
+    "tipTr": "Vurgu değişir: fiil \"pre-ZENT\", hediye anlamındaki isim \"PREZ-ınt\"."
+  },
+  {
+    "english": "showcase",
+    "turkish": "(en iyi yanıyla) sergilemek, tanıtmak",
+    "example": "The event showcases local companies and their products.",
+    "exampleTr": "Etkinlik yerel şirketleri ve ürünlerini sergiliyor.",
+    "level": "BUSINESS",
+    "tags": [
+      "business"
+    ]
+  },
+  {
+    "english": "takeaway",
+    "turkish": "akılda kalması gereken ana mesaj",
+    "example": "My main takeaway is that customers want simple choices.",
+    "exampleTr": "Benim çıkardığım ana mesaj, müşterilerin basit seçenekler istediği.",
+    "level": "BUSINESS",
+    "tags": [
+      "business"
+    ]
+  },
+  {
+    "english": "sales",
+    "turkish": "satışlar, satış (bölümü)",
+    "example": "Sales were slow in January, as always.",
+    "exampleTr": "Ocakta her zamanki gibi satışlar yavaştı.",
+    "level": "BUSINESS",
+    "tags": [
+      "business"
+    ]
+  },
+  {
+    "english": "forecast",
+    "turkish": "(iş, satış) öngörüsü, tahmin",
+    "example": "Our sales forecast for next year is a little optimistic.",
+    "exampleTr": "Gelecek yılki satış öngörümüz biraz iyimser.",
+    "level": "BUSINESS",
+    "tags": [
+      "business"
+    ]
+  },
+  {
+    "english": "quarter",
+    "turkish": "çeyrek, üç aylık dönem",
+    "example": "The first quarter is always quiet for hotels.",
+    "exampleTr": "Yılın ilk çeyreği oteller için hep sakindir.",
+    "level": "BUSINESS",
+    "tags": [
+      "business"
+    ],
+    "tipTr": "Q1, Q2, Q3, Q4 diye yazılır ve \"Q one\", \"Q two\" diye okunur."
+  },
+  {
+    "english": "fiscal year",
+    "turkish": "mali yıl",
+    "example": "Our fiscal year starts in July, not in January.",
+    "exampleTr": "Bizim mali yılımız ocakta değil, temmuzda başlıyor.",
+    "level": "BUSINESS",
+    "tags": [
+      "business"
+    ]
+  },
+  {
+    "english": "KPI",
+    "turkish": "temel performans göstergesi",
+    "example": "We track only three KPIs, so nobody gets lost.",
+    "exampleTr": "Yalnız üç temel gösterge izliyoruz, kimse kaybolmuyor.",
+    "level": "BUSINESS",
+    "tags": [
+      "business"
+    ],
+    "tipTr": "Açılımı \"key performance indicator\"; harf harf \"key-pi-ay\" okunur."
+  },
+  {
+    "english": "break even",
+    "turkish": "başa baş noktasına gelmek (ne kâr ne zarar)",
+    "example": "The café broke even after eight months.",
+    "exampleTr": "Kafe sekiz ay sonra başa baş noktasına geldi.",
+    "level": "BUSINESS",
+    "tags": [
+      "business"
+    ]
+  },
+  {
+    "english": "axis",
+    "turkish": "(grafikte) eksen",
+    "example": "The vertical axis shows sales in thousands.",
+    "exampleTr": "Dikey eksen satışları bin olarak gösteriyor.",
+    "level": "BUSINESS",
+    "tags": [
+      "business"
+    ]
+  },
+  {
+    "english": "drop",
+    "turkish": "düşmek; düşüş",
+    "example": "Phone orders dropped after we opened the online store.",
+    "exampleTr": "İnternet mağazasını açınca telefon siparişleri düştü.",
+    "level": "BUSINESS",
+    "tags": [
+      "business"
+    ]
+  },
+  {
+    "english": "sharply",
+    "turkish": "sert biçimde, keskin (artış, düşüş)",
+    "example": "Fuel prices rose sharply in the spring.",
+    "exampleTr": "Yakıt fiyatları ilkbaharda sert biçimde arttı.",
+    "level": "BUSINESS",
+    "tags": [
+      "business"
+    ]
+  },
+  {
+    "english": "volume",
+    "turkish": "(sipariş, satış) miktarı, hacmi",
+    "example": "The price depends on the volume you order.",
+    "exampleTr": "Fiyat sipariş ettiğiniz miktara bağlı.",
+    "level": "BUSINESS",
+    "tags": [
+      "business"
+    ]
+  },
+  {
+    "english": "counteroffer",
+    "turkish": "karşı teklif",
+    "example": "They rejected our price and sent a counteroffer.",
+    "exampleTr": "Fiyatımızı reddedip karşı teklif gönderdiler.",
+    "level": "BUSINESS",
+    "tags": [
+      "business"
+    ]
+  },
+  {
+    "english": "leverage",
+    "turkish": "pazarlık gücü, koz; (bir şeyden) yararlanmak",
+    "example": "With two other offers, we have more leverage.",
+    "exampleTr": "Elimizde iki teklif daha olunca pazarlık gücümüz artıyor.",
+    "level": "BUSINESS",
+    "tags": [
+      "business"
+    ],
+    "tipTr": "Fiil olarak moda bir iş kelimesidir: \"leverage our data\". Günlük konuşmada \"use\" daha doğaldır."
+  },
+  {
+    "english": "firm",
+    "turkish": "(kararda, fiyatta) kesin, taviz vermeyen",
+    "example": "We're flexible on delivery, but firm on the price.",
+    "exampleTr": "Teslimatta esneğiz ama fiyatta kesiniz.",
+    "level": "BUSINESS",
+    "tags": [
+      "business"
+    ]
+  },
+  {
+    "english": "bottom line",
+    "turkish": "son sınır, işin özü; net kâr",
+    "example": "Our bottom line is ninety dollars per unit.",
+    "exampleTr": "Son sınırımız birim başına doksan dolar.",
+    "level": "BUSINESS",
+    "tags": [
+      "business"
+    ]
+  },
+  {
+    "english": "meet halfway",
+    "turkish": "orta yolda buluşmak",
+    "example": "You said fifty, we said forty. Can we meet halfway?",
+    "exampleTr": "Siz elli dediniz, biz kırk. Orta yolda buluşabilir miyiz?",
+    "level": "BUSINESS",
+    "tags": [
+      "business"
+    ]
+  },
+  {
+    "english": "walk away",
+    "turkish": "(anlaşmadan) vazgeçmek, masadan kalkmak",
+    "example": "If the price goes up again, we'll walk away.",
+    "exampleTr": "Fiyat yine artarsa masadan kalkarız.",
+    "level": "BUSINESS",
+    "tags": [
+      "business"
+    ]
+  },
+  {
+    "english": "terms",
+    "turkish": "(sözleşme, ödeme) şartları",
+    "example": "We agree on the price, but not on the payment terms.",
+    "exampleTr": "Fiyatta anlaşıyoruz ama ödeme şartlarında değil.",
+    "level": "BUSINESS",
+    "tags": [
+      "business"
+    ]
+  },
+  {
+    "english": "clause",
+    "turkish": "(sözleşmede) madde",
+    "example": "There's a clause about late payments on page four.",
+    "exampleTr": "Dördüncü sayfada geç ödemeyle ilgili bir madde var.",
+    "level": "BUSINESS",
+    "tags": [
+      "business"
+    ]
+  },
+  {
+    "english": "party",
+    "turkish": "(sözleşmede) taraf",
+    "example": "Both parties have to sign every page.",
+    "exampleTr": "İki tarafın da her sayfayı imzalaması gerekiyor.",
+    "level": "BUSINESS",
+    "tags": [
+      "business"
+    ]
+  },
+  {
+    "english": "amendment",
+    "turkish": "(sözleşmeye) ek madde, değişiklik",
+    "example": "We added an amendment about the new delivery address.",
+    "exampleTr": "Yeni teslimat adresi için bir ek madde koyduk.",
+    "level": "BUSINESS",
+    "tags": [
+      "business"
+    ]
+  },
+  {
+    "english": "confidential",
+    "turkish": "gizli",
+    "example": "Please keep these prices confidential until the launch.",
+    "exampleTr": "Lütfen bu fiyatları lansmana kadar gizli tutun.",
+    "level": "BUSINESS",
+    "tags": [
+      "business"
+    ]
+  },
+  {
+    "english": "binding",
+    "turkish": "bağlayıcı",
+    "example": "An email like that can be legally binding.",
+    "exampleTr": "Öyle bir e-posta hukuken bağlayıcı olabilir.",
+    "level": "BUSINESS",
+    "tags": [
+      "business"
+    ]
+  },
+  {
+    "english": "finalize",
+    "turkish": "son hâlini vermek, kesinleştirmek",
+    "example": "We need to finalize the contract before the holidays.",
+    "exampleTr": "Tatilden önce sözleşmeye son hâlini vermemiz lazım.",
+    "level": "BUSINESS",
+    "tags": [
+      "business"
+    ]
+  },
+  {
+    "english": "sign off",
+    "turkish": "onay vermek, onaylamak (on)",
+    "example": "The director has to sign off on every discount.",
+    "exampleTr": "Her indirimi direktörün onaylaması gerekiyor.",
+    "level": "BUSINESS",
+    "tags": [
+      "business"
+    ],
+    "tipTr": "\"sign off on something\" biçiminde kullanılır; e-postayı bitirmek anlamı da vardır."
+  },
+  {
+    "english": "pitch",
+    "turkish": "(fikri, ürünü) ikna edici kısa sunum; böyle sunmak",
+    "example": "Our pitch lasted three minutes, and then came the questions.",
+    "exampleTr": "Sunumumuz üç dakika sürdü, ardından sorular geldi.",
+    "level": "BUSINESS",
+    "tags": [
+      "business"
+    ]
+  },
+  {
+    "english": "pain point",
+    "turkish": "(müşterinin) canını sıkan sorun",
+    "example": "Their biggest pain point is slow customer support.",
+    "exampleTr": "Canlarını en çok sıkan şey yavaş müşteri desteği.",
+    "level": "BUSINESS",
+    "tags": [
+      "business"
+    ]
+  },
+  {
+    "english": "market",
+    "turkish": "(ürünün satıldığı) pazar",
+    "example": "The market for used phones is growing fast.",
+    "exampleTr": "İkinci el telefon pazarı hızla büyüyor.",
+    "level": "BUSINESS",
+    "tags": [
+      "business"
+    ]
+  },
+  {
+    "english": "prototype",
+    "turkish": "ilk örnek, prototip",
+    "example": "We built the first prototype in our kitchen.",
+    "exampleTr": "İlk prototipi mutfağımızda yaptık.",
+    "level": "BUSINESS",
+    "tags": [
+      "business"
+    ]
+  },
+  {
+    "english": "traction",
+    "turkish": "(yeni işin) tutmaya başlaması, ilk ivme",
+    "example": "We have some traction: two hundred paying users in a month.",
+    "exampleTr": "İş tutmaya başladı: Bir ayda para ödeyen iki yüz kullanıcı.",
+    "level": "BUSINESS",
+    "tags": [
+      "business"
+    ],
+    "tipTr": "Yatırımcı \"traction\" deyince rakam bekler: kullanıcı, satış, büyüme oranı."
+  },
+  {
+    "english": "customer base",
+    "turkish": "müşteri kitlesi",
+    "example": "Most of our customer base is under thirty.",
+    "exampleTr": "Müşteri kitlemizin çoğu otuz yaşın altında.",
+    "level": "BUSINESS",
+    "tags": [
+      "business"
+    ]
+  },
+  {
+    "english": "market share",
+    "turkish": "pazar payı",
+    "example": "They have forty percent market share in this region.",
+    "exampleTr": "Bu bölgede yüzde kırk pazar payları var.",
+    "level": "BUSINESS",
+    "tags": [
+      "business"
+    ]
+  },
+  {
+    "english": "scalable",
+    "turkish": "(maliyet aynı oranda artmadan) büyüyebilen, ölçeklenebilir",
+    "example": "A service that needs one person per client isn't scalable.",
+    "exampleTr": "Müşteri başına bir kişi isteyen hizmet ölçeklenebilir değildir.",
+    "level": "BUSINESS",
+    "tags": [
+      "business"
+    ]
+  },
+  {
+    "english": "objective",
+    "turkish": "(işte) hedef, amaç",
+    "example": "Our main objective this year is faster delivery.",
+    "exampleTr": "Bu yılki ana hedefimiz daha hızlı teslimat.",
+    "level": "BUSINESS",
+    "tags": [
+      "business"
+    ]
+  },
+  {
+    "english": "roadmap",
+    "turkish": "yol haritası (plan)",
+    "example": "The new office isn't on our roadmap until next year.",
+    "exampleTr": "Yeni ofis gelecek yıla kadar yol haritamızda yok.",
+    "level": "BUSINESS",
+    "tags": [
+      "business"
+    ]
+  },
+  {
+    "english": "board",
+    "turkish": "yönetim kurulu",
+    "example": "The board meets four times a year.",
+    "exampleTr": "Yönetim kurulu yılda dört kez toplanır.",
+    "level": "BUSINESS",
+    "tags": [
+      "business"
+    ]
+  },
+  {
+    "english": "buy-in",
+    "turkish": "(planı) benimseme, destek",
+    "example": "Without buy-in from the drivers, the new app will fail.",
+    "exampleTr": "Şoförler benimsemezse yeni uygulama tutmaz.",
+    "level": "BUSINESS",
+    "tags": [
+      "business"
+    ],
+    "tipTr": "\"get buy-in from someone\" kalıbıyla kullanılır; satın almakla ilgisi yok."
+  },
+  {
+    "english": "execution",
+    "turkish": "(planı) hayata geçirme, uygulama",
+    "example": "The idea was good, but the execution was slow.",
+    "exampleTr": "Fikir iyiydi ama uygulama yavaştı.",
+    "level": "BUSINESS",
+    "tags": [
+      "business"
+    ]
+  },
+  {
+    "english": "pipeline",
+    "turkish": "sıradaki işler ve olası satışlar listesi",
+    "example": "We have six big clients in the pipeline.",
+    "exampleTr": "Sırada, görüşmesi süren altı büyük müşterimiz var.",
+    "level": "BUSINESS",
+    "tags": [
+      "business"
+    ]
+  },
+  {
+    "english": "end-to-end",
+    "turkish": "baştan sona, uçtan uca",
+    "example": "We offer an end-to-end service, from design to delivery.",
+    "exampleTr": "Tasarımdan teslimata, baştan sona hizmet veriyoruz.",
+    "level": "BUSINESS",
+    "tags": [
+      "business"
+    ]
+  },
+  {
+    "english": "value-add",
+    "turkish": "(müşteriye) ek değer, artı katkı",
+    "example": "Free training is a real value-add for small teams.",
+    "exampleTr": "Ücretsiz eğitim küçük ekipler için gerçek bir artı.",
+    "level": "BUSINESS",
+    "tags": [
+      "business"
+    ]
+  },
+  {
+    "english": "synergy",
+    "turkish": "sinerji (birlikte daha iyi sonuç)",
+    "example": "There's real synergy between our store and the café.",
+    "exampleTr": "Mağazamızla kafe arasında gerçek bir sinerji var.",
+    "level": "BUSINESS",
+    "tags": [
+      "business"
+    ],
+    "tipTr": "Çok kullanıldığı için içi boş durabilir; ardından somut bir örnek ver."
+  },
+  {
+    "english": "return on investment",
+    "turkish": "yatırımın geri dönüşü (ROI)",
+    "example": "What's the return on investment if we buy the machine?",
+    "exampleTr": "Makineyi alırsak yatırımın geri dönüşü ne olur?",
+    "level": "BUSINESS",
+    "tags": [
+      "business"
+    ]
+  }
+]

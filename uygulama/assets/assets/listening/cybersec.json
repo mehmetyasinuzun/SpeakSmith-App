@@ -1,0 +1,467 @@
+{"version": 1, "items": [
+  {
+    "unit": "cybersec-u01", "kind": "dialog",
+    "titleTr": "Veterinerde açık kapı", "titleEn": "The open door at the vet's",
+    "speakers": ["Trainer", "Doctor Hale"],
+    "lines": [
+      {"s": 0, "en": "First, we list your assets. Then we talk about the risks. What's your most important asset?", "tr": "Önce varlıklarınızı listeliyoruz. Sonra riskleri konuşacağız. En önemli varlığınız ne?"},
+      {"s": 1, "en": "The parrot in room two.", "tr": "İki numaralı odadaki papağan."},
+      {"s": 0, "en": "I mean your data. Where are the client records? Here, at the front desk?", "tr": "Verinizi kastediyorum. Müşteri kayıtları nerede? Burada, girişteki masada mı?"},
+      {"s": 1, "en": "No, on the computer in the back. It's safe. That door has a lock.", "tr": "Hayır, arkadaki bilgisayarda. Güvende. O kapının kilidi var."},
+      {"s": 0, "en": "It was open when I came in. A chair was holding it.", "tr": "Ben geldiğimde açıktı. Önüne bir sandalye konmuştu."},
+      {"s": 1, "en": "My assistant uses a box. I use a chair. It's for the clients. They go in and out all day. The cat has her own little door.", "tr": "Asistanım kutu koyuyor. Ben sandalye koyuyorum. Müşteriler için. Bütün gün girip çıkıyorlar. Kedinin kendi küçük kapısı var."},
+      {"s": 0, "en": "So that's your weakness. An attacker could walk in and take that computer in a minute.", "tr": "O zaman zayıf noktanız bu. Bir saldırgan içeri girip o bilgisayarı bir dakikada alabilir."},
+      {"s": 1, "en": "And then?", "tr": "Sonra?"},
+      {"s": 0, "en": "That's a breach. You'd have to call every client.", "tr": "O bir ihlal olur. Bütün müşterileri aramak zorunda kalırsınız."},
+      {"s": 1, "en": "All four hundred? I'll put the chair away.", "tr": "Dört yüzünü de mi? Sandalyeyi kaldırıyorum."}
+    ],
+    "questions": [
+      {"en": "What does Doctor Hale name as the most important asset?",
+        "options": ["The parrot", "The computer", "The client records"],
+        "answer": 0, "line": 1},
+      {"en": "Where are the client records?",
+        "options": ["On the computer in room two", "On the computer in the back", "On the computer at the front desk"],
+        "answer": 1, "line": 3},
+      {"en": "Why is that door open all day?",
+        "options": ["For the parrot", "For the cat", "For the clients"],
+        "answer": 2, "line": 5}
+    ]
+  },
+  {
+    "unit": "cybersec-u02", "kind": "dialog",
+    "titleTr": "Annemin şifresi", "titleEn": "Mom's password",
+    "speakers": ["Tara", "Mom"],
+    "lines": [
+      {"s": 0, "en": "Mom, no more reusing the cat's name, OK? Does the password manager work?", "tr": "Anne, kedinin adını tekrar tekrar kullanmak yok artık, tamam mı? Şifre yöneticisi çalışıyor mu?"},
+      {"s": 1, "en": "Perfectly. Your father uses his birthday. I would never do that. Now I only have to remember one long password. The fridge was full, so I wrote it on the calendar.", "tr": "Mükemmel. Baban doğum gününü kullanıyor. Ben asla yapmam. Artık yalnız bir uzun şifreyi hatırlamam gerekiyor. Buzdolabının üstünde yer yoktu, takvime yazdım."},
+      {"s": 0, "en": "Mom! Take that down. Everybody looks at the calendar. And multi-factor authentication?", "tr": "Anne! Çıkar onu. Takvime herkes bakıyor. Peki çok faktörlü kimlik doğrulama?"},
+      {"s": 1, "en": "The thing with the code? That works, too. But you'll love my new password. It's four, nine...", "tr": "Şu kodlu şey mi? O da çalışıyor. Ama yeni şifreme bayılacaksın. Dört, dokuz..."},
+      {"s": 0, "en": "Stop! Never read that to anyone.", "tr": "Dur! Onu kimseye okuma."},
+      {"s": 1, "en": "Not even to you?", "tr": "Sana bile mi?"},
+      {"s": 0, "en": "Not even to me.", "tr": "Bana bile."},
+      {"s": 1, "en": "Good. That was a test. You passed.", "tr": "Güzel. Bu bir sınavdı. Geçtin."},
+      {"s": 0, "en": "Very funny. Do you have a backup of your photos?", "tr": "Çok komik. Fotoğraflarının yedeği var mı?"},
+      {"s": 1, "en": "I make one every Friday. It was in a drawer, then at your aunt's house, and now I keep it in the car. That's my policy, just in case.", "tr": "Her cuma alıyorum. Önce bir çekmecedeydi, sonra teyzenin evinde, şimdi arabada duruyor. Benim kuralım bu, ne olur ne olmaz."},
+      {"s": 0, "en": "The car? Mom, it gets hot in there. Bring it to my house.", "tr": "Araba mı? Anne, orası çok ısınır. Bana getir."}
+    ],
+    "questions": [
+      {"en": "What was Mom about to read out loud?",
+        "options": ["Her new password", "A date from the calendar", "A code"],
+        "answer": 0, "line": 3},
+      {"en": "Where did Mom write her new password?",
+        "options": ["On the mirror", "On the fridge", "On the calendar"],
+        "answer": 2, "line": 1},
+      {"en": "Where is the copy of Mom's photos now?",
+        "options": ["At a relative's house", "In the car", "In a drawer"],
+        "answer": 1, "line": 9}
+    ]
+  },
+  {
+    "unit": "cybersec-u03", "kind": "monolog",
+    "titleTr": "Kütüphanede üç gün", "titleEn": "Three days at the library",
+    "speakers": ["Reporter"],
+    "lines": [
+      {"s": 0, "en": "Good morning. The computers at Hill Street Library are working again, after a ransomware attack last week.", "tr": "Günaydın. Hill Street Kütüphanesi'nin bilgisayarları, geçen haftaki fidye yazılımı saldırısının ardından yeniden çalışıyor."},
+      {"s": 0, "en": "It started on a public computer. The staff first blamed a card game and then a photo program. But it was a free music player that a visitor had installed.", "tr": "Her şey ortak kullanılan bir bilgisayarda başladı. Görevliler önce bir kart oyunundan, sonra bir fotoğraf programından şüphelendi. Ama suçlu, bir ziyaretçinin kurduğu ücretsiz bir müzik çalardı."},
+      {"s": 0, "en": "It was a trojan, and the malware spread to every office. It encrypted the whole catalog and asked for money.", "tr": "Bu bir truva atıydı, zararlı yazılım bütün ofislere yayıldı. Kataloğun tamamını şifreledi ve para istedi."},
+      {"s": 0, "en": "The backup was old, and the library almost paid. But the attackers wanted far too much. For three days, nobody could look up a book.", "tr": "Yedek eskiydi, kütüphane az kalsın ödüyordu. Ama saldırganlar çok fazla para istedi. Üç gün boyunca kimse kitap arayamadı."},
+      {"s": 0, "en": "So the staff borrowed the old paper cards back from the town museum. Children loved them. One boy asked if they needed a password.", "tr": "Görevliler de eski kart katalog fişlerini kasabanın müzesinden ödünç geri aldı. Çocuklar bayıldı. Bir oğlan bunların şifresi var mı diye sordu."},
+      {"s": 0, "en": "The cards are staying. You can use them on Saturdays, and on Fridays, children can make new ones. The library is closed on Sundays.", "tr": "Fişler kalıyor. Cumartesileri kullanabilirsiniz, cumaları da çocuklar yenilerini yapabilir. Kütüphane pazarları kapalı."}
+    ],
+    "questions": [
+      {"en": "Which program caused the trouble?",
+        "options": ["A music player", "A photo program", "A card game"],
+        "answer": 0, "line": 1},
+      {"en": "Why didn't the library pay?",
+        "options": ["The museum offered to help.", "The attackers asked for too much.", "It had a new copy of everything."],
+        "answer": 1, "line": 3},
+      {"en": "When can visitors use the cards now?",
+        "options": ["On Saturdays", "On Sundays", "On Fridays"],
+        "answer": 0, "line": 5}
+    ]
+  },
+  {
+    "unit": "cybersec-u04", "kind": "dialog",
+    "titleTr": "Müdürden acil bir istek", "titleEn": "An urgent request",
+    "speakers": ["Ines", "Paul"],
+    "lines": [
+      {"s": 0, "en": "Security, this is Ines.", "tr": "Güvenlik, ben Ines."},
+      {"s": 1, "en": "Hi, it's Paul. I think I have a phishing email. It's from the director, it's urgent, and it says, \"Buy thirty balloons. No flowers, no candles.\"", "tr": "Selam, ben Paul. Galiba bir oltalama e-postası aldım. Müdürden geliyor, acilmiş ve \"Otuz balon al. Çiçek yok, mum yok\" diyor."},
+      {"s": 0, "en": "Is there a link?", "tr": "Bağlantı var mı?"},
+      {"s": 1, "en": "No, but there's an attachment. I didn't open it.", "tr": "Yok ama bir ek var. Açmadım."},
+      {"s": 0, "en": "Good. What about the sender's address?", "tr": "İyi yapmışsın. Gönderenin adresi nasıl?"},
+      {"s": 1, "en": "It looks real. That's what's suspicious.", "tr": "Gerçek görünüyor. Şüpheli olan da o ya."},
+      {"s": 0, "en": "So verify it. Call her back on the number you know.", "tr": "O zaman doğrula. Bildiğin numaradan onu geri ara."},
+      {"s": 1, "en": "I called, but she didn't answer. So I wrote back to the sender. She said, \"By four, and don't tell Security.\"", "tr": "Aradım ama açmadı. Ben de gönderene cevap yazdım. \"Dörde kadar, Güvenlik'e de söyleme\" dedi."},
+      {"s": 0, "en": "Next time, never write back to the sender. Keep calling. Wait. Don't tell... Paul, what's the date today?", "tr": "Bir dahaki sefere gönderene sakın cevap yazma. Aramaya devam et. Dur. Söyleme mi... Paul, bugün ayın kaçı?"},
+      {"s": 1, "en": "The ninth. The director's birthday was last week, so... oh. Happy birthday, Ines.", "tr": "Dokuzu. Müdürün doğum günü geçen haftaydı, demek ki... aa. Doğum günün kutlu olsun Ines."},
+      {"s": 0, "en": "Thanks for reporting it. I'll try to look surprised.", "tr": "Bildirdiğin için sağ ol. Şaşırmış görünmeye çalışacağım."}
+    ],
+    "questions": [
+      {"en": "What did Paul find suspicious?",
+        "options": ["The attachment was already open.", "There was a strange link.", "The address looked real."],
+        "answer": 2, "line": 5},
+      {"en": "What did Paul do when the director didn't answer her phone?",
+        "options": ["He called her again.", "He opened the attachment.", "He wrote back to the sender."],
+        "answer": 2, "line": 7},
+      {"en": "Whose birthday is it?",
+        "options": ["The director's", "Paul's", "Ines's"],
+        "answer": 2, "line": 9}
+    ]
+  },
+  {
+    "unit": "cybersec-u05", "kind": "dialog",
+    "titleTr": "Glen'in ayak izi", "titleEn": "Glen's footprint",
+    "speakers": ["Noor", "Glen"],
+    "lines": [
+      {"s": 0, "en": "You asked me to check your digital footprint. Everything I used is open-source. Nothing illegal.", "tr": "Dijital ayak izinize bakmamı istemiştiniz. Kullandığım her şey açık kaynak. Yasa dışı bir şey yok."},
+      {"s": 1, "en": "You won't find much. I'm a careful man.", "tr": "Pek bir şey bulamazsınız. Dikkatli bir adamım."},
+      {"s": 0, "en": "I know your street, your dog's name, and that your house is empty every Thursday evening.", "tr": "Sokağınızı, köpeğinizin adını ve evinizin her perşembe akşamı boş olduğunu biliyorum."},
+      {"s": 1, "en": "How? From the photo of my new fence? I always delete the metadata!", "tr": "Nasıl? Yeni çitimin fotoğrafından mı? Metadata'yı hep silerim!"},
+      {"s": 0, "en": "You do, and the street sign was too small to read. But the photo shows your house number, and your street was in an old newspaper.", "tr": "Siliyorsunuz, sokak tabelası da okunmayacak kadar küçüktü. Ama fotoğrafta kapı numaranız görünüyor, sokağınızın adı da eski bir gazetede vardı."},
+      {"s": 1, "en": "And the dog?", "tr": "Ya köpek?"},
+      {"s": 0, "en": "It's the same story, in the archive. He won a prize.", "tr": "Aynı haberde, arşivde. Ödül kazanmış."},
+      {"s": 1, "en": "Second prize. And Thursdays? I left the choir a year ago.", "tr": "İkincilik ödülü. Perşembeler peki? Korodan bir yıl önce ayrıldım."},
+      {"s": 0, "en": "Your chess club puts its schedule online, with names. Each piece is harmless. But anyone can connect the dots, and then you're exposed.", "tr": "Satranç kulübünüz programını adlarla birlikte internete koyuyor. Her parça tek başına zararsız. Ama herkes noktaları birleştirebilir, o zaman açıkta kalırsınız."},
+      {"s": 1, "en": "Should I take it all down?", "tr": "Hepsini kaldırayım mı?"},
+      {"s": 0, "en": "Start with the schedule. The photo can wait. And leave the dog. He earned it.", "tr": "Programdan başlayın. Fotoğraf bekleyebilir. Köpek de kalsın. Onu hak etmiş."}
+    ],
+    "questions": [
+      {"en": "How did Noor find out Glen's street?",
+        "options": ["From a sign in a photo", "From an old newspaper", "From the metadata of a photo"],
+        "answer": 1, "line": 4},
+      {"en": "Where does Glen go on Thursday evenings?",
+        "options": ["To a chess club", "To a choir", "To a language class"],
+        "answer": 0, "line": 8},
+      {"en": "What does Noor want to take down first?",
+        "options": ["The club's schedule", "The newspaper story", "The photo"],
+        "answer": 0, "line": 10}
+    ]
+  },
+  {
+    "unit": "cybersec-u06", "kind": "dialog",
+    "titleTr": "Otoparktaki ayı", "titleEn": "A bear in the parking lot",
+    "speakers": ["Editor", "Tess"],
+    "lines": [
+      {"s": 0, "en": "Can we publish the bear photo? Everybody's sharing it.", "tr": "Ayı fotoğrafını yayımlayabilir miyiz? Herkes paylaşıyor."},
+      {"s": 1, "en": "Not yet. Our source is a screenshot of a screenshot.", "tr": "Henüz değil. Kaynağımız, ekran görüntüsünün ekran görüntüsü."},
+      {"s": 0, "en": "It looks credible to me. That's our mall.", "tr": "Bana inandırıcı geldi. Orası bizim alışveriş merkezi."},
+      {"s": 1, "en": "It isn't. The bakery's the same, and so is the toy store, but we've never had a shoe store. The photo isn't outdated. It's just the mall across the river.", "tr": "Değil. Fırın aynı, oyuncakçı da aynı ama bizde hiç ayakkabıcı olmadı. Fotoğraf eski değil. Nehrin karşısındaki alışveriş merkezi, o kadar."},
+      {"s": 0, "en": "So there was a bear over there?", "tr": "Yani orada bir ayı mı vardı?"},
+      {"s": 1, "en": "Yes. I cross-checked it. The police sent me to the zoo, and the zoo sent me to the fire department. They remembered him. They called him Harold.", "tr": "Evet. Karşılaştırıp doğruladım. Polis beni hayvanat bahçesine yolladı, hayvanat bahçesi de itfaiyeye. Onlar hatırladı. Adını Harold koymuşlar."},
+      {"s": 0, "en": "And here?", "tr": "Peki burada?"},
+      {"s": 1, "en": "I couldn't confirm anything here. One man heard growling. It was a truck.", "tr": "Burada hiçbir şeyi doğrulayamadım. Bir adam hırlama duymuş. Kamyonmuş."},
+      {"s": 0, "en": "People are staying home, Tess.", "tr": "İnsanlar evden çıkmıyor Tess."},
+      {"s": 1, "en": "Then that's your story. The misinformation, not the bear. And if you use the photo, redact the phone number on the van.", "tr": "O zaman haberin bu. Ayı değil, yanlış bilgi. Fotoğrafı kullanırsan da minibüsün üstündeki telefon numarasını karart."},
+      {"s": 0, "en": "And the license plate? The faces?", "tr": "Ya plaka? Yüzler?"},
+      {"s": 1, "en": "Too dark. You can't even see the bear's.", "tr": "Çok karanlık. Ayınınki bile seçilmiyor."}
+    ],
+    "questions": [
+      {"en": "What's wrong with the photo?",
+        "options": ["It's from the fire department.", "It was taken years ago.", "It shows a different mall."],
+        "answer": 2, "line": 3},
+      {"en": "Who remembered the bear?",
+        "options": ["The police", "The fire department", "The zoo"],
+        "answer": 1, "line": 5},
+      {"en": "What should be hidden in the photo?",
+        "options": ["A phone number", "A license plate", "A face"],
+        "answer": 0, "line": 9}
+    ]
+  },
+  {
+    "unit": "cybersec-u07", "kind": "monolog",
+    "titleTr": "Otelde sabah brifingi", "titleEn": "A briefing at the hotel",
+    "speakers": ["Analyst"],
+    "lines": [
+      {"s": 0, "en": "Good morning. We've been tracking a threat actor that goes after our sector, and yes, that means hotels.", "tr": "Günaydın. Bizim sektörü hedef alan bir tehdit aktörünü takip ediyoruz ve evet, oteller demek bu."},
+      {"s": 0, "en": "The newspapers say the group is state-sponsored. They may even be right about the attribution. But now the attackers know what we know, and that helps them.", "tr": "Gazeteler grubun devlet destekli olduğunu yazıyor. Kimin yaptığı konusunda haklı bile olabilirler. Ama artık saldırganlar ne bildiğimizi biliyor, bu da onların işine yarıyor."},
+      {"s": 0, "en": "Three companies are tracking them, under three different names, and one of the names is a vegetable.", "tr": "Onları üç şirket üç ayrı adla izliyor, adlardan biri de bir sebze."},
+      {"s": 0, "en": "Here's what this means for us. In this campaign, the emails pretend to be from an elevator company. Last year, it was a laundry service, and before that, a travel agency.", "tr": "Bizim için anlamı şu: Bu kampanyada e-postalar bir asansör şirketinden geliyormuş gibi yapıyor. Geçen yıl bir çamaşırhaneydi, ondan önce de bir seyahat acentesi."},
+      {"s": 0, "en": "They arrive on Mondays. Our real bills come on Thursdays, so be on the lookout.", "tr": "Pazartesileri geliyorlar. Bizim gerçek faturalarımız perşembe gelir, yani dikkatli olun."},
+      {"s": 0, "en": "I've sent a list of indicators to the front desk. Please don't share it with your family or with the newspapers. Last time, somebody forwarded it to his old boss.", "tr": "Resepsiyona bir gösterge listesi yolladım. Lütfen ailenizle ya da gazetelerle paylaşmayın. Geçen sefer biri listeyi eski patronuna iletmiş."}
+    ],
+    "questions": [
+      {"en": "Who do this year's emails seem to come from?",
+        "options": ["A laundry service", "A travel agency", "An elevator company"],
+        "answer": 2, "line": 3},
+      {"en": "What does the analyst think of the newspaper story?",
+        "options": ["It came out too late.", "It helps the attackers.", "It isn't right."],
+        "answer": 1, "line": 1},
+      {"en": "Who got the last list?",
+        "options": ["A newspaper", "Somebody's old boss", "Somebody's family"],
+        "answer": 1, "line": 5}
+    ]
+  },
+  {
+    "unit": "cybersec-u08", "kind": "dialog",
+    "titleTr": "Kurula ne diyelim?", "titleEn": "What do we tell the board?",
+    "speakers": ["Boss", "Mina"],
+    "lines": [
+      {"s": 0, "en": "Just tell me, Mina. Was it the same group as last year?", "tr": "Söyle işte Mina. Geçen yılki grup muydu?"},
+      {"s": 1, "en": "Likely. I'd say moderate confidence.", "tr": "Muhtemelen. Orta düzeyde güven derim."},
+      {"s": 0, "en": "Is that a yes?", "tr": "Bu evet mi demek?"},
+      {"s": 1, "en": "It's sixty percent of a yes. There's an overlap in the tools.", "tr": "Yüzde altmış evet. Araçlar örtüşüyor."},
+      {"s": 0, "en": "But?", "tr": "Ama?"},
+      {"s": 1, "en": "The logs are complete, so there's no gap. But I have one caveat. Last year they worked at night, and this time it was always in the morning. That isn't consistent.", "tr": "Loglar tam, boşluk yok. Ama bir çekincem var. Geçen yıl gece çalışıyorlardı, bu sefer hep sabah. Bu tutarlı değil."},
+      {"s": 0, "en": "The board doesn't like caveats.", "tr": "Yönetim kurulu çekince sevmez."},
+      {"s": 1, "en": "Then tell them what we can rule out. It wasn't a supplier. I can't say that about our own staff yet, or about our competitors.", "tr": "O zaman neyi eleyebildiğimizi söyle. Tedarikçi değildi. Bunu kendi çalışanlarımız ya da rakiplerimiz için henüz söyleyemem."},
+      {"s": 0, "en": "Can I say \"almost certainly\"?", "tr": "\"Neredeyse kesin\" diyebilir miyim?"},
+      {"s": 1, "en": "Not with my name on the slide.", "tr": "Slaytta benim adım varken olmaz."},
+      {"s": 0, "en": "Fine. \"Likely.\" They'll ask me what that means. Is it like a card game? A horse race?", "tr": "Peki. \"Muhtemelen.\" Ne demek diye soracaklar. İskambil gibi mi? At yarışı gibi mi?"},
+      {"s": 1, "en": "It's like rain. Tell them to take an umbrella.", "tr": "Yağmur gibi. Şemsiyelerini alsınlar."}
+    ],
+    "questions": [
+      {"en": "Why isn't Mina more certain?",
+        "options": ["The working hours were different.", "The tools are completely new.", "Some of the records are missing."],
+        "answer": 0, "line": 5},
+      {"en": "Who can Mina rule out?",
+        "options": ["A competitor", "An employee", "A supplier"],
+        "answer": 2, "line": 7},
+      {"en": "What does Mina compare the word \"likely\" to?",
+        "options": ["A card game", "The weather", "A horse race"],
+        "answer": 1, "line": 11}
+    ]
+  },
+  {
+    "unit": "cybersec-u09", "kind": "monolog",
+    "titleTr": "Kulaklıktaki ses", "titleEn": "The sound in the headphones",
+    "speakers": ["Guide"],
+    "lines": [
+      {"s": 0, "en": "This is the radio room. During the war, young women sat here and listened to enemy signals.", "tr": "Burası telsiz odası. Savaş sırasında genç kadınlar burada oturup düşman sinyallerini dinlerdi."},
+      {"s": 0, "en": "Ada never managed to decrypt a single transmission. But she knew one enemy operator by his rhythm. He made a tiny pause before every number.", "tr": "Ada tek bir iletinin bile şifresini çözemedi. Ama düşman telsizcilerden birini ritminden tanırdı. Adam her sayıdan önce minicik duraklardı."},
+      {"s": 0, "en": "Her friends called him the Drummer, and her boss called him the Clock. She called him the Baker, because he always began at four in the morning.", "tr": "Arkadaşları ona Davulcu derdi, müdürü de Saat. O ise Fırıncı derdi, çünkü adam hep sabah dörtte başlardı."},
+      {"s": 0, "en": "Even without the content, there was a regular pattern. When he changed frequency, ships left the harbor two days later. She'd learned to correlate the two.", "tr": "İçeriği bilmeden bile düzenli bir örüntü vardı. Adam frekans değiştirince iki gün sonra limandan gemiler ayrılıyordu. Ada ikisi arasında bağ kurmayı öğrenmişti."},
+      {"s": 0, "en": "For years, Ada listened to people's hands, on trains and in cafes. Then, at breakfast in a Lisbon hotel, a man was tapping on the table. Tap, tap, pause.", "tr": "Ada yıllarca trenlerde, kafelerde insanların ellerini dinledi. Sonra Lizbon'da bir otelde, kahvaltıda bir adam parmaklarıyla masada tempo tutuyordu. Tık, tık, es."},
+      {"s": 0, "en": "Ada put down her cup and turned around. The chair was empty. She'd never see the Baker's face.", "tr": "Ada fincanını bırakıp döndü. Sandalye boştu. Fırıncı'nın yüzünü hiç göremeyecekti."}
+    ],
+    "questions": [
+      {"en": "What did Ada call the operator?",
+        "options": ["The Drummer", "The Clock", "The Baker"],
+        "answer": 2, "line": 2},
+      {"en": "What told Ada that the ships would leave?",
+        "options": ["The man began before four.", "The man paused before a number.", "The man changed his frequency."],
+        "answer": 2, "line": 3},
+      {"en": "What did Ada never manage to do?",
+        "options": ["Meet the man", "Recognize the man's rhythm", "Guess when the ships would leave"],
+        "answer": 0, "line": 5}
+    ]
+  },
+  {
+    "unit": "cybersec-u10", "kind": "dialog",
+    "titleTr": "Müdürün açtığı dosya", "titleEn": "The file the principal opened",
+    "speakers": ["Principal", "Eve"],
+    "lines": [
+      {"s": 0, "en": "Is my computer broken? It was fine this morning.", "tr": "Bilgisayarım bozuldu mu? Bu sabah iyiydi."},
+      {"s": 1, "en": "No, it looks normal. That's the problem. This thing is designed to stay under the radar.", "tr": "Hayır, normal görünüyor. Sorun da bu. Bu şey göze batmamak üzere tasarlanmış."},
+      {"s": 0, "en": "How did I get it? From the exam results?", "tr": "Nereden bulaştı? Sınav sonuçlarından mı?"},
+      {"s": 1, "en": "No. The lunch menu was clean, too. You opened a file called \"bus schedule.\" It was a dropper, a small program that brings in a bigger one.", "tr": "Hayır. Yemek listesi de temizdi. \"Servis saatleri\" diye bir dosya açmışsınız. O bir dropper'dı, yani daha büyüğünü getiren küçük bir program."},
+      {"s": 0, "en": "I was only being careful about the buses.", "tr": "Servisler konusunda titiz davranıyordum sadece."},
+      {"s": 1, "en": "It stayed dormant for nine days. Last night it tried to beacon to its server, but we'd blocked that.", "tr": "Dokuz gün uykuda kaldı. Dün gece sunucusuna sinyal yollamaya çalıştı ama orayı engellemiştik."},
+      {"s": 0, "en": "So nothing happened?", "tr": "Yani bir şey olmadı mı?"},
+      {"s": 1, "en": "Something did. There was lateral movement. An hour later, it reached your secretary's computer. But there's no sign of exfiltration. Nothing left the school.", "tr": "Oldu. Yanal hareket var. Bir saat sonra sekreterinizin bilgisayarına ulaşmış. Ama dışarı veri sızdığına dair iz yok. Okuldan hiçbir şey çıkmadı."},
+      {"s": 0, "en": "So can I have it back tomorrow?", "tr": "O zaman yarın geri alabilir miyim?"},
+      {"s": 1, "en": "On Thursday. Your secretary gets hers on Wednesday, but yours has persistence, so we're reinstalling everything.", "tr": "Perşembe. Sekreterinizinki çarşamba hazır olur ama sizinkine kalıcı olarak yerleşmiş, o yüzden her şeyi baştan kuruyoruz."},
+      {"s": 0, "en": "Good. And when do the buses leave?", "tr": "İyi. Peki servisler kaçta kalkıyor?"}
+    ],
+    "questions": [
+      {"en": "Which file was dangerous?",
+        "options": ["The bus schedule", "The exam results", "The lunch menu"],
+        "answer": 0, "line": 3},
+      {"en": "What did the program manage to do last night?",
+        "options": ["Call its server", "Reach another computer", "Send files out of the school"],
+        "answer": 1, "line": 7},
+      {"en": "When will the principal get the computer back?",
+        "options": ["On Wednesday", "Tomorrow", "On Thursday"],
+        "answer": 2, "line": 9}
+    ]
+  },
+  {
+    "unit": "cybersec-u11", "kind": "monolog",
+    "titleTr": "Laboratuvara hoş geldin", "titleEn": "Welcome to the lab",
+    "speakers": ["Trainer"],
+    "lines": [
+      {"s": 0, "en": "Welcome to the lab. This room is isolated. No network, and phones stay outside. If a sample gets out, it has nowhere to go.", "tr": "Laboratuvara hoş geldin. Bu oda yalıtılmış. Ağ yok, telefonlar da dışarıda kalıyor. Bir örnek kaçarsa gidecek yeri yok."},
+      {"s": 0, "en": "We start by doing nothing. Every new file waits for an hour, because people in a hurry make mistakes. Then comes static analysis, without running it. Then we detonate it in the sandbox.", "tr": "İşe hiçbir şey yapmayarak başlarız. Her yeni dosya bir saat bekler, çünkü acele eden hata yapar. Sonra çalıştırmadan statik analiz gelir. Sonra da kum havuzunda patlatırız."},
+      {"s": 0, "en": "Last week's sample did nothing. At first glance, it was safe to open. Linda said so, and I agreed.", "tr": "Geçen haftaki örnek hiçbir şey yapmadı. İlk bakışta açması güvenliydi. Linda öyle dedi, ben de katıldım."},
+      {"s": 0, "en": "But Gary noticed something. It was waiting for the mouse to move. It wanted to be sure a real person was there.", "tr": "Ama Gary bir şey fark etti. Dosya farenin kımıldamasını bekliyordu. Orada gerçek biri olduğundan emin olmak istiyordu."},
+      {"s": 0, "en": "Gary suggested a fan, and I wanted the robot vacuum. In the end, Linda tied the mouse to a toy train, and we went to lunch. When we came back, it had shown us everything.", "tr": "Gary vantilatör önerdi, ben robot süpürgeyi istedim. Sonunda Linda fareyi bir oyuncak trene bağladı, biz de yemeğe gittik. Döndüğümüzde bize her şeyi göstermişti."},
+      {"s": 0, "en": "So, never trust a quiet file. And please put your name on your lunch. Gary eats everything.", "tr": "Yani sessiz dosyaya güvenme. Bir de lütfen öğle yemeğine adını yaz. Gary ne bulsa yiyor."}
+    ],
+    "questions": [
+      {"en": "Who understood what the file was waiting for?",
+        "options": ["Gary", "The trainer", "Linda"],
+        "answer": 0, "line": 3},
+      {"en": "What did they use to move the mouse?",
+        "options": ["A fan", "A robot vacuum", "A toy train"],
+        "answer": 2, "line": 4},
+      {"en": "What do they do first with a new file?",
+        "options": ["Run it in the sandbox", "Leave it alone for an hour", "Look at it without opening it"],
+        "answer": 1, "line": 1}
+    ]
+  },
+  {
+    "unit": "cybersec-u12", "kind": "dialog",
+    "titleTr": "Pazar günü gelen uyarı", "titleEn": "An alert on a Sunday",
+    "speakers": ["Dev", "Morgan"],
+    "lines": [
+      {"s": 0, "en": "Sorry to call on a Sunday. We had an alert at six. Somebody logged in to the director's account from an unknown device and downloaded forty files, starting with the budget.", "tr": "Pazar günü aradığım için özür dilerim. Altıda bir uyarı geldi. Biri tanımadığımız bir cihazdan müdürün hesabına girip bütçeden başlayarak kırk dosya indirmiş."},
+      {"s": 1, "en": "Severity?", "tr": "Önem derecesi?"},
+      {"s": 0, "en": "High. I followed the playbook. I called three people, and an hour later, I blocked the device and revoked his access as a precaution.", "tr": "Yüksek. Prosedürü uyguladım. Üç kişiyi aradım, bir saat sonra da cihazı engelledim ve önlem olarak erişimini kaldırdım."},
+      {"s": 1, "en": "So containment's done.", "tr": "Yani yayılma durduruldu."},
+      {"s": 0, "en": "Completely. The thing is, he's downstairs. In his slippers.", "tr": "Tamamen. Yalnız, kendisi şu an aşağıda. Terlikleriyle."},
+      {"s": 1, "en": "Who is?", "tr": "Kim?"},
+      {"s": 0, "en": "The director. His laptop had died, and his daughter's was at school, so he was using his mother's computer to finish a speech.", "tr": "Müdür. Dizüstü bilgisayarı bozulmuş, kızınınki de okuldaymış, bir konuşmayı bitirmek için annesinin bilgisayarını kullanıyormuş."},
+      {"s": 1, "en": "Ah. A false positive.", "tr": "Ha. Yanlış alarm."},
+      {"s": 0, "en": "He used a shorter expression.", "tr": "O daha kısa bir ifade kullandı."},
+      {"s": 1, "en": "I'm sure he did. Listen, blocking him wasn't too much. But if it had been real, an hour would've been too long. You restore his access. I'll go down and talk to him.", "tr": "Eminim öyledir. Bak, onu engellemen fazla değildi. Ama gerçek olsaydı bir saat çok uzun olurdu. Sen erişimini geri ver. Ben inip onunla konuşayım."},
+      {"s": 0, "en": "Could you call his mother, too? She thinks she broke the internet.", "tr": "Annesini de arar mısın? İnterneti bozduğunu sanıyor."}
+    ],
+    "questions": [
+      {"en": "What does Morgan think of Dev's reaction?",
+        "options": ["It was exactly right.", "It came too late.", "It was too much for a small problem."],
+        "answer": 1, "line": 9},
+      {"en": "What was the director working on?",
+        "options": ["A speech", "A job offer", "A budget"],
+        "answer": 0, "line": 6},
+      {"en": "What is Morgan going to do next?",
+        "options": ["Block the unknown device", "Talk to the director", "Give the director his access back"],
+        "answer": 1, "line": 9}
+    ]
+  },
+  {
+    "unit": "cybersec-u13", "kind": "monolog",
+    "titleTr": "Temiz bir masa", "titleEn": "A very clean desk",
+    "speakers": ["Vince"],
+    "lines": [
+      {"s": 0, "en": "Hi, Carol, it's Vince from the forensic team. Thank you for cleaning the desk. I mean that kindly.", "tr": "Selam Carol, ben adli bilişim ekibinden Vince. Masayı temizlediğin için teşekkür ederim. İyi niyetle söylüyorum."},
+      {"s": 0, "en": "When I said \"don't touch anything,\" I was also thinking of the laptop. Every time it restarts, it can overwrite a little evidence.", "tr": "\"Hiçbir şeye dokunma\" derken dizüstü bilgisayarı da kastetmiştim. Her yeniden başlayışında delilin bir kısmının üzerine yazabilir."},
+      {"s": 0, "en": "But it isn't a disaster. You only closed it. It never restarted, so the disk should be intact. We don't have a disk image yet, but we'll make one today.", "tr": "Ama felaket değil. Yalnız kapağını kapatmışsın. Hiç yeniden başlamamış, yani disk sağlam olmalı. Henüz disk imajımız yok ama bugün alacağız."},
+      {"s": 0, "en": "The logs even show the entry point. We suspected an intern, then a manager, but it was an old account that belonged to a supplier.", "tr": "Loglarda giriş noktası bile görünüyor. Önce bir stajyerden, sonra bir müdürden şüphelendik ama bir tedarikçiye ait eski bir hesapmış."},
+      {"s": 0, "en": "To finish the timeline, I need to know who's had the laptop. So far I have you, the cleaner, and somebody who left a cookie on it.", "tr": "Zaman çizelgesini tamamlamak için bilgisayarın kimlerin elinden geçtiğini bilmem lazım. Şimdilik sen, temizlikçi, bir de üstünde kurabiye bırakan biri var."},
+      {"s": 0, "en": "In the meantime, please lock it in a drawer. I'd say the safe, but nobody remembers the code. The cookie can stay where it is.", "tr": "Bu arada lütfen onu bir çekmeceye kilitle. Kasa derdim ama şifresini kimse hatırlamıyor. Kurabiye olduğu yerde kalabilir."}
+    ],
+    "questions": [
+      {"en": "Why isn't Vince too worried?",
+        "options": ["They'd already copied the disk.", "The old account is closed now.", "The laptop was never restarted."],
+        "answer": 2, "line": 2},
+      {"en": "Whose old account was it?",
+        "options": ["A manager's", "A supplier's", "An intern's"],
+        "answer": 1, "line": 3},
+      {"en": "Where should Carol put the laptop?",
+        "options": ["In a drawer", "In a box", "In the safe"],
+        "answer": 0, "line": 5}
+    ]
+  },
+  {
+    "unit": "cybersec-u14", "kind": "dialog",
+    "titleTr": "Açıklamadaki bir cümle", "titleEn": "A phrase in the statement",
+    "speakers": ["Judith", "Amir"],
+    "lines": [
+      {"s": 0, "en": "Give me the short version.", "tr": "Kısaca anlat."},
+      {"s": 1, "en": "Somebody had access to one server for nine hours. It held customer data. Names and payment details. At least there were no home addresses.", "tr": "Biri dokuz saat boyunca bir sunucuya erişmiş. İçinde müşteri verisi vardı. Ad ve ödeme bilgisi. Hiç değilse ev adresi yokmuş."},
+      {"s": 0, "en": "How many customers?", "tr": "Kaç müşteri?"},
+      {"s": 1, "en": "I can't confirm that yet.", "tr": "Bunu henüz doğrulayamam."},
+      {"s": 0, "en": "The press office wants to say \"some customers\" in the holding statement. The legal team says \"a small number.\" I like that one.", "tr": "Basın ofisi ilk açıklamada \"bazı müşteriler\" demek istiyor. Hukuk ekibi \"az sayıda\" diyor. O daha çok hoşuma gitti."},
+      {"s": 1, "en": "The regulator will read it, too. If the real figure turns out to be large, those three words will be the headline.", "tr": "Düzenleyici kurum da okuyacak. Gerçek sayı büyük çıkarsa manşet o ifade olur."},
+      {"s": 0, "en": "What would you write?", "tr": "Sen ne yazardın?"},
+      {"s": 1, "en": "What we know, what we don't, and when we'll say more. Be transparent, and be short.", "tr": "Ne biliyoruz, ne bilmiyoruz, ne zaman yeni bilgi vereceğiz. Şeffaf ve kısa ol."},
+      {"s": 0, "en": "My mother's a customer, you know. She'll expect me to reassure her.", "tr": "Annem de müşterimiz, biliyorsun. İçini rahatlatmamı bekler."},
+      {"s": 1, "en": "Then write it for her.", "tr": "O zaman ona yazar gibi yaz."},
+      {"s": 0, "en": "My father would believe every word, and my brother wouldn't open it. My mother would send it back with corrections.", "tr": "Babam her kelimesine inanır, abim hiç açmaz. Annem ise düzeltip geri yollar."},
+      {"s": 1, "en": "Even better.", "tr": "Daha iyi ya."}
+    ],
+    "questions": [
+      {"en": "What wasn't on the server?",
+        "options": ["Customer names", "Payment details", "Home addresses"],
+        "answer": 2, "line": 1},
+      {"en": "Who suggested the words \"a small number\"?",
+        "options": ["The legal team", "Judith", "The press office"],
+        "answer": 0, "line": 4},
+      {"en": "What would Judith's mother do with the statement?",
+        "options": ["Believe it", "Ignore it", "Correct it"],
+        "answer": 2, "line": 10}
+    ]
+  },
+  {
+    "unit": "cybersec-u15", "kind": "dialog",
+    "titleTr": "Listede olmayan kat", "titleEn": "The missing floor",
+    "speakers": ["Sanna", "Rufus"],
+    "lines": [
+      {"s": 0, "en": "Before we begin, let's go over the scope. The website, the staff network, and the front entrance.", "tr": "Başlamadan önce kapsamın üzerinden geçelim. Web sitesi, personel ağı ve ön giriş."},
+      {"s": 1, "en": "Correct, and you can have the parking garage, too. But the cafeteria's off limits. It's run by a third party, and they haven't signed.", "tr": "Doğru, otopark da serbest. Ama kafeterya yasak. Orayı dışarıdan bir şirket işletiyor, onlar imzalamadı."},
+      {"s": 0, "en": "We start on Monday and finish on Friday. Is there any time when we should halt?", "tr": "Pazartesi başlayıp cuma bitiriyoruz. Durmamız gereken bir zaman var mı?"},
+      {"s": 1, "en": "Wednesday afternoon. The front entrance is closed for repairs then. Salaries go out on Thursday, but that won't bother you.", "tr": "Çarşamba öğleden sonra. O sırada ön giriş tadilat için kapalı olacak. Maaşlar perşembe yatıyor ama o size engel olmaz."},
+      {"s": 0, "en": "Noted. And the fourth floor? It isn't on your list. Whose offices are up there?", "tr": "Not ettim. Peki dördüncü kat? Listenizde yok. Orada kimlerin ofisi var?"},
+      {"s": 1, "en": "How odd. Well. Mine.", "tr": "Ne tuhaf. Şey. Benimki."},
+      {"s": 0, "en": "You can leave it out of scope. But real attackers won't ask for your sign-off.", "tr": "Kapsam dışı bırakabilirsiniz. Ama gerçek saldırganlar onayınızı sormaz."},
+      {"s": 1, "en": "Suppose you found something there.", "tr": "Diyelim ki orada bir şey buldunuz."},
+      {"s": 0, "en": "Like what? A key? An old phone?", "tr": "Ne gibi? Anahtar mı? Eski bir telefon mu?"},
+      {"s": 1, "en": "Say, a note under a keyboard.", "tr": "Ne bileyim, bir klavyenin altında bir not."},
+      {"s": 0, "en": "It would go in the report. Without a name.", "tr": "Rapora girer. İsimsiz olarak."},
+      {"s": 1, "en": "Give me the weekend. Then you can add the fourth floor.", "tr": "Bana bir hafta sonu verin. Sonra dördüncü katı ekleyebilirsiniz."}
+    ],
+    "questions": [
+      {"en": "Which place is off limits?",
+        "options": ["The front entrance", "The cafeteria", "The parking garage"],
+        "answer": 1, "line": 1},
+      {"en": "Why must the testers stop on Wednesday afternoon?",
+        "options": ["The report has to be signed.", "The staff are getting paid.", "The front entrance is closed."],
+        "answer": 2, "line": 3},
+      {"en": "What does Rufus think the testers might find?",
+        "options": ["A note", "A key", "A phone"],
+        "answer": 0, "line": 9}
+    ]
+  },
+  {
+    "unit": "cybersec-u16", "kind": "monolog",
+    "titleTr": "Kimsenin uğramadığı sunucu", "titleEn": "A server with no visitors",
+    "speakers": ["Leila"],
+    "lines": [
+      {"s": 0, "en": "For years, our trouble wasn't too few alerts. It was nine hundred a day. With that much alert fatigue, the one that matters can slip through.", "tr": "Yıllarca derdimiz uyarının azlığı değildi. Günde dokuz yüz taneydi. O kadar uyarı yorgunluğunda asıl önemli olan gözden kaçabiliyor."},
+      {"s": 0, "en": "So we tried deception. We set up a honeypot, a fake server that nobody needs, and we named it \"Salaries.\" The baseline is zero visitors, so any visit is an anomaly.", "tr": "Biz de yanıltmayı denedik. Bir bal küpü, yani kimsenin işine yaramayan sahte bir sunucu kurduk ve adını \"Maaşlar\" koyduk. Normali sıfır ziyaretçi olduğu için her ziyaret bir anormallik."},
+      {"s": 0, "en": "In the first week, it had fourteen, and all of them worked here. I thought they were curious. They were just doing their jobs. We already had a server called \"Salaries,\" and nobody had told me.", "tr": "İlk hafta on dört ziyaretçisi oldu, hepsi bizim çalışanımızdı. Merak ettiler sandım ama işlerini yapıyorlarmış. Zaten \"Maaşlar\" adında bir sunucumuz varmış, bana kimse söylememiş."},
+      {"s": 0, "en": "My boss suggested \"Holidays.\" We chose \"Parking.\" After that, it was silent all through March and April, until one night in May, when a real intruder walked straight in.", "tr": "Patronum \"Tatiller\" olsun dedi. Biz \"Otopark\"ı seçtik. Ondan sonra mart ve nisan boyunca ses çıkmadı, ta ki mayısta bir gece gerçek bir davetsiz misafir dosdoğru içeri girene kadar."},
+      {"s": 0, "en": "It bought us two hours, and that was plenty. I've tuned many clever tools since then. But every spring, I thank that dull little box.", "tr": "Bize iki saat kazandırdı, o da bol bol yetti. O zamandan beri bir sürü akıllı aracı ayarladım. Ama her bahar o sıkıcı küçük kutuya teşekkür ederim."}
+    ],
+    "questions": [
+      {"en": "Why was \"Salaries\" a bad name for the server?",
+        "options": ["It made their own people curious.", "It belonged to another server.", "It kept real intruders away."],
+        "answer": 1, "line": 2},
+      {"en": "What is the fake server called now?",
+        "options": ["Salaries", "Holidays", "Parking"],
+        "answer": 2, "line": 3},
+      {"en": "When did a real intruder come?",
+        "options": ["In April", "In May", "In March"],
+        "answer": 1, "line": 3}
+    ]
+  },
+  {
+    "unit": "cybersec-u17", "kind": "dialog",
+    "titleTr": "İlk taslak", "titleEn": "The first draft",
+    "speakers": ["Ola", "Eric"],
+    "lines": [
+      {"s": 0, "en": "I've read your draft, Eric. Forty pages. The executive summary alone is six.", "tr": "Taslağını okudum Eric. Kırk sayfa. Yalnız yönetici özeti altı sayfa."},
+      {"s": 1, "en": "There were a lot of findings.", "tr": "Çok bulgu vardı."},
+      {"s": 0, "en": "Eric, the client isn't a bank. It's a zoo. The director's going to read this on her phone, next to the penguins. What does she have to do this week?", "tr": "Eric, müşteri banka değil. Bir hayvanat bahçesi. Müdür bunu telefonundan, penguenlerin yanında okuyacak. Bu hafta ne yapması gerekiyor?"},
+      {"s": 1, "en": "The gates and the ticket machines are fine. She just has to change the password on the water pumps. It's still the one from the factory. A misconfiguration, five minutes of work. Page twenty-two.", "tr": "Kapılarla bilet makineleri iyi. Yalnız su pompalarının şifresini değiştirmesi lazım. Hâlâ fabrikadan geldiği gibi. Bir ayar hatası, beş dakikalık iş. Yirmi ikinci sayfa."},
+      {"s": 0, "en": "What's on page one?", "tr": "Birinci sayfada ne var?"},
+      {"s": 1, "en": "The methodology.", "tr": "Metodoloji."},
+      {"s": 0, "en": "Turn it around. Prioritize. And don't overstate it. If you call it \"catastrophic,\" she'll believe you and close the zoo.", "tr": "Tersine çevir. Önceliklendir. Abartma da. \"Felaket\" dersen sana inanır, hayvanat bahçesini kapatır."},
+      {"s": 1, "en": "What would you call it?", "tr": "Sen ne derdin?"},
+      {"s": 0, "en": "\"Urgent, and easy to fix.\" Then your recommendation, and a date for the retest.", "tr": "\"Acil ve düzeltmesi kolay.\" Sonra önerin, sonra da yeniden test tarihi."},
+      {"s": 1, "en": "And my methodology? After the summary? Or do I cut it?", "tr": "Peki metodolojim? Özetten sonraya mı? Yoksa çıkarayım mı?"},
+      {"s": 0, "en": "At the back. Somebody will love it. Possibly a penguin.", "tr": "En arkaya. Biri bayılacaktır. Belki bir penguen."}
+    ],
+    "questions": [
+      {"en": "Why does Ola object to the word \"catastrophic\"?",
+        "options": ["The client might close the place.", "The client might not know what it means.", "The client might ignore the next warning."],
+        "answer": 0, "line": 6},
+      {"en": "What needs a new password?",
+        "options": ["The gates", "The water pumps", "The ticket machines"],
+        "answer": 1, "line": 3},
+      {"en": "What does Ola want to do with the methodology?",
+        "options": ["Take it out", "Put it after the summary", "Put it at the end"],
+        "answer": 2, "line": 10}
+    ]
+  }
+]}

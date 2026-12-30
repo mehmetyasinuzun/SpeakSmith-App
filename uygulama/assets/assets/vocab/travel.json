@@ -1,0 +1,1078 @@
+[
+  {
+    "english": "check-in",
+    "turkish": "check-in, uçuşa ya da otele kayıt işlemi",
+    "example": "Excuse me, where is the check-in desk?",
+    "exampleTr": "Pardon, check-in bankosu nerede?",
+    "level": "TRAVEL",
+    "tags": [
+      "travel"
+    ],
+    "tipTr": "İsim tireli yazılır: \"the check-in desk\". Fiil ayrıdır: \"I'd like to check in.\""
+  },
+  {
+    "english": "checked bag",
+    "turkish": "uçağın altına verilen bavul",
+    "example": "My ticket includes one checked bag.",
+    "exampleTr": "Biletime bir bavul hakkı dahil.",
+    "level": "TRAVEL",
+    "tags": [
+      "travel"
+    ],
+    "tipTr": "Bavulu bankoya vermeye \"check a bag\" denir: \"I have one bag to check.\""
+  },
+  {
+    "english": "carry-on",
+    "turkish": "kabin bagajı, el bagajı",
+    "example": "This is my carry-on. It's very light.",
+    "exampleTr": "Bu benim el bagajım. Çok hafif.",
+    "level": "TRAVEL",
+    "tags": [
+      "travel"
+    ]
+  },
+  {
+    "english": "backpack",
+    "turkish": "sırt çantası",
+    "example": "My laptop is in my backpack.",
+    "exampleTr": "Dizüstü bilgisayarım sırt çantamda.",
+    "level": "TRAVEL",
+    "tags": [
+      "travel"
+    ]
+  },
+  {
+    "english": "window seat",
+    "turkish": "cam kenarı koltuk",
+    "example": "Can I have a window seat, please?",
+    "exampleTr": "Cam kenarı bir koltuk alabilir miyim?",
+    "level": "TRAVEL",
+    "tags": [
+      "travel"
+    ]
+  },
+  {
+    "english": "aisle seat",
+    "turkish": "koridor koltuğu",
+    "example": "I want an aisle seat. I have long legs.",
+    "exampleTr": "Koridor koltuğu istiyorum. Bacaklarım uzun.",
+    "level": "TRAVEL",
+    "tags": [
+      "travel"
+    ],
+    "tipTr": "\"aisle\" sözcüğünde s okunmaz: \"ayl\" diye söylenir."
+  },
+  {
+    "english": "tray",
+    "turkish": "(güvenlikte) eşya koyulan plastik kutu; tepsi",
+    "example": "Put your phone and keys in the tray, please.",
+    "exampleTr": "Telefonunuzu ve anahtarlarınızı kutuya koyun lütfen.",
+    "level": "TRAVEL",
+    "tags": [
+      "travel"
+    ],
+    "tipTr": "Güvenlikte \"bin\" de denir: \"Put it in the bin\" çöpe at demek değildir."
+  },
+  {
+    "english": "boarding",
+    "turkish": "uçağa biniş",
+    "example": "Boarding starts in twenty minutes at gate twelve.",
+    "exampleTr": "Biniş yirmi dakika sonra on iki numaralı kapıda başlıyor.",
+    "level": "TRAVEL",
+    "tags": [
+      "travel"
+    ]
+  },
+  {
+    "english": "final call",
+    "turkish": "son çağrı",
+    "example": "This is the final call for flight two eighteen.",
+    "exampleTr": "Bu, iki yüz on sekiz numaralı uçuş için son çağrıdır.",
+    "level": "TRAVEL",
+    "tags": [
+      "travel"
+    ],
+    "tipTr": "Anons budur: Hemen kapıya git, kapı birazdan kapanır."
+  },
+  {
+    "english": "passport control",
+    "turkish": "pasaport kontrolü",
+    "example": "The line at passport control was very long.",
+    "exampleTr": "Pasaport kontrolündeki sıra çok uzundu.",
+    "level": "TRAVEL",
+    "tags": [
+      "travel"
+    ],
+    "tipTr": "ABD'de tabelada \"Immigration\" da yazabilir."
+  },
+  {
+    "english": "business trip",
+    "turkish": "iş seyahati",
+    "example": "I'm on a business trip with two coworkers.",
+    "exampleTr": "İki iş arkadaşımla iş seyahatindeyim.",
+    "level": "TRAVEL",
+    "tags": [
+      "travel"
+    ],
+    "tipTr": "\"on\" alır: \"I'm on a business trip\", \"I'm on vacation\"."
+  },
+  {
+    "english": "fingerprint",
+    "turkish": "parmak izi",
+    "example": "They took my fingerprints and a photo.",
+    "exampleTr": "Parmak izimi ve fotoğrafımı aldılar.",
+    "level": "TRAVEL",
+    "tags": [
+      "travel"
+    ]
+  },
+  {
+    "english": "baggage claim",
+    "turkish": "bagaj alım yeri",
+    "example": "Let's meet at baggage claim.",
+    "exampleTr": "Bagaj alım yerinde buluşalım.",
+    "level": "TRAVEL",
+    "tags": [
+      "travel"
+    ],
+    "tipTr": "Artikel almadan söylenir: \"at baggage claim\"."
+  },
+  {
+    "english": "carousel",
+    "turkish": "bagaj bandı",
+    "example": "Our bags are on carousel four.",
+    "exampleTr": "Bavullarımız dört numaralı bantta.",
+    "level": "TRAVEL",
+    "tags": [
+      "travel"
+    ],
+    "tipTr": "Aynı sözcük \"atlıkarınca\" anlamına da gelir."
+  },
+  {
+    "english": "claim tag",
+    "turkish": "bagaj etiketinin yolcuda kalan parçası",
+    "example": "They gave me this claim tag at check-in.",
+    "exampleTr": "Check-in'de bana bu bagaj fişini verdiler.",
+    "level": "TRAVEL",
+    "tags": [
+      "travel"
+    ],
+    "tipTr": "Bankoda verilen küçük barkodlu parçadır. Bavul kaybolursa ilk bu istenir."
+  },
+  {
+    "english": "damaged",
+    "turkish": "hasarlı, zarar görmüş",
+    "example": "My suitcase is damaged. One wheel is gone.",
+    "exampleTr": "Bavulum hasarlı. Bir tekerleği yok.",
+    "level": "TRAVEL",
+    "tags": [
+      "travel"
+    ]
+  },
+  {
+    "english": "belongings",
+    "turkish": "kişisel eşyalar",
+    "example": "Please don't leave your belongings on the plane.",
+    "exampleTr": "Lütfen eşyalarınızı uçakta bırakmayın.",
+    "level": "TRAVEL",
+    "tags": [
+      "travel"
+    ],
+    "tipTr": "Hep çoğul kullanılır."
+  },
+  {
+    "english": "reference number",
+    "turkish": "takip numarası, başvuru numarası",
+    "example": "Can I have a reference number for my report?",
+    "exampleTr": "Kaydım için bir takip numarası alabilir miyim?",
+    "level": "TRAVEL",
+    "tags": [
+      "travel"
+    ]
+  },
+  {
+    "english": "lost and found",
+    "turkish": "kayıp eşya bürosu",
+    "example": "I left my jacket there. Is there a lost and found?",
+    "exampleTr": "Ceketimi orada unuttum. Kayıp eşya bürosu var mı?",
+    "level": "TRAVEL",
+    "tags": [
+      "travel"
+    ],
+    "tipTr": "ABD'de kullanım budur. İngiltere'de \"lost property\" denir."
+  },
+  {
+    "english": "front desk",
+    "turkish": "resepsiyon",
+    "example": "Please call the front desk if you need anything.",
+    "exampleTr": "Bir şeye ihtiyacınız olursa resepsiyonu arayın.",
+    "level": "TRAVEL",
+    "tags": [
+      "travel"
+    ],
+    "tipTr": "ABD'de otelde \"front desk\" denir; \"reception\" da anlaşılır."
+  },
+  {
+    "english": "key card",
+    "turkish": "kart anahtar",
+    "example": "My key card isn't working. Can you check it?",
+    "exampleTr": "Kart anahtarım çalışmıyor. Bakar mısınız?",
+    "level": "TRAVEL",
+    "tags": [
+      "travel"
+    ]
+  },
+  {
+    "english": "check out",
+    "turkish": "(otelden) çıkış yapmak",
+    "example": "We're checking out tomorrow morning.",
+    "exampleTr": "Yarın sabah çıkış yapıyoruz.",
+    "level": "TRAVEL",
+    "tags": [
+      "travel"
+    ],
+    "tipTr": "Fiil ayrı yazılır. İsim tek sözcüktür: \"Checkout is at eleven.\""
+  },
+  {
+    "english": "air conditioner",
+    "turkish": "klima",
+    "example": "The air conditioner makes a strange noise.",
+    "exampleTr": "Klimadan garip bir ses geliyor.",
+    "level": "TRAVEL",
+    "tags": [
+      "travel"
+    ],
+    "tipTr": "Kısaca \"AC\" denir: \"The AC is broken.\""
+  },
+  {
+    "english": "hot water",
+    "turkish": "sıcak su",
+    "example": "There's no hot water in my room.",
+    "exampleTr": "Odamda sıcak su yok.",
+    "level": "TRAVEL",
+    "tags": [
+      "travel"
+    ]
+  },
+  {
+    "english": "leak",
+    "turkish": "su sızdırmak, akıtmak; sızıntı",
+    "example": "The bathroom sink is leaking.",
+    "exampleTr": "Banyodaki lavabo su sızdırıyor.",
+    "level": "TRAVEL",
+    "tags": [
+      "travel"
+    ]
+  },
+  {
+    "english": "housekeeping",
+    "turkish": "(otelde) kat hizmetleri, oda temizliği",
+    "example": "Can housekeeping clean the room now?",
+    "exampleTr": "Kat hizmetleri odayı şimdi temizleyebilir mi?",
+    "level": "TRAVEL",
+    "tags": [
+      "travel"
+    ]
+  },
+  {
+    "english": "switch rooms",
+    "turkish": "oda değiştirmek",
+    "example": "It's too loud here. Can we switch rooms?",
+    "exampleTr": "Burası çok gürültülü. Oda değiştirebilir miyiz?",
+    "level": "TRAVEL",
+    "tags": [
+      "travel"
+    ],
+    "tipTr": "\"change rooms\" da olur. \"rooms\" çoğul kalır, çünkü iki oda söz konusu."
+  },
+  {
+    "english": "directions",
+    "turkish": "yol tarifi",
+    "example": "Could you give me directions to the museum?",
+    "exampleTr": "Bana müzenin yolunu tarif eder misiniz?",
+    "level": "TRAVEL",
+    "tags": [
+      "travel"
+    ],
+    "tipTr": "Hep çoğul: \"give directions\", \"follow the directions\". Tekil \"direction\" yalnız yön demektir."
+  },
+  {
+    "english": "straight ahead",
+    "turkish": "dümdüz ileride, düz",
+    "example": "Go straight ahead until you see the river.",
+    "exampleTr": "Nehri görene kadar düz git.",
+    "level": "TRAVEL",
+    "tags": [
+      "travel"
+    ]
+  },
+  {
+    "english": "block",
+    "turkish": "(iki sokak arası) blok, bir sokak boyu",
+    "example": "It's three blocks from here, on the left.",
+    "exampleTr": "Buradan üç sokak ötede, solda.",
+    "level": "TRAVEL",
+    "tags": [
+      "travel"
+    ],
+    "tipTr": "ABD'de mesafe metreyle değil blokla söylenir: \"It's two blocks away.\""
+  },
+  {
+    "english": "traffic light",
+    "turkish": "trafik ışığı",
+    "example": "Turn right at the second traffic light.",
+    "exampleTr": "İkinci trafik ışığından sağa dön.",
+    "level": "TRAVEL",
+    "tags": [
+      "travel"
+    ]
+  },
+  {
+    "english": "crosswalk",
+    "turkish": "yaya geçidi",
+    "example": "Use the crosswalk. The cars are fast here.",
+    "exampleTr": "Yaya geçidini kullan. Burada arabalar hızlı.",
+    "level": "TRAVEL",
+    "tags": [
+      "travel"
+    ]
+  },
+  {
+    "english": "across from",
+    "turkish": "-in karşısında",
+    "example": "The bank is across from the train station.",
+    "exampleTr": "Banka tren istasyonunun karşısında.",
+    "level": "TRAVEL",
+    "tags": [
+      "travel"
+    ],
+    "tipTr": "ABD kullanımıdır. \"in front of\" karşısında değil, önünde demektir."
+  },
+  {
+    "english": "walking distance",
+    "turkish": "yürüme mesafesi",
+    "example": "Is the beach within walking distance?",
+    "exampleTr": "Plaj yürüme mesafesinde mi?",
+    "level": "TRAVEL",
+    "tags": [
+      "travel"
+    ],
+    "tipTr": "\"within walking distance\" kalıbıyla söylenir."
+  },
+  {
+    "english": "one-way ticket",
+    "turkish": "tek yön bilet",
+    "example": "I just need a one-way ticket.",
+    "exampleTr": "Bana yalnızca tek yön bilet lazım.",
+    "level": "TRAVEL",
+    "tags": [
+      "travel"
+    ]
+  },
+  {
+    "english": "round trip",
+    "turkish": "gidiş-dönüş",
+    "example": "How much is a round trip to Boston?",
+    "exampleTr": "Boston'a gidiş-dönüş ne kadar?",
+    "level": "TRAVEL",
+    "tags": [
+      "travel"
+    ],
+    "tipTr": "İsimden önce tire alır: \"a round-trip ticket\". İngiltere'de \"return ticket\" denir."
+  },
+  {
+    "english": "ticket machine",
+    "turkish": "bilet makinesi",
+    "example": "The ticket machine only takes cards.",
+    "exampleTr": "Bilet makinesi yalnızca kart alıyor.",
+    "level": "TRAVEL",
+    "tags": [
+      "travel"
+    ]
+  },
+  {
+    "english": "transit card",
+    "turkish": "ulaşım kartı",
+    "example": "Where can I add money to my transit card?",
+    "exampleTr": "Ulaşım kartıma nereden para yükleyebilirim?",
+    "level": "TRAVEL",
+    "tags": [
+      "travel"
+    ],
+    "tipTr": "Çoğu şehirde kartın kendi adı vardır (Londra'da \"Oyster\", New York'ta \"OMNY\"). Görevliye \"transit card\" dersen genellikle anlaşılır ama tabelada ve makinede yerel adını ararsın."
+  },
+  {
+    "english": "meter",
+    "turkish": "taksimetre",
+    "example": "Could you turn on the meter, please?",
+    "exampleTr": "Taksimetreyi açar mısınız lütfen?",
+    "level": "TRAVEL",
+    "tags": [
+      "travel"
+    ]
+  },
+  {
+    "english": "trunk",
+    "turkish": "(arabada) bagaj",
+    "example": "Can you put my suitcase in the trunk?",
+    "exampleTr": "Bavulumu bagaja koyar mısınız?",
+    "level": "TRAVEL",
+    "tags": [
+      "travel"
+    ],
+    "tipTr": "ABD kullanımıdır, İngiltere'de \"boot\" denir."
+  },
+  {
+    "english": "server",
+    "turkish": "garson (kadın ya da erkek)",
+    "example": "Our server was really friendly.",
+    "exampleTr": "Garsonumuz çok cana yakındı.",
+    "level": "TRAVEL",
+    "tags": [
+      "travel"
+    ],
+    "tipTr": "ABD'de cinsiyet belirtmeyen bu sözcük \"waiter/waitress\" yerine yaygındır."
+  },
+  {
+    "english": "appetizer",
+    "turkish": "başlangıç yemeği, meze",
+    "example": "Let's share an appetizer first.",
+    "exampleTr": "Önce bir başlangıç paylaşalım.",
+    "level": "TRAVEL",
+    "tags": [
+      "travel"
+    ],
+    "tipTr": "Dikkat: ABD'de \"entrée\" başlangıç değil, ana yemektir."
+  },
+  {
+    "english": "side dish",
+    "turkish": "yan yemek, garnitür",
+    "example": "Does it come with a side dish?",
+    "exampleTr": "Yanında garnitür geliyor mu?",
+    "level": "TRAVEL",
+    "tags": [
+      "travel"
+    ]
+  },
+  {
+    "english": "well done",
+    "turkish": "(et için) iyi pişmiş",
+    "example": "I'd like my steak well done, please.",
+    "exampleTr": "Bifteğimi iyi pişmiş istiyorum lütfen.",
+    "level": "TRAVEL",
+    "tags": [
+      "travel"
+    ],
+    "tipTr": "Sıra şöyle: rare (az), medium (orta), well done (iyi pişmiş)."
+  },
+  {
+    "english": "tap water",
+    "turkish": "musluk suyu",
+    "example": "Just tap water for me, please.",
+    "exampleTr": "Bana yalnızca musluk suyu lütfen.",
+    "level": "TRAVEL",
+    "tags": [
+      "travel"
+    ],
+    "tipTr": "ABD'de restoranda ücretsiz gelir ve bunu istemek ayıp değildir."
+  },
+  {
+    "english": "check",
+    "turkish": "(restoranda) hesap",
+    "example": "Could we get the check, please?",
+    "exampleTr": "Hesabı alabilir miyiz lütfen?",
+    "level": "TRAVEL",
+    "tags": [
+      "travel"
+    ],
+    "tipTr": "ABD'de \"check\", İngiltere'de \"bill\" denir. Fiil olan \"check\" (kontrol etmek) ile karıştırma."
+  },
+  {
+    "english": "service charge",
+    "turkish": "servis ücreti",
+    "example": "Is the service charge included in the total?",
+    "exampleTr": "Toplama servis ücreti dahil mi?",
+    "level": "TRAVEL",
+    "tags": [
+      "travel"
+    ],
+    "tipTr": "Hesapta varsa ayrıca bahşiş bırakmak zorunda değilsin."
+  },
+  {
+    "english": "overcharge",
+    "turkish": "fazla para almak",
+    "example": "I think you overcharged us for the drinks.",
+    "exampleTr": "Sanırım içecekler için bizden fazla aldınız.",
+    "level": "TRAVEL",
+    "tags": [
+      "travel"
+    ]
+  },
+  {
+    "english": "undercooked",
+    "turkish": "az pişmiş, içi çiğ kalmış",
+    "example": "The chicken is undercooked. It's pink inside.",
+    "exampleTr": "Tavuk iyi pişmemiş. İçi pembe.",
+    "level": "TRAVEL",
+    "tags": [
+      "travel"
+    ]
+  },
+  {
+    "english": "send back",
+    "turkish": "(yemeği) geri göndermek",
+    "example": "I had to send back my soup because it was cold.",
+    "exampleTr": "Çorbam soğuk olduğu için geri göndermek zorunda kaldım.",
+    "level": "TRAVEL",
+    "tags": [
+      "travel"
+    ]
+  },
+  {
+    "english": "declined",
+    "turkish": "(kart için) reddedilmiş",
+    "example": "My card was declined. Can I try another one?",
+    "exampleTr": "Kartım geçmedi. Başka bir tane deneyebilir miyim?",
+    "level": "TRAVEL",
+    "tags": [
+      "travel"
+    ]
+  },
+  {
+    "english": "leftover",
+    "turkish": "(yemekten) artan, kalan",
+    "example": "We had leftover pizza for breakfast.",
+    "exampleTr": "Kahvaltıda dünden kalan pizzayı yedik.",
+    "level": "TRAVEL",
+    "tags": [
+      "travel"
+    ],
+    "tipTr": "İsim olarak çoğuldur: \"Can I take the leftovers home?\""
+  },
+  {
+    "english": "to-go box",
+    "turkish": "paket kutusu",
+    "example": "Can I get a to-go box for this?",
+    "exampleTr": "Bunun için bir paket kutusu alabilir miyim?",
+    "level": "TRAVEL",
+    "tags": [
+      "travel"
+    ],
+    "tipTr": "ABD'de kalan yemeği paket yaptırmak çok olağandır."
+  },
+  {
+    "english": "fitting room",
+    "turkish": "deneme kabini",
+    "example": "The fitting rooms are at the back.",
+    "exampleTr": "Deneme kabinleri arkada.",
+    "level": "TRAVEL",
+    "tags": [
+      "travel"
+    ]
+  },
+  {
+    "english": "price tag",
+    "turkish": "fiyat etiketi",
+    "example": "There's no price tag on this bag.",
+    "exampleTr": "Bu çantada fiyat etiketi yok.",
+    "level": "TRAVEL",
+    "tags": [
+      "travel"
+    ]
+  },
+  {
+    "english": "on sale",
+    "turkish": "indirimde",
+    "example": "These boots are on sale this week.",
+    "exampleTr": "Bu botlar bu hafta indirimde.",
+    "level": "TRAVEL",
+    "tags": [
+      "travel"
+    ],
+    "tipTr": "\"for sale\" ise satılık demektir: \"The house is for sale.\""
+  },
+  {
+    "english": "sales tax",
+    "turkish": "(ABD'de) satış vergisi",
+    "example": "Is the sales tax already in this price?",
+    "exampleTr": "Satış vergisi bu fiyata dahil mi?",
+    "level": "TRAVEL",
+    "tags": [
+      "travel"
+    ],
+    "tipTr": "ABD'nin çoğu yerinde etikette vergi yazmaz; kasada fiyat biraz artar."
+  },
+  {
+    "english": "cashier",
+    "turkish": "kasiyer, kasa görevlisi",
+    "example": "Please pay the cashier by the door.",
+    "exampleTr": "Lütfen kapının yanındaki kasaya ödeyin.",
+    "level": "TRAVEL",
+    "tags": [
+      "travel"
+    ]
+  },
+  {
+    "english": "store credit",
+    "turkish": "mağaza çeki, mağazada geçerli iade tutarı",
+    "example": "They only gave me store credit, not cash.",
+    "exampleTr": "Bana para değil, yalnızca mağaza çeki verdiler.",
+    "level": "TRAVEL",
+    "tags": [
+      "travel"
+    ],
+    "tipTr": "Bu bir taksit ya da kredi değildir; iade tutarını o mağazada harcarsın."
+  },
+  {
+    "english": "final sale",
+    "turkish": "iadesi ve değişimi olmayan satış",
+    "example": "Sorry, these are final sale. No returns.",
+    "exampleTr": "Üzgünüm, bunların iadesi yok.",
+    "level": "TRAVEL",
+    "tags": [
+      "travel"
+    ]
+  },
+  {
+    "english": "rental car",
+    "turkish": "kiralık araba",
+    "example": "We picked up our rental car at the airport.",
+    "exampleTr": "Kiralık arabamızı havaalanından aldık.",
+    "level": "TRAVEL",
+    "tags": [
+      "travel"
+    ]
+  },
+  {
+    "english": "driver's license",
+    "turkish": "ehliyet, sürücü belgesi",
+    "example": "Here's my driver's license and my credit card.",
+    "exampleTr": "Bu ehliyetim, bu da kredi kartım.",
+    "level": "TRAVEL",
+    "tags": [
+      "travel"
+    ]
+  },
+  {
+    "english": "coverage",
+    "turkish": "(sigortada) kapsam, teminat",
+    "example": "Does this coverage include the windows and tires?",
+    "exampleTr": "Bu teminat camları ve lastikleri de içeriyor mu?",
+    "level": "TRAVEL",
+    "tags": [
+      "travel"
+    ],
+    "tipTr": "\"full coverage\" (tam kapsam) denince bile neyi içermediğini sor."
+  },
+  {
+    "english": "mileage",
+    "turkish": "gidilen mil; mil sınırı",
+    "example": "Is the mileage unlimited, or is there a limit?",
+    "exampleTr": "Mil sınırsız mı, yoksa bir sınır var mı?",
+    "level": "TRAVEL",
+    "tags": [
+      "travel"
+    ],
+    "tipTr": "Bir mil yaklaşık 1,6 kilometredir."
+  },
+  {
+    "english": "hidden fee",
+    "turkish": "gizli ücret, sonradan çıkan ücret",
+    "example": "I want to be sure there are no hidden fees.",
+    "exampleTr": "Sonradan ücret çıkmayacağından emin olmak istiyorum.",
+    "level": "TRAVEL",
+    "tags": [
+      "travel"
+    ]
+  },
+  {
+    "english": "dent",
+    "turkish": "(kaportada) göçük, ezik",
+    "example": "There's a small dent on the back door.",
+    "exampleTr": "Arka kapıda küçük bir göçük var.",
+    "level": "TRAVEL",
+    "tags": [
+      "travel"
+    ]
+  },
+  {
+    "english": "toll",
+    "turkish": "(yol, köprü) geçiş ücreti",
+    "example": "Do I have to pay the tolls in cash?",
+    "exampleTr": "Geçiş ücretlerini nakit mi ödemem gerekiyor?",
+    "level": "TRAVEL",
+    "tags": [
+      "travel"
+    ]
+  },
+  {
+    "english": "flat tire",
+    "turkish": "patlak lastik",
+    "example": "We got a flat tire on the highway.",
+    "exampleTr": "Otoyolda lastiğimiz patladı.",
+    "level": "TRAVEL",
+    "tags": [
+      "travel"
+    ],
+    "tipTr": "\"get a flat\" ya da \"have a flat\" diye kısaltılır."
+  },
+  {
+    "english": "day trip",
+    "turkish": "günübirlik gezi",
+    "example": "We took a day trip to the lake.",
+    "exampleTr": "Göle günübirlik gittik.",
+    "level": "TRAVEL",
+    "tags": [
+      "travel"
+    ]
+  },
+  {
+    "english": "itinerary",
+    "turkish": "gezi programı, güzergâh",
+    "example": "The itinerary looks full. Is there any free time?",
+    "exampleTr": "Program dolu görünüyor. Serbest zaman var mı?",
+    "level": "TRAVEL",
+    "tags": [
+      "travel"
+    ]
+  },
+  {
+    "english": "per person",
+    "turkish": "kişi başı",
+    "example": "Is the price per person or for the whole group?",
+    "exampleTr": "Fiyat kişi başı mı, yoksa bütün grup için mi?",
+    "level": "TRAVEL",
+    "tags": [
+      "travel"
+    ]
+  },
+  {
+    "english": "admission",
+    "turkish": "giriş ücreti, giriş",
+    "example": "Admission is free on the first Sunday.",
+    "exampleTr": "İlk pazar giriş ücretsiz.",
+    "level": "TRAVEL",
+    "tags": [
+      "travel"
+    ],
+    "tipTr": "\"admission fee\" ve \"entrance fee\" aynı işi görür."
+  },
+  {
+    "english": "skip the line",
+    "turkish": "sıra beklemeden girmek",
+    "example": "With this ticket, you can skip the line.",
+    "exampleTr": "Bu biletle sıra beklemeden girebilirsiniz.",
+    "level": "TRAVEL",
+    "tags": [
+      "travel"
+    ]
+  },
+  {
+    "english": "meeting point",
+    "turkish": "buluşma noktası",
+    "example": "The meeting point is in front of the fountain.",
+    "exampleTr": "Buluşma noktası çeşmenin önü.",
+    "level": "TRAVEL",
+    "tags": [
+      "travel"
+    ]
+  },
+  {
+    "english": "sold out",
+    "turkish": "biletleri tükenmiş",
+    "example": "The morning tour is sold out.",
+    "exampleTr": "Sabah turunun biletleri tükendi.",
+    "level": "TRAVEL",
+    "tags": [
+      "travel"
+    ]
+  },
+  {
+    "english": "cancellation policy",
+    "turkish": "iptal koşulları",
+    "example": "What's your cancellation policy if the weather is bad?",
+    "exampleTr": "Hava kötü olursa iptal koşullarınız ne?",
+    "level": "TRAVEL",
+    "tags": [
+      "travel"
+    ]
+  },
+  {
+    "english": "snatch",
+    "turkish": "kapıp kaçmak",
+    "example": "A man on a scooter snatched her bag.",
+    "exampleTr": "Skuterli bir adam çantasını kapıp kaçtı.",
+    "level": "TRAVEL",
+    "tags": [
+      "travel"
+    ]
+  },
+  {
+    "english": "wallet",
+    "turkish": "cüzdan",
+    "example": "My wallet was in my back pocket.",
+    "exampleTr": "Cüzdanım arka cebimdeydi.",
+    "level": "TRAVEL",
+    "tags": [
+      "travel"
+    ]
+  },
+  {
+    "english": "valuables",
+    "turkish": "değerli eşyalar",
+    "example": "We keep our valuables in the hotel safe.",
+    "exampleTr": "Değerli eşyalarımızı otelin kasasında tutuyoruz.",
+    "level": "TRAVEL",
+    "tags": [
+      "travel"
+    ]
+  },
+  {
+    "english": "security camera",
+    "turkish": "güvenlik kamerası",
+    "example": "Is there a security camera near the entrance?",
+    "exampleTr": "Girişin yakınında güvenlik kamerası var mı?",
+    "level": "TRAVEL",
+    "tags": [
+      "travel"
+    ]
+  },
+  {
+    "english": "police report",
+    "turkish": "polis tutanağı",
+    "example": "My insurance company needs a police report.",
+    "exampleTr": "Sigorta şirketim polis tutanağı istiyor.",
+    "level": "TRAVEL",
+    "tags": [
+      "travel"
+    ],
+    "tipTr": "\"file a police report\": tutanak tutturmak. Sigorta ve konsolosluk işleri için kopyasını iste."
+  },
+  {
+    "english": "consulate",
+    "turkish": "konsolosluk",
+    "example": "The Turkish consulate is closed on weekends.",
+    "exampleTr": "Türk konsolosluğu hafta sonları kapalı.",
+    "level": "TRAVEL",
+    "tags": [
+      "travel"
+    ],
+    "tipTr": "Pasaport işlerine çoğu zaman büyükelçilik değil, bulunduğun bölgenin konsolosluğu bakar."
+  },
+  {
+    "english": "emergency travel document",
+    "turkish": "geçici seyahat belgesi (pasaport yerine)",
+    "example": "I need an emergency travel document to fly home.",
+    "exampleTr": "Eve uçabilmek için geçici seyahat belgesine ihtiyacım var.",
+    "level": "TRAVEL",
+    "tags": [
+      "travel"
+    ]
+  },
+  {
+    "english": "proof of identity",
+    "turkish": "kimliğini kanıtlayan belge",
+    "example": "What can I use as proof of identity?",
+    "exampleTr": "Kimliğimi kanıtlamak için ne kullanabilirim?",
+    "level": "TRAVEL",
+    "tags": [
+      "travel"
+    ]
+  },
+  {
+    "english": "national ID",
+    "turkish": "(devletin verdiği) kimlik kartı",
+    "example": "I still have my national ID with me.",
+    "exampleTr": "Kimlik kartım hâlâ yanımda.",
+    "level": "TRAVEL",
+    "tags": [
+      "travel"
+    ]
+  },
+  {
+    "english": "photocopy",
+    "turkish": "fotokopi",
+    "example": "I have a photocopy of my passport.",
+    "exampleTr": "Pasaportumun fotokopisi var.",
+    "level": "TRAVEL",
+    "tags": [
+      "travel"
+    ]
+  },
+  {
+    "english": "passport photo",
+    "turkish": "vesikalık, pasaport fotoğrafı",
+    "example": "Where can I get a passport photo near here?",
+    "exampleTr": "Buralarda nerede vesikalık çektirebilirim?",
+    "level": "TRAVEL",
+    "tags": [
+      "travel"
+    ]
+  },
+  {
+    "english": "fill out",
+    "turkish": "(form) doldurmak",
+    "example": "Please fill out both sides of the form.",
+    "exampleTr": "Lütfen formun iki yüzünü de doldurun.",
+    "level": "TRAVEL",
+    "tags": [
+      "travel"
+    ]
+  },
+  {
+    "english": "processing time",
+    "turkish": "işlem süresi",
+    "example": "What's the normal processing time?",
+    "exampleTr": "Normalde işlem ne kadar sürüyor?",
+    "level": "TRAVEL",
+    "tags": [
+      "travel"
+    ]
+  },
+  {
+    "english": "missed connection",
+    "turkish": "kaçırılan aktarma uçuşu",
+    "example": "We need help with a missed connection.",
+    "exampleTr": "Kaçırdığımız bir aktarma için yardıma ihtiyacımız var.",
+    "level": "TRAVEL",
+    "tags": [
+      "travel"
+    ]
+  },
+  {
+    "english": "layover",
+    "turkish": "aktarma arasındaki bekleme",
+    "example": "We have a three-hour layover in Frankfurt.",
+    "exampleTr": "Frankfurt'ta üç saat aktarma bekleyeceğiz.",
+    "level": "TRAVEL",
+    "tags": [
+      "travel"
+    ],
+    "tipTr": "Uzun ve gece kalmalı olana \"stopover\" da denir."
+  },
+  {
+    "english": "stranded",
+    "turkish": "(yolda) mahsur kalmış",
+    "example": "Hundreds of passengers were stranded by the storm.",
+    "exampleTr": "Yüzlerce yolcu fırtına yüzünden mahsur kaldı.",
+    "level": "TRAVEL",
+    "tags": [
+      "travel"
+    ]
+  },
+  {
+    "english": "rebook",
+    "turkish": "başka bir uçuşa yeniden yer ayırmak",
+    "example": "They rebooked me on a flight at six.",
+    "exampleTr": "Beni saat altıdaki uçağa aldılar.",
+    "level": "TRAVEL",
+    "tags": [
+      "travel"
+    ]
+  },
+  {
+    "english": "reroute",
+    "turkish": "başka bir güzergâhtan göndermek",
+    "example": "Can you reroute me through another city?",
+    "exampleTr": "Beni başka bir şehir üzerinden gönderebilir misiniz?",
+    "level": "TRAVEL",
+    "tags": [
+      "travel"
+    ]
+  },
+  {
+    "english": "standby",
+    "turkish": "(uçuşta) yedek yolcu listesi",
+    "example": "I'm on standby for the next flight.",
+    "exampleTr": "Bir sonraki uçuş için yedek listesindeyim.",
+    "level": "TRAVEL",
+    "tags": [
+      "travel"
+    ],
+    "tipTr": "Yer kalırsa binersin, garantisi yoktur."
+  },
+  {
+    "english": "fine print",
+    "turkish": "sözleşmedeki küçük yazılar",
+    "example": "Always read the fine print before you accept a voucher.",
+    "exampleTr": "Çeki kabul etmeden önce küçük yazıları mutlaka oku.",
+    "level": "TRAVEL",
+    "tags": [
+      "travel"
+    ]
+  },
+  {
+    "english": "entitled",
+    "turkish": "hakkı olan",
+    "example": "I believe I'm entitled to a full refund.",
+    "exampleTr": "Tam iade hakkım olduğunu düşünüyorum.",
+    "level": "TRAVEL",
+    "tags": [
+      "travel"
+    ],
+    "tipTr": "\"be entitled to\": hakkı olmak. Kişi için tek başına \"He's so entitled\" ise \"her şeyi hak görüyor\" diye eleştiridir."
+  },
+  {
+    "english": "claim",
+    "turkish": "hak talebi, tazminat başvurusu",
+    "example": "I filed a claim with the airline last month.",
+    "exampleTr": "Geçen ay havayoluna talepte bulundum.",
+    "level": "TRAVEL",
+    "tags": [
+      "travel"
+    ],
+    "tipTr": "\"file a claim\" ya da \"make a claim\" denir."
+  },
+  {
+    "english": "circumstances",
+    "turkish": "koşullar, durum",
+    "example": "They blamed extraordinary circumstances for the delay.",
+    "exampleTr": "Gecikme için olağanüstü koşulları gerekçe gösterdiler.",
+    "level": "TRAVEL",
+    "tags": [
+      "travel"
+    ],
+    "tipTr": "Havayolları tazminatı çoğu zaman \"extraordinary circumstances\" diyerek reddeder; ne olduğunu sormak hakkındır."
+  },
+  {
+    "english": "reimburse",
+    "turkish": "(yapılan harcamayı) geri ödemek",
+    "example": "Will you reimburse me for the hotel?",
+    "exampleTr": "Otel masrafımı geri ödeyecek misiniz?",
+    "level": "TRAVEL",
+    "tags": [
+      "travel"
+    ],
+    "tipTr": "\"reimburse someone for something\". \"refund\" bilet parasının iadesi, \"reimburse\" cebinden çıkanın ödenmesidir."
+  },
+  {
+    "english": "out of pocket",
+    "turkish": "kendi cebinden",
+    "example": "I paid for the taxi out of pocket.",
+    "exampleTr": "Taksiyi kendi cebimden ödedim.",
+    "level": "TRAVEL",
+    "tags": [
+      "travel"
+    ]
+  },
+  {
+    "english": "voucher",
+    "turkish": "kupon, çek",
+    "example": "They offered me a travel voucher instead of cash.",
+    "exampleTr": "Bana para yerine seyahat çeki teklif ettiler.",
+    "level": "TRAVEL",
+    "tags": [
+      "travel"
+    ]
+  },
+  {
+    "english": "in writing",
+    "turkish": "yazılı olarak",
+    "example": "Could I have that in writing, please?",
+    "exampleTr": "Bunu yazılı olarak alabilir miyim lütfen?",
+    "level": "TRAVEL",
+    "tags": [
+      "travel"
+    ]
+  }
+]

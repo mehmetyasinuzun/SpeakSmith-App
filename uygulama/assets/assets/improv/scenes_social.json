@@ -109,7 +109,7 @@
     ],
     "turns": 4,
     "usefulPhrases": [
-      "I'm so sorry — I have no excuse.",
+      "I'm so sorry. I have no excuse.",
       "You must be freezing.",
       "Let me get this one.",
       "It won't happen again."
@@ -135,7 +135,7 @@
     "usefulPhrases": [
       "Would you mind if we did it differently?",
       "I only had the soup.",
-      "Let me just chip in for my bit.",
+      "Let me just pay for my share.",
       "I don't want to make it awkward."
     ]
   },
@@ -182,7 +182,7 @@
     "turns": 5,
     "usefulPhrases": [
       "You both have a point.",
-      "Can we park this for now?",
+      "Can we drop this for now?",
       "Let's not spoil a good dinner.",
       "On a lighter note..."
     ]
@@ -232,7 +232,7 @@
       "I'm not good at this, but...",
       "You've been there for everything.",
       "This isn't goodbye for good.",
-      "Come and visit — I mean it."
+      "Come and visit. I mean it."
     ]
   },
   {
@@ -265,7 +265,7 @@
     "titleTr": "Yeni işe tebrik",
     "titleEn": "Congrats on the new job",
     "briefTr": "En yakın arkadaşın aylardır istediği işe sonunda kabul edildiğini müjdeliyor. Onu içtenlikle tebrik et, yeni işiyle ilgili birkaç soru sor ve bunu birlikte kutlamayı teklif et.",
-    "sceneEn": "A best friend shares the news that they have finally got the job they have wanted for months.",
+    "sceneEn": "A best friend shares the news that they have finally gotten the job they have wanted for months.",
     "goalEn": "congratulate them warmly, ask a couple of questions about the new job and suggest celebrating together",
     "partnerRole": "best friend who is excited and a little nervous about starting",
     "userRole": "friend hearing the good news",
@@ -289,9 +289,9 @@
     "titleTr": "Hasta arkadaşı aramak",
     "titleEn": "Checking on a sick friend",
     "briefTr": "Arkadaşın iki gündür grip yüzünden evden çıkamıyor ve yalnız yaşıyor. Onu ara, nasıl olduğunu sor ve marketten ihtiyacı olan şeyleri götürmeyi teklif et.",
-    "sceneEn": "The learner phones a friend who lives alone and has been stuck at home with flu for two days.",
+    "sceneEn": "The learner calls a friend who lives alone and has been stuck at home with the flu for two days.",
     "goalEn": "ask how they are, show you care and offer to bring them what they need from the shop",
-    "partnerRole": "friend with flu who does not like asking for help",
+    "partnerRole": "friend with the flu who does not like asking for help",
     "userRole": "friend calling to check in",
     "level": "A2",
     "tags": [
@@ -398,7 +398,7 @@
     "turns": 4,
     "usefulPhrases": [
       "I have to tell you something.",
-      "I dropped it — I'm really sorry.",
+      "I dropped it. I'm really sorry.",
       "I'll pay for the repair.",
       "What would you prefer?"
     ]
@@ -446,7 +446,7 @@
     "turns": 4,
     "usefulPhrases": [
       "I should mention something.",
-      "I'm allergic to peanuts — quite badly.",
+      "I'm severely allergic to peanuts.",
       "Please don't change everything for me.",
       "I could bring a dish."
     ]
@@ -472,7 +472,7 @@
       "Mind if I join you?",
       "How do you all know Sam?",
       "Sorry, I didn't catch your name.",
-      "No way — me too!"
+      "No way, me too!"
     ]
   },
   {
@@ -505,7 +505,7 @@
     "titleTr": "Düğüne gidemiyorsun",
     "titleEn": "Missing a friend's wedding",
     "briefTr": "Üniversiteden yakın arkadaşın yurt dışında evleniyor ama düğün tarihi bitirme sınavınla çakışıyor, uçak biletleri de çok pahalı. Gelemeyeceğini ona kendin söyle, hayal kırıklığını anlayışla karşıla ve o güne başka bir şekilde ortak olmanın yolunu öner.",
-    "sceneEn": "A close friend from university is getting married abroad, but the date clashes with the learner's final exam and flights are very expensive.",
+    "sceneEn": "A close friend from college is getting married abroad, but the date clashes with the learner's final exam and flights are very expensive.",
     "goalEn": "tell them personally that you cannot come, handle their disappointment with empathy and offer another way to be part of the day",
     "partnerRole": "friend who is hurt and had counted on you being there",
     "userRole": "friend who cannot make it to the wedding",
@@ -518,7 +518,7 @@
     "turns": 4,
     "usefulPhrases": [
       "I wanted to tell you myself.",
-      "I'm gutted I can't be there.",
+      "I'm heartbroken I can't be there.",
       "The timing couldn't be worse.",
       "Let me take you both out when you're back."
     ]
@@ -544,7 +544,7 @@
       "That sounds really hard.",
       "It's not all on you.",
       "Do you want advice, or just to vent?",
-      "Why don't you stay at mine this weekend?"
+      "Why don't you stay at my place this weekend?"
     ]
   },
   {
@@ -616,7 +616,7 @@
       "I owe you an apology.",
       "There's no good excuse.",
       "I've really missed you.",
-      "Can we put a date in the diary?"
+      "Can we put a date on the calendar?"
     ]
   },
   {
@@ -640,7 +640,7 @@
       "Can we talk about your plans?",
       "It's been great having you, but...",
       "I need my space back.",
-      "Shall we say by the end of the month?"
+      "How about by the end of the month?"
     ]
   },
   {
@@ -713,6 +713,194 @@
       "I understand you're hurt.",
       "It's my birthday, and I want you both there.",
       "What if you just sat at different ends?"
+    ]
+  },
+  {
+    "id": "social_nice_weather",
+    "emoji": "☀️",
+    "titleTr": "Hava ne güzel",
+    "titleEn": "Nice weather",
+    "briefTr": "Parkta bankta oturuyorsun, yanına biri geldi ve hava çok güzel. Havadan söz et ve buraya sık gelip gelmediğini sor.",
+    "sceneEn": "The learner sits on a park bench on a sunny day and starts talking to the person next to them.",
+    "goalEn": "say something about the weather and ask if they often come here",
+    "partnerRole": "older person on the park bench",
+    "userRole": "person enjoying the sun",
+    "level": "A1",
+    "tags": [
+      "social",
+      "small-talk",
+      "weather"
+    ],
+    "turns": 3,
+    "usefulPhrases": [
+      "It's a nice day.",
+      "Do you come here often?",
+      "I like this park."
+    ]
+  },
+  {
+    "id": "social_invite_to_tea",
+    "emoji": "🫖",
+    "titleTr": "Çaya davet",
+    "titleEn": "Come over for tea",
+    "briefTr": "Arkadaşını cumartesi evine çaya çağıracaksın. Günü ve saati söyle, gelip gelemeyeceğini sor.",
+    "sceneEn": "The learner invites a friend home for tea on Saturday.",
+    "goalEn": "invite your friend for tea, and give the day and the time",
+    "partnerRole": "friend who is free after three o'clock",
+    "userRole": "person inviting a friend",
+    "level": "A1",
+    "tags": [
+      "social",
+      "invitations",
+      "plans"
+    ],
+    "turns": 3,
+    "usefulPhrases": [
+      "Are you free on Saturday?",
+      "Come to my house.",
+      "At four o'clock."
+    ]
+  },
+  {
+    "id": "social_my_family",
+    "emoji": "👨‍👩‍👦",
+    "titleTr": "Ailen ne iş yapar?",
+    "titleEn": "My family",
+    "briefTr": "Yeni arkadaşın aileni merak ediyor. Kaç kardeşin olduğunu ve ailenden birinin ne iş yaptığını anlat, sonra ona da sor.",
+    "sceneEn": "A new friend asks the learner about their family and what they do.",
+    "goalEn": "say who is in your family and what one of them does, then ask back",
+    "partnerRole": "new friend with three sisters",
+    "userRole": "person talking about their family",
+    "level": "A1",
+    "tags": [
+      "social",
+      "family",
+      "introductions"
+    ],
+    "turns": 3,
+    "usefulPhrases": [
+      "I have a brother.",
+      "She is a teacher.",
+      "Do you have a big family?"
+    ]
+  },
+  {
+    "id": "social_not_hungry",
+    "emoji": "🍰",
+    "titleTr": "Teşekkürler, doydum",
+    "titleEn": "No, thank you",
+    "briefTr": "Arkadaşının evindesin ve sana ikinci dilim keki uzatıyor ama doydun. Kekin güzel olduğunu söyle, kibarca istemediğini belirt ve su iste.",
+    "sceneEn": "At a friend's home the learner is full, says no to more cake and asks for water.",
+    "goalEn": "say that the cake is good, say no politely and ask for some water",
+    "partnerRole": "friend who baked the cake",
+    "userRole": "guest who is full",
+    "level": "A1",
+    "tags": [
+      "social",
+      "food",
+      "politeness"
+    ],
+    "turns": 3,
+    "usefulPhrases": [
+      "It's very good.",
+      "No, thank you. I'm full.",
+      "Can I have some water?"
+    ]
+  },
+  {
+    "id": "social_caring_for_mom",
+    "emoji": "⚖️",
+    "titleTr": "Annene kim bakacak?",
+    "titleEn": "Who takes care of Mom",
+    "briefTr": "Annenize iki yıldır neredeyse yalnız sen bakıyorsun, kardeşin ise yalnız bayramlarda geliyor. Eski defterleri açmadan yorulduğunu söyle ve düzenli bir iş bölümü iste.",
+    "sceneEn": "For two years the learner has looked after their mother almost alone while their sibling visits only on holidays.",
+    "goalEn": "say how tired you are without reopening old fights and agree on a regular way to share the care",
+    "partnerRole": "sibling who feels guilty and gets defensive",
+    "userRole": "sibling who does most of the work",
+    "level": "C1",
+    "tags": [
+      "social",
+      "family",
+      "difficult-conversation"
+    ],
+    "turns": 6,
+    "usefulPhrases": [
+      "I'm not here to keep score.",
+      "I'm running out of energy.",
+      "What could you take on every week?",
+      "Let's write it down."
+    ]
+  },
+  {
+    "id": "social_friend_conspiracy",
+    "emoji": "🌀",
+    "titleTr": "Komplo teorisine kapılan arkadaş",
+    "titleEn": "Down the rabbit hole",
+    "briefTr": "Eski bir arkadaşın internette okuduğu bir komplo teorisine iyice kapıldı ve ilaçlarını bırakmayı düşünüyor. Onunla alay etme ve ders verme: sorularla düşündür ve doktoruyla konuşmaya ikna et.",
+    "sceneEn": "An old friend believes something they read online and is thinking about stopping their medicine.",
+    "goalEn": "ask questions instead of lecturing and get your friend to talk to a doctor before stopping anything",
+    "partnerRole": "friend who feels that nobody listens",
+    "userRole": "worried old friend",
+    "level": "C1",
+    "tags": [
+      "social",
+      "health",
+      "persuasion"
+    ],
+    "turns": 6,
+    "usefulPhrases": [
+      "What made you start looking into this?",
+      "How would we know if that was wrong?",
+      "I'm not trying to win an argument.",
+      "Would you do one thing for me?"
+    ]
+  },
+  {
+    "id": "social_secret_you_know",
+    "emoji": "🤐",
+    "titleTr": "Bildiğin sır",
+    "titleEn": "The secret you know",
+    "briefTr": "Yakın arkadaşının sevgilisini geçen akşam başka biriyle el ele gördün. Arkadaşın şimdi düğün planlarından söz ediyor. Ona yalnız gördüğünü, yorum katmadan anlat ve yanında ol.",
+    "sceneEn": "The learner saw a close friend's partner holding hands with someone else, and the friend is now talking about wedding plans.",
+    "goalEn": "tell your friend only what you saw, without guessing, and be there for the reaction",
+    "partnerRole": "happy friend who is planning a wedding",
+    "userRole": "friend who saw something",
+    "level": "C1",
+    "tags": [
+      "social",
+      "honesty",
+      "difficult-conversation"
+    ],
+    "turns": 6,
+    "usefulPhrases": [
+      "There's something I've been going back and forth on.",
+      "I can only tell you what I saw.",
+      "I might be wrong about what it means.",
+      "I'm here either way."
+    ]
+  },
+  {
+    "id": "social_offensive_joke_table",
+    "emoji": "😬",
+    "titleTr": "Sofradaki kırıcı şaka",
+    "titleEn": "The joke that went too far",
+    "briefTr": "Yemekte bir arkadaşın, masadaki yeni gelen kişinin aksanıyla dalga geçti ve herkes sustu. Arkadaşını bir kenara çektin: onu rezil etmeden bunun neden kırıcı olduğunu anlat ve durumu düzeltmesini sağla.",
+    "sceneEn": "A friend made fun of a newcomer's accent at dinner, and the learner takes the friend aside.",
+    "goalEn": "explain why the joke hurt without humiliating your friend and get them to put it right",
+    "partnerRole": "funny friend who says that people are too sensitive",
+    "userRole": "friend who takes them aside",
+    "level": "C1",
+    "tags": [
+      "social",
+      "conflict",
+      "feedback"
+    ],
+    "turns": 6,
+    "usefulPhrases": [
+      "Can I grab you for a second?",
+      "I know you didn't mean it that way.",
+      "Put yourself in her shoes.",
+      "A quick word from you would mean a lot."
     ]
   }
 ]

@@ -51,22 +51,22 @@
       ],
       "sayPrompts": [
         {
-          "prompt": "Whose phone is this?",
-          "promptTr": "Bu kimin telefonu?",
-          "answer": "It's mine. Thank you!",
-          "answerTr": "Benim. Teşekkürler!"
+          "prompt": "You find a phone on the bus. What do you ask the people near you?",
+          "promptTr": "Otobüste bir telefon buldun. Yanındakilere ne sorarsın?",
+          "answer": "Whose phone is this? Is it yours? It isn't mine.",
+          "answerTr": "Bu kimin telefonu? Sizin mi? Benim değil."
         },
         {
-          "prompt": "Did you make this cake yourself?",
-          "promptTr": "Bu keki kendin mi yaptın?",
-          "answer": "Yes, I made it myself.",
-          "answerTr": "Evet, kendim yaptım."
+          "prompt": "Who made the food at your last party?",
+          "promptTr": "Son partinizde yemekleri kim yaptı?",
+          "answer": "My sister baked the cake herself, and I made everything else myself.",
+          "answerTr": "Pastayı kız kardeşim kendisi yaptı, geri kalan her şeyi de ben kendim yaptım."
         },
         {
-          "prompt": "Where do you want to sit?",
-          "promptTr": "Nereye oturmak istersin?",
-          "answer": "Anywhere is fine. I don't mind.",
-          "answerTr": "Herhangi bir yer olur. Fark etmez."
+          "prompt": "You can't find your keys. Where do you look?",
+          "promptTr": "Anahtarlarını bulamıyorsun. Nerelere bakarsın?",
+          "answer": "I look everywhere! They're usually somewhere silly, like the fridge.",
+          "answerTr": "Her yere bakarım! Genelde buzdolabı gibi saçma bir yerden çıkar."
         }
       ]
     },
@@ -116,22 +116,22 @@
       ],
       "sayPrompts": [
         {
-          "prompt": "Do you live alone?",
-          "promptTr": "Yalnız mı yaşıyorsun?",
-          "answer": "No, I live with my family.",
-          "answerTr": "Hayır, ailemle yaşıyorum."
+          "prompt": "Who lives in your home? Tell me about them.",
+          "promptTr": "Evinde kimler yaşıyor? Bana onları anlat.",
+          "answer": "I'm single, and I live alone. My teenage brother visits me every weekend.",
+          "answerTr": "Bekârım ve yalnız yaşıyorum. Lise çağındaki kardeşim her hafta sonu beni ziyaret eder."
         },
         {
-          "prompt": "Are you married or single?",
-          "promptTr": "Evli misin, bekâr mısın?",
-          "answer": "I'm single. I live with two friends.",
-          "answerTr": "Bekârım. İki arkadaşımla yaşıyorum."
+          "prompt": "Your friend shows you a photo of her new babies. What do you say?",
+          "promptTr": "Arkadaşın yeni doğan bebeklerinin fotoğrafını gösteriyor. Ne dersin?",
+          "answer": "Wow, twins! They're beautiful. Are they boys or girls?",
+          "answerTr": "Vay, ikizler! Çok güzeller. Kız mı, erkek mi?"
         },
         {
-          "prompt": "When is your birthday?",
-          "promptTr": "Doğum günün ne zaman?",
-          "answer": "It's in May. I was born on May 3rd.",
-          "answerTr": "Mayısta. 3 Mayıs'ta doğdum."
+          "prompt": "You work in a hotel. How do you greet an older man?",
+          "promptTr": "Bir otelde çalışıyorsun. Yaşlı bir adamı nasıl karşılarsın?",
+          "answer": "I greet him with a smile and say, \"Good evening, sir. Welcome!\"",
+          "answerTr": "Onu gülümseyerek karşılar, \"İyi akşamlar efendim, hoş geldiniz!\" derim."
         }
       ]
     },
@@ -184,20 +184,20 @@
         {
           "prompt": "What's your best friend like?",
           "promptTr": "En yakın arkadaşın nasıl biri?",
-          "answer": "She's cheerful, honest and very helpful.",
-          "answerTr": "Neşeli, dürüst ve çok yardımsever biri."
+          "answer": "She's honest and very helpful. She's a little lazy, but I love her!",
+          "answerTr": "Dürüst ve çok yardımsever. Biraz tembel ama onu çok severim!"
         },
         {
-          "prompt": "Are you shy or confident?",
-          "promptTr": "Utangaç mısın, kendine güvenen biri mi?",
-          "answer": "I'm a bit shy with new people.",
-          "answerTr": "Yeni insanlarla biraz utangacım."
+          "prompt": "Are you shy with new people, or are you confident?",
+          "promptTr": "Yeni insanlarla çekingen misin, özgüvenli mi?",
+          "answer": "I'm a little shy at first, but I'm always polite. With my friends, I never stop talking!",
+          "answerTr": "İlk başta biraz çekingenim ama hep kibarım. Arkadaşlarımla ise hiç susmam!"
         },
         {
-          "prompt": "Is your teacher strict?",
-          "promptTr": "Öğretmenin katı mı?",
-          "answer": "Yes, but she's very patient too.",
-          "answerTr": "Evet, ama çok sabırlı da."
+          "prompt": "What makes a good teacher?",
+          "promptTr": "İyi bir öğretmeni iyi yapan nedir?",
+          "answer": "A good teacher is patient and never rude. You're not afraid to ask questions.",
+          "answerTr": "İyi bir öğretmen sabırlıdır, asla kaba davranmaz. Ona soru sormaktan çekinmezsin."
         }
       ]
     },
@@ -252,20 +252,20 @@
         {
           "prompt": "Who do you look like in your family?",
           "promptTr": "Ailende kime benziyorsun?",
-          "answer": "I look like my father. We both have curly hair.",
-          "answerTr": "Babama benziyorum. İkimizin de saçı kıvırcık."
+          "answer": "I look like my father. We're both slim, and we have the same curly hair.",
+          "answerTr": "Babama benziyorum. İkimiz de inceyiz ve saçlarımız aynı şekilde kıvırcık."
         },
         {
-          "prompt": "What does your best friend look like?",
-          "promptTr": "En yakın arkadaşın nasıl görünüyor?",
-          "answer": "He's tall and slim, and he has a beard.",
-          "answerTr": "Uzun boylu ve zayıf, bir de sakalı var."
+          "prompt": "Your brother is at the airport, and your friend has to find him. What do you tell her?",
+          "promptTr": "Kardeşin havaalanında ve arkadaşının onu bulması gerekiyor. Ona ne dersin?",
+          "answer": "He's thin and middle-aged, with a long beard and a big smile.",
+          "answerTr": "Zayıf, orta yaşlı biri. Uzun sakalı var, yüzü de hep güler."
         },
         {
-          "prompt": "Does anything hurt today?",
-          "promptTr": "Bugün bir yerin ağrıyor mu?",
-          "answer": "Yes, my knee hurts a little.",
-          "answerTr": "Evet, dizim biraz ağrıyor."
+          "prompt": "You fell off your bike. What do you tell the doctor?",
+          "promptTr": "Bisikletten düştün. Doktora ne dersin?",
+          "answer": "My knee hurts, and I can't move my shoulder. There's a little blood on my ankle.",
+          "answerTr": "Dizim ağrıyor, omzumu da oynatamıyorum. Ayak bileğimde biraz kan var."
         }
       ]
     },
@@ -317,21 +317,21 @@
       "sayPrompts": [
         {
           "prompt": "Do you get along with your neighbors?",
-          "promptTr": "Komşularınla iyi geçinir misin?",
-          "answer": "Yes, we get along very well.",
-          "answerTr": "Evet, çok iyi geçiniriz."
+          "promptTr": "Komşularınla iyi geçiniyor musun?",
+          "answer": "Yes, we get along very well. They often invite me to dinner.",
+          "answerTr": "Evet, çok iyi geçiniyoruz. Beni sık sık yemeğe davet ederler."
         },
         {
-          "prompt": "What do you do after an argument with a friend?",
-          "promptTr": "Bir arkadaşınla tartıştıktan sonra ne yaparsın?",
-          "answer": "I call my friend and apologize.",
-          "answerTr": "Arkadaşımı arar ve özür dilerim."
+          "prompt": "You had an argument with a friend yesterday. Call her and apologize.",
+          "promptTr": "Dün bir arkadaşınla tartıştın. Onu ara ve özür dile.",
+          "answer": "Hi, I want to apologize for yesterday. I was tired, and I didn't want to argue. You're my best friend!",
+          "answerTr": "Selam, dün için özür dilemek istiyorum. Yorgundum, tartışmak istemedim. Sen benim en yakın arkadaşımsın!"
         },
         {
-          "prompt": "Who do you trust the most?",
-          "promptTr": "En çok kime güvenirsin?",
-          "answer": "I trust my mother the most.",
-          "answerTr": "En çok anneme güvenirim."
+          "prompt": "How did your parents or friends meet?",
+          "promptTr": "Annenle baban ya da arkadaşların nasıl tanıştı?",
+          "answer": "My parents met at work. They fell in love quickly and got married a year later.",
+          "answerTr": "Annemle babam işte tanışmış. Kısa sürede âşık olmuşlar, bir yıl sonra da evlenmişler."
         }
       ]
     },
@@ -392,20 +392,20 @@
         {
           "prompt": "How do you celebrate your birthday?",
           "promptTr": "Doğum gününü nasıl kutlarsın?",
-          "answer": "I have dinner with my family and friends.",
-          "answerTr": "Ailem ve arkadaşlarımla akşam yemeği yerim."
+          "answer": "I meet up with my friends, and we chat for hours. Last year they gave me a surprise party!",
+          "answerTr": "Arkadaşlarımla buluşurum, saatlerce sohbet ederiz. Geçen yıl bana sürpriz parti yaptılar!"
         },
         {
-          "prompt": "What was the best gift you ever got?",
-          "promptTr": "Aldığın en güzel hediye neydi?",
-          "answer": "A bike from my parents when I was ten.",
-          "answerTr": "On yaşındayken ailemden aldığım bir bisiklet."
+          "prompt": "Your friend is getting married. What do you say and do?",
+          "promptTr": "Arkadaşın evleniyor. Ne dersin, ne yaparsın?",
+          "answer": "I say, \"Congratulations!\" Then I buy a gift for the wedding.",
+          "answerTr": "\"Tebrikler!\" derim. Sonra düğün için bir hediye alırım."
         },
         {
-          "prompt": "Your friend has a new job. What do you say?",
-          "promptTr": "Arkadaşının yeni bir işi var. Ne dersin?",
-          "answer": "Congratulations! Good luck with it!",
-          "answerTr": "Tebrikler! Bol şans!"
+          "prompt": "Your best friend lives far away now. How do you stay friends?",
+          "promptTr": "En yakın arkadaşın artık uzakta yaşıyor. Arkadaşlığınızı nasıl sürdürürsünüz?",
+          "answer": "We keep in touch online and get together every summer. We tell the same old jokes!",
+          "answerTr": "İnternetten görüşür, her yaz bir araya geliriz. Hep aynı eski şakaları yaparız!"
         }
       ]
     },
@@ -462,21 +462,21 @@
       "sayPrompts": [
         {
           "prompt": "How do you feel before an exam?",
-          "promptTr": "Sınavdan önce nasıl hissedersin?",
-          "answer": "I feel nervous, so I go for a walk.",
-          "answerTr": "Gergin hissederim, o yüzden yürüyüşe çıkarım."
+          "promptTr": "Sınavdan önce kendini nasıl hissedersin?",
+          "answer": "I feel nervous and stressed. After the exam, I'm relaxed again.",
+          "answerTr": "Gergin ve stresli olurum. Sınavdan sonra yine rahatlarım."
         },
         {
-          "prompt": "What makes you stressed?",
-          "promptTr": "Seni ne strese sokar?",
-          "answer": "Traffic and long meetings make me stressed.",
-          "answerTr": "Trafik ve uzun toplantılar beni strese sokar."
+          "prompt": "What are you scared of?",
+          "promptTr": "Neden korkarsın?",
+          "answer": "I'm scared of big dogs. When I see one on the street, I get really nervous.",
+          "answerTr": "Büyük köpeklerden korkarım. Sokakta bir tane görünce çok gerilirim."
         },
         {
-          "prompt": "What are you grateful for?",
-          "promptTr": "Neye minnettarsın?",
-          "answer": "I'm grateful for my family and my friends.",
-          "answerTr": "Ailem ve arkadaşlarım için minnettarım."
+          "prompt": "Your friend didn't call you on your birthday. How do you feel?",
+          "promptTr": "Arkadaşın doğum gününde seni aramadı. Ne hissedersin?",
+          "answer": "I'm a little upset at first. Then I start to worry, so I call her.",
+          "answerTr": "Önce biraz üzülürüm. Sonra merak etmeye başlar, onu ararım."
         }
       ]
     },
@@ -526,22 +526,22 @@
       ],
       "sayPrompts": [
         {
-          "prompt": "What do you do when you have the flu?",
-          "promptTr": "Grip olduğunda ne yaparsın?",
-          "answer": "I stay in bed and drink a lot of tea.",
-          "answerTr": "Yatakta kalır, bol bol çay içerim."
+          "prompt": "Tell me about the last time you had the flu.",
+          "promptTr": "En son grip olduğun zamanı anlat.",
+          "answer": "I had the flu last winter. I had a fever and a bad cough, but I recovered in a week.",
+          "answerTr": "Geçen kış grip oldum. Ateşim vardı, çok öksürüyordum ama bir haftada iyileştim."
         },
         {
-          "prompt": "When do people call an ambulance?",
-          "promptTr": "İnsanlar ne zaman ambulans çağırır?",
-          "answer": "They call one in an emergency.",
-          "answerTr": "Acil bir durumda çağırırlar."
+          "prompt": "You see a car accident. Call for help.",
+          "promptTr": "Bir araba kazası gördün. Telefonla yardım iste.",
+          "answer": "Hello, there was a car accident on Park Street. One man is bleeding. Please send an ambulance. It's an emergency!",
+          "answerTr": "Merhaba, Park Caddesi'nde bir araba kazası oldu. Bir adamın kanaması var. Lütfen ambulans gönderin. Acil bir durum!"
         },
         {
-          "prompt": "Your friend has a bad cough. What do you say?",
-          "promptTr": "Arkadaşının kötü bir öksürüğü var. Ne dersin?",
-          "answer": "You should see a doctor. Get well soon!",
-          "answerTr": "Doktora görünmelisin. Geçmiş olsun!"
+          "prompt": "You're at the doctor with a cold. What do you say?",
+          "promptTr": "Soğuk algınlığı için doktora gittin. Ne dersin?",
+          "answer": "I have a sore throat and a bad cough. At night I can't breathe well.",
+          "answerTr": "Boğazım ağrıyor, çok da öksürüyorum. Geceleri iyi nefes alamıyorum."
         }
       ]
     },
@@ -598,22 +598,22 @@
       ],
       "sayPrompts": [
         {
-          "prompt": "Do you have any healthy habits?",
-          "promptTr": "Sağlıklı alışkanlıkların var mı?",
-          "answer": "Yes, I walk every day and go to bed early.",
-          "answerTr": "Evet, her gün yürürüm ve erken yatarım."
+          "prompt": "Do you have a healthy lifestyle?",
+          "promptTr": "Sağlıklı bir yaşam tarzın var mı?",
+          "answer": "I'm quite active. I walk ten thousand steps a day, and I don't smoke.",
+          "answerTr": "Oldukça hareketliyim. Günde on bin adım yürürüm, sigara da içmem."
         },
         {
-          "prompt": "Do you ever stay up late?",
-          "promptTr": "Hiç geç saate kadar oturur musun?",
-          "answer": "Sometimes, when I watch a good series.",
-          "answerTr": "Bazen, güzel bir dizi izlerken."
+          "prompt": "Which bad habit do you want to change? How?",
+          "promptTr": "Hangi kötü alışkanlığını değiştirmek istiyorsun? Nasıl?",
+          "answer": "I stay up too late. It's a bad habit, so I want to cut down on TV at night.",
+          "answerTr": "Çok geç saate kadar oturuyorum. Kötü bir alışkanlık, bu yüzden geceleri televizyonu azaltmak istiyorum."
         },
         {
-          "prompt": "What do you do to rest on the weekend?",
-          "promptTr": "Hafta sonu dinlenmek için ne yaparsın?",
-          "answer": "I sleep late and read a book.",
-          "answerTr": "Geç saate kadar uyurum ve kitap okurum."
+          "prompt": "How do you rest at the end of the day?",
+          "promptTr": "Günün sonunda dinlenmek için ne yaparsın?",
+          "answer": "I lie on the sofa and write in my diary. By eleven, I'm asleep.",
+          "answerTr": "Kanepeye uzanır, günlüğüme yazarım. On birde uyumuş olurum."
         }
       ]
     },
@@ -673,20 +673,20 @@
         {
           "prompt": "What sports do you like to watch?",
           "promptTr": "Hangi sporları izlemeyi seversin?",
-          "answer": "I like watching soccer and basketball.",
-          "answerTr": "Futbol ve basketbol izlemeyi severim."
+          "answer": "I'm a big soccer fan. Last night we beat Spain three to one!",
+          "answerTr": "Büyük bir futbol hayranıyım. Dün gece İspanya'yı üç bir yendik!"
         },
         {
           "prompt": "How do you stay fit?",
-          "promptTr": "Formda kalmak için ne yaparsın?",
-          "answer": "I go running three times a week.",
-          "answerTr": "Haftada üç kez koşuya çıkarım."
+          "promptTr": "Nasıl formda kalırsın?",
+          "answer": "I go running twice a week. On Sundays I cycle to the lake with a friend.",
+          "answerTr": "Haftada iki kez koşarım. Pazar günleri bir arkadaşımla bisikletle göle gideriz."
         },
         {
-          "prompt": "Are you a fan of a team?",
-          "promptTr": "Bir takımın taraftarı mısın?",
-          "answer": "Yes, I'm a big fan of my city's team.",
-          "answerTr": "Evet, şehrimin takımının büyük bir taraftarıyım."
+          "prompt": "You have a free week. Which outdoor sport do you want to try?",
+          "promptTr": "Boş bir haftan var. Hangi açık hava sporunu denemek istersin?",
+          "answer": "I want to try skiing. My cousin skis every winter, and she can teach me.",
+          "answerTr": "Kayak denemek isterim. Kuzenim her kış kayak yapar, bana öğretebilir."
         }
       ]
     },
@@ -742,22 +742,22 @@
       ],
       "sayPrompts": [
         {
-          "prompt": "What can you cook?",
-          "promptTr": "Ne pişirebilirsin?",
-          "answer": "I can make soup and bake a simple cake.",
-          "answerTr": "Çorba yapabilir ve basit bir kek pişirebilirim."
+          "prompt": "Tell me how to make your favorite soup.",
+          "promptTr": "En sevdiğin çorba nasıl yapılır, anlat.",
+          "answer": "Boil the vegetables and mix them with a little cream. Then heat the soup again.",
+          "answerTr": "Sebzeleri haşla, biraz kremayla karıştır. Sonra çorbayı yeniden ısıt."
         },
         {
-          "prompt": "What's in your refrigerator right now?",
-          "promptTr": "Şu an buzdolabında ne var?",
-          "answer": "Some milk, eggs and a bit of cheese.",
-          "answerTr": "Biraz süt, yumurta ve biraz peynir."
+          "prompt": "What was the first thing you learned to cook?",
+          "promptTr": "Yapmayı öğrendiğin ilk yemek neydi?",
+          "answer": "It was a simple cake. I mixed everything in a bowl and baked it. I still use the same recipe!",
+          "answerTr": "Basit bir kekti. Her şeyi bir kâsede karıştırıp fırında pişirdim. Hâlâ aynı tarifi kullanıyorum!"
         },
         {
-          "prompt": "Do you use recipes when you cook?",
-          "promptTr": "Yemek yaparken tarif kullanır mısın?",
-          "answer": "Yes, I always follow my mom's recipes.",
-          "answerTr": "Evet, her zaman annemin tariflerini uygularım."
+          "prompt": "What goes wrong when you cook?",
+          "promptTr": "Yemek yaparken başına ne gibi aksilikler gelir?",
+          "answer": "I fry the fish for too long, and it burns. The smell stays in the kitchen all day!",
+          "answerTr": "Balığı fazla kızartırım, yanar. Kokusu bütün gün mutfaktan çıkmaz!"
         }
       ]
     },
@@ -817,20 +817,20 @@
         {
           "prompt": "What's your favorite dessert?",
           "promptTr": "En sevdiğin tatlı ne?",
-          "answer": "I love chocolate cake and cookies.",
-          "answerTr": "Çikolatalı keki ve kurabiyeyi çok severim."
+          "answer": "I love chocolate cookies with nuts. I don't like very sweet desserts.",
+          "answerTr": "Fındıklı çikolatalı kurabiyeyi çok severim. Çok şekerli tatlıları sevmem."
         },
         {
-          "prompt": "Do you like spicy food?",
-          "promptTr": "Acı yemek sever misin?",
-          "answer": "Yes, but not too spicy.",
-          "answerTr": "Evet, ama çok acı olmasın."
+          "prompt": "What do you eat between meals?",
+          "promptTr": "Öğün aralarında ne yersin?",
+          "answer": "My usual snack is yogurt with honey. When I'm bored, I eat chips.",
+          "answerTr": "Her zamanki atıştırmalığım ballı yoğurt. Canım sıkılınca cips yerim."
         },
         {
-          "prompt": "How often do you eat out?",
-          "promptTr": "Ne sıklıkla dışarıda yersin?",
-          "answer": "We eat out about once a week.",
-          "answerTr": "Haftada bir kez kadar dışarıda yeriz."
+          "prompt": "You eat out with a friend who doesn't eat meat. What do you order?",
+          "promptTr": "Et yemeyen bir arkadaşınla dışarıda yiyorsun. Ne sipariş edersin?",
+          "answer": "She's vegetarian, so she gets the bean soup. I get the beef.",
+          "answerTr": "O vejetaryen, bu yüzden fasulye çorbası söyler. Ben de dana eti alırım."
         }
       ]
     },
@@ -887,21 +887,21 @@
       "sayPrompts": [
         {
           "prompt": "Who does the housework in your home?",
-          "promptTr": "Evinizde ev işlerini kim yapar?",
-          "answer": "We all share it. I wash the dishes.",
-          "answerTr": "Hepimiz paylaşırız. Bulaşıkları ben yıkarım."
+          "promptTr": "Evinizde ev işlerini kim yapıyor?",
+          "answer": "We share the housework. I vacuum the hall, and my brother takes out the trash.",
+          "answerTr": "Ev işlerini paylaşırız. Ben holü süpürürüm, kardeşim çöpü çıkarır."
         },
         {
-          "prompt": "What's in your living room?",
-          "promptTr": "Oturma odanızda neler var?",
-          "answer": "A sofa, a big TV and some curtains.",
-          "answerTr": "Bir kanepe, büyük bir televizyon ve perdeler."
+          "prompt": "You have a new bedroom. What do you need for it?",
+          "promptTr": "Yeni bir yatak odan var. Neye ihtiyacın var?",
+          "answer": "I need a closet, two pillows and dark curtains.",
+          "answerTr": "Bir gardıroba, iki yastığa ve koyu renk perdelere ihtiyacım var."
         },
         {
-          "prompt": "How often do you take out the trash?",
-          "promptTr": "Ne sıklıkla çöpü çıkarırsın?",
-          "answer": "Every evening, after dinner.",
-          "answerTr": "Her akşam, yemekten sonra."
+          "prompt": "Which machine in your home helps you the most?",
+          "promptTr": "Evindeki hangi makine en çok işine yarıyor?",
+          "answer": "The dishwasher, because I hate washing plates! And I can't live without my washing machine.",
+          "answerTr": "Bulaşık makinesi, çünkü tabak yıkamaktan nefret ederim! Çamaşır makinem olmadan da yaşayamam."
         }
       ]
     },
@@ -957,22 +957,22 @@
       ],
       "sayPrompts": [
         {
-          "prompt": "What do you do when something breaks at home?",
-          "promptTr": "Evde bir şey bozulunca ne yaparsın?",
-          "answer": "I try to fix it myself first.",
-          "answerTr": "Önce kendim tamir etmeye çalışırım."
+          "prompt": "Is anything broken in your home right now?",
+          "promptTr": "Şu anda evinde bozuk bir şey var mı?",
+          "answer": "Yes, the lock on the bathroom door. My dad has the right tools, so he's going to repair it.",
+          "answerTr": "Evet, banyo kapısının kilidi. Babamda gereken aletler var, o tamir edecek."
         },
         {
-          "prompt": "Do you throw away old things or keep them?",
-          "promptTr": "Eski eşyaları atar mısın, saklar mısın?",
-          "answer": "I keep some, but I throw away a lot.",
-          "answerTr": "Bazılarını saklarım ama çoğunu atarım."
+          "prompt": "Your home is full of old things. What do you throw away, and what do you keep?",
+          "promptTr": "Evin eski eşyalarla dolu. Neleri atar, neleri saklarsın?",
+          "answer": "I throw away the broken things and give some clothes to my neighbors. But I never get rid of books.",
+          "answerTr": "Bozuk olanları atar, birkaç giysiyi komşularıma veririm. Ama kitaplarımı asla elden çıkarmam."
         },
         {
-          "prompt": "What's your kitchen table made of?",
-          "promptTr": "Mutfak masan hangi malzemeden yapılmış?",
-          "answer": "It's made of wood.",
-          "answerTr": "Ahşaptan yapılmış."
+          "prompt": "What are your table and chairs made of?",
+          "promptTr": "Masan ve sandalyelerin neden yapılmış?",
+          "answer": "The table is wooden, but the chairs are metal. They're not very comfortable!",
+          "answerTr": "Masa ahşap ama sandalyeler metal. Pek rahat değiller!"
         }
       ]
     },
@@ -1024,20 +1024,20 @@
         {
           "prompt": "What do you usually wear on the weekend?",
           "promptTr": "Hafta sonu genelde ne giyersin?",
-          "answer": "Jeans, a T-shirt and sneakers.",
-          "answerTr": "Kot pantolon, tişört ve spor ayakkabı."
+          "answer": "I wear casual clothes: loose jeans, a T-shirt and sneakers.",
+          "answerTr": "Günlük kıyafetler giyerim: bol kot, tişört ve spor ayakkabı."
         },
         {
-          "prompt": "Do you wear a lot of jewelry?",
-          "promptTr": "Çok takı takar mısın?",
-          "answer": "No, just a ring and a watch.",
-          "answerTr": "Hayır, sadece bir yüzük ve bir saat."
+          "prompt": "Your cousin's wedding is tomorrow. What are you going to wear?",
+          "promptTr": "Yarın kuzeninin düğünü var. Ne giyeceksin?",
+          "answer": "I'm going to wear my dark suit and a tie. The suit is a little tight now, but it looks good.",
+          "answerTr": "Koyu renk takım elbisemi giyip kravat takacağım. Takım artık biraz dar ama güzel duruyor."
         },
         {
-          "prompt": "These shoes are too tight. What do you say in the store?",
-          "promptTr": "Bu ayakkabılar çok dar. Mağazada ne dersin?",
-          "answer": "Do you have them in a bigger size?",
-          "answerTr": "Daha büyük bedeni var mı?"
+          "prompt": "You're going out in the snow. What do you need?",
+          "promptTr": "Karda dışarı çıkıyorsun. Neye ihtiyacın var?",
+          "answer": "I need my gloves and a warm scarf. My hands get cold very fast.",
+          "answerTr": "Eldivenlerime ve sıcak bir atkıya. Ellerim çok çabuk üşür."
         }
       ]
     },
@@ -1087,22 +1087,22 @@
       ],
       "sayPrompts": [
         {
-          "prompt": "Where do you buy your groceries?",
-          "promptTr": "Market alışverişini nereden yaparsın?",
-          "answer": "At a small store near my apartment.",
-          "answerTr": "Dairemin yakınındaki küçük bir marketten."
+          "prompt": "Where do you do your shopping?",
+          "promptTr": "Alışverişini nerede yaparsın?",
+          "answer": "I go to the department store when there's a sale. I love a good bargain!",
+          "answerTr": "İndirim olunca büyük mağazaya giderim. Kelepir bir şey bulmaya bayılırım!"
         },
         {
-          "prompt": "What do you do when a new item is broken?",
-          "promptTr": "Yeni aldığın bir ürün bozuk çıkınca ne yaparsın?",
-          "answer": "I take it back and ask for a refund.",
-          "answerTr": "Geri götürür ve para iadesi isterim."
+          "prompt": "You take your new headphones back to the store because they're broken. What do you say?",
+          "promptTr": "Yeni kulaklığın bozuk çıktı, mağazaya geri götürdün. Ne dersin?",
+          "answer": "Hello, I bought these headphones yesterday, but they don't work. Can I exchange them? They have a one-year guarantee.",
+          "answerTr": "Merhaba, bu kulaklığı dün aldım ama çalışmıyor. Değiştirebilir miyim? Bir yıl garantisi var."
         },
         {
-          "prompt": "Do you buy things on sale?",
-          "promptTr": "İndirimdeki şeyleri alır mısın?",
-          "answer": "Yes, I love a good bargain!",
-          "answerTr": "Evet, iyi bir kelepire bayılırım!"
+          "prompt": "You buy something online. How does it get to you?",
+          "promptTr": "İnternetten bir şey alıyorsun. Sana nasıl ulaşıyor?",
+          "answer": "They deliver it to my door in three days. Delivery is included in the price.",
+          "answerTr": "Üç günde kapıma getirirler. Teslimat fiyata dahil."
         }
       ]
     },
@@ -1160,22 +1160,22 @@
       ],
       "sayPrompts": [
         {
-          "prompt": "Do you save money every month?",
-          "promptTr": "Her ay para biriktirir misin?",
-          "answer": "Yes, a little. I don't spend much.",
-          "answerTr": "Evet, biraz. Fazla harcamam."
+          "prompt": "Your friend needs ten dollars. What do you say?",
+          "promptTr": "Arkadaşının on dolara ihtiyacı var. Ne dersin?",
+          "answer": "Sure, I can lend you ten dollars. You can give it back next week.",
+          "answerTr": "Tabii, sana on dolar borç verebilirim. Haftaya geri verirsin."
         },
         {
-          "prompt": "Do you pay by credit card or in cash?",
-          "promptTr": "Kredi kartıyla mı ödersin, nakit mi?",
-          "answer": "Usually by credit card.",
-          "answerTr": "Genelde kredi kartıyla."
+          "prompt": "How do you pay when you go shopping?",
+          "promptTr": "Alışverişte nasıl ödersin?",
+          "answer": "I use my credit card for almost everything. I only have a few coins in my bag.",
+          "answerTr": "Neredeyse her şeyde kredi kartımı kullanırım. Çantamda yalnız birkaç bozukluk olur."
         },
         {
-          "prompt": "Can you lend me ten dollars?",
-          "promptTr": "Bana on dolar borç verebilir misin?",
-          "answer": "Sure. You can pay me back tomorrow.",
-          "answerTr": "Tabii. Yarın geri ödeyebilirsin."
+          "prompt": "What are you saving money for?",
+          "promptTr": "Ne için para biriktiriyorsun?",
+          "answer": "I'm saving for a new bike. On average, I save fifty dollars a month. It's a small amount, but it's a start.",
+          "answerTr": "Yeni bir bisiklet için. Ortalama ayda elli dolar biriktiriyorum. Küçük bir miktar ama bir başlangıç."
         }
       ]
     },
@@ -1231,22 +1231,22 @@
       ],
       "sayPrompts": [
         {
-          "prompt": "Did you ever travel abroad?",
-          "promptTr": "Hiç yurt dışına gittin mi?",
-          "answer": "Yes, I went to Italy two years ago.",
-          "answerTr": "Evet, iki yıl önce İtalya'ya gittim."
+          "prompt": "Have you ever traveled abroad? How was the trip?",
+          "promptTr": "Hiç yurt dışına çıktın mı? Yolculuk nasıldı?",
+          "answer": "Yes, I went abroad two years ago. There was a long delay, and we sat at the gate for hours.",
+          "answerTr": "Evet, iki yıl önce yurt dışına çıktım. Uzun bir rötar vardı, kapıda saatlerce oturduk."
         },
         {
-          "prompt": "What do you need at the airport?",
-          "promptTr": "Havaalanında neye ihtiyacın olur?",
-          "answer": "My passport and my boarding pass.",
-          "answerTr": "Pasaportuma ve biniş kartıma."
+          "prompt": "You're at the airline desk. What do you say?",
+          "promptTr": "Havayolu bankosundasın. Ne dersin?",
+          "answer": "Hello, I'd like to check in for the Rome flight. I have one suitcase. Is there a delay today?",
+          "answerTr": "Merhaba, Roma uçuşu için check-in yaptırmak istiyorum. Bir valizim var. Bugün rötar var mı?"
         },
         {
-          "prompt": "Do you like flying?",
-          "promptTr": "Uçakla yolculuk yapmayı sever misin?",
-          "answer": "Not really. I get nervous on planes.",
-          "answerTr": "Pek sayılmaz. Uçakta gerilirim."
+          "prompt": "You're going on a long trip tomorrow. How do you get ready?",
+          "promptTr": "Yarın uzun bir yolculuğa çıkıyorsun. Nasıl hazırlanırsın?",
+          "answer": "I pack my suitcase and check my visa. Then I look at the departure time on the airline's website.",
+          "answerTr": "Valizimi hazırlar, vizemi kontrol ederim. Sonra havayolunun sitesinde kalkış saatine bakarım."
         }
       ]
     },
@@ -1306,22 +1306,22 @@
       ],
       "sayPrompts": [
         {
-          "prompt": "Where do you like to stay on vacation?",
-          "promptTr": "Tatilde nerede kalmayı seversin?",
-          "answer": "In a small guesthouse near the sea.",
-          "answerTr": "Denize yakın küçük bir pansiyonda."
+          "prompt": "You arrive at a hotel at night. What do you say at reception?",
+          "promptTr": "Gece bir otele vardın. Resepsiyonda ne dersin?",
+          "answer": "Hello, I have a reservation for a double room with a sea view.",
+          "answerTr": "Merhaba, deniz manzaralı çift kişilik oda için rezervasyonum var."
         },
         {
-          "prompt": "What do you buy as a souvenir?",
-          "promptTr": "Hatıra olarak ne alırsın?",
-          "answer": "Usually something small, like a cup.",
-          "answerTr": "Genelde küçük bir şey, mesela bir fincan."
+          "prompt": "What do you like to do on vacation?",
+          "promptTr": "Tatilde ne yapmayı seversin?",
+          "answer": "I love sightseeing. I take a tour on the first day, and I always buy a souvenir.",
+          "answerTr": "Gezip görmeyi çok severim. İlk gün bir tura katılırım, hatıra eşyası almadan da dönmem."
         },
         {
-          "prompt": "What are you looking forward to this year?",
-          "promptTr": "Bu yıl neyi dört gözle bekliyorsun?",
-          "answer": "I'm looking forward to my summer vacation.",
-          "answerTr": "Yaz tatilimi dört gözle bekliyorum."
+          "prompt": "You're hiking with friends. How do you plan the day?",
+          "promptTr": "Arkadaşlarınla doğa yürüyüşüne çıkıyorsun. Günü nasıl planlarsın?",
+          "answer": "We choose an easy route and set off early. We always go back before it gets dark.",
+          "answerTr": "Kolay bir rota seçer, erken yola çıkarız. Hava kararmadan mutlaka geri döneriz."
         }
       ]
     },
@@ -1383,22 +1383,22 @@
       ],
       "sayPrompts": [
         {
-          "prompt": "How do you get to work or school?",
-          "promptTr": "İşe ya da okula nasıl gidersin?",
-          "answer": "I usually take the subway.",
-          "answerTr": "Genelde metroyla giderim."
+          "prompt": "What's the worst thing about your trip to work or school?",
+          "promptTr": "İşe ya da okula giderken en kötü şey ne?",
+          "answer": "The traffic jams in the morning! That's why I take the subway now.",
+          "answerTr": "Sabah trafiği! Bu yüzden artık metroya biniyorum."
         },
         {
-          "prompt": "Can you tell me the way to the station?",
-          "promptTr": "İstasyona nasıl gidildiğini söyler misiniz?",
-          "answer": "Go along this street and turn right.",
-          "answerTr": "Bu cadde boyunca gidin ve sağa dönün."
+          "prompt": "A tourist asks the way to the station. What do you say?",
+          "promptTr": "Bir turist istasyonun yolunu soruyor. Ne dersin?",
+          "answer": "Go along this street and turn right at the traffic lights. It's ten minutes on foot.",
+          "answerTr": "Bu cadde boyunca gidin, trafik ışıklarından sağa dönün. Yürüyerek on dakika."
         },
         {
-          "prompt": "Do you like driving in the city?",
-          "promptTr": "Şehirde araba kullanmayı sever misin?",
-          "answer": "No, the traffic jams make me stressed.",
-          "answerTr": "Hayır, trafik sıkışıklığı beni strese sokuyor."
+          "prompt": "Your friend calls you because her car broke down. What do you tell her?",
+          "promptTr": "Arkadaşının arabası bozuldu ve seni arıyor. Ona ne dersin?",
+          "answer": "Don't worry, I'm coming to pick you up. Turn off the engine and wait away from the traffic.",
+          "answerTr": "Merak etme, seni almaya geliyorum. Motoru kapat ve trafikten uzakta bekle."
         }
       ]
     },
@@ -1452,21 +1452,21 @@
       "sayPrompts": [
         {
           "prompt": "Do you live downtown or in a suburb?",
-          "promptTr": "Şehir merkezinde mi yaşıyorsun, banliyöde mi?",
-          "answer": "I live in a quiet suburb.",
-          "answerTr": "Sakin bir banliyöde yaşıyorum."
+          "promptTr": "Şehir merkezinde mi banliyöde mi yaşıyorsun?",
+          "answer": "I live in a quiet suburb. Downtown is too crowded and noisy for me.",
+          "answerTr": "Sessiz bir banliyöde yaşıyorum. Merkez benim için fazla kalabalık ve gürültülü."
         },
         {
-          "prompt": "What's your city famous for?",
-          "promptTr": "Şehrin neyle ünlü?",
-          "answer": "It's famous for its old palace and its food.",
-          "answerTr": "Eski sarayı ve yemekleriyle ünlü."
+          "prompt": "What's the oldest place in your city?",
+          "promptTr": "Şehrindeki en eski yer neresi?",
+          "answer": "There's an ancient tower near the town hall. You can walk up, and the view is beautiful.",
+          "answerTr": "Belediye binasının yanında çok eski bir kule var. Yukarı çıkabilirsin, manzarası çok güzel."
         },
         {
-          "prompt": "Is your neighborhood noisy or peaceful?",
-          "promptTr": "Mahallen gürültülü mü, sakin mi?",
-          "answer": "It's peaceful, but it's busy on weekends.",
-          "answerTr": "Sakin ama hafta sonları hareketli oluyor."
+          "prompt": "How do people in your neighborhood help each other?",
+          "promptTr": "Mahallende insanlar birbirine nasıl yardım eder?",
+          "answer": "We have a great community. Every winter we collect warm clothes for charity.",
+          "answerTr": "Güzel bir mahallemiz var. Her kış hayır için kalın kıyafetler toplarız."
         }
       ]
     },
@@ -1529,20 +1529,20 @@
         {
           "prompt": "What do you do to protect the environment?",
           "promptTr": "Çevreyi korumak için ne yaparsın?",
-          "answer": "I recycle, and I don't use plastic bags.",
-          "answerTr": "Geri dönüşüm yaparım ve plastik poşet kullanmam."
+          "answer": "I recycle paper and glass, and I try not to waste energy.",
+          "answerTr": "Kâğıt ve camı geri dönüştürür, enerjiyi boşa harcamamaya çalışırım."
         },
         {
-          "prompt": "Do you prefer the mountains or the coast?",
-          "promptTr": "Dağları mı tercih edersin, sahili mi?",
-          "answer": "The coast. I love swimming in the sea.",
-          "answerTr": "Sahili. Denizde yüzmeye bayılırım."
+          "prompt": "Where do you go when you want to see nature?",
+          "promptTr": "Doğayı görmek isteyince nereye gidersin?",
+          "answer": "There's a lake in the valley near my town. We sit on the grass and look at the hills.",
+          "answerTr": "Kasabamın yakınındaki vadide bir göl var. Çimlere oturup tepelere bakarız."
         },
         {
-          "prompt": "Is there a lot of pollution in your city?",
-          "promptTr": "Şehrinde çok kirlilik var mı?",
-          "answer": "Yes, the air is bad in winter.",
-          "answerTr": "Evet, kışın hava kötü oluyor."
+          "prompt": "What is bad for our planet?",
+          "promptTr": "Gezegenimiz için ne zararlı?",
+          "answer": "Pollution is a big problem. People also destroy forests, and animals lose their homes.",
+          "answerTr": "Kirlilik büyük bir sorun. İnsanlar ormanları da yok ediyor, hayvanlar yuvasız kalıyor."
         }
       ]
     },
@@ -1595,22 +1595,22 @@
       ],
       "sayPrompts": [
         {
-          "prompt": "What's the weather like today?",
-          "promptTr": "Bugün hava nasıl?",
-          "answer": "It's mild and a little windy.",
-          "answerTr": "Ilıman ve biraz rüzgârlı."
+          "prompt": "Tell me about a big storm you remember.",
+          "promptTr": "Hatırladığın büyük bir fırtınayı anlat.",
+          "answer": "We were at the beach last summer. The wind started to blow hard, and the waves were very big!",
+          "answerTr": "Geçen yaz plajdaydık. Rüzgâr sert esmeye başladı, dalgalar da çok büyüktü!"
+        },
+        {
+          "prompt": "Do you have a pet? Tell me about it.",
+          "promptTr": "Evcil hayvanın var mı? Bana onu anlat.",
+          "answer": "Yes, I have a cat. I feed her twice a day. When guests come, she hides under my bed.",
+          "answerTr": "Evet, bir kedim var. Günde iki kez mamasını veririm. Misafir gelince yatağımın altına saklanır."
         },
         {
           "prompt": "What animals are you afraid of?",
           "promptTr": "Hangi hayvanlardan korkarsın?",
-          "answer": "I'm afraid of spiders and snakes.",
-          "answerTr": "Örümceklerden ve yılanlardan korkarım."
-        },
-        {
-          "prompt": "What do you do when there's a storm?",
-          "promptTr": "Fırtına olunca ne yaparsın?",
-          "answer": "I stay home and watch a movie.",
-          "answerTr": "Evde kalıp film izlerim."
+          "answer": "I'm afraid of spiders and most insects. Even a small one makes me shout.",
+          "answerTr": "Örümceklerden ve çoğu böcekten korkarım. Küçücük biri bile beni bağırtır."
         }
       ]
     },
@@ -1665,20 +1665,20 @@
         {
           "prompt": "What devices do you use every day?",
           "promptTr": "Her gün hangi cihazları kullanırsın?",
-          "answer": "My phone, my laptop and my headphones.",
-          "answerTr": "Telefonumu, dizüstü bilgisayarımı ve kulaklığımı."
+          "answer": "I use my phone all day and my laptop at work. In bed, I read on my tablet.",
+          "answerTr": "Telefonumu bütün gün, dizüstü bilgisayarımı işte kullanırım. Yatakta da tabletimden okurum."
         },
         {
-          "prompt": "What do you do when your battery is low?",
-          "promptTr": "Şarjın azalınca ne yaparsın?",
-          "answer": "I switch off the wifi and charge my phone.",
-          "answerTr": "Kablosuz ağı kapatır, telefonumu şarj ederim."
+          "prompt": "You're in a cafe, and your laptop battery is almost dead. Ask someone for help.",
+          "promptTr": "Bir kafedesin ve dizüstü bilgisayarının şarjı bitmek üzere. Birinden yardım iste.",
+          "answer": "Excuse me, do you have a charger for this laptop? My battery is almost dead, and I have a meeting soon!",
+          "answerTr": "Affedersiniz, bu dizüstüne uyan bir şarj aletiniz var mı? Şarjım bitmek üzere, birazdan da toplantım var!"
         },
         {
-          "prompt": "Do you like new technology?",
-          "promptTr": "Yeni teknolojiyi sever misin?",
-          "answer": "Yes, but I don't buy every new phone.",
-          "answerTr": "Evet, ama her yeni telefonu almam."
+          "prompt": "You need to print something, but the printer doesn't work. What do you do?",
+          "promptTr": "Bir şey yazdırman lazım ama yazıcı çalışmıyor. Ne yaparsın?",
+          "answer": "First I switch off the printer and wait a minute. If that doesn't help, I print it at a copy shop.",
+          "answerTr": "Önce yazıcıyı kapatıp bir dakika beklerim. İşe yaramazsa bir fotokopicide yazdırırım."
         }
       ]
     },
@@ -1732,20 +1732,20 @@
         {
           "prompt": "What do you do online every day?",
           "promptTr": "Her gün internette ne yaparsın?",
-          "answer": "I check social media and watch videos.",
-          "answerTr": "Sosyal medyaya bakar, video izlerim."
+          "answer": "I check my social media and look at my friends' profiles. I always leave a nice comment.",
+          "answerTr": "Sosyal medyaya girer, arkadaşlarımın profillerine bakarım. Hep güzel bir yorum bırakırım."
         },
         {
-          "prompt": "Do you leave comments on videos?",
-          "promptTr": "Videolara yorum bırakır mısın?",
-          "answer": "Sometimes, when I really like a video.",
-          "answerTr": "Bazen, bir videoyu gerçekten beğenince."
+          "prompt": "You can't log in to your account. Call the company and explain.",
+          "promptTr": "Hesabına giremiyorsun. Şirketi ara ve anlat.",
+          "answer": "Hi, I can't log in to my account. I clicked the link for a new password, but I didn't get a code.",
+          "answerTr": "Merhaba, hesabıma giremiyorum. Yeni şifre bağlantısına tıkladım ama kod gelmedi."
         },
         {
-          "prompt": "What do you do when you can't log in?",
-          "promptTr": "Giriş yapamayınca ne yaparsın?",
-          "answer": "I click \"Forgot password\" and get a new one.",
-          "answerTr": "\"Şifremi unuttum\"a tıklayıp yenisini alırım."
+          "prompt": "How do you send ten big photos to a friend?",
+          "promptTr": "Bir arkadaşına on büyük fotoğrafı nasıl gönderirsin?",
+          "answer": "I put the photos in one folder and upload it. Then I send my friend a link to download them.",
+          "answerTr": "Fotoğrafları tek bir klasöre koyup yüklerim. Sonra arkadaşıma indirmesi için bir bağlantı gönderirim."
         }
       ]
     },
@@ -1804,22 +1804,22 @@
       ],
       "sayPrompts": [
         {
-          "prompt": "What kind of TV shows do you like?",
-          "promptTr": "Ne tür televizyon programlarını seversin?",
-          "answer": "I like comedies and cooking shows.",
-          "answerTr": "Komedileri ve yemek programlarını severim."
+          "prompt": "What do you watch to relax?",
+          "promptTr": "Rahatlamak için ne izlersin?",
+          "answer": "I like comedy series. I watch them in English, with subtitles.",
+          "answerTr": "Komedi dizilerini severim. Onları İngilizce, altyazılı izlerim."
         },
         {
-          "prompt": "Do you read the news online or in a newspaper?",
-          "promptTr": "Haberleri internetten mi okursun, gazeteden mi?",
-          "answer": "Online, on my phone.",
-          "answerTr": "İnternetten, telefonumda."
+          "prompt": "Tell me about a book you like.",
+          "promptTr": "Sevdiğin bir kitabı anlat.",
+          "answer": "It's a novel about a journalist in Istanbul. The author is Turkish, and the ending is sad.",
+          "answerTr": "İstanbul'daki bir gazeteciyi anlatan bir roman. Yazarı Türk, sonu da üzücü."
         },
         {
-          "prompt": "Who's your favorite author?",
-          "promptTr": "En sevdiğin yazar kim?",
-          "answer": "I love Orhan Pamuk's novels.",
-          "answerTr": "Orhan Pamuk'un romanlarını çok seviyorum."
+          "prompt": "You opened a small cafe. How do you tell people about it?",
+          "promptTr": "Küçük bir kafe açtın. İnsanlara bunu nasıl duyurursun?",
+          "answer": "I put a poster in the window and advertise on social media.",
+          "answerTr": "Cama bir afiş asar, sosyal medyada reklam veririm."
         }
       ]
     },
@@ -1877,22 +1877,22 @@
       ],
       "sayPrompts": [
         {
-          "prompt": "What do you do in your free time?",
-          "promptTr": "Boş zamanında ne yaparsın?",
-          "answer": "I play the guitar and draw.",
-          "answerTr": "Gitar çalar, resim çizerim."
+          "prompt": "Would you like to take up a new hobby? Which one?",
+          "promptTr": "Yeni bir hobiye başlamak ister misin? Hangisine?",
+          "answer": "I'd like to take up drawing. I play the guitar, but I can't draw at all!",
+          "answerTr": "Çizim yapmaya başlamak isterim. Gitar çalıyorum ama hiç çizemiyorum!"
         },
         {
-          "prompt": "What kind of music do you listen to?",
-          "promptTr": "Ne tür müzik dinlersin?",
-          "answer": "Mostly pop, but sometimes jazz.",
-          "answerTr": "Çoğunlukla pop, bazen de caz."
+          "prompt": "Who's your favorite musician?",
+          "promptTr": "En sevdiğin müzisyen kim?",
+          "answer": "My favorite musician is Fazil Say. He plays the piano, mostly classical music and sometimes jazz.",
+          "answerTr": "En sevdiğim müzisyen Fazıl Say. Piyano çalıyor, çoğunlukla klasik müzik, bazen de caz."
         },
         {
-          "prompt": "Do you collect anything?",
-          "promptTr": "Bir şey biriktirir misin?",
-          "answer": "Yes, I collect old coins and stamps.",
-          "answerTr": "Evet, eski madeni para ve pul biriktiririm."
+          "prompt": "Tell me about a concert or a play. What was it like?",
+          "promptTr": "Bir konseri ya da oyunu anlat. Nasıldı?",
+          "answer": "The stage was small, but the audience loved it. In the last scene, everybody started singing.",
+          "answerTr": "Sahne küçüktü ama seyirci bayıldı. Son sahnede herkes şarkı söylemeye başladı."
         }
       ]
     },
@@ -1957,20 +1957,20 @@
         {
           "prompt": "What was your favorite subject in school?",
           "promptTr": "Okulda en sevdiğin ders neydi?",
-          "answer": "Biology. I loved the lab classes.",
-          "answerTr": "Biyoloji. Laboratuvar derslerine bayılırdım."
+          "answer": "I loved biology, because we did fun things in the lab. But I failed physics once!",
+          "answerTr": "Biyolojiyi çok severdim, çünkü laboratuvarda eğlenceli şeyler yapardık. Ama fizikten bir kez kaldım!"
         },
         {
-          "prompt": "Are you good at math?",
-          "promptTr": "Matematikte iyi misin?",
-          "answer": "Not really, but I'm good at languages.",
-          "answerTr": "Pek sayılmaz, ama dillerde iyiyim."
+          "prompt": "How do you study for a big exam?",
+          "promptTr": "Büyük bir sınava nasıl çalışırsın?",
+          "answer": "I review my lecture notes every evening. I just want to pass.",
+          "answerTr": "Her akşam ders notlarımı gözden geçiririm. Tek istediğim geçmek."
         },
         {
-          "prompt": "How do you study for an exam?",
-          "promptTr": "Sınava nasıl çalışırsın?",
-          "answer": "I review my notes every evening.",
-          "answerTr": "Her akşam notlarımı gözden geçiririm."
+          "prompt": "What's college life like for you or a friend?",
+          "promptTr": "Senin ya da bir arkadaşının üniversite hayatı nasıl?",
+          "answer": "My friend lives on campus. She hands in an essay every week, so she's always tired!",
+          "answerTr": "Arkadaşım kampüste kalıyor. Her hafta bir ödev yazısı teslim ediyor, o yüzden hep yorgun!"
         }
       ]
     },
@@ -2025,22 +2025,22 @@
       ],
       "sayPrompts": [
         {
-          "prompt": "How many languages do you speak?",
-          "promptTr": "Kaç dil konuşuyorsun?",
-          "answer": "Two: Turkish and a little English.",
-          "answerTr": "İki: Türkçe ve biraz İngilizce."
-        },
-        {
-          "prompt": "What do you do when you don't know a word?",
-          "promptTr": "Bir kelimeyi bilmeyince ne yaparsın?",
-          "answer": "I look it up on my phone.",
-          "answerTr": "Telefonumdan bakarım."
-        },
-        {
           "prompt": "What's difficult for you in English?",
-          "promptTr": "İngilizcede seni ne zorluyor?",
-          "answer": "Pronunciation. Some words are hard to say.",
-          "answerTr": "Telaffuz. Bazı kelimeleri söylemek zor."
+          "promptTr": "İngilizcede sana ne zor geliyor?",
+          "answer": "The grammar is OK, but pronunciation is hard. I can't pronounce \"world\" correctly!",
+          "answerTr": "Dil bilgisi fena değil ama telaffuz zor. \"World\" kelimesini doğru telaffuz edemiyorum!"
+        },
+        {
+          "prompt": "How do you find the meaning of a new word?",
+          "promptTr": "Yeni bir kelimenin anlamını nasıl bulursun?",
+          "answer": "First I guess the meaning from the context. If I'm not sure, I look up the word.",
+          "answerTr": "Önce anlamını bağlamdan tahmin ederim. Emin değilsem sözlükten bakarım."
+        },
+        {
+          "prompt": "What's your method for learning a foreign language?",
+          "promptTr": "Yabancı dil öğrenme yöntemin ne?",
+          "answer": "I learn a few useful expressions every day. I make mistakes, but I keep on speaking!",
+          "answerTr": "Her gün birkaç işe yarar ifade öğrenirim. Hata yaparım ama konuşmaya devam ederim!"
         }
       ]
     },
@@ -2090,22 +2090,22 @@
       ],
       "sayPrompts": [
         {
-          "prompt": "What job would you like to apply for?",
-          "promptTr": "Hangi işe başvurmak isterdin?",
-          "answer": "I'd like to work in a hotel.",
-          "answerTr": "Bir otelde çalışmak isterdim."
+          "prompt": "What job would you like to apply for? Why?",
+          "promptTr": "Hangi işe başvurmak istersin? Neden?",
+          "answer": "I'd like to apply for a hotel job. I have some experience, and the training is free.",
+          "answerTr": "Bir otel işine başvurmak isterim. Biraz deneyimim var, eğitim de ücretsiz."
         },
         {
-          "prompt": "Do you ever work overtime?",
-          "promptTr": "Hiç fazla mesai yapar mısın?",
-          "answer": "Yes, when we have a deadline.",
-          "answerTr": "Evet, teslim tarihi olunca."
+          "prompt": "What does one of your friends do at work?",
+          "promptTr": "Bir arkadaşın işinde ne yapıyor?",
+          "answer": "My friend is in charge of a small department. Her schedule changes every week, so we don't meet often.",
+          "answerTr": "Arkadaşım küçük bir bölümden sorumlu. Programı her hafta değişiyor, bu yüzden sık görüşemiyoruz."
         },
         {
-          "prompt": "When do people retire in your country?",
-          "promptTr": "Ülkende insanlar ne zaman emekli olur?",
-          "answer": "Most people retire at about sixty-five.",
-          "answerTr": "Çoğu insan altmış beş yaş civarında emekli olur."
+          "prompt": "Do you want to retire early? Why?",
+          "promptTr": "Erken emekli olmak ister misin? Neden?",
+          "answer": "Yes! I want to retire at fifty-five and travel. But first I have to earn more money.",
+          "answerTr": "Evet! Elli beşte emekli olup gezmek istiyorum. Ama önce daha çok para kazanmam gerekiyor."
         }
       ]
     },
@@ -2156,22 +2156,22 @@
       ],
       "sayPrompts": [
         {
-          "prompt": "Do you like working in a team?",
-          "promptTr": "Ekip hâlinde çalışmayı sever misin?",
-          "answer": "Yes, teamwork makes the job easier.",
-          "answerTr": "Evet, takım çalışması işi kolaylaştırır."
+          "prompt": "What's a normal day at your office like?",
+          "promptTr": "Ofiste sıradan bir günün nasıl geçer?",
+          "answer": "I attend a meeting at ten. After lunch, I answer emails and sign documents.",
+          "answerTr": "Onda bir toplantıya katılırım. Öğle yemeğinden sonra e-postaları cevaplar, belgeleri imzalarım."
         },
         {
-          "prompt": "How do you communicate with your colleagues?",
-          "promptTr": "İş arkadaşlarınla nasıl iletişim kurarsın?",
-          "answer": "Mostly by email, and sometimes on the phone.",
-          "answerTr": "Çoğunlukla e-postayla, bazen de telefonla."
+          "prompt": "You're sick and can't work today. What do you tell your boss?",
+          "promptTr": "Hastasın ve bugün çalışamıyorsun. Patronuna ne dersin?",
+          "answer": "Good morning. I'm sick, so I need a day off. Can we arrange the meeting for Friday?",
+          "answerTr": "Günaydın. Hastayım, bugün izin almam gerekiyor. Toplantıyı cumaya alabilir miyiz?"
         },
         {
-          "prompt": "Do you get nervous before a presentation?",
-          "promptTr": "Sunumdan önce gerilir misin?",
-          "answer": "A little, so I practice a lot.",
-          "answerTr": "Biraz, o yüzden çok prova yaparım."
+          "prompt": "Do you want to be a manager one day? Why?",
+          "promptTr": "Bir gün yönetici olmak ister misin? Neden?",
+          "answer": "Maybe. I can organize things well, but it isn't easy to manage people.",
+          "answerTr": "Belki. İşleri iyi düzenlerim ama insanları yönetmek kolay değil."
         }
       ]
     },
@@ -2223,22 +2223,22 @@
       ],
       "sayPrompts": [
         {
-          "prompt": "What do you want to be in the future?",
-          "promptTr": "Gelecekte ne olmak istiyorsun?",
-          "answer": "I want to be an architect.",
-          "answerTr": "Mimar olmak istiyorum."
+          "prompt": "What job did you want when you were a child?",
+          "promptTr": "Çocukken hangi mesleği istiyordun?",
+          "answer": "I wanted to be a pilot or a detective. Now I'm an assistant in a small office!",
+          "answerTr": "Pilot ya da dedektif olmak istiyordum. Şimdi küçük bir ofiste asistanım!"
         },
         {
-          "prompt": "What does your best friend do?",
-          "promptTr": "En yakın arkadaşın ne iş yapıyor?",
-          "answer": "She's a lawyer at a big company.",
-          "answerTr": "Büyük bir şirkette avukat."
+          "prompt": "How often do you go to the dentist and the hairdresser?",
+          "promptTr": "Diş hekimine ve kuaföre ne sıklıkla gidersin?",
+          "answer": "I go to the dentist once a year. I see my hairdresser every month, and she's a great listener.",
+          "answerTr": "Diş hekimine yılda bir giderim. Kuaförüme her ay giderim, çok iyi bir dinleyicidir."
         },
         {
-          "prompt": "Are you a good listener?",
-          "promptTr": "İyi bir dinleyici misin?",
-          "answer": "Yes, my friends always tell me their problems.",
-          "answerTr": "Evet, arkadaşlarım sorunlarını hep bana anlatır."
+          "prompt": "Who works at a hotel?",
+          "promptTr": "Bir otelde kimler çalışır?",
+          "answer": "There's a chef in the kitchen and a clerk at the front desk. The owner is there every day, too.",
+          "answerTr": "Mutfakta bir şef, resepsiyonda bir görevli var. Otelin sahibi de her gün orada olur."
         }
       ]
     },
@@ -2288,22 +2288,22 @@
       ],
       "sayPrompts": [
         {
-          "prompt": "Can you lift heavy things?",
-          "promptTr": "Ağır şeyler kaldırabilir misin?",
-          "answer": "Not really. My back hurts.",
-          "answerTr": "Pek değil. Sırtım ağrıyor."
+          "prompt": "You're moving to a new home. How do your friends help?",
+          "promptTr": "Yeni bir eve taşınıyorsun. Arkadaşların nasıl yardım eder?",
+          "answer": "They lift the sofa and push it through the door. I just hold the door open!",
+          "answerTr": "Kanepeyi kaldırıp kapıdan iterler. Ben yalnızca kapıyı açık tutarım!"
         },
         {
-          "prompt": "What do you do in class when you have a question?",
-          "promptTr": "Derste soru sormak isteyince ne yaparsın?",
-          "answer": "I raise my hand and ask the teacher.",
-          "answerTr": "Elimi kaldırıp öğretmene sorarım."
+          "prompt": "You're in a store, and a box is too high for you. Ask someone for help.",
+          "promptTr": "Mağazadasın ve bir kutu senin için fazla yüksekte. Birinden yardım iste.",
+          "answer": "Excuse me, can you help me? I can't reach that box, and I don't want to drop it.",
+          "answerTr": "Affedersiniz, yardım eder misiniz? Şu kutuya yetişemiyorum, düşürmek de istemiyorum."
         },
         {
-          "prompt": "Your friend is late. What do you say?",
-          "promptTr": "Arkadaşın geç kalıyor. Ne dersin?",
-          "answer": "Hurry up! The movie starts soon.",
-          "answerTr": "Acele et! Film birazdan başlıyor."
+          "prompt": "You're at your friend's house, but nobody opens the door. What do you do?",
+          "promptTr": "Arkadaşının evine geldin ama kapıyı açan yok. Ne yaparsın?",
+          "answer": "I knock again and press the bell. Then I call him on the phone.",
+          "answerTr": "Kapıyı yeniden çalar, zile basarım. Sonra onu telefonla ararım."
         }
       ]
     },
@@ -2355,20 +2355,20 @@
         {
           "prompt": "Where did you grow up?",
           "promptTr": "Nerede büyüdün?",
-          "answer": "I grew up in a small town near the sea.",
-          "answerTr": "Denize yakın küçük bir kasabada büyüdüm."
+          "answer": "I grew up in a small town. My grandmother took care of me while my parents were at work.",
+          "answerTr": "Küçük bir kasabada büyüdüm. Annemle babam işteyken bana büyükannem bakardı."
         },
         {
-          "prompt": "Do you work out?",
-          "promptTr": "Spor yapar mısın?",
-          "answer": "Yes, I go to the gym three times a week.",
-          "answerTr": "Evet, haftada üç kez spor salonuna giderim."
+          "prompt": "Do you work out? What happens when it's hard?",
+          "promptTr": "Spor yapar mısın? Zorlaşınca ne olur?",
+          "answer": "I work out twice a week. Sometimes I run out of energy, but I never give up.",
+          "answerTr": "Haftada iki kez spor yaparım. Bazen enerjim biter ama asla pes etmem."
         },
         {
-          "prompt": "Who takes care of you when you're sick?",
-          "promptTr": "Hastayken sana kim bakar?",
-          "answer": "My mother always takes care of me.",
-          "answerTr": "Annem her zaman bana bakar."
+          "prompt": "What do you always put off?",
+          "promptTr": "Hep ertelediğin şey ne?",
+          "answer": "I always put off cleaning the kitchen. Then my mother calls and says she's coming, so I hurry up!",
+          "answerTr": "Mutfağı temizlemeyi hep ertelerim. Sonra annem arayıp geleceğini söyler, ben de acele ederim!"
         }
       ]
     },
@@ -2422,22 +2422,22 @@
       ],
       "sayPrompts": [
         {
-          "prompt": "How quickly do you reply to messages?",
-          "promptTr": "Mesajlara ne kadar hızlı cevap verirsin?",
-          "answer": "I usually reply in a few minutes.",
-          "answerTr": "Genelde birkaç dakika içinde cevap veririm."
+          "prompt": "How do you say no to an invitation politely?",
+          "promptTr": "Bir davete kibarca nasıl hayır dersin?",
+          "answer": "I reply quickly and thank my friend. Then I say I'm busy and offer another day.",
+          "answerTr": "Hemen cevap verir, arkadaşıma teşekkür ederim. Sonra meşgul olduğumu söyler, başka bir gün öneririm."
         },
         {
-          "prompt": "What do you say when you refuse an invitation?",
-          "promptTr": "Bir daveti geri çevirince ne dersin?",
-          "answer": "Sorry, I can't come, but thanks for asking.",
-          "answerTr": "Kusura bakma, gelemiyorum ama sorduğun için teşekkürler."
+          "prompt": "Your friend walks into the road, and a car is coming. What do you do?",
+          "promptTr": "Arkadaşın yola çıkıyor ve bir araba geliyor. Ne yaparsın?",
+          "answer": "I shout her name to warn her. Then I remind her to put her phone away!",
+          "answerTr": "Onu uyarmak için adını bağırırım. Sonra ona telefonunu kaldırmasını hatırlatırım!"
         },
         {
-          "prompt": "Does your phone remind you about appointments?",
-          "promptTr": "Telefonun sana randevularını hatırlatır mı?",
-          "answer": "Yes, it reminds me one hour before.",
-          "answerTr": "Evet, bir saat önceden hatırlatır."
+          "prompt": "You see an old classmate on the street. What do you say?",
+          "promptTr": "Sokakta eski bir sınıf arkadaşını gördün. Ne dersin?",
+          "answer": "Hi, do you recognize me? We were in the same class! I didn't notice you at first.",
+          "answerTr": "Selam, beni tanıdın mı? Aynı sınıftaydık! İlk başta seni fark etmedim."
         }
       ]
     },
@@ -2500,22 +2500,22 @@
       ],
       "sayPrompts": [
         {
-          "prompt": "How do you learn new words easily?",
-          "promptTr": "Yeni kelimeleri nasıl kolayca öğrenirsin?",
-          "answer": "I write them down and use them often.",
-          "answerTr": "Onları yazar ve sık sık kullanırım."
+          "prompt": "How do you learn new words?",
+          "promptTr": "Yeni kelimeleri nasıl öğrenirsin?",
+          "answer": "I write each word carefully in a sentence. Then I read it out loud, slowly.",
+          "answerTr": "Her kelimeyi bir cümle içinde özenle yazarım. Sonra yüksek sesle, yavaş yavaş okurum."
         },
         {
-          "prompt": "Did you sleep well last night?",
-          "promptTr": "Dün gece iyi uyudun mu?",
-          "answer": "No, I slept badly. It was very hot.",
-          "answerTr": "Hayır, kötü uyudum. Çok sıcaktı."
+          "prompt": "Tell me about a bad night.",
+          "promptTr": "Kötü bir geceni anlat.",
+          "answer": "I slept badly. Suddenly there was a loud noise in the kitchen. Luckily, it was only the cat!",
+          "answerTr": "Kötü uyudum. Birden mutfaktan büyük bir gürültü geldi. Neyse ki sadece kediymiş!"
         },
         {
-          "prompt": "What did you try recently for the first time?",
-          "promptTr": "Son zamanlarda ilk kez ne denedin?",
-          "answer": "I tried sushi for the first time last week.",
-          "answerTr": "Geçen hafta ilk kez suşi denedim."
+          "prompt": "What new thing did you try recently? How did it go?",
+          "promptTr": "Son zamanlarda hangi yeni şeyi denedin? Nasıl gitti?",
+          "answer": "I recently cooked for ten people. I planned everything carefully, but I almost burned the rice!",
+          "answerTr": "Geçenlerde on kişiye yemek yaptım. Her şeyi dikkatle planladım ama az kalsın pilavı yakıyordum!"
         }
       ]
     },
@@ -2571,22 +2571,22 @@
       ],
       "sayPrompts": [
         {
-          "prompt": "Do you agree with your friends about everything?",
-          "promptTr": "Arkadaşlarınla her konuda aynı fikirde misin?",
-          "answer": "No, we sometimes disagree about movies.",
-          "answerTr": "Hayır, bazen filmler konusunda anlaşamıyoruz."
+          "prompt": "Your friends want to see a movie that you don't like. What do you say?",
+          "promptTr": "Arkadaşların senin sevmediğin bir filme gitmek istiyor. Ne dersin?",
+          "answer": "I say, \"Perhaps we can see something else.\" Then I suggest a comedy.",
+          "answerTr": "\"Belki başka bir şey izleyebiliriz\" derim. Sonra bir komedi öneririm."
         },
         {
           "prompt": "Can you recommend a good restaurant?",
           "promptTr": "İyi bir restoran tavsiye edebilir misin?",
-          "answer": "Yes, I definitely recommend the place near the park.",
-          "answerTr": "Evet, parkın yanındaki yeri kesinlikle tavsiye ederim."
+          "answer": "Yes, I definitely recommend the fish place near the park. The food is great, and it's not expensive.",
+          "answerTr": "Evet, parkın yanındaki balıkçıyı kesinlikle tavsiye ederim. Yemekler harika, pahalı da değil."
         },
         {
-          "prompt": "What are your plans for this weekend?",
-          "promptTr": "Bu hafta sonu için planların ne?",
-          "answer": "I might visit my parents.",
-          "answerTr": "Belki annemle babamı ziyaret ederim."
+          "prompt": "What are you doing this weekend?",
+          "promptTr": "Bu hafta sonu ne yapıyorsun?",
+          "answer": "I'm not certain yet. I might visit my parents, or maybe I'll just stay home.",
+          "answerTr": "Henüz kesin değil. Annemle babamı ziyaret edebilirim ya da belki sadece evde kalırım."
         }
       ]
     },
@@ -2643,21 +2643,21 @@
       "sayPrompts": [
         {
           "prompt": "What's a typical day like for you?",
-          "promptTr": "Senin için tipik bir gün nasıl geçer?",
-          "answer": "I work all day and cook in the evening.",
-          "answerTr": "Bütün gün çalışırım, akşam yemek yaparım."
-        },
-        {
-          "prompt": "What time do you normally get up?",
-          "promptTr": "Normalde saat kaçta kalkarsın?",
-          "answer": "Normally at seven, but later on Sundays.",
-          "answerTr": "Normalde yedide, ama pazarları daha geç."
+          "promptTr": "Sıradan bir günün nasıl geçer?",
+          "answer": "On a normal day, I have a simple breakfast and start work at nine.",
+          "answerTr": "Normal bir günde basit bir kahvaltı yapar, dokuzda işe başlarım."
         },
         {
           "prompt": "What sort of movies do you like?",
-          "promptTr": "Ne tür filmlerden hoşlanırsın?",
-          "answer": "I like strange, unusual movies.",
-          "answerTr": "Garip, alışılmadık filmleri severim."
+          "promptTr": "Ne tür filmler seversin?",
+          "answer": "I like strange stories with an unusual ending. Normal love stories are boring for me.",
+          "answerTr": "Alışılmadık sonu olan tuhaf hikâyeleri severim. Sıradan aşk hikâyeleri beni sıkar."
+        },
+        {
+          "prompt": "What's your ideal job? Why?",
+          "promptTr": "Hayalindeki iş ne? Neden?",
+          "answer": "My ideal job is teaching. It has regular hours, and every day is different.",
+          "answerTr": "Hayalimdeki iş öğretmenlik. Düzenli saatleri var ve her gün farklı geçiyor."
         }
       ]
     },
@@ -2711,22 +2711,22 @@
       ],
       "sayPrompts": [
         {
-          "prompt": "What shape is your kitchen table?",
-          "promptTr": "Mutfak masanın şekli ne?",
-          "answer": "It's round and made of wood.",
-          "answerTr": "Yuvarlak ve ahşaptan yapılmış."
+          "prompt": "What does your living room look like?",
+          "promptTr": "Oturma odan nasıl bir yer?",
+          "answer": "There's a round table in the middle and a soft sofa on one side. The whole room is white.",
+          "answerTr": "Ortada yuvarlak bir masa, bir yanda yumuşak bir kanepe var. Odanın tamamı beyaz."
         },
         {
-          "prompt": "What was the worst food you ever ate?",
-          "promptTr": "Yediğin en kötü yemek neydi?",
-          "answer": "A very spicy soup. It was awful!",
-          "answerTr": "Çok acı bir çorba. Berbattı!"
+          "prompt": "You can't find your phone in a cafe. Ask the waiter for help.",
+          "promptTr": "Bir kafede telefonunu bulamıyorsun. Garsondan yardım iste.",
+          "answer": "Excuse me, I lost my phone. It has a soft blue case, and I was at the round table.",
+          "answerTr": "Affedersiniz, telefonumu kaybettim. Yumuşak, mavi bir kılıfı var. Yuvarlak masada oturuyordum."
         },
         {
-          "prompt": "Did you ever lose something important?",
-          "promptTr": "Hiç önemli bir şey kaybettin mi?",
-          "answer": "Yes, my passport was missing once.",
-          "answerTr": "Evet, bir kere pasaportum kaybolmuştu."
+          "prompt": "What was your worst day this year?",
+          "promptTr": "Bu yılki en kötü günün hangisiydi?",
+          "answer": "I lost my keys in the rain, and all the stores were closed. It couldn't get worse!",
+          "answerTr": "Yağmurda anahtarlarımı kaybettim, bütün dükkânlar da kapalıydı. Daha kötüsü olamazdı!"
         }
       ]
     },
@@ -2785,22 +2785,22 @@
       ],
       "sayPrompts": [
         {
-          "prompt": "What do you do to reduce stress?",
-          "promptTr": "Stresi azaltmak için ne yaparsın?",
-          "answer": "I go for a walk and turn off my phone.",
-          "answerTr": "Yürüyüşe çıkar, telefonumu kapatırım."
+          "prompt": "What helps you when you have a lot of stress?",
+          "promptTr": "Çok stresli olduğunda sana ne iyi gelir?",
+          "answer": "A long walk always reduces my stress. I also avoid my phone in the evening.",
+          "answerTr": "Uzun bir yürüyüş stresimi hep azaltır. Akşamları da telefonumdan uzak dururum."
         },
         {
-          "prompt": "Does the weather affect how you feel?",
-          "promptTr": "Hava nasıl hissettiğini etkiler mi?",
-          "answer": "Yes, I feel tired on rainy days.",
-          "answerTr": "Evet, yağmurlu günlerde yorgun hissederim."
+          "prompt": "How does the weather affect you?",
+          "promptTr": "Hava seni nasıl etkiliyor?",
+          "answer": "It depends on the season. Hot weather affects me badly, and it sometimes causes headaches.",
+          "answerTr": "Mevsime göre değişir. Sıcak hava beni kötü etkiler, bazen baş ağrısı yapar."
         },
         {
-          "prompt": "What foods do you try to avoid?",
-          "promptTr": "Hangi yiyeceklerden kaçınmaya çalışırsın?",
-          "answer": "I try to avoid fast food and sugar.",
-          "answerTr": "Fast food ve şekerden kaçınmaya çalışırım."
+          "prompt": "Traffic is a big problem in your city. What's your solution?",
+          "promptTr": "Şehrinde trafik büyük bir sorun. Çözümün ne?",
+          "answer": "The city should provide more buses and bike roads. That can reduce the number of cars.",
+          "answerTr": "Şehir daha çok otobüs ve bisiklet yolu sağlamalı. Bu, araba sayısını azaltabilir."
         }
       ]
     },
@@ -2854,20 +2854,20 @@
         {
           "prompt": "What's your biggest goal this year?",
           "promptTr": "Bu yılki en büyük hedefin ne?",
-          "answer": "I want to find a better job.",
-          "answerTr": "Daha iyi bir iş bulmak istiyorum."
+          "answer": "My goal is to find a better job. I'm making progress: I have an interview next week!",
+          "answerTr": "Hedefim daha iyi bir iş bulmak. İlerliyorum: haftaya bir görüşmem var!"
         },
         {
-          "prompt": "Are you available this evening?",
-          "promptTr": "Bu akşam müsait misin?",
-          "answer": "Sorry, I'm busy. Maybe tomorrow?",
-          "answerTr": "Kusura bakma, meşgulüm. Belki yarın?"
-        },
-        {
-          "prompt": "Is it easy for you to make decisions?",
+          "prompt": "Is it easy for you to make a decision?",
           "promptTr": "Karar vermek senin için kolay mı?",
-          "answer": "Not really. I always need more time.",
-          "answerTr": "Pek sayılmaz. Her zaman daha fazla zamana ihtiyacım olur."
+          "answer": "No, it takes me a long time. If I have two options, I write down the advantages of each one.",
+          "answerTr": "Hayır, uzun zamanımı alır. İki seçeneğim varsa her birinin avantajlarını yazarım."
+        },
+        {
+          "prompt": "Your friend wants to learn to drive but is afraid. What do you say?",
+          "promptTr": "Arkadaşın araba kullanmayı öğrenmek istiyor ama korkuyor. Ne dersin?",
+          "answer": "It's not impossible! I was scared, too. I'm available on Sunday if you want to practice.",
+          "answerTr": "İmkânsız değil! Ben de korkuyordum. Pratik yapmak istersen pazar günü müsaidim."
         }
       ]
     },
@@ -2918,21 +2918,21 @@
       "sayPrompts": [
         {
           "prompt": "What do you do while you wait for the bus?",
-          "promptTr": "Otobüsü beklerken ne yaparsın?",
-          "answer": "I listen to music or read the news.",
-          "answerTr": "Müzik dinler ya da haberleri okurum."
+          "promptTr": "Otobüs beklerken ne yaparsın?",
+          "answer": "I listen to music while I wait. I used to read the news, but I don't anymore.",
+          "answerTr": "Beklerken müzik dinlerim. Eskiden haber okurdum ama artık okumuyorum."
         },
         {
-          "prompt": "What did you use to do as a child?",
-          "promptTr": "Çocukken ne yapardın?",
-          "answer": "I used to play soccer every day.",
-          "answerTr": "Her gün futbol oynardım."
+          "prompt": "Your friend always takes the car. What do you suggest?",
+          "promptTr": "Arkadaşın hep arabaya biniyor. Ne önerirsin?",
+          "answer": "Take the bus instead of the car, at least once a week. It's cheaper, too.",
+          "answerTr": "En azından haftada bir, araba yerine otobüse bin. Hem daha ucuz."
         },
         {
-          "prompt": "Name some things you can't live without.",
-          "promptTr": "Onsuz yaşayamayacağın birkaç şey söyle.",
-          "answer": "My phone, coffee and music, for example.",
-          "answerTr": "Mesela telefonum, kahve ve müzik."
+          "prompt": "What can't you live without?",
+          "promptTr": "Neler olmadan yaşayamazsın?",
+          "answer": "I need simple things, such as music and coffee. And my phone, at least on weekdays!",
+          "answerTr": "Müzik ve kahve gibi basit şeyler lazım bana. Bir de telefonum, en azından hafta içi!"
         }
       ]
     },
@@ -2989,22 +2989,22 @@
       ],
       "sayPrompts": [
         {
-          "prompt": "Is there a lot of crime in your city?",
-          "promptTr": "Şehrinde çok suç var mı?",
-          "answer": "Not really. It's quite safe.",
-          "answerTr": "Pek değil. Oldukça güvenli."
+          "prompt": "Is your city safe?",
+          "promptTr": "Şehrin güvenli mi?",
+          "answer": "Yes, there isn't much crime. Once a thief tried to steal my bike, but he's in prison now.",
+          "answerTr": "Evet, pek suç yok. Bir kez bir hırsız bisikletimi çalmaya çalıştı ama şimdi hapiste."
         },
         {
-          "prompt": "Does your country have a national dish?",
-          "promptTr": "Ülkenin ulusal bir yemeği var mı?",
-          "answer": "Yes, it's kebab. Everyone loves it.",
-          "answerTr": "Evet, kebap. Herkes çok sever."
+          "prompt": "What should a good government do?",
+          "promptTr": "İyi bir hükümet ne yapmalı?",
+          "answer": "It should make fair laws and keep the peace. It should build good schools, too.",
+          "answerTr": "Adil yasalar yapmalı ve barışı korumalı. İyi okullar da yapmalı."
         },
         {
-          "prompt": "What's a big problem in your country?",
-          "promptTr": "Ülkendeki büyük bir sorun ne?",
-          "answer": "Prices are rising, and life is expensive.",
-          "answerTr": "Fiyatlar artıyor ve hayat pahalı."
+          "prompt": "Tell me a story about a king or a queen.",
+          "promptTr": "Bana bir kral ya da kraliçe hikâyesi anlat.",
+          "answer": "A young king loses a war, and his soldiers run away. But the queen stays and saves the country.",
+          "answerTr": "Genç bir kral savaşı kaybeder, askerleri kaçar. Ama kraliçe kalır ve ülkeyi kurtarır."
         }
       ]
     },
@@ -3062,22 +3062,22 @@
       ],
       "sayPrompts": [
         {
-          "prompt": "What's important for a good company?",
-          "promptTr": "İyi bir şirket için ne önemlidir?",
-          "answer": "Good quality and happy customers.",
-          "answerTr": "İyi kalite ve mutlu müşteriler."
+          "prompt": "Tell me about a big company in your country.",
+          "promptTr": "Ülkendeki büyük bir şirketi anlat.",
+          "answer": "There's a big bus company based in Bursa. Everyone in the industry knows it.",
+          "answerTr": "Merkezi Bursa'da olan büyük bir otobüs firması var. Sektörde onu herkes tanır."
         },
         {
-          "prompt": "Where is your company based?",
-          "promptTr": "Şirketinin merkezi nerede?",
-          "answer": "It's based in Ankara.",
-          "answerTr": "Merkezi Ankara'da."
+          "prompt": "Two shops sell the same shoes. How can your shop win?",
+          "promptTr": "İki dükkân aynı ayakkabıyı satıyor. Senin dükkânın nasıl kazanır?",
+          "answer": "We can't compete on price, so we focus on quality. And our customers get free tea.",
+          "answerTr": "Fiyatta rekabet edemeyiz, bu yüzden kaliteye odaklanırız. Müşterilerimize çay da bizden."
         },
         {
-          "prompt": "Do you like competition?",
-          "promptTr": "Rekabeti sever misin?",
-          "answer": "Yes, it helps me do better.",
-          "answerTr": "Evet, daha iyisini yapmama yardım ediyor."
+          "prompt": "You want to buy a used car. What do you check?",
+          "promptTr": "İkinci el araba almak istiyorsun. Neye bakarsın?",
+          "answer": "First I check the condition of the engine. And I never make a deal on the first day.",
+          "answerTr": "Önce motorun durumuna bakarım. İlk gün de asla anlaşma yapmam."
         }
       ]
     },
@@ -3131,22 +3131,22 @@
       ],
       "sayPrompts": [
         {
-          "prompt": "What's the best invention ever?",
-          "promptTr": "Şimdiye kadarki en iyi icat ne?",
-          "answer": "The internet. It changed everything.",
-          "answerTr": "İnternet. Her şeyi değiştirdi."
+          "prompt": "What's the best invention ever? Why?",
+          "promptTr": "Tarihteki en iyi icat ne? Neden?",
+          "answer": "The internet is the best invention of the century. You can discover something new every day.",
+          "answerTr": "İnternet yüzyılın en iyi icadı. Her gün yeni bir şey keşfedebilirsin."
         },
         {
-          "prompt": "Did you like science in school?",
-          "promptTr": "Okulda fen derslerini sever miydin?",
-          "answer": "Yes, I loved doing experiments.",
-          "answerTr": "Evet, deney yapmaya bayılırdım."
+          "prompt": "What did you do in science class?",
+          "promptTr": "Fen dersinde ne yapardınız?",
+          "answer": "We did simple experiments with plants. First we had to predict the result, and then we checked it.",
+          "answerTr": "Bitkilerle basit deneyler yapardık. Önce sonucu tahmin etmemiz gerekirdi, sonra kontrol ederdik."
         },
         {
-          "prompt": "Which continent do you want to visit?",
-          "promptTr": "Hangi kıtayı ziyaret etmek istersin?",
-          "answer": "South America. I want to see the Amazon.",
-          "answerTr": "Güney Amerika. Amazon'u görmek istiyorum."
+          "prompt": "You want to know what students eat at school. How do you find out?",
+          "promptTr": "Öğrencilerin okulda ne yediğini öğrenmek istiyorsun. Nasıl öğrenirsin?",
+          "answer": "I prepare a short survey and ask a hundred students. Then I look for a pattern in their answers.",
+          "answerTr": "Kısa bir anket hazırlar, yüz öğrenciye sorarım. Sonra cevaplarda ortak bir düzen ararım."
         }
       ]
     },
@@ -3203,22 +3203,22 @@
       ],
       "sayPrompts": [
         {
-          "prompt": "What do people in London call a cookie?",
-          "promptTr": "Londra'da insanlar kurabiyeye ne der?",
-          "answer": "They call it a biscuit.",
-          "answerTr": "Ona \"biscuit\" derler."
+          "prompt": "What do people in London call a cookie? And trash?",
+          "promptTr": "Londra'da insanlar kurabiyeye ne der? Peki çöpe?",
+          "answer": "They call a cookie a biscuit, and they call trash rubbish.",
+          "answerTr": "Kurabiyeye \"biscuit\", çöpe \"rubbish\" derler."
         },
         {
-          "prompt": "What's \"gas\" for a car in British English?",
-          "promptTr": "İngiliz İngilizcesinde arabaya konan \"gas\" ne olur?",
-          "answer": "It's \"petrol.\"",
-          "answerTr": "\"Petrol\" olur."
+          "prompt": "What do drivers in London call gas, a highway and a parking lot?",
+          "promptTr": "Londra'da sürücüler benzine, otoyola ve otoparka ne der?",
+          "answer": "They say petrol, motorway and car park.",
+          "answerTr": "\"Petrol\", \"motorway\" ve \"car park\" derler."
         },
         {
-          "prompt": "Where do people in London park their cars?",
-          "promptTr": "Londra'da insanlar arabalarını nereye park eder?",
-          "answer": "They park in a car park.",
-          "answerTr": "Otoparka park ederler."
+          "prompt": "Your friend in London is hungry, but she doesn't want to cook. What does she say?",
+          "promptTr": "Londra'daki arkadaşın acıktı ama yemek yapmak istemiyor. Ne der?",
+          "answer": "She says, \"I'm hungry. Let's get a takeaway!\"",
+          "answerTr": "\"Acıktım. Hadi dışarıdan yemek söyleyelim!\" der."
         }
       ]
     }

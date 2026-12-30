@@ -2,8 +2,8 @@
   {
     "english": "hello",
     "turkish": "merhaba",
-    "example": "Hello, I'm Ali. Nice to meet you.",
-    "exampleTr": "Merhaba, ben Ali. Tanıştığımıza memnun oldum.",
+    "example": "Hello! My name is Ali.",
+    "exampleTr": "Merhaba! Adım Ali.",
     "level": "A1",
     "tags": [
       "basics",
@@ -13,8 +13,8 @@
   {
     "english": "hi",
     "turkish": "selam, merhaba",
-    "example": "Hi, how are you today?",
-    "exampleTr": "Selam, bugün nasılsın?",
+    "example": "Hi, Ece! How are you?",
+    "exampleTr": "Selam Ece! Nasılsın?",
     "level": "A1",
     "tags": [
       "basics",
@@ -35,8 +35,8 @@
   {
     "english": "bye",
     "turkish": "hoşça kal, görüşürüz",
-    "example": "Bye, see you tomorrow!",
-    "exampleTr": "Hoşça kal, yarın görüşürüz!",
+    "example": "Bye, Ece! See you!",
+    "exampleTr": "Hoşça kal Ece! Görüşürüz!",
     "level": "A1",
     "tags": [
       "basics",
@@ -57,8 +57,8 @@
   {
     "english": "please",
     "turkish": "lütfen",
-    "example": "Can I have some water, please?",
-    "exampleTr": "Biraz su alabilir miyim, lütfen?",
+    "example": "What's your name, please?",
+    "exampleTr": "Adınız nedir lütfen?",
     "level": "A1",
     "tags": [
       "basics",
@@ -68,8 +68,8 @@
   {
     "english": "thank",
     "turkish": "teşekkür etmek",
-    "example": "I want to thank my teacher.",
-    "exampleTr": "Öğretmenime teşekkür etmek istiyorum.",
+    "example": "How nice! Thank you, Mert!",
+    "exampleTr": "Ne güzel! Teşekkür ederim Mert!",
     "level": "A1",
     "tags": [
       "basics",
@@ -90,8 +90,8 @@
   {
     "english": "sorry",
     "turkish": "üzgün, özür dilerim",
-    "example": "I am sorry, I am late.",
-    "exampleTr": "Özür dilerim, geç kaldım.",
+    "example": "I'm sorry! Are you OK?",
+    "exampleTr": "Özür dilerim! İyi misin?",
     "level": "A1",
     "tags": [
       "feelings",
@@ -101,8 +101,8 @@
   {
     "english": "yes",
     "turkish": "evet",
-    "example": "Yes, I'd like a cup of tea.",
-    "exampleTr": "Evet, bir fincan çay isterim.",
+    "example": "Yes, I'm OK. Thanks!",
+    "exampleTr": "Evet, iyiyim. Teşekkürler!",
     "level": "A1",
     "tags": [
       "basics"
@@ -111,8 +111,8 @@
   {
     "english": "no",
     "turkish": "hayır; hiç (yok)",
-    "example": "No, thanks. I'm not hungry.",
-    "exampleTr": "Hayır, teşekkürler. Aç değilim.",
+    "example": "No, my name is Efe.",
+    "exampleTr": "Hayır, adım Efe.",
     "level": "A1",
     "tags": [
       "basics"
@@ -121,8 +121,8 @@
   {
     "english": "OK",
     "turkish": "tamam, peki",
-    "example": "OK, let's go to the park.",
-    "exampleTr": "Tamam, parka gidelim.",
+    "example": "OK, bye! Thanks, Deniz!",
+    "exampleTr": "Tamam, hoşça kal! Teşekkürler Deniz!",
     "level": "A1",
     "tags": [
       "basics"
@@ -151,8 +151,8 @@
   {
     "english": "welcome",
     "turkish": "hoş geldin; karşılamak",
-    "example": "Welcome to our home!",
-    "exampleTr": "Evimize hoş geldiniz!",
+    "example": "Welcome, Ali! How are you?",
+    "exampleTr": "Hoş geldin Ali! Nasılsın?",
     "level": "A1",
     "tags": [
       "basics",
@@ -186,8 +186,8 @@
   {
     "english": "nice",
     "turkish": "hoş, güzel",
-    "example": "Your jacket is very nice.",
-    "exampleTr": "Ceketin çok güzel.",
+    "example": "Elif is a nice name.",
+    "exampleTr": "Elif güzel bir isim.",
     "level": "A1",
     "tags": [
       "adjectives"
@@ -230,8 +230,8 @@
   {
     "english": "be",
     "turkish": "olmak",
-    "example": "I want to be a doctor.",
-    "exampleTr": "Doktor olmak istiyorum.",
+    "example": "Please be nice to me.",
+    "exampleTr": "Lütfen bana iyi davran.",
     "level": "A1",
     "tags": [
       "basics",
@@ -242,8 +242,8 @@
   {
     "english": "I",
     "turkish": "ben",
-    "example": "I'm a student in Ankara.",
-    "exampleTr": "Ankara'da öğrenciyim.",
+    "example": "Hello, Mert. I am Selin.",
+    "exampleTr": "Merhaba Mert. Ben Selin.",
     "level": "A1",
     "tags": [
       "basics",
@@ -254,8 +254,8 @@
   {
     "english": "you",
     "turkish": "sen, siz",
-    "example": "Are you ready for the test?",
-    "exampleTr": "Sınava hazır mısın?",
+    "example": "Hi! Are you Deniz?",
+    "exampleTr": "Selam! Sen Deniz misin?",
     "level": "A1",
     "tags": [
       "basics",
@@ -266,8 +266,8 @@
   {
     "english": "he",
     "turkish": "o (erkek)",
-    "example": "He's a teacher at my school.",
-    "exampleTr": "O benim okulumda öğretmen.",
+    "example": "He is from Ankara.",
+    "exampleTr": "O, Ankaralı.",
     "level": "A1",
     "tags": [
       "basics",
@@ -278,8 +278,8 @@
   {
     "english": "she",
     "turkish": "o (kadın)",
-    "example": "She's my best friend.",
-    "exampleTr": "O benim en yakın arkadaşım.",
+    "example": "She works with me.",
+    "exampleTr": "O, benimle çalışıyor.",
     "level": "A1",
     "tags": [
       "basics",
@@ -289,8 +289,8 @@
   {
     "english": "it",
     "turkish": "o (eşya, hayvan, durum)",
-    "example": "It's very cold today.",
-    "exampleTr": "Bugün hava çok soğuk.",
+    "example": "Is it for me?",
+    "exampleTr": "Benim için mi?",
     "level": "A1",
     "tags": [
       "basics"
@@ -300,8 +300,8 @@
   {
     "english": "we",
     "turkish": "biz",
-    "example": "We're in the same class.",
-    "exampleTr": "Aynı sınıftayız.",
+    "example": "We are from Turkey.",
+    "exampleTr": "Biz Türkiyeliyiz.",
     "level": "A1",
     "tags": [
       "basics",
@@ -311,8 +311,8 @@
   {
     "english": "they",
     "turkish": "onlar",
-    "example": "They're my new neighbors.",
-    "exampleTr": "Onlar benim yeni komşularım.",
+    "example": "They live in Bursa.",
+    "exampleTr": "Onlar Bursa'da yaşıyor.",
     "level": "A1",
     "tags": [
       "basics",
@@ -322,8 +322,8 @@
   {
     "english": "me",
     "turkish": "beni, bana",
-    "example": "Can you help me, please?",
-    "exampleTr": "Bana yardım edebilir misin, lütfen?",
+    "example": "Come with me, please.",
+    "exampleTr": "Benimle gel lütfen.",
     "level": "A1",
     "tags": [
       "basics",
@@ -334,8 +334,8 @@
   {
     "english": "him",
     "turkish": "onu, ona (erkek)",
-    "example": "I call him every day.",
-    "exampleTr": "Onu her gün ararım.",
+    "example": "I work with him.",
+    "exampleTr": "Onunla çalışıyorum.",
     "level": "A1",
     "tags": [
       "basics",
@@ -345,8 +345,8 @@
   {
     "english": "her",
     "turkish": "onun; onu, ona (kadın)",
-    "example": "I like her new car.",
-    "exampleTr": "Onun yeni arabasını beğeniyorum.",
+    "example": "Her name is Defne.",
+    "exampleTr": "Onun adı Defne.",
     "level": "A1",
     "tags": [
       "basics",
@@ -356,8 +356,8 @@
   {
     "english": "us",
     "turkish": "bizi, bize",
-    "example": "Come with us to the park.",
-    "exampleTr": "Bizimle parka gel.",
+    "example": "She works for us.",
+    "exampleTr": "Bizim için çalışıyor.",
     "level": "A1",
     "tags": [
       "basics",
@@ -367,8 +367,8 @@
   {
     "english": "them",
     "turkish": "onları, onlara",
-    "example": "I see them at school every day.",
-    "exampleTr": "Onları her gün okulda görüyorum.",
+    "example": "I live with them.",
+    "exampleTr": "Onlarla yaşıyorum.",
     "level": "A1",
     "tags": [
       "basics",
@@ -389,8 +389,8 @@
   {
     "english": "your",
     "turkish": "senin, sizin",
-    "example": "What's your phone number?",
-    "exampleTr": "Telefon numaran ne?",
+    "example": "Is your name Elif?",
+    "exampleTr": "Adın Elif mi?",
     "level": "A1",
     "tags": [
       "basics",
@@ -400,8 +400,8 @@
   {
     "english": "his",
     "turkish": "onun (erkek)",
-    "example": "His sister lives in London.",
-    "exampleTr": "Kız kardeşi Londra'da yaşıyor.",
+    "example": "His name is Kerem.",
+    "exampleTr": "Onun adı Kerem.",
     "level": "A1",
     "tags": [
       "basics",
@@ -422,8 +422,8 @@
   {
     "english": "our",
     "turkish": "bizim",
-    "example": "Our house is near the school.",
-    "exampleTr": "Evimiz okulun yakınında.",
+    "example": "Welcome to our home!",
+    "exampleTr": "Evimize hoş geldiniz!",
     "level": "A1",
     "tags": [
       "basics",
@@ -433,8 +433,8 @@
   {
     "english": "their",
     "turkish": "onların",
-    "example": "Their children are very funny.",
-    "exampleTr": "Çocukları çok komik.",
+    "example": "Their names are Ece and Mert.",
+    "exampleTr": "Adları Ece ve Mert.",
     "level": "A1",
     "tags": [
       "basics",
@@ -467,8 +467,8 @@
   {
     "english": "not",
     "turkish": "değil; -me, -ma (olumsuzluk)",
-    "example": "I'm not tired, I'm hungry.",
-    "exampleTr": "Yorgun değilim, açım.",
+    "example": "I'm not from Izmir.",
+    "exampleTr": "Ben İzmirli değilim.",
     "level": "A1",
     "tags": [
       "basics",
@@ -478,8 +478,8 @@
   {
     "english": "person",
     "turkish": "kişi",
-    "example": "One person is waiting outside.",
-    "exampleTr": "Dışarıda bir kişi bekliyor.",
+    "example": "She's a nice person.",
+    "exampleTr": "O, iyi bir insan.",
     "level": "A1",
     "tags": [
       "people",
@@ -490,8 +490,8 @@
   {
     "english": "with",
     "turkish": "ile, birlikte",
-    "example": "I live with my parents.",
-    "exampleTr": "Annem ve babamla yaşıyorum.",
+    "example": "I live with my family.",
+    "exampleTr": "Ailemle yaşıyorum.",
     "level": "A1",
     "tags": [
       "function words"
@@ -500,8 +500,8 @@
   {
     "english": "to",
     "turkish": "-e/-a (yön); -mek/-mak",
-    "example": "I walk to school every day.",
-    "exampleTr": "Her gün okula yürüyerek giderim.",
+    "example": "I go to work with him.",
+    "exampleTr": "İşe onunla giderim.",
     "level": "A1",
     "tags": [
       "function words"
@@ -511,8 +511,8 @@
   {
     "english": "what",
     "turkish": "ne; hangi",
-    "example": "What do you want for dinner?",
-    "exampleTr": "Akşam yemeğinde ne istersin?",
+    "example": "What's on the table?",
+    "exampleTr": "Masanın üstünde ne var?",
     "level": "A1",
     "tags": [
       "basics",
@@ -522,8 +522,8 @@
   {
     "english": "who",
     "turkish": "kim",
-    "example": "Who's that man at the door?",
-    "exampleTr": "Kapıdaki adam kim?",
+    "example": "Who is that person?",
+    "exampleTr": "Şu kişi kim?",
     "level": "A1",
     "tags": [
       "basics",
@@ -533,8 +533,8 @@
   {
     "english": "where",
     "turkish": "nerede, nereye",
-    "example": "Where do you live?",
-    "exampleTr": "Nerede yaşıyorsun?",
+    "example": "Where is he? Is he here?",
+    "exampleTr": "O nerede? Burada mı?",
     "level": "A1",
     "tags": [
       "basics",
@@ -544,8 +544,8 @@
   {
     "english": "when",
     "turkish": "ne zaman; -dığında",
-    "example": "When does the movie start?",
-    "exampleTr": "Film ne zaman başlıyor?",
+    "example": "When are you at work?",
+    "exampleTr": "Ne zaman işte oluyorsun?",
     "level": "A1",
     "tags": [
       "basics",
@@ -555,8 +555,8 @@
   {
     "english": "why",
     "turkish": "neden, niçin",
-    "example": "Why are you so happy today?",
-    "exampleTr": "Bugün neden bu kadar mutlusun?",
+    "example": "Why are you here?",
+    "exampleTr": "Neden buradasın?",
     "level": "A1",
     "tags": [
       "basics",
@@ -577,8 +577,8 @@
   {
     "english": "how",
     "turkish": "nasıl; ne kadar",
-    "example": "How do you go to work?",
-    "exampleTr": "İşe nasıl gidiyorsun?",
+    "example": "How are you today?",
+    "exampleTr": "Bugün nasılsın?",
     "level": "A1",
     "tags": [
       "basics",
@@ -588,8 +588,8 @@
   {
     "english": "this",
     "turkish": "bu",
-    "example": "This is my brother, Emre.",
-    "exampleTr": "Bu benim kardeşim Emre.",
+    "example": "This is Ece. She works with me.",
+    "exampleTr": "Bu Ece. Benimle çalışıyor.",
     "level": "A1",
     "tags": [
       "basics",
@@ -599,8 +599,8 @@
   {
     "english": "that",
     "turkish": "şu, o; ki (bağlaç)",
-    "example": "Is that your car?",
-    "exampleTr": "Şu senin araban mı?",
+    "example": "Who's that? Is that Ali?",
+    "exampleTr": "Şu kim? Ali mi?",
     "level": "A1",
     "tags": [
       "basics",
@@ -610,8 +610,8 @@
   {
     "english": "the",
     "turkish": "(bilinen, belirli şeyden önce)",
-    "example": "Can you close the door, please?",
-    "exampleTr": "Kapıyı kapatabilir misin, lütfen?",
+    "example": "The cat is here.",
+    "exampleTr": "Kedi burada.",
     "level": "A1",
     "tags": [
       "basics",
@@ -622,8 +622,8 @@
   {
     "english": "an",
     "turkish": "bir (sesli harften önce)",
-    "example": "I eat an apple every day.",
-    "exampleTr": "Her gün bir elma yerim.",
+    "example": "Is this an orange?",
+    "exampleTr": "Bu bir portakal mı?",
     "level": "A1",
     "tags": [
       "basics",
@@ -634,8 +634,8 @@
   {
     "english": "thing",
     "turkish": "şey, eşya",
-    "example": "I have a lot of things to do.",
-    "exampleTr": "Yapacak çok şeyim var.",
+    "example": "What is this thing?",
+    "exampleTr": "Bu şey ne?",
     "level": "A1",
     "tags": [
       "basics",
@@ -645,8 +645,8 @@
   {
     "english": "something",
     "turkish": "bir şey",
-    "example": "I want something to drink.",
-    "exampleTr": "İçecek bir şey istiyorum.",
+    "example": "Is there something here for me?",
+    "exampleTr": "Burada benim için bir şey var mı?",
     "level": "A1",
     "tags": [
       "basics",
@@ -656,8 +656,8 @@
   {
     "english": "nothing",
     "turkish": "hiçbir şey",
-    "example": "There's nothing in the fridge.",
-    "exampleTr": "Buzdolabında hiçbir şey yok.",
+    "example": "There's nothing in here.",
+    "exampleTr": "Burada hiçbir şey yok.",
     "level": "A1",
     "tags": [
       "basics",
@@ -691,8 +691,8 @@
   {
     "english": "here",
     "turkish": "burada, buraya",
-    "example": "Come here and sit with me.",
-    "exampleTr": "Buraya gel ve yanıma otur.",
+    "example": "Please come here, Mom.",
+    "exampleTr": "Lütfen buraya gel anne.",
     "level": "A1",
     "tags": [
       "basics",
@@ -702,8 +702,8 @@
   {
     "english": "there",
     "turkish": "orada, oraya",
-    "example": "Put the box over there.",
-    "exampleTr": "Kutuyu şuraya koy.",
+    "example": "My mom lives there.",
+    "exampleTr": "Annem orada yaşıyor.",
     "level": "A1",
     "tags": [
       "basics",
@@ -714,8 +714,8 @@
   {
     "english": "and",
     "turkish": "ve",
-    "example": "I have a brother and a sister.",
-    "exampleTr": "Bir erkek kardeşim ve bir kız kardeşim var.",
+    "example": "This is Ali and that's Ece.",
+    "exampleTr": "Bu Ali, şu da Ece.",
     "level": "A1",
     "tags": [
       "basics",
@@ -725,8 +725,8 @@
   {
     "english": "or",
     "turkish": "veya, ya da",
-    "example": "Do you want tea or coffee?",
-    "exampleTr": "Çay mı kahve mi istersin?",
+    "example": "Are you Ece or Defne?",
+    "exampleTr": "Sen Ece misin, Defne mi?",
     "level": "A1",
     "tags": [
       "basics",
@@ -736,8 +736,8 @@
   {
     "english": "very",
     "turkish": "çok",
-    "example": "This bag is very heavy.",
-    "exampleTr": "Bu çanta çok ağır.",
+    "example": "He's a very nice person.",
+    "exampleTr": "O, çok iyi bir insan.",
     "level": "A1",
     "tags": [
       "function words"
@@ -746,8 +746,8 @@
   {
     "english": "but",
     "turkish": "ama",
-    "example": "I like tea but I prefer coffee.",
-    "exampleTr": "Çayı severim ama kahveyi tercih ederim.",
+    "example": "I live here, but I work in Bursa.",
+    "exampleTr": "Burada yaşıyorum ama Bursa'da çalışıyorum.",
     "level": "A1",
     "tags": [
       "function words"
@@ -756,8 +756,8 @@
   {
     "english": "have",
     "turkish": "sahip olmak; (öğün) yemek",
-    "example": "I have two brothers and one sister.",
-    "exampleTr": "İki erkek kardeşim ve bir kız kardeşim var.",
+    "example": "I have something for you.",
+    "exampleTr": "Sana bir şeyim var.",
     "level": "A1",
     "tags": [
       "basics",
@@ -768,8 +768,8 @@
   {
     "english": "have to",
     "turkish": "zorunda olmak, -mesi gerekmek",
-    "example": "I have to go to work early.",
-    "exampleTr": "İşe erken gitmem gerekiyor.",
+    "example": "I have to go to work.",
+    "exampleTr": "İşe gitmem gerekiyor.",
     "level": "A1",
     "tags": [
       "basics",
@@ -779,8 +779,8 @@
   {
     "english": "do",
     "turkish": "yapmak (eylemi)",
-    "example": "I do the shopping on Saturday.",
-    "exampleTr": "Alışverişi cumartesi yaparım.",
+    "example": "What do you do there?",
+    "exampleTr": "Orada ne yapıyorsun?",
     "level": "A1",
     "tags": [
       "verbs",
@@ -790,8 +790,8 @@
   {
     "english": "can",
     "turkish": "-ebilmek",
-    "example": "I can swim, but not very well.",
-    "exampleTr": "Yüzebilirim ama çok iyi değil.",
+    "example": "Can you come here, please?",
+    "exampleTr": "Buraya gelebilir misin lütfen?",
     "level": "A1",
     "tags": [
       "basics",
@@ -801,8 +801,8 @@
   {
     "english": "cannot",
     "turkish": "-emez, -amaz",
-    "example": "I cannot find my phone.",
-    "exampleTr": "Telefonumu bulamıyorum.",
+    "example": "I cannot find my name here.",
+    "exampleTr": "Adımı burada bulamıyorum.",
     "level": "A1",
     "tags": [
       "basics",
@@ -813,8 +813,8 @@
   {
     "english": "could",
     "turkish": "-ebildi; -ebilir misin? (rica)",
-    "example": "Could you open the window, please?",
-    "exampleTr": "Pencereyi açabilir misiniz, lütfen?",
+    "example": "Could you help me, please?",
+    "exampleTr": "Bana yardım edebilir misiniz lütfen?",
     "level": "A1",
     "tags": [
       "basics",
@@ -835,8 +835,8 @@
   {
     "english": "should",
     "turkish": "-meli, -malı (tavsiye)",
-    "example": "You should drink more water.",
-    "exampleTr": "Daha çok su içmelisin.",
+    "example": "You should come with us.",
+    "exampleTr": "Bizimle gelmelisin.",
     "level": "A1",
     "tags": [
       "basics",
@@ -846,8 +846,8 @@
   {
     "english": "will",
     "turkish": "-ecek, -acak (gelecek)",
-    "example": "The bus will be here soon.",
-    "exampleTr": "Otobüs birazdan burada olacak.",
+    "example": "I will help you with this.",
+    "exampleTr": "Bu konuda sana yardım edeceğim.",
     "level": "A1",
     "tags": [
       "basics",
@@ -857,8 +857,8 @@
   {
     "english": "would",
     "turkish": "-erdi; (would like) isterim",
-    "example": "I would like a glass of water.",
-    "exampleTr": "Bir bardak su isterim.",
+    "example": "I would like something to drink.",
+    "exampleTr": "İçecek bir şey isterim.",
     "level": "A1",
     "tags": [
       "basics",
@@ -869,8 +869,8 @@
   {
     "english": "want",
     "turkish": "istemek",
-    "example": "I want a new phone.",
-    "exampleTr": "Yeni bir telefon istiyorum.",
+    "example": "What do you want to eat?",
+    "exampleTr": "Ne yemek istiyorsun?",
     "level": "A1",
     "tags": [
       "basics",
@@ -880,8 +880,8 @@
   {
     "english": "need",
     "turkish": "ihtiyaç duymak, gerekmek",
-    "example": "I need a new bag for school.",
-    "exampleTr": "Okul için yeni bir çantaya ihtiyacım var.",
+    "example": "We need your help.",
+    "exampleTr": "Yardımına ihtiyacımız var.",
     "level": "A1",
     "tags": [
       "basics",
@@ -891,8 +891,8 @@
   {
     "english": "like",
     "turkish": "sevmek, beğenmek; gibi",
-    "example": "I really like your new shoes.",
-    "exampleTr": "Yeni ayakkabılarını çok beğendim.",
+    "example": "Do you like it here?",
+    "exampleTr": "Burayı seviyor musun?",
     "level": "A1",
     "tags": [
       "basics",
@@ -903,8 +903,8 @@
   {
     "english": "love",
     "turkish": "sevmek; aşk, sevgi",
-    "example": "I love my family very much.",
-    "exampleTr": "Ailemi çok seviyorum.",
+    "example": "I love your name!",
+    "exampleTr": "Adını çok sevdim!",
     "level": "A1",
     "tags": [
       "feelings",
@@ -949,8 +949,8 @@
   {
     "english": "think",
     "turkish": "düşünmek; sanmak",
-    "example": "I think it's a good idea.",
-    "exampleTr": "Bence bu iyi bir fikir.",
+    "example": "I think she's very nice.",
+    "exampleTr": "Bence o çok iyi biri.",
     "level": "A1",
     "tags": [
       "basics",
@@ -984,8 +984,8 @@
   {
     "english": "one",
     "turkish": "bir",
-    "example": "I have one brother.",
-    "exampleTr": "Bir erkek kardeşim var.",
+    "example": "I want one, please.",
+    "exampleTr": "Bir tane istiyorum, lütfen.",
     "level": "A1",
     "tags": [
       "numbers"
@@ -994,8 +994,8 @@
   {
     "english": "two",
     "turkish": "iki",
-    "example": "We have two cats at home.",
-    "exampleTr": "Evde iki kedimiz var.",
+    "example": "We have two cats.",
+    "exampleTr": "İki kedimiz var.",
     "level": "A1",
     "tags": [
       "numbers"
@@ -1004,8 +1004,8 @@
   {
     "english": "three",
     "turkish": "üç",
-    "example": "The lesson is three hours long.",
-    "exampleTr": "Ders üç saat sürüyor.",
+    "example": "Three people work here.",
+    "exampleTr": "Burada üç kişi çalışıyor.",
     "level": "A1",
     "tags": [
       "numbers"
@@ -1024,8 +1024,8 @@
   {
     "english": "five",
     "turkish": "beş",
-    "example": "The store opens at five o'clock.",
-    "exampleTr": "Mağaza saat beşte açılıyor.",
+    "example": "I need five minutes, please.",
+    "exampleTr": "Bana beş dakika lazım, lütfen.",
     "level": "A1",
     "tags": [
       "numbers"
@@ -1034,7 +1034,7 @@
   {
     "english": "six",
     "turkish": "altı",
-    "example": "My son is six years old.",
+    "example": "My son is six.",
     "exampleTr": "Oğlum altı yaşında.",
     "level": "A1",
     "tags": [
@@ -1044,8 +1044,8 @@
   {
     "english": "seven",
     "turkish": "yedi",
-    "example": "There are seven days in a week.",
-    "exampleTr": "Bir haftada yedi gün var.",
+    "example": "Seven people live there.",
+    "exampleTr": "Orada yedi kişi yaşıyor.",
     "level": "A1",
     "tags": [
       "numbers"
@@ -1054,8 +1054,8 @@
   {
     "english": "eight",
     "turkish": "sekiz",
-    "example": "I sleep eight hours every night.",
-    "exampleTr": "Her gece sekiz saat uyurum.",
+    "example": "We eat at eight.",
+    "exampleTr": "Sekizde yemek yeriz.",
     "level": "A1",
     "tags": [
       "numbers"
@@ -1064,8 +1064,8 @@
   {
     "english": "nine",
     "turkish": "dokuz",
-    "example": "Our class starts at nine.",
-    "exampleTr": "Dersimiz dokuzda başlıyor.",
+    "example": "I go to work at nine.",
+    "exampleTr": "İşe dokuzda giderim.",
     "level": "A1",
     "tags": [
       "numbers"
@@ -1074,8 +1074,8 @@
   {
     "english": "ten",
     "turkish": "on",
-    "example": "Wait ten minutes, please.",
-    "exampleTr": "Lütfen on dakika bekleyin.",
+    "example": "Can you come at ten?",
+    "exampleTr": "Onda gelebilir misin?",
     "level": "A1",
     "tags": [
       "numbers"
@@ -1084,8 +1084,8 @@
   {
     "english": "eleven",
     "turkish": "on bir",
-    "example": "My daughter is eleven this year.",
-    "exampleTr": "Kızım bu yıl on bir yaşında.",
+    "example": "We live at number eleven.",
+    "exampleTr": "On bir numarada oturuyoruz.",
     "level": "A1",
     "tags": [
       "numbers"
@@ -1094,8 +1094,8 @@
   {
     "english": "twelve",
     "turkish": "on iki",
-    "example": "Lunch is at twelve o'clock.",
-    "exampleTr": "Öğle yemeği saat on ikide.",
+    "example": "Can we eat at twelve?",
+    "exampleTr": "On ikide yemek yiyebilir miyiz?",
     "level": "A1",
     "tags": [
       "numbers"
@@ -1104,8 +1104,8 @@
   {
     "english": "thirteen",
     "turkish": "on üç",
-    "example": "Take bus number thirteen to the beach.",
-    "exampleTr": "Plaja on üç numaralı otobüsle git.",
+    "example": "My sister is thirteen.",
+    "exampleTr": "Kız kardeşim on üç yaşında.",
     "level": "A1",
     "tags": [
       "numbers"
@@ -1114,8 +1114,8 @@
   {
     "english": "fourteen",
     "turkish": "on dört",
-    "example": "My brother is fourteen years old.",
-    "exampleTr": "Erkek kardeşim on dört yaşında.",
+    "example": "I need fourteen, not forty.",
+    "exampleTr": "Bana on dört tane lazım, kırk değil.",
     "level": "A1",
     "tags": [
       "numbers"
@@ -1124,8 +1124,8 @@
   {
     "english": "fifteen",
     "turkish": "on beş",
-    "example": "The train leaves in fifteen minutes.",
-    "exampleTr": "Tren on beş dakika sonra kalkıyor.",
+    "example": "My brother is fifteen.",
+    "exampleTr": "Erkek kardeşim on beş yaşında.",
     "level": "A1",
     "tags": [
       "numbers"
@@ -1134,8 +1134,8 @@
   {
     "english": "sixteen",
     "turkish": "on altı",
-    "example": "She's sixteen and goes to high school.",
-    "exampleTr": "On altı yaşında ve liseye gidiyor.",
+    "example": "She's sixteen and lives with us.",
+    "exampleTr": "On altı yaşında ve bizimle yaşıyor.",
     "level": "A1",
     "tags": [
       "numbers"
@@ -1144,8 +1144,8 @@
   {
     "english": "seventeen",
     "turkish": "on yedi",
-    "example": "There are seventeen students in my class.",
-    "exampleTr": "Sınıfımda on yedi öğrenci var.",
+    "example": "Is it seventeen or seventy?",
+    "exampleTr": "On yedi mi, yetmiş mi?",
     "level": "A1",
     "tags": [
       "numbers"
@@ -1154,8 +1154,8 @@
   {
     "english": "eighteen",
     "turkish": "on sekiz",
-    "example": "My cousin turns eighteen today.",
-    "exampleTr": "Kuzenim bugün on sekiz yaşına giriyor.",
+    "example": "You have to be eighteen.",
+    "exampleTr": "On sekiz yaşında olman gerekiyor.",
     "level": "A1",
     "tags": [
       "numbers"
@@ -1164,8 +1164,8 @@
   {
     "english": "nineteen",
     "turkish": "on dokuz",
-    "example": "This book is nineteen dollars.",
-    "exampleTr": "Bu kitap on dokuz dolar.",
+    "example": "I think he's nineteen.",
+    "exampleTr": "Bence on dokuz yaşında.",
     "level": "A1",
     "tags": [
       "numbers"
@@ -1174,8 +1174,8 @@
   {
     "english": "twenty",
     "turkish": "yirmi",
-    "example": "It takes twenty minutes by bus.",
-    "exampleTr": "Otobüsle yirmi dakika sürüyor.",
+    "example": "I have twenty things to do!",
+    "exampleTr": "Yapacak yirmi işim var!",
     "level": "A1",
     "tags": [
       "numbers"
@@ -1195,8 +1195,8 @@
   {
     "english": "thirty",
     "turkish": "otuz",
-    "example": "My mom is thirty-five years old.",
-    "exampleTr": "Annem otuz beş yaşında.",
+    "example": "Thirty people work for her.",
+    "exampleTr": "Onun için otuz kişi çalışıyor.",
     "level": "A1",
     "tags": [
       "numbers"
@@ -1205,8 +1205,8 @@
   {
     "english": "forty",
     "turkish": "kırk",
-    "example": "The city is forty miles away.",
-    "exampleTr": "Şehir kırk mil uzakta.",
+    "example": "She's not forty! She's thirty.",
+    "exampleTr": "Kırk yaşında değil! Otuz yaşında.",
     "level": "A1",
     "tags": [
       "numbers"
@@ -1215,8 +1215,8 @@
   {
     "english": "fifty",
     "turkish": "elli",
-    "example": "This jacket costs fifty dollars.",
-    "exampleTr": "Bu ceket elli dolar.",
+    "example": "Fifty people want to come.",
+    "exampleTr": "Elli kişi gelmek istiyor.",
     "level": "A1",
     "tags": [
       "numbers",
@@ -1226,8 +1226,8 @@
   {
     "english": "sixty",
     "turkish": "altmış",
-    "example": "There are sixty minutes in an hour.",
-    "exampleTr": "Bir saatte altmış dakika var.",
+    "example": "I think she's sixty.",
+    "exampleTr": "Bence altmış yaşında.",
     "level": "A1",
     "tags": [
       "numbers",
@@ -1237,7 +1237,7 @@
   {
     "english": "seventy",
     "turkish": "yetmiş",
-    "example": "My grandfather is seventy years old.",
+    "example": "My grandfather is seventy.",
     "exampleTr": "Büyükbabam yetmiş yaşında.",
     "level": "A1",
     "tags": [
@@ -1247,8 +1247,8 @@
   {
     "english": "eighty",
     "turkish": "seksen",
-    "example": "About eighty people came to the party.",
-    "exampleTr": "Partiye yaklaşık seksen kişi geldi.",
+    "example": "You can get it for eighty dollars.",
+    "exampleTr": "Onu seksen dolara alabilirsin.",
     "level": "A1",
     "tags": [
       "numbers"
@@ -1257,8 +1257,8 @@
   {
     "english": "ninety",
     "turkish": "doksan",
-    "example": "The movie is ninety minutes long.",
-    "exampleTr": "Film doksan dakika sürüyor.",
+    "example": "Is she ninety years old?",
+    "exampleTr": "Doksan yaşında mı?",
     "level": "A1",
     "tags": [
       "numbers"
@@ -1267,8 +1267,8 @@
   {
     "english": "hundred",
     "turkish": "yüz",
-    "example": "The book costs one hundred lira.",
-    "exampleTr": "Kitap yüz lira.",
+    "example": "I need one hundred of them.",
+    "exampleTr": "Bana onlardan yüz tane lazım.",
     "level": "A1",
     "tags": [
       "numbers"
@@ -1278,8 +1278,8 @@
   {
     "english": "thousand",
     "turkish": "bin",
-    "example": "There are two thousand students here.",
-    "exampleTr": "Burada iki bin öğrenci var.",
+    "example": "Two thousand people work there.",
+    "exampleTr": "Orada iki bin kişi çalışıyor.",
     "level": "A1",
     "tags": [
       "numbers"
@@ -1288,8 +1288,8 @@
   {
     "english": "million",
     "turkish": "milyon",
-    "example": "Over a million people live in this city.",
-    "exampleTr": "Bu şehirde bir milyondan fazla insan yaşıyor.",
+    "example": "Three million people live here.",
+    "exampleTr": "Burada üç milyon insan yaşıyor.",
     "level": "A1",
     "tags": [
       "numbers"
@@ -1298,8 +1298,8 @@
   {
     "english": "first",
     "turkish": "birinci, ilk",
-    "example": "This is my first day here.",
-    "exampleTr": "Bu benim buradaki ilk günüm.",
+    "example": "You're the first person here!",
+    "exampleTr": "Buraya gelen ilk kişi sensin!",
     "level": "A1",
     "tags": [
       "numbers"
@@ -1319,8 +1319,8 @@
   {
     "english": "fourth",
     "turkish": "dördüncü",
-    "example": "This is my fourth time in Paris.",
-    "exampleTr": "Paris'e dördüncü gelişim bu.",
+    "example": "This is my fourth time here.",
+    "exampleTr": "Buraya dördüncü gelişim.",
     "level": "A1",
     "tags": [
       "numbers"
@@ -1329,8 +1329,8 @@
   {
     "english": "fifth",
     "turkish": "beşinci",
-    "example": "Today is the fifth of May.",
-    "exampleTr": "Bugün mayısın beşi.",
+    "example": "You are the fifth person on the list.",
+    "exampleTr": "Listede beşinci kişisin.",
     "level": "A1",
     "tags": [
       "numbers",
@@ -1341,8 +1341,8 @@
   {
     "english": "half",
     "turkish": "yarım, yarı",
-    "example": "I'll be there in half an hour.",
-    "exampleTr": "Yarım saat içinde orada olurum.",
+    "example": "Do you want half of it?",
+    "exampleTr": "Yarısını ister misin?",
     "level": "A1",
     "tags": [
       "numbers",
@@ -1352,8 +1352,8 @@
   {
     "english": "quarter",
     "turkish": "çeyrek",
-    "example": "It's a quarter to six.",
-    "exampleTr": "Saat altıya çeyrek var.",
+    "example": "I can eat a quarter of it.",
+    "exampleTr": "Dörtte birini yiyebilirim.",
     "level": "A1",
     "tags": [
       "numbers",
@@ -1363,8 +1363,8 @@
   {
     "english": "twice",
     "turkish": "iki kez",
-    "example": "I go to the gym twice a week.",
-    "exampleTr": "Haftada iki kez spor salonuna giderim.",
+    "example": "I eat twice a day.",
+    "exampleTr": "Günde iki kez yemek yerim.",
     "level": "A1",
     "tags": [
       "numbers",
@@ -1407,8 +1407,8 @@
   {
     "english": "meter",
     "turkish": "metre",
-    "example": "The pool is fifty meters long.",
-    "exampleTr": "Havuz elli metre uzunluğunda.",
+    "example": "It's one hundred meters from here.",
+    "exampleTr": "Buradan yüz metre uzakta.",
     "level": "A1",
     "tags": [
       "numbers"
@@ -1439,8 +1439,8 @@
   {
     "english": "week",
     "turkish": "hafta",
-    "example": "I see my parents every week.",
-    "exampleTr": "Annemle babamı her hafta görürüm.",
+    "example": "I work five days a week.",
+    "exampleTr": "Haftada beş gün çalışırım.",
     "level": "A1",
     "tags": [
       "time"
@@ -1449,8 +1449,8 @@
   {
     "english": "month",
     "turkish": "ay",
-    "example": "We're moving next month.",
-    "exampleTr": "Gelecek ay taşınıyoruz.",
+    "example": "She starts work this month.",
+    "exampleTr": "Bu ay işe başlıyor.",
     "level": "A1",
     "tags": [
       "time",
@@ -1460,8 +1460,8 @@
   {
     "english": "year",
     "turkish": "yıl, sene",
-    "example": "I started this job last year.",
-    "exampleTr": "Bu işe geçen yıl başladım.",
+    "example": "He's one year old today.",
+    "exampleTr": "Bugün bir yaşına giriyor.",
     "level": "A1",
     "tags": [
       "time"
@@ -1470,8 +1470,8 @@
   {
     "english": "hour",
     "turkish": "saat (süre)",
-    "example": "The film lasts two hours.",
-    "exampleTr": "Film iki saat sürüyor.",
+    "example": "I need one hour for this.",
+    "exampleTr": "Bunun için bir saate ihtiyacım var.",
     "level": "A1",
     "tags": [
       "time"
@@ -1481,8 +1481,8 @@
   {
     "english": "minute",
     "turkish": "dakika",
-    "example": "Wait a minute, please.",
-    "exampleTr": "Bir dakika bekle lütfen.",
+    "example": "Can you help me for a minute?",
+    "exampleTr": "Bana bir dakika yardım eder misin?",
     "level": "A1",
     "tags": [
       "time"
@@ -1501,8 +1501,8 @@
   {
     "english": "moment",
     "turkish": "an; kısa süre",
-    "example": "Wait a moment, please.",
-    "exampleTr": "Bir dakika bekleyin, lütfen.",
+    "example": "Do you have a moment?",
+    "exampleTr": "Bir dakikan var mı?",
     "level": "A1",
     "tags": [
       "time"
@@ -1511,8 +1511,8 @@
   {
     "english": "morning",
     "turkish": "sabah",
-    "example": "I drink coffee every morning.",
-    "exampleTr": "Her sabah kahve içerim.",
+    "example": "I drink tea in the morning.",
+    "exampleTr": "Sabahları çay içerim.",
     "level": "A1",
     "tags": [
       "time"
@@ -1521,8 +1521,8 @@
   {
     "english": "afternoon",
     "turkish": "öğleden sonra",
-    "example": "I have a lesson this afternoon.",
-    "exampleTr": "Bu öğleden sonra dersim var.",
+    "example": "Can you come this afternoon?",
+    "exampleTr": "Bu öğleden sonra gelebilir misin?",
     "level": "A1",
     "tags": [
       "time"
@@ -1532,8 +1532,8 @@
   {
     "english": "evening",
     "turkish": "akşam",
-    "example": "We usually watch TV in the evening.",
-    "exampleTr": "Akşamları genelde televizyon izleriz.",
+    "example": "What do you do in the evening?",
+    "exampleTr": "Akşamları ne yaparsın?",
     "level": "A1",
     "tags": [
       "time"
@@ -1542,8 +1542,8 @@
   {
     "english": "night",
     "turkish": "gece",
-    "example": "I sleep eight hours at night.",
-    "exampleTr": "Geceleri sekiz saat uyurum.",
+    "example": "I work at night.",
+    "exampleTr": "Geceleri çalışırım.",
     "level": "A1",
     "tags": [
       "time"
@@ -1562,8 +1562,8 @@
   {
     "english": "midnight",
     "turkish": "gece yarısı",
-    "example": "The party finished at midnight.",
-    "exampleTr": "Parti gece yarısı bitti.",
+    "example": "The party starts at midnight.",
+    "exampleTr": "Parti gece yarısı başlıyor.",
     "level": "A1",
     "tags": [
       "time"
@@ -1572,8 +1572,8 @@
   {
     "english": "today",
     "turkish": "bugün",
-    "example": "Today is my first day at work.",
-    "exampleTr": "Bugün işteki ilk günüm.",
+    "example": "I don't want to work today.",
+    "exampleTr": "Bugün çalışmak istemiyorum.",
     "level": "A1",
     "tags": [
       "time"
@@ -1582,8 +1582,8 @@
   {
     "english": "tomorrow",
     "turkish": "yarın",
-    "example": "See you tomorrow at school.",
-    "exampleTr": "Yarın okulda görüşürüz.",
+    "example": "See you tomorrow at ten!",
+    "exampleTr": "Yarın onda görüşürüz!",
     "level": "A1",
     "tags": [
       "time"
@@ -1592,8 +1592,8 @@
   {
     "english": "yesterday",
     "turkish": "dün",
-    "example": "I was very tired yesterday.",
-    "exampleTr": "Dün çok yorgundum.",
+    "example": "I was at work yesterday.",
+    "exampleTr": "Dün işteydim.",
     "level": "A1",
     "tags": [
       "time"
@@ -1612,8 +1612,8 @@
   {
     "english": "now",
     "turkish": "şimdi",
-    "example": "I am busy now.",
-    "exampleTr": "Şu anda meşgulüm.",
+    "example": "We have to go now.",
+    "exampleTr": "Şimdi gitmemiz gerekiyor.",
     "level": "A1",
     "tags": [
       "time",
@@ -1623,8 +1623,8 @@
   {
     "english": "o'clock",
     "turkish": "tam saat",
-    "example": "The meeting starts at three o'clock.",
-    "exampleTr": "Toplantı saat üçte başlıyor.",
+    "example": "I start work at nine o'clock.",
+    "exampleTr": "İşe saat dokuzda başlarım.",
     "level": "A1",
     "tags": [
       "time"
@@ -1634,8 +1634,8 @@
   {
     "english": "half past",
     "turkish": "buçuk",
-    "example": "I leave home at half past seven.",
-    "exampleTr": "Evden yedi buçukta çıkarım.",
+    "example": "I go to work at half past seven.",
+    "exampleTr": "İşe yedi buçukta giderim.",
     "level": "A1",
     "tags": [
       "time"
@@ -1654,8 +1654,8 @@
   {
     "english": "weekend",
     "turkish": "hafta sonu",
-    "example": "We visit my parents at the weekend.",
-    "exampleTr": "Hafta sonu ailemi ziyaret ederiz.",
+    "example": "What do you do on the weekend?",
+    "exampleTr": "Hafta sonu ne yaparsın?",
     "level": "A1",
     "tags": [
       "time"
@@ -1687,8 +1687,8 @@
   {
     "english": "Wednesday",
     "turkish": "Çarşamba",
-    "example": "The shop is closed on Wednesday.",
-    "exampleTr": "Dükkân çarşamba günü kapalı.",
+    "example": "I don't work on Wednesday.",
+    "exampleTr": "Çarşamba günü çalışmıyorum.",
     "level": "A1",
     "tags": [
       "time",
@@ -1698,8 +1698,8 @@
   {
     "english": "Thursday",
     "turkish": "Perşembe",
-    "example": "I see the doctor on Thursday.",
-    "exampleTr": "Perşembe doktora gidiyorum.",
+    "example": "Can you come on Thursday?",
+    "exampleTr": "Perşembe günü gelebilir misin?",
     "level": "A1",
     "tags": [
       "time",
@@ -1720,8 +1720,8 @@
   {
     "english": "Saturday",
     "turkish": "Cumartesi",
-    "example": "On Saturday we go to the market.",
-    "exampleTr": "Cumartesi pazara gideriz.",
+    "example": "On Saturday we are going to the market.",
+    "exampleTr": "Cumartesi pazara gidiyoruz.",
     "level": "A1",
     "tags": [
       "time",
@@ -1731,8 +1731,8 @@
   {
     "english": "Sunday",
     "turkish": "Pazar",
-    "example": "I stay at home on Sunday.",
-    "exampleTr": "Pazar günü evde kalırım.",
+    "example": "Come and eat with us on Sunday.",
+    "exampleTr": "Pazar günü gel, bizimle yemek ye.",
     "level": "A1",
     "tags": [
       "time",
@@ -1772,8 +1772,8 @@
   {
     "english": "April",
     "turkish": "Nisan",
-    "example": "We moved here in April.",
-    "exampleTr": "Buraya nisanda taşındık.",
+    "example": "We came here in April.",
+    "exampleTr": "Buraya nisanda geldik.",
     "level": "A1",
     "tags": [
       "dates"
@@ -1782,8 +1782,8 @@
   {
     "english": "May",
     "turkish": "Mayıs",
-    "example": "The weather is nice in May.",
-    "exampleTr": "Mayısta hava güzel olur.",
+    "example": "It's very nice here in May.",
+    "exampleTr": "Mayısta burası çok güzel olur.",
     "level": "A1",
     "tags": [
       "dates"
@@ -1792,8 +1792,8 @@
   {
     "english": "June",
     "turkish": "Haziran",
-    "example": "School finishes in June.",
-    "exampleTr": "Okul haziranda bitiyor.",
+    "example": "I can see you in June.",
+    "exampleTr": "Seni haziranda görebilirim.",
     "level": "A1",
     "tags": [
       "dates"
@@ -1802,8 +1802,8 @@
   {
     "english": "July",
     "turkish": "Temmuz",
-    "example": "We go to the sea in July.",
-    "exampleTr": "Temmuzda denize gideriz.",
+    "example": "We are going to Izmir in July.",
+    "exampleTr": "Temmuzda İzmir'e gidiyoruz.",
     "level": "A1",
     "tags": [
       "dates"
@@ -1822,8 +1822,8 @@
   {
     "english": "September",
     "turkish": "Eylül",
-    "example": "The new term begins in September.",
-    "exampleTr": "Yeni dönem eylülde başlıyor.",
+    "example": "School starts in September.",
+    "exampleTr": "Okul eylülde başlıyor.",
     "level": "A1",
     "tags": [
       "dates"
@@ -1842,8 +1842,8 @@
   {
     "english": "November",
     "turkish": "Kasım",
-    "example": "It rains a lot in November.",
-    "exampleTr": "Kasımda çok yağmur yağar.",
+    "example": "I have to work in November.",
+    "exampleTr": "Kasımda çalışmam gerekiyor.",
     "level": "A1",
     "tags": [
       "dates"
@@ -1852,8 +1852,8 @@
   {
     "english": "December",
     "turkish": "Aralık",
-    "example": "We have a holiday in December.",
-    "exampleTr": "Aralıkta tatilimiz var.",
+    "example": "They want to come in December.",
+    "exampleTr": "Aralıkta gelmek istiyorlar.",
     "level": "A1",
     "tags": [
       "dates"
@@ -1873,8 +1873,8 @@
   {
     "english": "birthday",
     "turkish": "doğum günü",
-    "example": "My birthday is next week.",
-    "exampleTr": "Doğum günüm gelecek hafta.",
+    "example": "Today is my birthday!",
+    "exampleTr": "Bugün benim doğum günüm!",
     "level": "A1",
     "tags": [
       "dates",
@@ -1884,8 +1884,8 @@
   {
     "english": "present",
     "turkish": "hediye",
-    "example": "I bought a present for my sister.",
-    "exampleTr": "Kız kardeşime bir hediye aldım.",
+    "example": "I have a present for you.",
+    "exampleTr": "Sana bir hediyem var.",
     "level": "A1",
     "tags": [
       "celebration",
@@ -1908,8 +1908,8 @@
   {
     "english": "never",
     "turkish": "asla, hiç",
-    "example": "I never eat fast food.",
-    "exampleTr": "Hiç fast food yemem.",
+    "example": "He never eats in the morning.",
+    "exampleTr": "Sabahları hiç yemek yemez.",
     "level": "A1",
     "tags": [
       "time",
@@ -1920,8 +1920,8 @@
   {
     "english": "sometimes",
     "turkish": "bazen",
-    "example": "Sometimes I walk to work.",
-    "exampleTr": "Bazen işe yürüyerek giderim.",
+    "example": "Sometimes I work at night.",
+    "exampleTr": "Bazen geceleri çalışırım.",
     "level": "A1",
     "tags": [
       "time",
@@ -1931,8 +1931,8 @@
   {
     "english": "often",
     "turkish": "sık sık",
-    "example": "We often go to the movies.",
-    "exampleTr": "Sık sık sinemaya gideriz.",
+    "example": "Do you often come here?",
+    "exampleTr": "Buraya sık sık gelir misin?",
     "level": "A1",
     "tags": [
       "time",
@@ -1942,8 +1942,8 @@
   {
     "english": "usually",
     "turkish": "genellikle",
-    "example": "I usually have coffee at nine.",
-    "exampleTr": "Genellikle dokuzda kahve içerim.",
+    "example": "I usually start work at nine.",
+    "exampleTr": "İşe genellikle dokuzda başlarım.",
     "level": "A1",
     "tags": [
       "time",
@@ -1964,8 +1964,8 @@
   {
     "english": "once",
     "turkish": "bir kez; bir zamanlar",
-    "example": "I call my grandmother once a week.",
-    "exampleTr": "Büyükannemi haftada bir kez ararım.",
+    "example": "I see them once a week.",
+    "exampleTr": "Onları haftada bir kez görürüm.",
     "level": "A1",
     "tags": [
       "time",
@@ -1975,8 +1975,8 @@
   {
     "english": "soon",
     "turkish": "yakında, birazdan",
-    "example": "Dinner will be ready soon.",
-    "exampleTr": "Akşam yemeği birazdan hazır olacak.",
+    "example": "I will be there soon.",
+    "exampleTr": "Birazdan orada olacağım.",
     "level": "A1",
     "tags": [
       "time",
@@ -1986,8 +1986,8 @@
   {
     "english": "early",
     "turkish": "erken",
-    "example": "I get up early on weekdays.",
-    "exampleTr": "Hafta içi erken kalkarım.",
+    "example": "I start work early on Monday.",
+    "exampleTr": "Pazartesi işe erken başlıyorum.",
     "level": "A1",
     "tags": [
       "time",
@@ -2008,8 +2008,8 @@
   {
     "english": "ago",
     "turkish": "önce (geçmişte)",
-    "example": "I met her two years ago.",
-    "exampleTr": "Onunla iki yıl önce tanıştım.",
+    "example": "I came here two years ago.",
+    "exampleTr": "Buraya iki yıl önce geldim.",
     "level": "A1",
     "tags": [
       "time",
@@ -2020,8 +2020,8 @@
   {
     "english": "before",
     "turkish": "-den önce",
-    "example": "Wash your hands before dinner.",
-    "exampleTr": "Akşam yemeğinden önce ellerini yıka.",
+    "example": "Can you come before ten?",
+    "exampleTr": "Saat ondan önce gelebilir misin?",
     "level": "A1",
     "tags": [
       "time",
@@ -2031,8 +2031,8 @@
   {
     "english": "after",
     "turkish": "-den sonra",
-    "example": "We play football after school.",
-    "exampleTr": "Okuldan sonra futbol oynarız.",
+    "example": "What do you do after work?",
+    "exampleTr": "İşten sonra ne yapıyorsun?",
     "level": "A1",
     "tags": [
       "time",
@@ -2042,8 +2042,8 @@
   {
     "english": "then",
     "turkish": "sonra; o zaman",
-    "example": "First eat your dinner, then watch TV.",
-    "exampleTr": "Önce yemeğini ye, sonra televizyon izle.",
+    "example": "First we eat, then we work.",
+    "exampleTr": "Önce yemek yeriz, sonra çalışırız.",
     "level": "A1",
     "tags": [
       "time",
@@ -2085,8 +2085,8 @@
   {
     "english": "future",
     "turkish": "gelecek",
-    "example": "What are your plans for the future?",
-    "exampleTr": "Gelecek için planların neler?",
+    "example": "I want to live there in the future.",
+    "exampleTr": "Gelecekte orada yaşamak istiyorum.",
     "level": "A1",
     "tags": [
       "time"
@@ -2095,8 +2095,8 @@
   {
     "english": "later",
     "turkish": "sonra",
-    "example": "I will call you later.",
-    "exampleTr": "Seni sonra ararım.",
+    "example": "Can I do it later?",
+    "exampleTr": "Bunu sonra yapabilir miyim?",
     "level": "A1",
     "tags": [
       "time",
@@ -2106,8 +2106,8 @@
   {
     "english": "still",
     "turkish": "hâlâ",
-    "example": "I am still waiting for the bus.",
-    "exampleTr": "Hâlâ otobüsü bekliyorum.",
+    "example": "Are you still at work?",
+    "exampleTr": "Hâlâ işte misin?",
     "level": "A1",
     "tags": [
       "function words"
@@ -2151,8 +2151,8 @@
   {
     "english": "family",
     "turkish": "aile",
-    "example": "My family lives in Izmir.",
-    "exampleTr": "Ailem İzmir'de yaşıyor.",
+    "example": "My family is from Izmir.",
+    "exampleTr": "Ailem İzmirli.",
     "level": "A1",
     "tags": [
       "family",
@@ -2184,8 +2184,8 @@
   {
     "english": "mom",
     "turkish": "anne (günlük konuşmada)",
-    "example": "Mom, can I go out tonight?",
-    "exampleTr": "Anne, bu akşam dışarı çıkabilir miyim?",
+    "example": "Mom, can I go now?",
+    "exampleTr": "Anne, artık gidebilir miyim?",
     "level": "A1",
     "tags": [
       "family",
@@ -2196,8 +2196,8 @@
   {
     "english": "dad",
     "turkish": "baba (günlük konuşmada)",
-    "example": "My dad cooks dinner on Sundays.",
-    "exampleTr": "Babam pazar günleri akşam yemeği yapar.",
+    "example": "My dad never drinks coffee.",
+    "exampleTr": "Babam hiç kahve içmez.",
     "level": "A1",
     "tags": [
       "family",
@@ -2207,8 +2207,8 @@
   {
     "english": "parent",
     "turkish": "ebeveyn (anne ya da baba)",
-    "example": "Every parent wants a happy child.",
-    "exampleTr": "Her ebeveyn mutlu bir çocuk ister.",
+    "example": "One parent has to be here.",
+    "exampleTr": "Ebeveynlerden birinin burada olması gerekiyor.",
     "level": "A1",
     "tags": [
       "family",
@@ -2242,8 +2242,8 @@
   {
     "english": "sister",
     "turkish": "kız kardeş; abla",
-    "example": "My little sister is five.",
-    "exampleTr": "Küçük kız kardeşim beş yaşında.",
+    "example": "My sister lives with us.",
+    "exampleTr": "Kız kardeşim bizimle yaşıyor.",
     "level": "A1",
     "tags": [
       "family",
@@ -2264,8 +2264,8 @@
   {
     "english": "daughter",
     "turkish": "kız evlat",
-    "example": "My daughter goes to primary school.",
-    "exampleTr": "Kızım ilkokula gidiyor.",
+    "example": "My daughter starts school this year.",
+    "exampleTr": "Kızım bu yıl okula başlıyor.",
     "level": "A1",
     "tags": [
       "family",
@@ -2287,8 +2287,8 @@
   {
     "english": "kid",
     "turkish": "çocuk (günlük konuşmada)",
-    "example": "The kids are in the garden.",
-    "exampleTr": "Çocuklar bahçede.",
+    "example": "How old is your kid?",
+    "exampleTr": "Çocuğun kaç yaşında?",
     "level": "A1",
     "tags": [
       "family",
@@ -2299,8 +2299,8 @@
   {
     "english": "baby",
     "turkish": "bebek",
-    "example": "The baby is sleeping in her room.",
-    "exampleTr": "Bebek odasında uyuyor.",
+    "example": "The baby wants to eat.",
+    "exampleTr": "Bebek yemek istiyor.",
     "level": "A1",
     "tags": [
       "family",
@@ -2310,8 +2310,8 @@
   {
     "english": "boy",
     "turkish": "erkek çocuk",
-    "example": "The boy is playing football outside.",
-    "exampleTr": "Çocuk dışarıda futbol oynuyor.",
+    "example": "That boy is my son.",
+    "exampleTr": "O oğlan benim oğlum.",
     "level": "A1",
     "tags": [
       "family",
@@ -2332,8 +2332,8 @@
   {
     "english": "grandmother",
     "turkish": "büyükanne",
-    "example": "My grandmother makes great soup.",
-    "exampleTr": "Büyükannem harika çorba yapar.",
+    "example": "I see my grandmother every week.",
+    "exampleTr": "Büyükannemi her hafta görürüm.",
     "level": "A1",
     "tags": [
       "family",
@@ -2343,8 +2343,8 @@
   {
     "english": "grandfather",
     "turkish": "büyükbaba",
-    "example": "My grandfather reads the newspaper every day.",
-    "exampleTr": "Büyükbabam her gün gazete okur.",
+    "example": "My grandfather is eighty years old.",
+    "exampleTr": "Büyükbabam seksen yaşında.",
     "level": "A1",
     "tags": [
       "family",
@@ -2365,8 +2365,8 @@
   {
     "english": "uncle",
     "turkish": "amca, dayı",
-    "example": "My uncle works at a bank.",
-    "exampleTr": "Amcam bir bankada çalışıyor.",
+    "example": "My uncle has two children.",
+    "exampleTr": "Amcamın iki çocuğu var.",
     "level": "A1",
     "tags": [
       "family",
@@ -2377,8 +2377,8 @@
   {
     "english": "aunt",
     "turkish": "teyze, hala",
-    "example": "My aunt lives next door.",
-    "exampleTr": "Teyzem yan komşumuz.",
+    "example": "My aunt lives in Berlin.",
+    "exampleTr": "Teyzem Berlin'de yaşıyor.",
     "level": "A1",
     "tags": [
       "family",
@@ -2388,8 +2388,8 @@
   {
     "english": "cousin",
     "turkish": "kuzen",
-    "example": "My cousin is coming for dinner.",
-    "exampleTr": "Kuzenim akşam yemeğine geliyor.",
+    "example": "My cousin is coming tonight.",
+    "exampleTr": "Kuzenim bu akşam geliyor.",
     "level": "A1",
     "tags": [
       "family",
@@ -2410,8 +2410,8 @@
   {
     "english": "wife",
     "turkish": "eş (kadın)",
-    "example": "His wife speaks three languages.",
-    "exampleTr": "Eşi üç dil konuşuyor.",
+    "example": "His wife is from London.",
+    "exampleTr": "Eşi Londralı.",
     "level": "A1",
     "tags": [
       "family",
@@ -2487,7 +2487,7 @@
   {
     "english": "girlfriend",
     "turkish": "kız arkadaş",
-    "example": "My girlfriend loves old films.",
+    "example": "My girlfriend loves old movies.",
     "exampleTr": "Kız arkadaşım eski filmleri sever.",
     "level": "A1",
     "tags": [
@@ -2541,8 +2541,8 @@
   {
     "english": "old",
     "turkish": "yaşlı; eski",
-    "example": "My grandfather is old, but he's very strong.",
-    "exampleTr": "Büyükbabam yaşlı ama çok güçlü.",
+    "example": "How old are you?",
+    "exampleTr": "Kaç yaşındasın?",
     "level": "A1",
     "tags": [
       "adjectives",
@@ -2666,7 +2666,7 @@
     "english": "anyone",
     "turkish": "biri (soruda); hiç kimse",
     "example": "Does anyone have a pen?",
-    "exampleTr": "Kimsede kalem var mı?",
+    "exampleTr": "Kalemi olan var mı?",
     "level": "A1",
     "tags": [
       "people",
@@ -2738,7 +2738,7 @@
   {
     "english": "meat",
     "turkish": "et",
-    "example": "He does not eat meat.",
+    "example": "He doesn't eat meat.",
     "exampleTr": "O et yemiyor.",
     "level": "A1",
     "tags": [
@@ -2759,7 +2759,7 @@
     "english": "fish",
     "turkish": "balık",
     "example": "Fish is good for your health.",
-    "exampleTr": "Balık sağlığınız için iyidir.",
+    "exampleTr": "Balık sağlığın için iyidir.",
     "level": "A1",
     "tags": [
       "food"
@@ -2788,8 +2788,8 @@
   {
     "english": "salad",
     "turkish": "salata",
-    "example": "I would like a green salad.",
-    "exampleTr": "Yeşil salata istiyorum.",
+    "example": "I'd like a green salad, please.",
+    "exampleTr": "Yeşil salata alayım lütfen.",
     "level": "A1",
     "tags": [
       "food",
@@ -2863,8 +2863,8 @@
   {
     "english": "potato",
     "turkish": "patates",
-    "example": "We have potato and meat today.",
-    "exampleTr": "Bugün patates ve et var.",
+    "example": "Do you want potatoes or rice?",
+    "exampleTr": "Patates mi istersin, pilav mı?",
     "level": "A1",
     "tags": [
       "food"
@@ -2944,8 +2944,8 @@
   {
     "english": "drink",
     "turkish": "içmek; içecek",
-    "example": "I drink a lot of water every day.",
-    "exampleTr": "Her gün çok su içerim.",
+    "example": "You should drink something.",
+    "exampleTr": "Bir şey içmelisin.",
     "level": "A1",
     "tags": [
       "drinks",
@@ -3182,8 +3182,8 @@
   {
     "english": "eat",
     "turkish": "yemek, yemek yemek",
-    "example": "We eat dinner at seven.",
-    "exampleTr": "Akşam yemeğini yedide yeriz.",
+    "example": "What do you eat at work?",
+    "exampleTr": "İşte ne yersin?",
     "level": "A1",
     "tags": [
       "food",
@@ -3425,8 +3425,8 @@
   {
     "english": "for",
     "turkish": "için; (süre) boyunca",
-    "example": "This present is for you.",
-    "exampleTr": "Bu hediye senin için.",
+    "example": "This is for you.",
+    "exampleTr": "Bu senin için.",
     "level": "A1",
     "tags": [
       "function words"
@@ -3667,8 +3667,8 @@
   {
     "english": "live",
     "turkish": "yaşamak, oturmak",
-    "example": "I live with my family.",
-    "exampleTr": "Ailemle yaşıyorum.",
+    "example": "They live in Istanbul.",
+    "exampleTr": "İstanbul'da yaşıyorlar.",
     "level": "A1",
     "tags": [
       "home",
@@ -4052,8 +4052,8 @@
   {
     "english": "go",
     "turkish": "gitmek",
-    "example": "I go to work by bus.",
-    "exampleTr": "İşe otobüsle giderim.",
+    "example": "We go to Izmir in May.",
+    "exampleTr": "Mayısta İzmir'e gideriz.",
     "level": "A1",
     "tags": [
       "verbs",
@@ -4064,8 +4064,8 @@
   {
     "english": "come",
     "turkish": "gelmek",
-    "example": "Can you come to my party?",
-    "exampleTr": "Partime gelebilir misin?",
+    "example": "Please come with us, Mia.",
+    "exampleTr": "Lütfen bizimle gel Mia.",
     "level": "A1",
     "tags": [
       "verbs",
@@ -4086,7 +4086,7 @@
   {
     "english": "start",
     "turkish": "başlamak",
-    "example": "The film starts at eight.",
+    "example": "The movie starts at eight.",
     "exampleTr": "Film sekizde başlıyor.",
     "level": "A1",
     "tags": [
@@ -4171,8 +4171,8 @@
   {
     "english": "so",
     "turkish": "bu yüzden; o kadar",
-    "example": "It's raining, so we're staying home.",
-    "exampleTr": "Yağmur yağıyor, bu yüzden evde kalıyoruz.",
+    "example": "I'm late, so I have to go.",
+    "exampleTr": "Geç kaldım, bu yüzden gitmem gerekiyor.",
     "level": "A1",
     "tags": [
       "function words"
@@ -4840,8 +4840,8 @@
   {
     "english": "see",
     "turkish": "görmek",
-    "example": "I can see the sea from my window.",
-    "exampleTr": "Penceremden denizi görebiliyorum.",
+    "example": "I see them at work.",
+    "exampleTr": "Onları işte görüyorum.",
     "level": "A1",
     "tags": [
       "verbs"
@@ -5355,8 +5355,8 @@
   {
     "english": "in",
     "turkish": "içinde; -de/-da",
-    "example": "Your keys are in your bag.",
-    "exampleTr": "Anahtarların çantanda.",
+    "example": "He lives in London.",
+    "exampleTr": "O, Londra'da yaşıyor.",
     "level": "A1",
     "tags": [
       "function words"
@@ -5366,8 +5366,8 @@
   {
     "english": "on",
     "turkish": "üstünde; -de/-da",
-    "example": "Your phone is on the table.",
-    "exampleTr": "Telefonun masanın üstünde.",
+    "example": "Your name is on it.",
+    "exampleTr": "Üstünde adın yazıyor.",
     "level": "A1",
     "tags": [
       "function words"
@@ -5377,8 +5377,8 @@
   {
     "english": "at",
     "turkish": "-de/-da (yer, saat)",
-    "example": "Let's meet at the station at six.",
-    "exampleTr": "Altıda istasyonda buluşalım.",
+    "example": "Is he at work?",
+    "exampleTr": "O işte mi?",
     "level": "A1",
     "tags": [
       "function words"
@@ -5532,8 +5532,8 @@
   {
     "english": "of",
     "turkish": "-in/-ın (aitlik, parça)",
-    "example": "I'd like a cup of tea.",
-    "exampleTr": "Bir fincan çay isterim.",
+    "example": "One of them is from Izmir.",
+    "exampleTr": "Onlardan biri İzmirli.",
     "level": "A1",
     "tags": [
       "function words"
@@ -5738,8 +5738,8 @@
   {
     "english": "from",
     "turkish": "-den/-dan",
-    "example": "I'm from a small town near Izmir.",
-    "exampleTr": "İzmir yakınlarında küçük bir kasabadanım.",
+    "example": "Where are you from?",
+    "exampleTr": "Nerelisin?",
     "level": "A1",
     "tags": [
       "function words"
@@ -6720,8 +6720,8 @@
   {
     "english": "open",
     "turkish": "açık; açmak",
-    "example": "Is the bank open on Saturday?",
-    "exampleTr": "Banka cumartesi açık mı?",
+    "example": "We open at eight in the morning.",
+    "exampleTr": "Sabah sekizde açıyoruz.",
     "level": "A1",
     "tags": [
       "adjectives",
@@ -7267,8 +7267,8 @@
   {
     "english": "work",
     "turkish": "çalışmak; iş",
-    "example": "My mother works in a hospital.",
-    "exampleTr": "Annem bir hastanede çalışıyor.",
+    "example": "I work in Ankara.",
+    "exampleTr": "Ankara'da çalışıyorum.",
     "level": "A1",
     "tags": [
       "work",
@@ -7736,8 +7736,8 @@
   {
     "english": "buy",
     "turkish": "satın almak",
-    "example": "I buy bread every morning.",
-    "exampleTr": "Her sabah ekmek alırım.",
+    "example": "I want to buy this.",
+    "exampleTr": "Bunu satın almak istiyorum.",
     "level": "A1",
     "tags": [
       "shopping",
@@ -8401,8 +8401,8 @@
   {
     "english": "leave",
     "turkish": "ayrılmak, bırakmak",
-    "example": "I leave home at seven.",
-    "exampleTr": "Evden yedide çıkarım.",
+    "example": "I usually leave work at five.",
+    "exampleTr": "İşten genellikle beşte çıkarım.",
     "level": "A1",
     "tags": [
       "travel",
@@ -9567,8 +9567,8 @@
   {
     "english": "give",
     "turkish": "vermek",
-    "example": "Give me your address, please.",
-    "exampleTr": "Bana adresini ver lütfen.",
+    "example": "What can I give my mom?",
+    "exampleTr": "Anneme ne verebilirim?",
     "level": "A1",
     "tags": [
       "verbs",
@@ -9612,8 +9612,8 @@
   {
     "english": "get",
     "turkish": "almak, edinmek",
-    "example": "I get a message from her every day.",
-    "exampleTr": "Ondan her gün bir mesaj alırım.",
+    "example": "Where can I get this?",
+    "exampleTr": "Bunu nereden alabilirim?",
     "level": "A1",
     "tags": [
       "verbs",
@@ -9623,8 +9623,8 @@
   {
     "english": "find",
     "turkish": "bulmak",
-    "example": "I cannot find my keys.",
-    "exampleTr": "Anahtarlarımı bulamıyorum.",
+    "example": "Find something nice for her.",
+    "exampleTr": "Ona güzel bir şey bul.",
     "level": "A1",
     "tags": [
       "verbs",
@@ -9800,8 +9800,8 @@
   {
     "english": "help",
     "turkish": "yardım etmek",
-    "example": "Can you help me, please?",
-    "exampleTr": "Bana yardım edebilir misin lütfen?",
+    "example": "Please help me with this.",
+    "exampleTr": "Lütfen bana bu konuda yardım et.",
     "level": "A1",
     "tags": [
       "verbs",
@@ -10334,8 +10334,8 @@
   {
     "english": "because",
     "turkish": "çünkü",
-    "example": "I am late because of the traffic.",
-    "exampleTr": "Trafik yüzünden geç kaldım.",
+    "example": "I like him because he's nice.",
+    "exampleTr": "Onu seviyorum çünkü iyi biri.",
     "level": "A1",
     "tags": [
       "function words"
@@ -10408,8 +10408,8 @@
   {
     "english": "if",
     "turkish": "eğer, -se/-sa",
-    "example": "If it rains, we'll stay home.",
-    "exampleTr": "Yağmur yağarsa evde kalırız.",
+    "example": "You can go if you want.",
+    "exampleTr": "İstersen gidebilirsin.",
     "level": "A1",
     "tags": [
       "function words"
